@@ -696,9 +696,9 @@
 <mask id="optika--opticke-pristroje-p1-mask-48">
 <use xlink:href="#optika--opticke-pristroje-p1-source-3747"/>
 </mask>
-<image id="optika--opticke-pristroje-p1-source-3869" x="0" y="0" width="33" height="55" xlink:href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACEAAAA3CAAAAACnAHw1AAAAAmJLR0QA/4ePzL8AAADOSURBVDiNvZRLDsMwCEQZlPtf2d2k4TtQqVVZxAp+gnGIB+Li3Ct8EmU759Hu+x04AAmGPU/qHfSgASKijfqoDiKnAKGK9oALJXnro1VEiut0ZwnV2ll4rZoTJZjSvxPpN6hxz7bZp5/hc+IBvj8LKGFDWGqAEm6Ocw0IO+0xoCc8MHVBWJoSw0gjQG9b9Q8KFKIAcjVKMbx11686S+6LDSj2VZXrDIifC/MIzMCxGtRl3rdhsCHdAFNKf7bH11lAF0BEN0CwABBdKvzG6V4++TJYUGfL6gAAAABJRU5ErkJggg=="/>
+<image id="optika--opticke-pristroje-p1-source-3793" x="0" y="0" width="33" height="55" xlink:href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACEAAAA3CAAAAACnAHw1AAAAAmJLR0QA/4ePzL8AAADOSURBVDiNvZRLDsMwCEQZlPtf2d2k4TtQqVVZxAp+gnGIB+Li3Ct8EmU759Hu+x04AAmGPU/qHfSgASKijfqoDiKnAKGK9oALJXnro1VEiut0ZwnV2ll4rZoTJZjSvxPpN6hxz7bZp5/hc+IBvj8LKGFDWGqAEm6Ocw0IO+0xoCc8MHVBWJoSw0gjQG9b9Q8KFKIAcjVKMbx11686S+6LDSj2VZXrDIifC/MIzMCxGtRl3rdhsCHdAFNKf7bH11lAF0BEN0CwABBdKvzG6V4++TJYUGfL6gAAAABJRU5ErkJggg=="/>
 <mask id="optika--opticke-pristroje-p1-mask-49">
-<use xlink:href="#optika--opticke-pristroje-p1-source-3869"/>
+<use xlink:href="#optika--opticke-pristroje-p1-source-3793"/>
 </mask>
 <image id="optika--opticke-pristroje-p1-source-3877" x="0" y="0" width="28" height="55" xlink:href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABwAAAA3CAAAAAA6DXW9AAAAAmJLR0QA/4ePzL8AAABKSURBVDiN7dSxCgAgCATQO/H/f9m2sNQIWhp08x6ok8RaBnA2EsyVHAxak8MgADQLi4OKscx2ck9uxzY2NjZ+je67WciYPtrnnQMMhQlxu7kI3AAAAABJRU5ErkJggg=="/>
 <mask id="optika--opticke-pristroje-p1-mask-50">
@@ -1343,151 +1343,145 @@
 <use xlink:href="#optika--opticke-pristroje-p1-glyph-4-0" x="64.585448" y="236.580232"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-27" x="74.535347" y="236.580232"/>
-<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-8" x="79.647383" y="236.580232"/>
-<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-18" x="84.069349" y="236.580232"/>
-<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-22" x="89.595907" y="236.580232"/>
-<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-6" x="95.122465" y="236.580232"/>
+<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-27" x="74.534959" y="236.580232"/>
+<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-8" x="79.646996" y="236.580232"/>
+<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-18" x="84.068961" y="236.580232"/>
+<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-22" x="89.595519" y="236.580232"/>
+<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-6" x="95.122077" y="236.580232"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-18" x="100.375341" y="236.580232"/>
-<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-21" x="105.901899" y="236.580232"/>
-<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-14" x="111.428457" y="236.580232"/>
+<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-18" x="100.374953" y="236.580232"/>
+<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-21" x="105.901511" y="236.580232"/>
+<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-14" x="111.428069" y="236.580232"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-28" x="115.571809" y="236.580232"/>
-<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-29" x="121.098367" y="236.580232"/>
+<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-28" x="115.571421" y="236.580232"/>
+<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-29" x="121.097979" y="236.580232"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#optika--opticke-pristroje-p1-glyph-5-0" x="129.387633" y="236.580232"/>
-<use xlink:href="#optika--opticke-pristroje-p1-glyph-5-1" x="133.90065" y="236.580232"/>
+<use xlink:href="#optika--opticke-pristroje-p1-glyph-5-0" x="129.385757" y="236.580232"/>
+<use xlink:href="#optika--opticke-pristroje-p1-glyph-5-1" x="133.898773" y="236.580232"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#optika--opticke-pristroje-p1-glyph-5-2" x="140.574667" y="236.580232"/>
+<use xlink:href="#optika--opticke-pristroje-p1-glyph-5-2" x="140.572791" y="236.580232"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#optika--opticke-pristroje-p1-glyph-5-3" x="146.93214" y="236.580232"/>
-<use xlink:href="#optika--opticke-pristroje-p1-glyph-5-4" x="150.428021" y="236.580232"/>
+<use xlink:href="#optika--opticke-pristroje-p1-glyph-5-3" x="146.930263" y="236.580232"/>
+<use xlink:href="#optika--opticke-pristroje-p1-glyph-5-4" x="150.426144" y="236.580232"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#optika--opticke-pristroje-p1-glyph-5-5" x="155.82931" y="236.580232"/>
+<use xlink:href="#optika--opticke-pristroje-p1-glyph-5-5" x="155.827433" y="236.580232"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-26" x="161.388712" y="236.580232"/>
+<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-26" x="161.388735" y="236.580232"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
 <use xlink:href="#optika--opticke-pristroje-p1-glyph-4-0" x="64.585448" y="248.52071"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-0" x="74.535347" y="248.52071"/>
-<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-1" x="81.305471" y="248.52071"/>
-<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-8" x="85.201496" y="248.52071"/>
-<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-18" x="89.623462" y="248.52071"/>
-<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-13" x="95.15002" y="248.52071"/>
-<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-25" x="103.440456" y="248.52071"/>
-<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-4" x="107.862422" y="248.52071"/>
+<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-0" x="74.534959" y="248.52071"/>
+<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-1" x="81.305083" y="248.52071"/>
+<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-8" x="85.201109" y="248.52071"/>
+<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-18" x="89.623074" y="248.52071"/>
+<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-13" x="95.149632" y="248.52071"/>
+<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-25" x="103.440069" y="248.52071"/>
+<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-4" x="107.862034" y="248.52071"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-18" x="115.044408" y="248.52071"/>
-<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-29" x="120.570967" y="248.52071"/>
-<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-13" x="125.545229" y="248.52071"/>
-<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-8" x="133.835665" y="248.52071"/>
+<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-18" x="115.044021" y="248.52071"/>
+<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-29" x="120.570579" y="248.52071"/>
+<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-13" x="125.544841" y="248.52071"/>
+<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-8" x="133.835277" y="248.52071"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-30" x="141.571146" y="248.52071"/>
-<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-19" x="147.097704" y="248.52071"/>
-<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-2" x="149.861582" y="248.52071"/>
-<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-31" x="152.62546" y="248.52071"/>
-<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-8" x="157.047426" y="248.52071"/>
+<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-30" x="141.570758" y="248.52071"/>
+<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-19" x="147.097316" y="248.52071"/>
+<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-2" x="149.861195" y="248.52071"/>
+<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-31" x="152.625073" y="248.52071"/>
+<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-8" x="157.047038" y="248.52071"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-22" x="164.782907" y="248.52071"/>
-<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-8" x="170.309465" y="248.52071"/>
-<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-31" x="174.731431" y="248.52071"/>
+<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-22" x="164.782519" y="248.52071"/>
+<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-8" x="170.309077" y="248.52071"/>
+<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-31" x="174.731043" y="248.52071"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-6" x="182.476862" y="248.52071"/>
+<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-6" x="182.476474" y="248.52071"/>
+<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-28" x="187.450736" y="248.52071"/>
+<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-22" x="192.977294" y="248.52071"/>
+<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-24" x="198.503853" y="248.52071"/>
+<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-3" x="201.267731" y="248.52071"/>
+<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-10" x="205.191312" y="248.52071"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-28" x="187.441174" y="248.52071"/>
+<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-6" x="210.162509" y="248.52071"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-22" x="192.977682" y="248.52071"/>
-<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-24" x="198.50424" y="248.52071"/>
+<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-32" x="218.450286" y="248.52071"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-3" x="201.258168" y="248.52071"/>
+<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-23" x="226.738064" y="248.52071"/>
+<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-24" x="231.987875" y="248.52071"/>
+<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-18" x="234.751753" y="248.52071"/>
+<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-2" x="240.278311" y="248.52071"/>
+<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-13" x="243.042189" y="248.52071"/>
+<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-8" x="251.332626" y="248.52071"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-10" x="205.191699" y="248.52071"/>
+<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-17" x="259.068107" y="248.52071"/>
+<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-23" x="263.490072" y="248.52071"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-6" x="210.162896" y="248.52071"/>
+<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-25" x="268.47122" y="248.52071"/>
+<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-4" x="272.893185" y="248.52071"/>
+<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-20" x="276.761656" y="248.52071"/>
+<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-8" x="280.685237" y="248.52071"/>
+<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-22" x="285.107202" y="248.52071"/>
+<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-33" x="290.63376" y="248.52071"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-32" x="218.450674" y="248.52071"/>
+<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-12" x="299.197087" y="248.52071"/>
+<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-1" x="304.723645" y="248.52071"/>
+<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-2" x="308.619671" y="248.52071"/>
+<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-13" x="311.383549" y="248.52071"/>
+<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-33" x="319.673986" y="248.52071"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-23" x="226.738452" y="248.52071"/>
-<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-24" x="231.988263" y="248.52071"/>
-<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-18" x="234.752141" y="248.52071"/>
-<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-2" x="240.278699" y="248.52071"/>
-<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-13" x="243.042577" y="248.52071"/>
-<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-8" x="251.333013" y="248.52071"/>
-</g>
-<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-17" x="259.068494" y="248.52071"/>
-<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-23" x="263.49046" y="248.52071"/>
-</g>
-<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-25" x="268.471607" y="248.52071"/>
-<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-4" x="272.893573" y="248.52071"/>
-<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-20" x="276.762044" y="248.52071"/>
-<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-8" x="280.685625" y="248.52071"/>
-<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-22" x="285.10759" y="248.52071"/>
-<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-33" x="290.634148" y="248.52071"/>
-</g>
-<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-12" x="299.197475" y="248.52071"/>
-<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-1" x="304.724033" y="248.52071"/>
-<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-2" x="308.620059" y="248.52071"/>
-<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-13" x="311.383937" y="248.52071"/>
-<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-33" x="319.674373" y="248.52071"/>
-</g>
-<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-6" x="328.2377" y="248.52071"/>
-<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-30" x="333.211962" y="248.52071"/>
-<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-5" x="338.73852" y="248.52071"/>
-<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-16" x="342.634546" y="248.52071"/>
-<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-17" x="347.608808" y="248.52071"/>
-<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-26" x="352.030773" y="248.52071"/>
+<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-6" x="328.237312" y="248.52071"/>
+<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-30" x="333.211574" y="248.52071"/>
+<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-5" x="338.738132" y="248.52071"/>
+<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-16" x="342.634158" y="248.52071"/>
+<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-17" x="347.60842" y="248.52071"/>
+<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-26" x="352.030385" y="248.52071"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
 <use xlink:href="#optika--opticke-pristroje-p1-glyph-4-0" x="64.585448" y="260.461187"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-34" x="74.535347" y="260.461187"/>
-<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-23" x="80.614202" y="260.461187"/>
+<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-34" x="74.534959" y="260.461187"/>
+<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-23" x="80.613814" y="260.461187"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-25" x="85.585399" y="260.461187"/>
-<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-4" x="90.007364" y="260.461187"/>
-<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-20" x="93.875835" y="260.461187"/>
-<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-8" x="97.799416" y="260.461187"/>
-<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-22" x="102.221381" y="260.461187"/>
-<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-2" x="107.747939" y="260.461187"/>
+<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-25" x="85.585011" y="260.461187"/>
+<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-4" x="90.006976" y="260.461187"/>
+<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-20" x="93.875447" y="260.461187"/>
+<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-8" x="97.799028" y="260.461187"/>
+<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-22" x="102.220993" y="260.461187"/>
+<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-2" x="107.747552" y="260.461187"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-35" x="113.825333" y="260.461187"/>
-<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-32" x="118.799595" y="260.461187"/>
-<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-36" x="123.773857" y="260.461187"/>
-<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-37" x="128.748119" y="260.461187"/>
+<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-35" x="113.834896" y="260.461187"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#optika--opticke-pristroje-p1-glyph-6-0" x="133.726356" y="260.461187"/>
+<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-32" x="118.799207" y="260.461187"/>
+<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-36" x="123.773469" y="260.461187"/>
+<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-37" x="128.747731" y="260.461187"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-26" x="141.465943" y="260.461187"/>
+<use xlink:href="#optika--opticke-pristroje-p1-glyph-6-0" x="133.721993" y="260.461187"/>
+</g>
+<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
+<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-26" x="141.46149" y="260.461187"/>
 </g>
 <g fill="rgb(16.471863%, 42.74292%, 67.059326%)" fill-opacity="1">
 <use xlink:href="#optika--opticke-pristroje-p1-glyph-2-5" x="56.624131" y="287.70705"/>
@@ -1554,263 +1548,259 @@
 <use xlink:href="#optika--opticke-pristroje-p1-glyph-4-0" x="64.585448" y="497.69765"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-38" x="74.535347" y="497.69765"/>
-<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-23" x="82.134514" y="497.69765"/>
+<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-38" x="74.534959" y="497.69765"/>
+<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-23" x="82.134126" y="497.69765"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-25" x="87.105711" y="497.69765"/>
+<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-25" x="87.105323" y="497.69765"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-3" x="94.841192" y="497.69765"/>
-<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-12" x="98.764773" y="497.69765"/>
+<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-3" x="94.840805" y="497.69765"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-6" x="104.569945" y="497.69765"/>
+<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-12" x="98.774336" y="497.69765"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-7" x="110.101435" y="497.69765"/>
-<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-10" x="113.140862" y="497.69765"/>
-<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-39" x="118.390673" y="497.69765"/>
+<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-6" x="104.569558" y="497.69765"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-40" x="126.954" y="497.69765"/>
-<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-15" x="130.822471" y="497.69765"/>
-<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-6" x="135.244436" y="497.69765"/>
+<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-7" x="110.101047" y="497.69765"/>
+<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-10" x="113.140475" y="497.69765"/>
+<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-39" x="118.390286" y="497.69765"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-15" x="140.497312" y="497.69765"/>
+<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-40" x="126.953612" y="497.69765"/>
+<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-15" x="130.822083" y="497.69765"/>
+<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-6" x="135.244049" y="497.69765"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-10" x="144.640664" y="497.69765"/>
-<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-39" x="149.890475" y="497.69765"/>
-<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-41" x="155.140286" y="497.69765"/>
-<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-42" x="159.008757" y="497.69765"/>
+<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-15" x="140.496924" y="497.69765"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#optika--opticke-pristroje-p1-glyph-5-2" x="165.09021" y="497.69765"/>
-<use xlink:href="#optika--opticke-pristroje-p1-glyph-5-6" x="170.810851" y="497.69765"/>
+<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-10" x="144.640276" y="497.69765"/>
+<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-39" x="149.890087" y="497.69765"/>
+<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-41" x="155.139898" y="497.69765"/>
+<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-42" x="159.008369" y="497.69765"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#optika--opticke-pristroje-p1-glyph-5-3" x="177.803285" y="497.69765"/>
-<use xlink:href="#optika--opticke-pristroje-p1-glyph-5-7" x="181.299165" y="497.69765"/>
-<use xlink:href="#optika--opticke-pristroje-p1-glyph-5-4" x="186.542986" y="497.69765"/>
-<use xlink:href="#optika--opticke-pristroje-p1-glyph-5-8" x="192.581107" y="497.69765"/>
-<use xlink:href="#optika--opticke-pristroje-p1-glyph-5-9" x="197.030628" y="497.69765"/>
-<use xlink:href="#optika--opticke-pristroje-p1-glyph-5-10" x="200.209027" y="497.69765"/>
+<use xlink:href="#optika--opticke-pristroje-p1-glyph-5-2" x="165.085763" y="497.69765"/>
+<use xlink:href="#optika--opticke-pristroje-p1-glyph-5-6" x="170.806403" y="497.69765"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-40" x="209.718931" y="497.69765"/>
-<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-21" x="213.587402" y="497.69765"/>
+<use xlink:href="#optika--opticke-pristroje-p1-glyph-5-3" x="177.798837" y="497.69765"/>
+<use xlink:href="#optika--opticke-pristroje-p1-glyph-5-7" x="181.294717" y="497.69765"/>
+<use xlink:href="#optika--opticke-pristroje-p1-glyph-5-4" x="186.538538" y="497.69765"/>
+<use xlink:href="#optika--opticke-pristroje-p1-glyph-5-8" x="192.57666" y="497.69765"/>
+<use xlink:href="#optika--opticke-pristroje-p1-glyph-5-9" x="197.02618" y="497.69765"/>
+<use xlink:href="#optika--opticke-pristroje-p1-glyph-5-10" x="200.20458" y="497.69765"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-23" x="222.427476" y="497.69765"/>
-<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-17" x="227.677287" y="497.69765"/>
-<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-6" x="232.099252" y="497.69765"/>
-<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-5" x="237.073514" y="497.69765"/>
-<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-10" x="240.96954" y="497.69765"/>
-<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-21" x="246.219351" y="497.69765"/>
-<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-41" x="251.745909" y="497.69765"/>
+<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-40" x="209.715425" y="497.69765"/>
+<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-21" x="213.583896" y="497.69765"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-16" x="258.937846" y="497.69765"/>
+<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-23" x="222.43392" y="497.69765"/>
+<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-17" x="227.683731" y="497.69765"/>
+<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-6" x="232.105697" y="497.69765"/>
+<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-5" x="237.079958" y="497.69765"/>
+<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-10" x="240.975984" y="497.69765"/>
+<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-21" x="246.225795" y="497.69765"/>
+<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-41" x="251.752353" y="497.69765"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#optika--opticke-pristroje-p1-glyph-5-2" x="267.223991" y="497.69765"/>
-<use xlink:href="#optika--opticke-pristroje-p1-glyph-5-4" x="272.944631" y="497.69765"/>
-<use xlink:href="#optika--opticke-pristroje-p1-glyph-5-11" x="278.982753" y="497.69765"/>
-<use xlink:href="#optika--opticke-pristroje-p1-glyph-5-12" x="285.338355" y="497.69765"/>
-<use xlink:href="#optika--opticke-pristroje-p1-glyph-5-13" x="288.516755" y="497.69765"/>
-<use xlink:href="#optika--opticke-pristroje-p1-glyph-5-14" x="294.078056" y="497.69765"/>
+<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-16" x="258.93434" y="497.69765"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-40" x="302.104568" y="497.69765"/>
-<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-21" x="305.973039" y="497.69765"/>
+<use xlink:href="#optika--opticke-pristroje-p1-glyph-5-2" x="267.222118" y="497.69765"/>
+<use xlink:href="#optika--opticke-pristroje-p1-glyph-5-4" x="272.942758" y="497.69765"/>
+<use xlink:href="#optika--opticke-pristroje-p1-glyph-5-11" x="278.98088" y="497.69765"/>
+<use xlink:href="#optika--opticke-pristroje-p1-glyph-5-12" x="285.336481" y="497.69765"/>
+<use xlink:href="#optika--opticke-pristroje-p1-glyph-5-13" x="288.514881" y="497.69765"/>
+<use xlink:href="#optika--opticke-pristroje-p1-glyph-5-14" x="294.076183" y="497.69765"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-6" x="314.813112" y="497.69765"/>
-<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-10" x="319.787374" y="497.69765"/>
+<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-40" x="302.10159" y="497.69765"/>
+<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-21" x="305.970061" y="497.69765"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-16" x="324.489908" y="497.69765"/>
-<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-41" x="329.46417" y="497.69765"/>
-<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-26" x="333.332641" y="497.69765"/>
+<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-6" x="314.820085" y="497.69765"/>
+<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-10" x="319.794347" y="497.69765"/>
+</g>
+<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
+<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-16" x="324.48693" y="497.69765"/>
+<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-41" x="329.461192" y="497.69765"/>
+<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-26" x="333.329663" y="497.69765"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
 <use xlink:href="#optika--opticke-pristroje-p1-glyph-4-0" x="64.585448" y="509.638128"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-43" x="74.535347" y="509.638128"/>
-<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-30" x="82.272289" y="509.638128"/>
+<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-43" x="74.534959" y="509.638128"/>
+<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-30" x="82.271901" y="509.638128"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-7" x="88.356075" y="509.638128"/>
-<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-8" x="91.395502" y="509.638128"/>
-<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-10" x="95.817468" y="509.638128"/>
-<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-4" x="101.067279" y="509.638128"/>
-<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-24" x="104.93575" y="509.638128"/>
-<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-23" x="107.699628" y="509.638128"/>
+<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-7" x="88.355687" y="509.638128"/>
+<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-8" x="91.395114" y="509.638128"/>
+<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-10" x="95.81708" y="509.638128"/>
+<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-4" x="101.066891" y="509.638128"/>
+<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-24" x="104.935362" y="509.638128"/>
+<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-23" x="107.69924" y="509.638128"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-23" x="116.262954" y="509.638128"/>
-<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-39" x="121.512765" y="509.638128"/>
-<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-4" x="126.762576" y="509.638128"/>
-<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-23" x="130.631047" y="509.638128"/>
+<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-23" x="116.262567" y="509.638128"/>
+<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-39" x="121.512378" y="509.638128"/>
+<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-4" x="126.762189" y="509.638128"/>
+<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-23" x="130.63066" y="509.638128"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-6" x="135.602244" y="509.638128"/>
-<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-1" x="140.576506" y="509.638128"/>
-<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-2" x="144.472532" y="509.638128"/>
+<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-6" x="135.601857" y="509.638128"/>
+<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-1" x="140.576118" y="509.638128"/>
+<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-2" x="144.472144" y="509.638128"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-12" x="150.559876" y="509.638128"/>
-<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-5" x="156.086435" y="509.638128"/>
-<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-23" x="159.98246" y="509.638128"/>
-<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-22" x="165.232271" y="509.638128"/>
-<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-2" x="170.75883" y="509.638128"/>
+<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-12" x="150.559489" y="509.638128"/>
+<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-5" x="156.086047" y="509.638128"/>
+<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-23" x="159.982073" y="509.638128"/>
+<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-22" x="165.231884" y="509.638128"/>
+<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-2" x="170.758442" y="509.638128"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-17" x="176.836224" y="509.638128"/>
-<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-23" x="181.258189" y="509.638128"/>
+<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-17" x="176.835836" y="509.638128"/>
+<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-23" x="181.257801" y="509.638128"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-25" x="186.229386" y="509.638128"/>
-<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-4" x="190.651351" y="509.638128"/>
-<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-20" x="194.519822" y="509.638128"/>
-<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-8" x="198.443403" y="509.638128"/>
-<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-22" x="202.865369" y="509.638128"/>
-<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-33" x="208.391927" y="509.638128"/>
+<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-25" x="186.228998" y="509.638128"/>
+<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-4" x="190.650964" y="509.638128"/>
+<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-20" x="194.519435" y="509.638128"/>
+<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-8" x="198.443015" y="509.638128"/>
+<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-22" x="202.864981" y="509.638128"/>
+<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-33" x="208.391539" y="509.638128"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-6" x="216.955253" y="509.638128"/>
-<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-30" x="221.929515" y="509.638128"/>
-<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-5" x="227.456073" y="509.638128"/>
-<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-16" x="231.352099" y="509.638128"/>
-<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-17" x="236.326361" y="509.638128"/>
-<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-9" x="240.748327" y="509.638128"/>
+<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-6" x="216.954866" y="509.638128"/>
+<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-30" x="221.929127" y="509.638128"/>
+<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-5" x="227.455686" y="509.638128"/>
+<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-16" x="231.351712" y="509.638128"/>
+<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-17" x="236.325973" y="509.638128"/>
+<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-9" x="240.747939" y="509.638128"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-6" x="246.835671" y="509.638128"/>
+<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-6" x="246.835283" y="509.638128"/>
+<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-10" x="251.809545" y="509.638128"/>
+<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-21" x="257.059356" y="509.638128"/>
+<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-19" x="262.585914" y="509.638128"/>
+<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-29" x="265.349792" y="509.638128"/>
+<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-5" x="270.324054" y="509.638128"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-10" x="251.799982" y="509.638128"/>
+<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-28" x="277.533596" y="509.638128"/>
+<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-6" x="283.060154" y="509.638128"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-21" x="257.059744" y="509.638128"/>
-<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-19" x="262.586302" y="509.638128"/>
-<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-29" x="265.35018" y="509.638128"/>
+<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-17" x="291.347931" y="509.638128"/>
+<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-23" x="295.769897" y="509.638128"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-5" x="270.314491" y="509.638128"/>
+<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-25" x="300.741094" y="509.638128"/>
+<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-4" x="305.163059" y="509.638128"/>
+<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-20" x="309.03153" y="509.638128"/>
+<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-2" x="312.955111" y="509.638128"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-28" x="277.533983" y="509.638128"/>
-<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-6" x="283.060542" y="509.638128"/>
+<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-17" x="319.032505" y="509.638128"/>
+<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-22" x="323.45447" y="509.638128"/>
+<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-6" x="328.981028" y="509.638128"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-17" x="291.348319" y="509.638128"/>
-<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-23" x="295.770285" y="509.638128"/>
-</g>
-<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-25" x="300.741482" y="509.638128"/>
-<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-4" x="305.163447" y="509.638128"/>
-<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-20" x="309.031918" y="509.638128"/>
-<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-2" x="312.955499" y="509.638128"/>
-</g>
-<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-17" x="319.032893" y="509.638128"/>
-<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-22" x="323.454858" y="509.638128"/>
-<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-6" x="328.981416" y="509.638128"/>
-</g>
-<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-23" x="333.687015" y="509.638128"/>
-<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-21" x="338.936826" y="509.638128"/>
-<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-26" x="344.463384" y="509.638128"/>
+<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-23" x="333.686627" y="509.638128"/>
+<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-21" x="338.936438" y="509.638128"/>
+<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-26" x="344.462996" y="509.638128"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
 <use xlink:href="#optika--opticke-pristroje-p1-glyph-4-0" x="64.585448" y="521.579604"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-34" x="74.535347" y="521.579604"/>
-<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-23" x="80.614202" y="521.579604"/>
+<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-34" x="74.534959" y="521.579604"/>
+<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-23" x="80.613814" y="521.579604"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-25" x="85.585399" y="521.579604"/>
-<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-4" x="90.007364" y="521.579604"/>
-<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-20" x="93.875835" y="521.579604"/>
-<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-8" x="97.799416" y="521.579604"/>
-<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-22" x="102.221381" y="521.579604"/>
-<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-2" x="107.747939" y="521.579604"/>
+<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-25" x="85.585011" y="521.579604"/>
+<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-4" x="90.006976" y="521.579604"/>
+<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-20" x="93.875447" y="521.579604"/>
+<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-8" x="97.799028" y="521.579604"/>
+<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-22" x="102.220993" y="521.579604"/>
+<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-2" x="107.747552" y="521.579604"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-36" x="113.825333" y="521.579604"/>
-<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-37" x="118.799595" y="521.579604"/>
-<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-37" x="123.773857" y="521.579604"/>
-<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-32" x="128.748119" y="521.579604"/>
-<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-36" x="133.72238" y="521.579604"/>
-<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-37" x="138.696642" y="521.579604"/>
-<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-37" x="143.670904" y="521.579604"/>
-<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-37" x="148.645166" y="521.579604"/>
+<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-36" x="113.834896" y="521.579604"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#optika--opticke-pristroje-p1-glyph-6-0" x="153.622158" y="521.579604"/>
+<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-37" x="118.799207" y="521.579604"/>
+<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-37" x="123.773469" y="521.579604"/>
+<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-32" x="128.747731" y="521.579604"/>
+<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-36" x="133.721993" y="521.579604"/>
+<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-37" x="138.696254" y="521.579604"/>
+<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-37" x="143.670516" y="521.579604"/>
+<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-37" x="148.644778" y="521.579604"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-26" x="161.361745" y="521.579604"/>
+<use xlink:href="#optika--opticke-pristroje-p1-glyph-6-0" x="153.61904" y="521.579604"/>
+</g>
+<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
+<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-26" x="161.358537" y="521.579604"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
 <use xlink:href="#optika--opticke-pristroje-p1-glyph-4-0" x="64.585448" y="533.520081"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-0" x="74.535347" y="533.520081"/>
+<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-0" x="74.534959" y="533.520081"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-6" x="81.026857" y="533.520081"/>
-<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-17" x="86.001118" y="533.520081"/>
-<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-6" x="90.423084" y="533.520081"/>
-<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-5" x="95.397346" y="533.520081"/>
-<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-21" x="99.293372" y="533.520081"/>
-<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-7" x="104.81993" y="533.520081"/>
-<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-8" x="107.859357" y="533.520081"/>
-<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-13" x="112.281322" y="533.520081"/>
-<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-8" x="120.571759" y="533.520081"/>
+<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-6" x="81.026469" y="533.520081"/>
+<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-17" x="86.000731" y="533.520081"/>
+<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-6" x="90.422696" y="533.520081"/>
+<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-5" x="95.396958" y="533.520081"/>
+<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-21" x="99.292984" y="533.520081"/>
+<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-7" x="104.819542" y="533.520081"/>
+<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-8" x="107.858969" y="533.520081"/>
+<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-13" x="112.280935" y="533.520081"/>
+<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-8" x="120.571371" y="533.520081"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-30" x="128.30724" y="533.520081"/>
-<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-16" x="133.833798" y="533.520081"/>
-<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-10" x="138.80806" y="533.520081"/>
-<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-4" x="144.057871" y="533.520081"/>
-<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-8" x="147.926342" y="533.520081"/>
-<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-5" x="152.348307" y="533.520081"/>
-<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-24" x="156.244333" y="533.520081"/>
-<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-8" x="159.008211" y="533.520081"/>
-<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-9" x="163.430177" y="533.520081"/>
+<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-30" x="128.306852" y="533.520081"/>
+<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-16" x="133.83341" y="533.520081"/>
+<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-10" x="138.807672" y="533.520081"/>
+<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-4" x="144.057483" y="533.520081"/>
+<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-8" x="147.925954" y="533.520081"/>
+<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-5" x="152.347919" y="533.520081"/>
+<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-24" x="156.243945" y="533.520081"/>
+<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-8" x="159.007823" y="533.520081"/>
+<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-9" x="163.429789" y="533.520081"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-30" x="169.507571" y="533.520081"/>
-<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-21" x="175.034129" y="533.520081"/>
-<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-44" x="180.560687" y="533.520081"/>
-<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-10" x="186.087245" y="533.520081"/>
+<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-30" x="169.507183" y="533.520081"/>
+<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-21" x="175.033741" y="533.520081"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-39" x="191.347007" y="533.520081"/>
+<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-44" x="180.57025" y="533.520081"/>
+<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-10" x="186.096808" y="533.520081"/>
+<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-39" x="191.346619" y="533.520081"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-9" x="195.760976" y="533.520081"/>
+<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-9" x="195.760588" y="533.520081"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-10" x="201.83837" y="533.520081"/>
+<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-10" x="201.847932" y="533.520081"/>
+<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-5" x="207.097743" y="533.520081"/>
+<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-39" x="210.993769" y="533.520081"/>
+<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-3" x="216.24358" y="533.520081"/>
+<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-4" x="220.167161" y="533.520081"/>
+<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-16" x="224.035632" y="533.520081"/>
+<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-19" x="229.009894" y="533.520081"/>
+<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-39" x="231.773772" y="533.520081"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-5" x="207.098131" y="533.520081"/>
-<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-39" x="210.994157" y="533.520081"/>
-<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-3" x="216.243968" y="533.520081"/>
-<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-4" x="220.167549" y="533.520081"/>
-<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-16" x="224.03602" y="533.520081"/>
-<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-19" x="229.010282" y="533.520081"/>
-<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-39" x="231.77416" y="533.520081"/>
-</g>
-<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-26" x="236.188129" y="533.520081"/>
+<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-26" x="236.187741" y="533.520081"/>
 </g>
 <g fill="rgb(16.471863%, 42.74292%, 67.059326%)" fill-opacity="1">
 <use xlink:href="#optika--opticke-pristroje-p1-glyph-2-11" x="56.624131" y="560.765944"/>
@@ -1899,283 +1889,281 @@
 <use xlink:href="#optika--opticke-pristroje-p1-glyph-4-0" x="64.585448" y="664.438852"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-45" x="74.535347" y="664.438852"/>
+<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-45" x="74.534959" y="664.438852"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-16" x="80.894101" y="664.438852"/>
-<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-10" x="85.868363" y="664.438852"/>
+<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-16" x="80.893713" y="664.438852"/>
+<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-10" x="85.867975" y="664.438852"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-11" x="90.83956" y="664.438852"/>
+<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-11" x="90.839172" y="664.438852"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-18" x="98.575041" y="664.438852"/>
-<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-23" x="104.101599" y="664.438852"/>
+<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-18" x="98.574653" y="664.438852"/>
+<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-23" x="104.101211" y="664.438852"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-25" x="109.072796" y="664.438852"/>
+<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-25" x="109.072409" y="664.438852"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-3" x="116.818228" y="664.438852"/>
-<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-12" x="120.741809" y="664.438852"/>
+<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-3" x="116.81784" y="664.438852"/>
+<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-12" x="120.741421" y="664.438852"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-6" x="126.53703" y="664.438852"/>
+<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-6" x="126.536643" y="664.438852"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-7" x="132.06852" y="664.438852"/>
-<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-10" x="135.107947" y="664.438852"/>
-<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-39" x="140.357758" y="664.438852"/>
+<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-7" x="132.068132" y="664.438852"/>
+<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-10" x="135.10756" y="664.438852"/>
+<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-39" x="140.357371" y="664.438852"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-40" x="148.921085" y="664.438852"/>
-<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-6" x="152.789556" y="664.438852"/>
-<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-30" x="157.763818" y="664.438852"/>
+<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-40" x="148.920697" y="664.438852"/>
+<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-6" x="152.789168" y="664.438852"/>
+<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-30" x="157.76343" y="664.438852"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-7" x="163.847604" y="664.438852"/>
-<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-8" x="166.887031" y="664.438852"/>
-<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-10" x="171.308997" y="664.438852"/>
-<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-4" x="176.558808" y="664.438852"/>
-<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-24" x="180.427279" y="664.438852"/>
-<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-23" x="183.191157" y="664.438852"/>
+<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-7" x="163.847216" y="664.438852"/>
+<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-8" x="166.886643" y="664.438852"/>
+<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-10" x="171.308609" y="664.438852"/>
+<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-4" x="176.55842" y="664.438852"/>
+<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-24" x="180.426891" y="664.438852"/>
+<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-23" x="183.190769" y="664.438852"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-46" x="191.754483" y="664.438852"/>
+<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-46" x="191.754096" y="664.438852"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-6" x="202.814892" y="664.438852"/>
-<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-10" x="207.789153" y="664.438852"/>
-<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-21" x="213.038964" y="664.438852"/>
-<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-19" x="218.565523" y="664.438852"/>
-<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-29" x="221.329401" y="664.438852"/>
-<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-5" x="226.303663" y="664.438852"/>
-<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-41" x="230.199688" y="664.438852"/>
-<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-9" x="234.068159" y="664.438852"/>
+<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-6" x="202.814504" y="664.438852"/>
+<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-10" x="207.788766" y="664.438852"/>
+<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-21" x="213.038577" y="664.438852"/>
+<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-19" x="218.565135" y="664.438852"/>
+<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-29" x="221.329013" y="664.438852"/>
+<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-5" x="226.303275" y="664.438852"/>
+<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-41" x="230.199301" y="664.438852"/>
+<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-9" x="234.067772" y="664.438852"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-16" x="240.145553" y="664.438852"/>
-<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-19" x="245.119815" y="664.438852"/>
-<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-8" x="247.883693" y="664.438852"/>
+<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-16" x="240.145165" y="664.438852"/>
+<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-19" x="245.119427" y="664.438852"/>
+<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-8" x="247.883305" y="664.438852"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-6" x="255.619174" y="664.438852"/>
-<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-30" x="260.593436" y="664.438852"/>
+<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-6" x="255.618787" y="664.438852"/>
+<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-30" x="260.593048" y="664.438852"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-7" x="266.667272" y="664.438852"/>
-<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-8" x="269.706699" y="664.438852"/>
-<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-10" x="274.128664" y="664.438852"/>
-<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-4" x="279.378475" y="664.438852"/>
+<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-7" x="266.666884" y="664.438852"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-24" x="283.256897" y="664.438852"/>
+<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-8" x="269.716262" y="664.438852"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-23" x="286.010824" y="664.438852"/>
+<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-10" x="274.128277" y="664.438852"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-7" x="294.584102" y="664.438852"/>
-<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-8" x="297.623529" y="664.438852"/>
+<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-4" x="279.388038" y="664.438852"/>
+<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-24" x="283.256509" y="664.438852"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#optika--opticke-pristroje-p1-glyph-5-10" x="305.35861" y="664.438852"/>
+<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-23" x="286.010437" y="664.438852"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#optika--opticke-pristroje-p1-glyph-5-7" x="311.078315" y="664.438852"/>
-<use xlink:href="#optika--opticke-pristroje-p1-glyph-5-12" x="316.322136" y="664.438852"/>
-<use xlink:href="#optika--opticke-pristroje-p1-glyph-5-4" x="319.500536" y="664.438852"/>
-<use xlink:href="#optika--opticke-pristroje-p1-glyph-5-15" x="325.538657" y="664.438852"/>
+<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-7" x="294.583714" y="664.438852"/>
+<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-8" x="297.623141" y="664.438852"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-40" x="335.051496" y="664.438852"/>
-<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-3" x="338.919967" y="664.438852"/>
-<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-30" x="342.843548" y="664.438852"/>
-<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-2" x="348.370106" y="664.438852"/>
-<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-5" x="351.133984" y="664.438852"/>
-<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-29" x="355.03001" y="664.438852"/>
+<use xlink:href="#optika--opticke-pristroje-p1-glyph-5-10" x="305.358622" y="664.438852"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-28" x="363.317788" y="664.438852"/>
-<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-6" x="368.844346" y="664.438852"/>
+<use xlink:href="#optika--opticke-pristroje-p1-glyph-5-7" x="311.078328" y="664.438852"/>
+<use xlink:href="#optika--opticke-pristroje-p1-glyph-5-12" x="316.322148" y="664.438852"/>
+<use xlink:href="#optika--opticke-pristroje-p1-glyph-5-4" x="319.500548" y="664.438852"/>
+<use xlink:href="#optika--opticke-pristroje-p1-glyph-5-15" x="325.53867" y="664.438852"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-18" x="374.097222" y="664.438852"/>
-<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-22" x="379.62378" y="664.438852"/>
-<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-25" x="385.150338" y="664.438852"/>
+<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-40" x="335.049515" y="664.438852"/>
+<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-3" x="338.917986" y="664.438852"/>
+<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-30" x="342.841566" y="664.438852"/>
+<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-2" x="348.368125" y="664.438852"/>
+<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-5" x="351.132003" y="664.438852"/>
+<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-29" x="355.028029" y="664.438852"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-3" x="392.885819" y="664.438852"/>
-<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-23" x="396.8094" y="664.438852"/>
+<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-28" x="363.315806" y="664.438852"/>
+<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-6" x="368.842364" y="664.438852"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-25" x="401.790547" y="664.438852"/>
-<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-4" x="406.212513" y="664.438852"/>
-<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-19" x="410.080984" y="664.438852"/>
+<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-18" x="374.09524" y="664.438852"/>
+<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-22" x="379.621798" y="664.438852"/>
+<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-25" x="385.148357" y="664.438852"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-16" x="412.834911" y="664.438852"/>
-<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-41" x="417.809173" y="664.438852"/>
-<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-26" x="421.677644" y="664.438852"/>
+<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-3" x="392.883838" y="664.438852"/>
+<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-23" x="396.807418" y="664.438852"/>
+</g>
+<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
+<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-25" x="401.788566" y="664.438852"/>
+<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-4" x="406.210531" y="664.438852"/>
+<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-19" x="410.079002" y="664.438852"/>
+<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-16" x="412.84288" y="664.438852"/>
+<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-41" x="417.817142" y="664.438852"/>
+<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-26" x="421.685613" y="664.438852"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
 <use xlink:href="#optika--opticke-pristroje-p1-glyph-4-0" x="64.585448" y="676.37933"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-0" x="74.535347" y="676.37933"/>
-<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-5" x="81.305471" y="676.37933"/>
-<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-6" x="85.201496" y="676.37933"/>
+<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-0" x="74.534959" y="676.37933"/>
+<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-5" x="81.305083" y="676.37933"/>
+<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-6" x="85.201109" y="676.37933"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-12" x="93.489274" y="676.37933"/>
+<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-12" x="93.488886" y="676.37933"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-6" x="99.294446" y="676.37933"/>
-<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-17" x="104.268708" y="676.37933"/>
-<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-6" x="108.690673" y="676.37933"/>
-<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-5" x="113.664935" y="676.37933"/>
-<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-6" x="117.560961" y="676.37933"/>
+<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-6" x="99.294058" y="676.37933"/>
+<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-17" x="104.26832" y="676.37933"/>
+<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-6" x="108.690286" y="676.37933"/>
+<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-5" x="113.664547" y="676.37933"/>
+<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-6" x="117.560573" y="676.37933"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-23" x="122.256609" y="676.37933"/>
+<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-23" x="122.256221" y="676.37933"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-29" x="126.959142" y="676.37933"/>
-<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-22" x="131.933404" y="676.37933"/>
-<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-2" x="137.459963" y="676.37933"/>
+<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-29" x="126.958755" y="676.37933"/>
+<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-22" x="131.933016" y="676.37933"/>
+<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-2" x="137.459575" y="676.37933"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#optika--opticke-pristroje-p1-glyph-5-10" x="143.698228" y="676.37933"/>
-<use xlink:href="#optika--opticke-pristroje-p1-glyph-5-16" x="149.736349" y="676.37933"/>
-<use xlink:href="#optika--opticke-pristroje-p1-glyph-5-17" x="154.820831" y="676.37933"/>
-<use xlink:href="#optika--opticke-pristroje-p1-glyph-5-13" x="161.176433" y="676.37933"/>
-<use xlink:href="#optika--opticke-pristroje-p1-glyph-5-12" x="166.737734" y="676.37933"/>
-<use xlink:href="#optika--opticke-pristroje-p1-glyph-5-7" x="169.916134" y="676.37933"/>
-<use xlink:href="#optika--opticke-pristroje-p1-glyph-5-18" x="175.159955" y="676.37933"/>
-<use xlink:href="#optika--opticke-pristroje-p1-glyph-5-15" x="181.515557" y="676.37933"/>
-<use xlink:href="#optika--opticke-pristroje-p1-glyph-5-19" x="187.553678" y="676.37933"/>
+<use xlink:href="#optika--opticke-pristroje-p1-glyph-5-10" x="143.696177" y="676.37933"/>
+<use xlink:href="#optika--opticke-pristroje-p1-glyph-5-16" x="149.734298" y="676.37933"/>
+<use xlink:href="#optika--opticke-pristroje-p1-glyph-5-17" x="154.818779" y="676.37933"/>
+<use xlink:href="#optika--opticke-pristroje-p1-glyph-5-13" x="161.174381" y="676.37933"/>
+<use xlink:href="#optika--opticke-pristroje-p1-glyph-5-12" x="166.735682" y="676.37933"/>
+<use xlink:href="#optika--opticke-pristroje-p1-glyph-5-7" x="169.914082" y="676.37933"/>
+<use xlink:href="#optika--opticke-pristroje-p1-glyph-5-18" x="175.157903" y="676.37933"/>
+<use xlink:href="#optika--opticke-pristroje-p1-glyph-5-15" x="181.513505" y="676.37933"/>
+<use xlink:href="#optika--opticke-pristroje-p1-glyph-5-19" x="187.551626" y="676.37933"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#optika--opticke-pristroje-p1-glyph-5-20" x="192.319743" y="676.37933"/>
+<use xlink:href="#optika--opticke-pristroje-p1-glyph-5-20" x="192.317692" y="676.37933"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#optika--opticke-pristroje-p1-glyph-5-2" x="202.486386" y="676.37933"/>
-<use xlink:href="#optika--opticke-pristroje-p1-glyph-5-6" x="208.207027" y="676.37933"/>
+<use xlink:href="#optika--opticke-pristroje-p1-glyph-5-2" x="202.484334" y="676.37933"/>
+<use xlink:href="#optika--opticke-pristroje-p1-glyph-5-6" x="208.204975" y="676.37933"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#optika--opticke-pristroje-p1-glyph-5-3" x="215.19946" y="676.37933"/>
-<use xlink:href="#optika--opticke-pristroje-p1-glyph-5-7" x="218.695341" y="676.37933"/>
-<use xlink:href="#optika--opticke-pristroje-p1-glyph-5-4" x="223.939162" y="676.37933"/>
-<use xlink:href="#optika--opticke-pristroje-p1-glyph-5-8" x="229.977283" y="676.37933"/>
-<use xlink:href="#optika--opticke-pristroje-p1-glyph-5-21" x="234.426803" y="676.37933"/>
+<use xlink:href="#optika--opticke-pristroje-p1-glyph-5-3" x="215.197409" y="676.37933"/>
+<use xlink:href="#optika--opticke-pristroje-p1-glyph-5-7" x="218.693289" y="676.37933"/>
+<use xlink:href="#optika--opticke-pristroje-p1-glyph-5-4" x="223.93711" y="676.37933"/>
+<use xlink:href="#optika--opticke-pristroje-p1-glyph-5-8" x="229.975231" y="676.37933"/>
+<use xlink:href="#optika--opticke-pristroje-p1-glyph-5-21" x="234.424752" y="676.37933"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-40" x="244.098117" y="676.37933"/>
-<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-28" x="247.966588" y="676.37933"/>
+<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-40" x="244.093869" y="676.37933"/>
+<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-28" x="247.96234" y="676.37933"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-23" x="253.214533" y="676.37933"/>
+<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-23" x="253.220235" y="676.37933"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-25" x="258.19568" y="676.37933"/>
-<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-17" x="262.617646" y="676.37933"/>
+<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-25" x="258.191432" y="676.37933"/>
+<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-17" x="262.613397" y="676.37933"/>
+<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-18" x="267.035363" y="676.37933"/>
+<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-39" x="272.561921" y="676.37933"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-18" x="267.029661" y="676.37933"/>
-<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-39" x="272.556219" y="676.37933"/>
+<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-9" x="276.985841" y="676.37933"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-9" x="276.980138" y="676.37933"/>
+<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-12" x="283.063235" y="676.37933"/>
+<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-4" x="288.589793" y="676.37933"/>
+<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-29" x="292.458264" y="676.37933"/>
+<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-14" x="297.432526" y="676.37933"/>
+<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-24" x="301.854491" y="676.37933"/>
+<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-9" x="304.618369" y="676.37933"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-12" x="283.057532" y="676.37933"/>
-<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-4" x="288.584091" y="676.37933"/>
-<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-29" x="292.452561" y="676.37933"/>
-<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-14" x="297.426823" y="676.37933"/>
-<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-24" x="301.848789" y="676.37933"/>
-<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-9" x="304.612667" y="676.37933"/>
+<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-19" x="310.695763" y="676.37933"/>
+<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-6" x="313.459641" y="676.37933"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-19" x="310.700011" y="676.37933"/>
-</g>
-<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-6" x="313.453939" y="676.37933"/>
-</g>
-<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-18" x="318.706815" y="676.37933"/>
-<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-25" x="324.233373" y="676.37933"/>
-<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-41" x="328.655338" y="676.37933"/>
-<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-26" x="332.523809" y="676.37933"/>
+<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-18" x="318.712517" y="676.37933"/>
+<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-25" x="324.239075" y="676.37933"/>
+<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-41" x="328.66104" y="676.37933"/>
+<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-26" x="332.529511" y="676.37933"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
 <use xlink:href="#optika--opticke-pristroje-p1-glyph-4-0" x="64.585448" y="688.320806"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-38" x="74.535347" y="688.320806"/>
-<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-5" x="82.134514" y="688.320806"/>
-<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-21" x="86.03054" y="688.320806"/>
-<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-28" x="91.557098" y="688.320806"/>
+<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-38" x="74.534959" y="688.320806"/>
+<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-5" x="82.134126" y="688.320806"/>
+<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-21" x="86.030152" y="688.320806"/>
+<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-28" x="91.55671" y="688.320806"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-39" x="96.805043" y="688.320806"/>
-<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-42" x="102.054854" y="688.320806"/>
+<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-39" x="96.804655" y="688.320806"/>
+<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-42" x="102.054466" y="688.320806"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#optika--opticke-pristroje-p1-glyph-9-0" x="108.137479" y="688.320806"/>
+<use xlink:href="#optika--opticke-pristroje-p1-glyph-9-0" x="108.14181" y="688.320806"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#optika--opticke-pristroje-p1-glyph-9-1" x="112.206516" y="688.320806"/>
+<use xlink:href="#optika--opticke-pristroje-p1-glyph-9-1" x="112.200897" y="688.320806"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#optika--opticke-pristroje-p1-glyph-9-0" x="116.783522" y="688.320806"/>
-<use xlink:href="#optika--opticke-pristroje-p1-glyph-9-2" x="121.360034" y="688.320806"/>
-<use xlink:href="#optika--opticke-pristroje-p1-glyph-9-1" x="125.936547" y="688.320806"/>
-<use xlink:href="#optika--opticke-pristroje-p1-glyph-9-3" x="131.021028" y="688.320806"/>
-<use xlink:href="#optika--opticke-pristroje-p1-glyph-9-4" x="135.597541" y="688.320806"/>
+<use xlink:href="#optika--opticke-pristroje-p1-glyph-9-0" x="116.777903" y="688.320806"/>
+<use xlink:href="#optika--opticke-pristroje-p1-glyph-9-2" x="121.354415" y="688.320806"/>
+<use xlink:href="#optika--opticke-pristroje-p1-glyph-9-1" x="125.930928" y="688.320806"/>
+<use xlink:href="#optika--opticke-pristroje-p1-glyph-9-3" x="131.015409" y="688.320806"/>
+<use xlink:href="#optika--opticke-pristroje-p1-glyph-9-4" x="135.591922" y="688.320806"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-40" x="144.621106" y="688.320806"/>
-<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-5" x="148.489577" y="688.320806"/>
-<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-8" x="152.385602" y="688.320806"/>
-<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-47" x="156.807568" y="688.320806"/>
-<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-5" x="159.846995" y="688.320806"/>
-<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-16" x="163.743021" y="688.320806"/>
-<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-10" x="168.717283" y="688.320806"/>
-<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-4" x="173.967094" y="688.320806"/>
-<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-6" x="177.835565" y="688.320806"/>
-<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-5" x="182.809827" y="688.320806"/>
-<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-41" x="186.705852" y="688.320806"/>
-<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-9" x="190.574323" y="688.320806"/>
+<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-40" x="144.621529" y="688.320806"/>
+<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-5" x="148.49" y="688.320806"/>
+<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-8" x="152.386026" y="688.320806"/>
+<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-47" x="156.807991" y="688.320806"/>
+<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-5" x="159.847419" y="688.320806"/>
+<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-16" x="163.743444" y="688.320806"/>
+<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-10" x="168.717706" y="688.320806"/>
+<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-4" x="173.967517" y="688.320806"/>
+<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-6" x="177.835988" y="688.320806"/>
+<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-5" x="182.81025" y="688.320806"/>
+<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-41" x="186.706276" y="688.320806"/>
+<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-9" x="190.574747" y="688.320806"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#optika--opticke-pristroje-p1-glyph-9-5" x="196.65482" y="688.320806"/>
-<use xlink:href="#optika--opticke-pristroje-p1-glyph-9-6" x="200.722166" y="688.320806"/>
+<use xlink:href="#optika--opticke-pristroje-p1-glyph-9-5" x="196.652141" y="688.320806"/>
+<use xlink:href="#optika--opticke-pristroje-p1-glyph-9-6" x="200.719486" y="688.320806"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#optika--opticke-pristroje-p1-glyph-9-7" x="204.409028" y="688.320806"/>
+<use xlink:href="#optika--opticke-pristroje-p1-glyph-9-7" x="204.406349" y="688.320806"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#optika--opticke-pristroje-p1-glyph-9-8" x="208.478065" y="688.320806"/>
-<use xlink:href="#optika--opticke-pristroje-p1-glyph-9-9" x="213.562547" y="688.320806"/>
+<use xlink:href="#optika--opticke-pristroje-p1-glyph-9-8" x="208.475386" y="688.320806"/>
+<use xlink:href="#optika--opticke-pristroje-p1-glyph-9-9" x="213.559867" y="688.320806"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#optika--opticke-pristroje-p1-glyph-9-10" x="219.154504" y="688.320806"/>
-<use xlink:href="#optika--opticke-pristroje-p1-glyph-9-1" x="221.696744" y="688.320806"/>
-<use xlink:href="#optika--opticke-pristroje-p1-glyph-9-3" x="226.781226" y="688.320806"/>
-<use xlink:href="#optika--opticke-pristroje-p1-glyph-9-4" x="231.357738" y="688.320806"/>
+<use xlink:href="#optika--opticke-pristroje-p1-glyph-9-10" x="219.151824" y="688.320806"/>
+<use xlink:href="#optika--opticke-pristroje-p1-glyph-9-1" x="221.694065" y="688.320806"/>
+<use xlink:href="#optika--opticke-pristroje-p1-glyph-9-3" x="226.778546" y="688.320806"/>
+<use xlink:href="#optika--opticke-pristroje-p1-glyph-9-4" x="231.355059" y="688.320806"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-40" x="240.383635" y="688.320806"/>
-<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-5" x="244.252106" y="688.320806"/>
-<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-8" x="248.148132" y="688.320806"/>
-<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-48" x="252.570097" y="688.320806"/>
-<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-8" x="258.096656" y="688.320806"/>
-<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-10" x="262.518621" y="688.320806"/>
-<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-4" x="267.768432" y="688.320806"/>
-<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-6" x="271.636903" y="688.320806"/>
-<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-5" x="276.611165" y="688.320806"/>
-<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-41" x="280.507191" y="688.320806"/>
-<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-26" x="284.375662" y="688.320806"/>
+<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-40" x="240.384666" y="688.320806"/>
+<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-5" x="244.253137" y="688.320806"/>
+<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-8" x="248.149163" y="688.320806"/>
+<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-48" x="252.571128" y="688.320806"/>
+<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-8" x="258.097686" y="688.320806"/>
+<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-10" x="262.519652" y="688.320806"/>
+<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-4" x="267.769463" y="688.320806"/>
+<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-6" x="271.637934" y="688.320806"/>
+<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-5" x="276.612195" y="688.320806"/>
+<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-41" x="280.508221" y="688.320806"/>
+<use xlink:href="#optika--opticke-pristroje-p1-glyph-1-26" x="284.376692" y="688.320806"/>
 </g>
 <g fill="rgb(16.471863%, 42.74292%, 67.059326%)" fill-opacity="1">
 <use xlink:href="#optika--opticke-pristroje-p1-glyph-2-16" x="56.624131" y="716.99593"/>
@@ -2916,315 +2904,321 @@
 <use xlink:href="#optika--opticke-pristroje-p2-glyph-2-0" x="64.585448" y="167.335451"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-0" x="74.535347" y="167.335451"/>
-<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-1" x="80.061905" y="167.335451"/>
+<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-0" x="74.534959" y="167.335451"/>
+<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-1" x="80.061517" y="167.335451"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-2" x="85.867077" y="167.335451"/>
+<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-2" x="85.866689" y="167.335451"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-3" x="91.388616" y="167.335451"/>
-<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-4" x="94.428044" y="167.335451"/>
+<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-3" x="91.388229" y="167.335451"/>
+<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-4" x="94.427656" y="167.335451"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-5" x="99.130577" y="167.335451"/>
+<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-5" x="99.13019" y="167.335451"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-6" x="107.418355" y="167.335451"/>
-<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-2" x="111.286826" y="167.335451"/>
-<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-7" x="116.261088" y="167.335451"/>
+<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-6" x="107.417967" y="167.335451"/>
+<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-2" x="111.286438" y="167.335451"/>
+<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-7" x="116.2607" y="167.335451"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-3" x="122.344874" y="167.335451"/>
-<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-8" x="125.384301" y="167.335451"/>
-<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-4" x="129.806266" y="167.335451"/>
-<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-9" x="135.056077" y="167.335451"/>
-<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-10" x="138.924548" y="167.335451"/>
-<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-11" x="141.688427" y="167.335451"/>
-<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-12" x="146.938238" y="167.335451"/>
+<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-3" x="122.344486" y="167.335451"/>
+<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-8" x="125.383913" y="167.335451"/>
+<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-4" x="129.805879" y="167.335451"/>
+<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-9" x="135.05569" y="167.335451"/>
+<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-10" x="138.924161" y="167.335451"/>
+<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-11" x="141.688039" y="167.335451"/>
+<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-12" x="146.93785" y="167.335451"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-11" x="154.120224" y="167.335451"/>
-<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-13" x="159.370035" y="167.335451"/>
-<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-9" x="164.619846" y="167.335451"/>
-<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-11" x="168.488317" y="167.335451"/>
+<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-11" x="154.119836" y="167.335451"/>
+<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-13" x="159.369647" y="167.335451"/>
+<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-9" x="164.619458" y="167.335451"/>
+<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-11" x="168.487929" y="167.335451"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-2" x="173.459514" y="167.335451"/>
-<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-14" x="178.433776" y="167.335451"/>
-<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-15" x="182.329802" y="167.335451"/>
+<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-2" x="173.459126" y="167.335451"/>
+<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-14" x="178.433388" y="167.335451"/>
+<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-15" x="182.329414" y="167.335451"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#optika--opticke-pristroje-p2-glyph-4-0" x="188.575646" y="167.335451"/>
-<use xlink:href="#optika--opticke-pristroje-p2-glyph-4-1" x="194.931248" y="167.335451"/>
-<use xlink:href="#optika--opticke-pristroje-p2-glyph-4-2" x="199.643139" y="167.335451"/>
-<use xlink:href="#optika--opticke-pristroje-p2-glyph-4-3" x="204.88696" y="167.335451"/>
-<use xlink:href="#optika--opticke-pristroje-p2-glyph-4-4" x="210.925081" y="167.335451"/>
-<use xlink:href="#optika--opticke-pristroje-p2-glyph-4-5" x="215.636972" y="167.335451"/>
-<use xlink:href="#optika--opticke-pristroje-p2-glyph-4-6" x="221.198274" y="167.335451"/>
-<use xlink:href="#optika--opticke-pristroje-p2-glyph-4-2" x="226.282755" y="167.335451"/>
-<use xlink:href="#optika--opticke-pristroje-p2-glyph-4-7" x="231.526576" y="167.335451"/>
-<use xlink:href="#optika--opticke-pristroje-p2-glyph-4-8" x="237.882178" y="167.335451"/>
+<use xlink:href="#optika--opticke-pristroje-p2-glyph-4-0" x="188.575966" y="167.335451"/>
+<use xlink:href="#optika--opticke-pristroje-p2-glyph-4-1" x="194.931568" y="167.335451"/>
+<use xlink:href="#optika--opticke-pristroje-p2-glyph-4-2" x="199.643459" y="167.335451"/>
+<use xlink:href="#optika--opticke-pristroje-p2-glyph-4-3" x="204.88728" y="167.335451"/>
+<use xlink:href="#optika--opticke-pristroje-p2-glyph-4-4" x="210.925401" y="167.335451"/>
+<use xlink:href="#optika--opticke-pristroje-p2-glyph-4-5" x="215.637292" y="167.335451"/>
+<use xlink:href="#optika--opticke-pristroje-p2-glyph-4-6" x="221.198594" y="167.335451"/>
+<use xlink:href="#optika--opticke-pristroje-p2-glyph-4-2" x="226.283075" y="167.335451"/>
+<use xlink:href="#optika--opticke-pristroje-p2-glyph-4-7" x="231.526896" y="167.335451"/>
+<use xlink:href="#optika--opticke-pristroje-p2-glyph-4-8" x="237.882498" y="167.335451"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#optika--opticke-pristroje-p2-glyph-4-9" x="247.73134" y="167.335451"/>
-<use xlink:href="#optika--opticke-pristroje-p2-glyph-4-10" x="252.815821" y="167.335451"/>
-<use xlink:href="#optika--opticke-pristroje-p2-glyph-4-2" x="262.349823" y="167.335451"/>
-<use xlink:href="#optika--opticke-pristroje-p2-glyph-4-7" x="267.593644" y="167.335451"/>
-<use xlink:href="#optika--opticke-pristroje-p2-glyph-4-11" x="273.949246" y="167.335451"/>
-<use xlink:href="#optika--opticke-pristroje-p2-glyph-4-2" x="278.462262" y="167.335451"/>
-<use xlink:href="#optika--opticke-pristroje-p2-glyph-4-7" x="283.706083" y="167.335451"/>
-<use xlink:href="#optika--opticke-pristroje-p2-glyph-4-8" x="290.061685" y="167.335451"/>
+<use xlink:href="#optika--opticke-pristroje-p2-glyph-4-9" x="247.73166" y="167.335451"/>
+<use xlink:href="#optika--opticke-pristroje-p2-glyph-4-10" x="252.816141" y="167.335451"/>
+<use xlink:href="#optika--opticke-pristroje-p2-glyph-4-2" x="262.350143" y="167.335451"/>
+<use xlink:href="#optika--opticke-pristroje-p2-glyph-4-7" x="267.593964" y="167.335451"/>
+<use xlink:href="#optika--opticke-pristroje-p2-glyph-4-11" x="273.949566" y="167.335451"/>
+<use xlink:href="#optika--opticke-pristroje-p2-glyph-4-2" x="278.462582" y="167.335451"/>
+<use xlink:href="#optika--opticke-pristroje-p2-glyph-4-7" x="283.706403" y="167.335451"/>
+<use xlink:href="#optika--opticke-pristroje-p2-glyph-4-8" x="290.062005" y="167.335451"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-2" x="299.574645" y="167.335451"/>
-<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-7" x="304.548906" y="167.335451"/>
-<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-16" x="310.075465" y="167.335451"/>
-<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-5" x="313.97149" y="167.335451"/>
-<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-17" x="318.945752" y="167.335451"/>
+<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-2" x="299.57285" y="167.335451"/>
+<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-7" x="304.547112" y="167.335451"/>
+<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-16" x="310.07367" y="167.335451"/>
+<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-5" x="313.969696" y="167.335451"/>
+<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-17" x="318.943957" y="167.335451"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-18" x="326.681233" y="167.335451"/>
-<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-5" x="332.207792" y="167.335451"/>
+<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-18" x="326.679439" y="167.335451"/>
+<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-5" x="332.205997" y="167.335451"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-19" x="340.495569" y="167.335451"/>
-<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-8" x="344.41915" y="167.335451"/>
-<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-18" x="348.841115" y="167.335451"/>
-<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-17" x="354.367674" y="167.335451"/>
-<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-2" x="358.789639" y="167.335451"/>
-<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-16" x="363.763901" y="167.335451"/>
-<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-20" x="367.659927" y="167.335451"/>
-<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-21" x="373.186485" y="167.335451"/>
+<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-19" x="340.503725" y="167.335451"/>
+<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-8" x="344.427306" y="167.335451"/>
+<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-18" x="348.849271" y="167.335451"/>
+<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-17" x="354.375829" y="167.335451"/>
+<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-2" x="358.797795" y="167.335451"/>
+<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-16" x="363.772056" y="167.335451"/>
+<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-20" x="367.668082" y="167.335451"/>
+<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-21" x="373.19464" y="167.335451"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
 <use xlink:href="#optika--opticke-pristroje-p2-glyph-2-0" x="64.585448" y="179.275928"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-0" x="74.535347" y="179.275928"/>
-<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-8" x="80.061905" y="179.275928"/>
-<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-18" x="84.483871" y="179.275928"/>
-<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-17" x="90.010429" y="179.275928"/>
-<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-2" x="94.432394" y="179.275928"/>
-<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-16" x="99.406656" y="179.275928"/>
+<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-0" x="74.534959" y="179.275928"/>
+<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-8" x="80.061517" y="179.275928"/>
+<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-18" x="84.483483" y="179.275928"/>
+<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-17" x="90.010041" y="179.275928"/>
+<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-2" x="94.432006" y="179.275928"/>
+<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-16" x="99.406268" y="179.275928"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-6" x="106.616198" y="179.275928"/>
-<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-22" x="110.484669" y="179.275928"/>
-<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-22" x="117.669314" y="179.275928"/>
-<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-23" x="124.853959" y="179.275928"/>
+<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-6" x="106.61581" y="179.275928"/>
+<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-22" x="110.484281" y="179.275928"/>
+<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-22" x="117.668926" y="179.275928"/>
+<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-23" x="124.853572" y="179.275928"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-18" x="135.766643" y="179.275928"/>
-<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-8" x="141.293201" y="179.275928"/>
-<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-7" x="145.715166" y="179.275928"/>
+<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-18" x="135.766255" y="179.275928"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-2" x="151.520338" y="179.275928"/>
+<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-8" x="141.302763" y="179.275928"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-22" x="159.808116" y="179.275928"/>
-<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-24" x="166.992761" y="179.275928"/>
-<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-25" x="176.112241" y="179.275928"/>
-<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-0" x="183.849183" y="179.275928"/>
-<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-12" x="189.375741" y="179.275928"/>
+<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-7" x="145.714778" y="179.275928"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-1" x="196.567679" y="179.275928"/>
-<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-14" x="202.094237" y="179.275928"/>
-<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-8" x="205.990263" y="179.275928"/>
-<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-11" x="210.412228" y="179.275928"/>
+<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-2" x="151.51995" y="179.275928"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-8" x="215.383425" y="179.275928"/>
-<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-26" x="219.80539" y="179.275928"/>
-<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-8" x="225.331949" y="179.275928"/>
+<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-22" x="159.807728" y="179.275928"/>
+<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-24" x="166.992373" y="179.275928"/>
+<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-25" x="176.111853" y="179.275928"/>
+<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-0" x="183.848795" y="179.275928"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-19" x="233.06743" y="179.275928"/>
-<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-11" x="236.991011" y="179.275928"/>
+<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-12" x="189.385304" y="179.275928"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-27" x="241.972158" y="179.275928"/>
+<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-1" x="196.567291" y="179.275928"/>
+<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-14" x="202.093849" y="179.275928"/>
+<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-8" x="205.989875" y="179.275928"/>
+<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-11" x="210.41184" y="179.275928"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-9" x="246.384173" y="179.275928"/>
-<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-28" x="250.252644" y="179.275928"/>
-<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-2" x="253.016522" y="179.275928"/>
+<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-8" x="215.383037" y="179.275928"/>
+<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-26" x="219.805003" y="179.275928"/>
+<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-8" x="225.331561" y="179.275928"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-18" x="261.31425" y="179.275928"/>
-<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-5" x="266.840808" y="179.275928"/>
+<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-19" x="233.067042" y="179.275928"/>
+<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-11" x="236.990623" y="179.275928"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-26" x="275.128586" y="179.275928"/>
-<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-10" x="280.655144" y="179.275928"/>
-<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-29" x="283.419022" y="179.275928"/>
-<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-10" x="288.393284" y="179.275928"/>
-<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-9" x="291.157162" y="179.275928"/>
-<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-30" x="295.025633" y="179.275928"/>
-<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-28" x="299.999895" y="179.275928"/>
-<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-18" x="302.763773" y="179.275928"/>
-<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-15" x="308.290331" y="179.275928"/>
+<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-27" x="241.97177" y="179.275928"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-2" x="314.367725" y="179.275928"/>
-<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-7" x="319.341987" y="179.275928"/>
-<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-16" x="324.868545" y="179.275928"/>
-<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-5" x="328.764571" y="179.275928"/>
-<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-17" x="333.738833" y="179.275928"/>
-<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-21" x="338.160798" y="179.275928"/>
+<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-9" x="246.383785" y="179.275928"/>
+</g>
+<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
+<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-28" x="250.262207" y="179.275928"/>
+</g>
+<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
+<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-2" x="253.016134" y="179.275928"/>
+</g>
+<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
+<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-18" x="261.313862" y="179.275928"/>
+<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-5" x="266.840421" y="179.275928"/>
+</g>
+<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
+<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-26" x="275.128198" y="179.275928"/>
+<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-10" x="280.654756" y="179.275928"/>
+<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-29" x="283.418634" y="179.275928"/>
+<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-10" x="288.392896" y="179.275928"/>
+<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-9" x="291.156774" y="179.275928"/>
+<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-30" x="295.025245" y="179.275928"/>
+<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-28" x="299.999507" y="179.275928"/>
+<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-18" x="302.763385" y="179.275928"/>
+<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-15" x="308.289943" y="179.275928"/>
+</g>
+<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
+<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-2" x="314.367337" y="179.275928"/>
+<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-7" x="319.341599" y="179.275928"/>
+<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-16" x="324.868157" y="179.275928"/>
+<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-5" x="328.764183" y="179.275928"/>
+<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-17" x="333.738445" y="179.275928"/>
+<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-21" x="338.16041" y="179.275928"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
 <use xlink:href="#optika--opticke-pristroje-p2-glyph-2-0" x="64.585448" y="191.216406"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-22" x="74.535347" y="191.216406"/>
-<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-28" x="81.719992" y="191.216406"/>
-<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-2" x="84.483871" y="191.216406"/>
-<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-18" x="89.458132" y="191.216406"/>
-<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-5" x="94.984691" y="191.216406"/>
+<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-22" x="74.534959" y="191.216406"/>
+<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-28" x="81.719605" y="191.216406"/>
+<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-2" x="84.483483" y="191.216406"/>
+<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-18" x="89.457745" y="191.216406"/>
+<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-5" x="94.984303" y="191.216406"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-14" x="103.272468" y="191.216406"/>
-<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-15" x="107.168494" y="191.216406"/>
-<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-26" x="109.932372" y="191.216406"/>
-<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-15" x="115.45893" y="191.216406"/>
+<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-14" x="103.27208" y="191.216406"/>
+<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-15" x="107.168106" y="191.216406"/>
+<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-26" x="109.931984" y="191.216406"/>
+<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-15" x="115.458542" y="191.216406"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-31" x="121.536324" y="191.216406"/>
-<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-18" x="129.826761" y="191.216406"/>
-<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-2" x="135.353319" y="191.216406"/>
-<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-32" x="140.327581" y="191.216406"/>
-<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-19" x="144.749546" y="191.216406"/>
-<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-9" x="148.673127" y="191.216406"/>
-<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-11" x="152.541598" y="191.216406"/>
-<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-15" x="157.791409" y="191.216406"/>
+<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-31" x="121.535936" y="191.216406"/>
+<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-18" x="129.826373" y="191.216406"/>
+<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-2" x="135.352931" y="191.216406"/>
+<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-32" x="140.327193" y="191.216406"/>
+<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-19" x="144.749158" y="191.216406"/>
+<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-9" x="148.672739" y="191.216406"/>
+<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-11" x="152.54121" y="191.216406"/>
+<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-15" x="157.791021" y="191.216406"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-19" x="163.878753" y="191.216406"/>
-<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-11" x="167.802334" y="191.216406"/>
+<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-19" x="163.878365" y="191.216406"/>
+<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-11" x="167.801946" y="191.216406"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-27" x="172.773531" y="191.216406"/>
-<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-9" x="177.195496" y="191.216406"/>
-<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-28" x="181.063967" y="191.216406"/>
-<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-5" x="183.827845" y="191.216406"/>
-<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-33" x="188.802107" y="191.216406"/>
+<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-27" x="172.773143" y="191.216406"/>
+<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-9" x="177.195108" y="191.216406"/>
+<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-28" x="181.063579" y="191.216406"/>
+<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-5" x="183.827458" y="191.216406"/>
+<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-33" x="188.801719" y="191.216406"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-17" x="194.879501" y="191.216406"/>
-<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-30" x="199.301466" y="191.216406"/>
+<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-17" x="194.879113" y="191.216406"/>
+<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-30" x="199.301079" y="191.216406"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-11" x="203.997114" y="191.216406"/>
+<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-11" x="203.996726" y="191.216406"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-27" x="208.968311" y="191.216406"/>
-<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-16" x="213.390277" y="191.216406"/>
-<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-4" x="217.286303" y="191.216406"/>
+<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-27" x="208.967923" y="191.216406"/>
+<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-16" x="213.389889" y="191.216406"/>
+<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-4" x="217.285915" y="191.216406"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-5" x="221.988836" y="191.216406"/>
+<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-5" x="221.988448" y="191.216406"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-20" x="230.276614" y="191.216406"/>
-<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-16" x="235.803172" y="191.216406"/>
-<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-34" x="239.699198" y="191.216406"/>
-<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-20" x="244.121163" y="191.216406"/>
-<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-3" x="249.647721" y="191.216406"/>
-<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-8" x="252.687149" y="191.216406"/>
+<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-20" x="230.276226" y="191.216406"/>
+<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-16" x="235.802784" y="191.216406"/>
+<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-34" x="239.69881" y="191.216406"/>
+<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-20" x="244.120775" y="191.216406"/>
+<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-3" x="249.647334" y="191.216406"/>
+<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-8" x="252.686761" y="191.216406"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-26" x="260.42263" y="191.216406"/>
-<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-2" x="265.949188" y="191.216406"/>
-<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-7" x="270.92345" y="191.216406"/>
-<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-20" x="276.450008" y="191.216406"/>
+<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-26" x="260.422242" y="191.216406"/>
+<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-2" x="265.9488" y="191.216406"/>
+<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-7" x="270.923062" y="191.216406"/>
+<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-20" x="276.44962" y="191.216406"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-2" x="285.300033" y="191.216406"/>
-<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-19" x="290.274294" y="191.216406"/>
-<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-11" x="294.197875" y="191.216406"/>
-<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-10" x="299.447686" y="191.216406"/>
-<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-9" x="302.211564" y="191.216406"/>
-<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-20" x="306.080035" y="191.216406"/>
-<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-21" x="311.606593" y="191.216406"/>
+<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-2" x="285.299645" y="191.216406"/>
+<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-19" x="290.273907" y="191.216406"/>
+<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-11" x="294.197487" y="191.216406"/>
+<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-10" x="299.447298" y="191.216406"/>
+<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-9" x="302.211176" y="191.216406"/>
+<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-20" x="306.079647" y="191.216406"/>
+<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-21" x="311.606206" y="191.216406"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
 <use xlink:href="#optika--opticke-pristroje-p2-glyph-2-0" x="64.585448" y="203.156883"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-35" x="74.535347" y="203.156883"/>
-<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-16" x="81.305471" y="203.156883"/>
-<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-10" x="85.201496" y="203.156883"/>
-<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-18" x="87.965375" y="203.156883"/>
-<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-36" x="93.491933" y="203.156883"/>
-<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-10" x="97.913898" y="203.156883"/>
-<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-1" x="100.677776" y="203.156883"/>
+<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-35" x="74.534959" y="203.156883"/>
+<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-16" x="81.305083" y="203.156883"/>
+<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-10" x="85.201109" y="203.156883"/>
+<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-18" x="87.964987" y="203.156883"/>
+<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-36" x="93.491545" y="203.156883"/>
+<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-10" x="97.91351" y="203.156883"/>
+<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-1" x="100.677388" y="203.156883"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-19" x="109.51785" y="203.156883"/>
-<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-9" x="113.441431" y="203.156883"/>
-<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-8" x="117.309902" y="203.156883"/>
-<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-3" x="121.731867" y="203.156883"/>
-<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-18" x="124.771295" y="203.156883"/>
-<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-37" x="130.297853" y="203.156883"/>
+<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-19" x="109.517462" y="203.156883"/>
+<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-9" x="113.441043" y="203.156883"/>
+<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-8" x="117.309514" y="203.156883"/>
+<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-3" x="121.73148" y="203.156883"/>
+<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-18" x="124.770907" y="203.156883"/>
+<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-37" x="130.297465" y="203.156883"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-3" x="138.86118" y="203.156883"/>
+<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-3" x="138.870742" y="203.156883"/>
+<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-5" x="141.91017" y="203.156883"/>
+<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-4" x="146.884431" y="203.156883"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-5" x="141.910557" y="203.156883"/>
-<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-4" x="146.884819" y="203.156883"/>
+<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-2" x="151.855629" y="203.156883"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-2" x="151.856016" y="203.156883"/>
+<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-2" x="160.143406" y="203.156883"/>
+<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-4" x="165.117668" y="203.156883"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-2" x="160.143794" y="203.156883"/>
-<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-4" x="165.118056" y="203.156883"/>
+<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-2" x="170.088865" y="203.156883"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-2" x="170.089253" y="203.156883"/>
+<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-38" x="178.386593" y="203.156883"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-38" x="178.386981" y="203.156883"/>
+<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-3" x="186.674371" y="203.156883"/>
+<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-8" x="189.713798" y="203.156883"/>
+<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-18" x="194.135763" y="203.156883"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-3" x="186.674758" y="203.156883"/>
-<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-8" x="189.714186" y="203.156883"/>
-<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-18" x="194.136151" y="203.156883"/>
+<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-31" x="202.975837" y="203.156883"/>
+<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-15" x="211.266274" y="203.156883"/>
+<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-19" x="214.030152" y="203.156883"/>
+<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-9" x="217.953732" y="203.156883"/>
+<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-2" x="221.822203" y="203.156883"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-31" x="202.976225" y="203.156883"/>
-<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-15" x="211.266661" y="203.156883"/>
-<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-19" x="214.030539" y="203.156883"/>
-<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-9" x="217.95412" y="203.156883"/>
-<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-2" x="221.822591" y="203.156883"/>
+<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-19" x="230.109981" y="203.156883"/>
+<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-15" x="234.033562" y="203.156883"/>
+<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-9" x="236.79744" y="203.156883"/>
+<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-18" x="240.665911" y="203.156883"/>
+<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-10" x="246.192469" y="203.156883"/>
+<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-36" x="248.956347" y="203.156883"/>
+<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-8" x="253.378313" y="203.156883"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-19" x="230.110369" y="203.156883"/>
-<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-15" x="234.03395" y="203.156883"/>
-<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-9" x="236.797828" y="203.156883"/>
-<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-18" x="240.666299" y="203.156883"/>
-<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-10" x="246.192857" y="203.156883"/>
-<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-36" x="248.956735" y="203.156883"/>
-<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-8" x="253.3787" y="203.156883"/>
+<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-3" x="261.113794" y="203.156883"/>
+<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-8" x="264.153221" y="203.156883"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-3" x="261.114182" y="203.156883"/>
-<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-8" x="264.153609" y="203.156883"/>
-</g>
-<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-19" x="271.89904" y="203.156883"/>
-<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-8" x="275.822621" y="203.156883"/>
-<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-18" x="280.244587" y="203.156883"/>
-<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-17" x="285.771145" y="203.156883"/>
-</g>
-<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-2" x="290.18316" y="203.156883"/>
-<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-16" x="295.157422" y="203.156883"/>
-<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-21" x="299.053447" y="203.156883"/>
+<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-19" x="271.898653" y="203.156883"/>
+<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-8" x="275.822233" y="203.156883"/>
+<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-18" x="280.244199" y="203.156883"/>
+<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-17" x="285.770757" y="203.156883"/>
+<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-2" x="290.192722" y="203.156883"/>
+<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-16" x="295.166984" y="203.156883"/>
+<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-21" x="299.06301" y="203.156883"/>
 </g>
 <g fill="rgb(16.471863%, 42.74292%, 67.059326%)" fill-opacity="1">
 <use xlink:href="#optika--opticke-pristroje-p2-glyph-5-0" x="56.624131" y="230.402746"/>
@@ -3263,293 +3257,299 @@
 <use xlink:href="#optika--opticke-pristroje-p2-glyph-2-0" x="64.585448" y="251.985496"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#optika--opticke-pristroje-p2-glyph-4-12" x="74.535347" y="251.985496"/>
-<use xlink:href="#optika--opticke-pristroje-p2-glyph-4-4" x="82.356152" y="251.985496"/>
-<use xlink:href="#optika--opticke-pristroje-p2-glyph-4-13" x="87.068043" y="251.985496"/>
+<use xlink:href="#optika--opticke-pristroje-p2-glyph-4-12" x="74.534959" y="251.985496"/>
+<use xlink:href="#optika--opticke-pristroje-p2-glyph-4-4" x="82.355764" y="251.985496"/>
+<use xlink:href="#optika--opticke-pristroje-p2-glyph-4-13" x="87.067655" y="251.985496"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#optika--opticke-pristroje-p2-glyph-4-14" x="93.425515" y="251.985496"/>
-<use xlink:href="#optika--opticke-pristroje-p2-glyph-4-2" x="96.921396" y="251.985496"/>
-<use xlink:href="#optika--opticke-pristroje-p2-glyph-4-15" x="102.165217" y="251.985496"/>
-<use xlink:href="#optika--opticke-pristroje-p2-glyph-4-16" x="108.203338" y="251.985496"/>
-<use xlink:href="#optika--opticke-pristroje-p2-glyph-4-13" x="112.652858" y="251.985496"/>
-<use xlink:href="#optika--opticke-pristroje-p2-glyph-4-4" x="118.373499" y="251.985496"/>
+<use xlink:href="#optika--opticke-pristroje-p2-glyph-4-14" x="93.425127" y="251.985496"/>
+<use xlink:href="#optika--opticke-pristroje-p2-glyph-4-2" x="96.921008" y="251.985496"/>
+<use xlink:href="#optika--opticke-pristroje-p2-glyph-4-15" x="102.164829" y="251.985496"/>
+<use xlink:href="#optika--opticke-pristroje-p2-glyph-4-16" x="108.20295" y="251.985496"/>
+<use xlink:href="#optika--opticke-pristroje-p2-glyph-4-13" x="112.65247" y="251.985496"/>
+<use xlink:href="#optika--opticke-pristroje-p2-glyph-4-4" x="118.373111" y="251.985496"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-38" x="126.396271" y="251.985496"/>
+<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-38" x="126.398518" y="251.985496"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-11" x="134.684049" y="251.985496"/>
-<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-13" x="139.93386" y="251.985496"/>
-<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-9" x="145.183671" y="251.985496"/>
-<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-11" x="149.052142" y="251.985496"/>
+<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-11" x="134.686295" y="251.985496"/>
+<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-13" x="139.936106" y="251.985496"/>
+<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-9" x="145.185917" y="251.985496"/>
+<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-11" x="149.054388" y="251.985496"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-30" x="153.754676" y="251.985496"/>
-<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-14" x="158.728937" y="251.985496"/>
-<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-15" x="162.624963" y="251.985496"/>
+<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-30" x="153.756922" y="251.985496"/>
+<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-14" x="158.731184" y="251.985496"/>
+<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-15" x="162.62721" y="251.985496"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-11" x="168.702357" y="251.985496"/>
+<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-11" x="168.704603" y="251.985496"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-8" x="173.673554" y="251.985496"/>
-<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-28" x="178.09552" y="251.985496"/>
-<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-4" x="180.859398" y="251.985496"/>
-<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-37" x="186.109209" y="251.985496"/>
+<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-8" x="173.6758" y="251.985496"/>
+<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-28" x="178.097766" y="251.985496"/>
+<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-4" x="180.861644" y="251.985496"/>
+<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-37" x="186.111455" y="251.985496"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-19" x="194.682486" y="251.985496"/>
-<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-4" x="198.606067" y="251.985496"/>
-<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-20" x="203.855878" y="251.985496"/>
-<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-9" x="209.382436" y="251.985496"/>
-<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-8" x="213.250907" y="251.985496"/>
-<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-34" x="217.672872" y="251.985496"/>
-<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-18" x="222.094838" y="251.985496"/>
-<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-37" x="227.621396" y="251.985496"/>
+<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-19" x="194.674782" y="251.985496"/>
+<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-4" x="198.598362" y="251.985496"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-2" x="236.184723" y="251.985496"/>
-<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-7" x="241.158984" y="251.985496"/>
-<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-16" x="246.685543" y="251.985496"/>
-<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-5" x="250.581568" y="251.985496"/>
-<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-17" x="255.55583" y="251.985496"/>
+<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-20" x="203.858124" y="251.985496"/>
+<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-9" x="209.384682" y="251.985496"/>
+<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-8" x="213.253153" y="251.985496"/>
+<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-34" x="217.675119" y="251.985496"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-18" x="263.291311" y="251.985496"/>
-<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-5" x="268.81787" y="251.985496"/>
+<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-18" x="222.087133" y="251.985496"/>
+<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-37" x="227.613692" y="251.985496"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-1" x="277.105647" y="251.985496"/>
-<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-28" x="282.632205" y="251.985496"/>
-<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-30" x="285.396084" y="251.985496"/>
-<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-9" x="290.370345" y="251.985496"/>
-<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-18" x="294.238816" y="251.985496"/>
-<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-27" x="299.765374" y="251.985496"/>
-<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-21" x="304.18734" y="251.985496"/>
+<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-2" x="236.186969" y="251.985496"/>
+<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-7" x="241.161231" y="251.985496"/>
+<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-16" x="246.687789" y="251.985496"/>
+<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-5" x="250.583815" y="251.985496"/>
+<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-17" x="255.558077" y="251.985496"/>
+</g>
+<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
+<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-18" x="263.293558" y="251.985496"/>
+<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-5" x="268.820116" y="251.985496"/>
+</g>
+<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
+<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-1" x="277.107893" y="251.985496"/>
+<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-28" x="282.634452" y="251.985496"/>
+<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-30" x="285.39833" y="251.985496"/>
+<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-9" x="290.372592" y="251.985496"/>
+<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-18" x="294.241063" y="251.985496"/>
+<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-27" x="299.767621" y="251.985496"/>
+<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-21" x="304.189586" y="251.985496"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
 <use xlink:href="#optika--opticke-pristroje-p2-glyph-2-0" x="64.585448" y="263.926972"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#optika--opticke-pristroje-p2-glyph-4-17" x="74.535347" y="263.926972"/>
-<use xlink:href="#optika--opticke-pristroje-p2-glyph-4-18" x="83.308593" y="263.926972"/>
-<use xlink:href="#optika--opticke-pristroje-p2-glyph-4-19" x="86.486993" y="263.926972"/>
-<use xlink:href="#optika--opticke-pristroje-p2-glyph-4-0" x="92.048295" y="263.926972"/>
-<use xlink:href="#optika--opticke-pristroje-p2-glyph-4-4" x="98.403897" y="263.926972"/>
-<use xlink:href="#optika--opticke-pristroje-p2-glyph-4-13" x="103.115788" y="263.926972"/>
+<use xlink:href="#optika--opticke-pristroje-p2-glyph-4-17" x="74.534959" y="263.926972"/>
+<use xlink:href="#optika--opticke-pristroje-p2-glyph-4-18" x="83.308206" y="263.926972"/>
+<use xlink:href="#optika--opticke-pristroje-p2-glyph-4-19" x="86.486605" y="263.926972"/>
+<use xlink:href="#optika--opticke-pristroje-p2-glyph-4-0" x="92.047907" y="263.926972"/>
+<use xlink:href="#optika--opticke-pristroje-p2-glyph-4-4" x="98.403509" y="263.926972"/>
+<use xlink:href="#optika--opticke-pristroje-p2-glyph-4-13" x="103.1154" y="263.926972"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#optika--opticke-pristroje-p2-glyph-4-14" x="109.47326" y="263.926972"/>
-<use xlink:href="#optika--opticke-pristroje-p2-glyph-4-2" x="112.969141" y="263.926972"/>
-<use xlink:href="#optika--opticke-pristroje-p2-glyph-4-15" x="118.212961" y="263.926972"/>
-<use xlink:href="#optika--opticke-pristroje-p2-glyph-4-16" x="124.251083" y="263.926972"/>
-<use xlink:href="#optika--opticke-pristroje-p2-glyph-4-13" x="128.700603" y="263.926972"/>
-<use xlink:href="#optika--opticke-pristroje-p2-glyph-4-4" x="134.421244" y="263.926972"/>
-<use xlink:href="#optika--opticke-pristroje-p2-glyph-4-20" x="139.133135" y="263.926972"/>
+<use xlink:href="#optika--opticke-pristroje-p2-glyph-4-14" x="109.472872" y="263.926972"/>
+<use xlink:href="#optika--opticke-pristroje-p2-glyph-4-2" x="112.968753" y="263.926972"/>
+<use xlink:href="#optika--opticke-pristroje-p2-glyph-4-15" x="118.212574" y="263.926972"/>
+<use xlink:href="#optika--opticke-pristroje-p2-glyph-4-16" x="124.250695" y="263.926972"/>
+<use xlink:href="#optika--opticke-pristroje-p2-glyph-4-13" x="128.700215" y="263.926972"/>
+<use xlink:href="#optika--opticke-pristroje-p2-glyph-4-4" x="134.420856" y="263.926972"/>
+<use xlink:href="#optika--opticke-pristroje-p2-glyph-4-20" x="139.132747" y="263.926972"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#optika--opticke-pristroje-p2-glyph-4-21" x="146.122575" y="263.926972"/>
-<use xlink:href="#optika--opticke-pristroje-p2-glyph-4-19" x="152.478177" y="263.926972"/>
-<use xlink:href="#optika--opticke-pristroje-p2-glyph-4-16" x="158.039479" y="263.926972"/>
-<use xlink:href="#optika--opticke-pristroje-p2-glyph-4-19" x="162.488999" y="263.926972"/>
-<use xlink:href="#optika--opticke-pristroje-p2-glyph-4-0" x="168.0503" y="263.926972"/>
-<use xlink:href="#optika--opticke-pristroje-p2-glyph-4-4" x="174.405902" y="263.926972"/>
-<use xlink:href="#optika--opticke-pristroje-p2-glyph-4-13" x="179.117793" y="263.926972"/>
+<use xlink:href="#optika--opticke-pristroje-p2-glyph-4-21" x="146.122188" y="263.926972"/>
+<use xlink:href="#optika--opticke-pristroje-p2-glyph-4-19" x="152.477789" y="263.926972"/>
+<use xlink:href="#optika--opticke-pristroje-p2-glyph-4-16" x="158.039091" y="263.926972"/>
+<use xlink:href="#optika--opticke-pristroje-p2-glyph-4-19" x="162.488611" y="263.926972"/>
+<use xlink:href="#optika--opticke-pristroje-p2-glyph-4-0" x="168.049912" y="263.926972"/>
+<use xlink:href="#optika--opticke-pristroje-p2-glyph-4-4" x="174.405514" y="263.926972"/>
+<use xlink:href="#optika--opticke-pristroje-p2-glyph-4-13" x="179.117405" y="263.926972"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#optika--opticke-pristroje-p2-glyph-4-14" x="185.475266" y="263.926972"/>
+<use xlink:href="#optika--opticke-pristroje-p2-glyph-4-14" x="185.474878" y="263.926972"/>
+<use xlink:href="#optika--opticke-pristroje-p2-glyph-4-2" x="188.970758" y="263.926972"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#optika--opticke-pristroje-p2-glyph-4-2" x="188.961196" y="263.926972"/>
-<use xlink:href="#optika--opticke-pristroje-p2-glyph-4-15" x="194.205016" y="263.926972"/>
-<use xlink:href="#optika--opticke-pristroje-p2-glyph-4-16" x="200.243138" y="263.926972"/>
-<use xlink:href="#optika--opticke-pristroje-p2-glyph-4-13" x="204.692658" y="263.926972"/>
-<use xlink:href="#optika--opticke-pristroje-p2-glyph-4-4" x="210.413299" y="263.926972"/>
+<use xlink:href="#optika--opticke-pristroje-p2-glyph-4-15" x="194.204629" y="263.926972"/>
+<use xlink:href="#optika--opticke-pristroje-p2-glyph-4-16" x="200.24275" y="263.926972"/>
+<use xlink:href="#optika--opticke-pristroje-p2-glyph-4-13" x="204.69227" y="263.926972"/>
+<use xlink:href="#optika--opticke-pristroje-p2-glyph-4-4" x="210.412911" y="263.926972"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-38" x="218.444319" y="263.926972"/>
+<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-38" x="218.448268" y="263.926972"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-1" x="226.732096" y="263.926972"/>
-<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-16" x="232.258654" y="263.926972"/>
-<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-2" x="236.15468" y="263.926972"/>
-<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-31" x="241.128942" y="263.926972"/>
-<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-15" x="249.419378" y="263.926972"/>
-<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-9" x="252.183257" y="263.926972"/>
-<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-30" x="256.051728" y="263.926972"/>
+<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-1" x="226.736046" y="263.926972"/>
+<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-16" x="232.262604" y="263.926972"/>
+<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-2" x="236.15863" y="263.926972"/>
+<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-31" x="241.132892" y="263.926972"/>
+<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-15" x="249.423328" y="263.926972"/>
+<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-9" x="252.187206" y="263.926972"/>
+<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-30" x="256.055677" y="263.926972"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-17" x="264.339505" y="263.926972"/>
+<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-17" x="264.343455" y="263.926972"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-31" x="272.084937" y="263.926972"/>
-<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-5" x="280.375373" y="263.926972"/>
-<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-28" x="285.349635" y="263.926972"/>
+<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-31" x="272.078936" y="263.926972"/>
+<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-5" x="280.369372" y="263.926972"/>
+<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-28" x="285.343634" y="263.926972"/>
+<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-39" x="288.107512" y="263.926972"/>
+<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-40" x="292.529477" y="263.926972"/>
+<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-2" x="298.056036" y="263.926972"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-39" x="288.103563" y="263.926972"/>
-<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-40" x="292.525528" y="263.926972"/>
-<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-2" x="298.052086" y="263.926972"/>
+<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-41" x="306.343813" y="263.926972"/>
+<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-28" x="311.870371" y="263.926972"/>
+<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-31" x="314.63425" y="263.926972"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-41" x="306.349814" y="263.926972"/>
-<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-28" x="311.876372" y="263.926972"/>
-<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-31" x="314.640251" y="263.926972"/>
-</g>
-<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-20" x="322.652073" y="263.926972"/>
-<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-42" x="328.178631" y="263.926972"/>
-<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-26" x="333.152893" y="263.926972"/>
-<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-10" x="338.679451" y="263.926972"/>
-<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-19" x="341.443329" y="263.926972"/>
-<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-1" x="345.36691" y="263.926972"/>
-<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-28" x="350.893468" y="263.926972"/>
-<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-8" x="353.657346" y="263.926972"/>
-<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-3" x="358.079312" y="263.926972"/>
-<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-8" x="361.118739" y="263.926972"/>
-<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-21" x="365.540704" y="263.926972"/>
+<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-20" x="322.646072" y="263.926972"/>
+<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-42" x="328.17263" y="263.926972"/>
+<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-26" x="333.146892" y="263.926972"/>
+<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-10" x="338.67345" y="263.926972"/>
+<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-19" x="341.437328" y="263.926972"/>
+<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-1" x="345.360909" y="263.926972"/>
+<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-28" x="350.887467" y="263.926972"/>
+<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-8" x="353.651345" y="263.926972"/>
+<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-3" x="358.073311" y="263.926972"/>
+<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-8" x="361.112738" y="263.926972"/>
+<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-21" x="365.534703" y="263.926972"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
 <use xlink:href="#optika--opticke-pristroje-p2-glyph-2-0" x="64.585448" y="275.867449"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#optika--opticke-pristroje-p2-glyph-4-12" x="74.535347" y="275.867449"/>
+<use xlink:href="#optika--opticke-pristroje-p2-glyph-4-12" x="74.534959" y="275.867449"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#optika--opticke-pristroje-p2-glyph-4-2" x="82.037736" y="275.867449"/>
-<use xlink:href="#optika--opticke-pristroje-p2-glyph-4-4" x="87.281556" y="275.867449"/>
-<use xlink:href="#optika--opticke-pristroje-p2-glyph-4-18" x="91.993448" y="275.867449"/>
-<use xlink:href="#optika--opticke-pristroje-p2-glyph-4-22" x="95.171847" y="275.867449"/>
-<use xlink:href="#optika--opticke-pristroje-p2-glyph-4-15" x="99.684864" y="275.867449"/>
+<use xlink:href="#optika--opticke-pristroje-p2-glyph-4-2" x="82.037348" y="275.867449"/>
+<use xlink:href="#optika--opticke-pristroje-p2-glyph-4-4" x="87.281169" y="275.867449"/>
+<use xlink:href="#optika--opticke-pristroje-p2-glyph-4-18" x="91.99306" y="275.867449"/>
+<use xlink:href="#optika--opticke-pristroje-p2-glyph-4-22" x="95.17146" y="275.867449"/>
+<use xlink:href="#optika--opticke-pristroje-p2-glyph-4-15" x="99.684476" y="275.867449"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#optika--opticke-pristroje-p2-glyph-4-13" x="105.404569" y="275.867449"/>
-<use xlink:href="#optika--opticke-pristroje-p2-glyph-4-0" x="111.12521" y="275.867449"/>
+<use xlink:href="#optika--opticke-pristroje-p2-glyph-4-13" x="105.404181" y="275.867449"/>
+<use xlink:href="#optika--opticke-pristroje-p2-glyph-4-0" x="111.124822" y="275.867449"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-38" x="120.795084" y="275.867449"/>
+<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-38" x="120.79394" y="275.867449"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-26" x="129.082861" y="275.867449"/>
-<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-11" x="134.60942" y="275.867449"/>
+<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-26" x="129.081717" y="275.867449"/>
+<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-11" x="134.608275" y="275.867449"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-27" x="139.590567" y="275.867449"/>
+<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-27" x="139.589423" y="275.867449"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-17" x="147.326048" y="275.867449"/>
-<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-16" x="151.748014" y="275.867449"/>
-<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-36" x="155.64404" y="275.867449"/>
-<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-5" x="160.066005" y="275.867449"/>
-<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-26" x="165.040267" y="275.867449"/>
-<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-28" x="170.566825" y="275.867449"/>
-<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-5" x="173.330703" y="275.867449"/>
+<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-17" x="147.324904" y="275.867449"/>
+<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-16" x="151.74687" y="275.867449"/>
+<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-36" x="155.642895" y="275.867449"/>
+<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-5" x="160.064861" y="275.867449"/>
+<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-26" x="165.039123" y="275.867449"/>
+<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-28" x="170.565681" y="275.867449"/>
+<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-5" x="173.329559" y="275.867449"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-18" x="181.618481" y="275.867449"/>
-<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-5" x="187.145039" y="275.867449"/>
-<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-26" x="192.119301" y="275.867449"/>
+<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-18" x="181.617337" y="275.867449"/>
+<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-5" x="187.143895" y="275.867449"/>
+<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-26" x="192.118157" y="275.867449"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-19" x="200.959375" y="275.867449"/>
-<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-8" x="204.882955" y="275.867449"/>
-<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-7" x="209.304921" y="275.867449"/>
+<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-19" x="200.958231" y="275.867449"/>
+<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-8" x="204.881811" y="275.867449"/>
+<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-7" x="209.303777" y="275.867449"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-2" x="215.110093" y="275.867449"/>
-<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-20" x="220.084355" y="275.867449"/>
+<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-2" x="215.108949" y="275.867449"/>
+<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-20" x="220.083211" y="275.867449"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-6" x="228.924429" y="275.867449"/>
-<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-1" x="232.7929" y="275.867449"/>
+<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-6" x="228.923285" y="275.867449"/>
+<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-1" x="232.791756" y="275.867449"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-2" x="238.598072" y="275.867449"/>
-<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-18" x="243.572334" y="275.867449"/>
-<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-2" x="249.098892" y="275.867449"/>
-<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-16" x="254.073154" y="275.867449"/>
-<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-4" x="257.96918" y="275.867449"/>
-<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-13" x="263.218991" y="275.867449"/>
+<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-2" x="238.596928" y="275.867449"/>
+<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-18" x="243.571189" y="275.867449"/>
+<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-2" x="249.097748" y="275.867449"/>
+<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-16" x="254.072009" y="275.867449"/>
+<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-4" x="257.968035" y="275.867449"/>
+<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-13" x="263.217846" y="275.867449"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-33" x="267.64291" y="275.867449"/>
+<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-33" x="267.641766" y="275.867449"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-26" x="273.720304" y="275.867449"/>
-<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-10" x="279.246862" y="275.867449"/>
-<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-11" x="282.01074" y="275.867449"/>
+<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-26" x="273.71916" y="275.867449"/>
+<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-10" x="279.245718" y="275.867449"/>
+<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-11" x="282.009596" y="275.867449"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-5" x="286.703324" y="275.867449"/>
-<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-26" x="291.677585" y="275.867449"/>
-<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-28" x="297.204144" y="275.867449"/>
-<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-2" x="299.968022" y="275.867449"/>
-<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-12" x="304.942283" y="275.867449"/>
-<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-21" x="308.810754" y="275.867449"/>
+<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-5" x="286.71213" y="275.867449"/>
+<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-26" x="291.686392" y="275.867449"/>
+<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-28" x="297.21295" y="275.867449"/>
+</g>
+<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
+<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-2" x="299.966877" y="275.867449"/>
+<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-12" x="304.941139" y="275.867449"/>
+<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-21" x="308.80961" y="275.867449"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
 <use xlink:href="#optika--opticke-pristroje-p2-glyph-2-0" x="64.585448" y="287.807927"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#optika--opticke-pristroje-p2-glyph-4-23" x="74.535347" y="287.807927"/>
-<use xlink:href="#optika--opticke-pristroje-p2-glyph-4-7" x="82.051849" y="287.807927"/>
-<use xlink:href="#optika--opticke-pristroje-p2-glyph-4-21" x="88.407451" y="287.807927"/>
-<use xlink:href="#optika--opticke-pristroje-p2-glyph-4-13" x="94.763053" y="287.807927"/>
-<use xlink:href="#optika--opticke-pristroje-p2-glyph-4-22" x="100.483694" y="287.807927"/>
-<use xlink:href="#optika--opticke-pristroje-p2-glyph-4-15" x="104.99671" y="287.807927"/>
+<use xlink:href="#optika--opticke-pristroje-p2-glyph-4-23" x="74.534959" y="287.807927"/>
+<use xlink:href="#optika--opticke-pristroje-p2-glyph-4-7" x="82.051462" y="287.807927"/>
+<use xlink:href="#optika--opticke-pristroje-p2-glyph-4-21" x="88.407064" y="287.807927"/>
+<use xlink:href="#optika--opticke-pristroje-p2-glyph-4-13" x="94.762665" y="287.807927"/>
+<use xlink:href="#optika--opticke-pristroje-p2-glyph-4-22" x="100.483306" y="287.807927"/>
+<use xlink:href="#optika--opticke-pristroje-p2-glyph-4-15" x="104.996322" y="287.807927"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#optika--opticke-pristroje-p2-glyph-4-13" x="110.716416" y="287.807927"/>
-<use xlink:href="#optika--opticke-pristroje-p2-glyph-4-0" x="116.437056" y="287.807927"/>
+<use xlink:href="#optika--opticke-pristroje-p2-glyph-4-13" x="110.716028" y="287.807927"/>
+<use xlink:href="#optika--opticke-pristroje-p2-glyph-4-0" x="116.436668" y="287.807927"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-38" x="126.107623" y="287.807927"/>
+<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-38" x="126.105786" y="287.807927"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-2" x="134.3954" y="287.807927"/>
-<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-40" x="139.369662" y="287.807927"/>
-<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-8" x="144.89622" y="287.807927"/>
-<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-7" x="149.318186" y="287.807927"/>
-<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-18" x="154.844744" y="287.807927"/>
-<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-30" x="160.371302" y="287.807927"/>
+<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-2" x="134.393564" y="287.807927"/>
+<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-40" x="139.367825" y="287.807927"/>
+<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-8" x="144.894384" y="287.807927"/>
+<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-7" x="149.316349" y="287.807927"/>
+<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-18" x="154.842907" y="287.807927"/>
+<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-30" x="160.369465" y="287.807927"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-40" x="168.659079" y="287.807927"/>
-<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-5" x="174.185638" y="287.807927"/>
-<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-26" x="179.1599" y="287.807927"/>
-<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-10" x="184.686458" y="287.807927"/>
-<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-36" x="187.450336" y="287.807927"/>
-<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-8" x="191.872301" y="287.807927"/>
+<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-40" x="168.667194" y="287.807927"/>
+<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-5" x="174.193752" y="287.807927"/>
+<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-26" x="179.168014" y="287.807927"/>
+<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-10" x="184.694572" y="287.807927"/>
+<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-36" x="187.45845" y="287.807927"/>
+<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-8" x="191.880415" y="287.807927"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-19" x="199.617733" y="287.807927"/>
+<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-19" x="199.615896" y="287.807927"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-2" x="206.854829" y="287.807927"/>
-<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-1" x="211.829091" y="287.807927"/>
-<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-9" x="217.355649" y="287.807927"/>
-<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-10" x="221.22412" y="287.807927"/>
-<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-4" x="223.987999" y="287.807927"/>
+<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-2" x="206.852993" y="287.807927"/>
+<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-1" x="211.827255" y="287.807927"/>
+<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-9" x="217.353813" y="287.807927"/>
+<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-10" x="221.222284" y="287.807927"/>
+<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-4" x="223.986162" y="287.807927"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-2" x="228.959196" y="287.807927"/>
-<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-20" x="233.933457" y="287.807927"/>
+<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-2" x="228.957359" y="287.807927"/>
+<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-20" x="233.931621" y="287.807927"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-6" x="242.773531" y="287.807927"/>
-<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-28" x="246.642002" y="287.807927"/>
-<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-39" x="249.40588" y="287.807927"/>
-<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-4" x="253.827846" y="287.807927"/>
+<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-6" x="242.781645" y="287.807927"/>
+<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-28" x="246.650116" y="287.807927"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-5" x="258.530379" y="287.807927"/>
-<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-14" x="263.504641" y="287.807927"/>
-<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-19" x="267.400667" y="287.807927"/>
-<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-9" x="271.324248" y="287.807927"/>
-<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-11" x="275.192719" y="287.807927"/>
-<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-15" x="280.44253" y="287.807927"/>
-<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-12" x="283.206408" y="287.807927"/>
-<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-21" x="287.074879" y="287.807927"/>
+<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-39" x="249.404044" y="287.807927"/>
+<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-4" x="253.826009" y="287.807927"/>
+</g>
+<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
+<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-5" x="258.528543" y="287.807927"/>
+<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-14" x="263.502805" y="287.807927"/>
+<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-19" x="267.398831" y="287.807927"/>
+<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-9" x="271.322411" y="287.807927"/>
+<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-11" x="275.190882" y="287.807927"/>
+<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-15" x="280.440693" y="287.807927"/>
+<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-12" x="283.204571" y="287.807927"/>
+<use xlink:href="#optika--opticke-pristroje-p2-glyph-3-21" x="287.073042" y="287.807927"/>
 </g>
 </svg>

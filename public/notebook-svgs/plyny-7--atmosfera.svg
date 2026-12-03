@@ -889,9 +889,9 @@
 <mask id="plyny-7--atmosfera-p1-mask-85">
 <use xlink:href="#plyny-7--atmosfera-p1-source-2085"/>
 </mask>
-<image id="plyny-7--atmosfera-p1-source-2131" x="0" y="0" width="28" height="55" xlink:href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABwAAAA3CAAAAAA6DXW9AAAAAmJLR0QA/4ePzL8AAABKSURBVDiN7dSxCgAgCATQO/H/f9m2sNQIWhp08x6ok8RaBnA2EsyVHAxak8MgADQLi4OKscx2ck9uxzY2NjZ+je67WciYPtrnnQMMhQlxu7kI3AAAAABJRU5ErkJggg=="/>
+<image id="plyny-7--atmosfera-p1-source-2169" x="0" y="0" width="28" height="55" xlink:href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABwAAAA3CAAAAAA6DXW9AAAAAmJLR0QA/4ePzL8AAABKSURBVDiN7dSxCgAgCATQO/H/f9m2sNQIWhp08x6ok8RaBnA2EsyVHAxak8MgADQLi4OKscx2ck9uxzY2NjZ+je67WciYPtrnnQMMhQlxu7kI3AAAAABJRU5ErkJggg=="/>
 <mask id="plyny-7--atmosfera-p1-mask-86">
-<use xlink:href="#plyny-7--atmosfera-p1-source-2131"/>
+<use xlink:href="#plyny-7--atmosfera-p1-source-2169"/>
 </mask>
 <image id="plyny-7--atmosfera-p1-source-2177" x="0" y="0" width="35" height="57" xlink:href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACMAAAA5CAAAAACZ/814AAAAAmJLR0QA/4ePzL8AAACVSURBVEiJ7VVbDoAwCKPe/874YbLx3DAh0UT5kdWmdBoApIKvBxQIT3AvYBgwqUo4P0GAyoUAkFAkdHi37hbTI0IChs46kMpMvKJz5IaHWFFnG7A/x9QhInTVauOsvw4REb/O88/5JidsLBWP9FfUQjw4O9Po9LMuVpyZnTM8FpoYLOApqhYn+Z09WNqnRj/ey5Km0RP7xCZfthZ5EgAAAABJRU5ErkJggg=="/>
 <mask id="plyny-7--atmosfera-p1-mask-87">
@@ -1165,29 +1165,29 @@
 <mask id="plyny-7--atmosfera-p1-mask-154">
 <use xlink:href="#plyny-7--atmosfera-p1-source-7473"/>
 </mask>
-<image id="plyny-7--atmosfera-p1-source-6275" x="0" y="0" width="33" height="38" xlink:href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACEAAAAmCAAAAABviq0LAAAAAmJLR0QA/4ePzL8AAACySURBVDiNfdRLFoAwCANA4P53xkU/EJLqwic4RVqtbnCkmTnGPu9bN2lmIUBdmJmHAPcyDWr0ga1ECQRZKWhqRdBFiWS+E13QzB07RVCJmGlqnAbSQ7XoXUkBbSuB8xJiTJzFXBkStHRTEJiCwQgFeLytl5CgZzRoKQZrs8Qb7CPeIEH89BAQiRJbiN10U85RAT8nqNCG+DmnlFdEC/RLjedSnVz0QH58jiXoP7XE/zfyAaGANTJTyW2kAAAAAElFTkSuQmCC"/>
+<image id="plyny-7--atmosfera-p1-source-6047" x="0" y="0" width="33" height="38" xlink:href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACEAAAAmCAAAAABviq0LAAAAAmJLR0QA/4ePzL8AAACySURBVDiNfdRLFoAwCANA4P53xkU/EJLqwic4RVqtbnCkmTnGPu9bN2lmIUBdmJmHAPcyDWr0ga1ECQRZKWhqRdBFiWS+E13QzB07RVCJmGlqnAbSQ7XoXUkBbSuB8xJiTJzFXBkStHRTEJiCwQgFeLytl5CgZzRoKQZrs8Qb7CPeIEH89BAQiRJbiN10U85RAT8nqNCG+DmnlFdEC/RLjedSnVz0QH58jiXoP7XE/zfyAaGANTJTyW2kAAAAAElFTkSuQmCC"/>
 <mask id="plyny-7--atmosfera-p1-mask-155">
-<use xlink:href="#plyny-7--atmosfera-p1-source-6275"/>
+<use xlink:href="#plyny-7--atmosfera-p1-source-6047"/>
 </mask>
-<image id="plyny-7--atmosfera-p1-source-6283" x="0" y="0" width="29" height="38" xlink:href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAB0AAAAmCAAAAAAdRc+9AAAAAmJLR0QA/4ePzL8AAACcSURBVDiNxZMxFsAgCEMTnve/Mh0oCgJLlzoo+huMWIm7qQ3cXUHOWRk9ZKSBOeYAbS4TBAJtodMevnSARrUsX/sWqTodpZRc2CzFakXusqPnBOvadc/eG+w8uYeaObpb3eJuMh4WOLVqpbGSf9De1PfMqpAhp/FZG/72Wk8FQBns2isbMhsEPS0vBiI91sK81xSdT9l4Zo20IAAP2X8nSJvnDlcAAAAASUVORK5CYII="/>
+<image id="plyny-7--atmosfera-p1-source-6093" x="0" y="0" width="29" height="38" xlink:href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAB0AAAAmCAAAAAAdRc+9AAAAAmJLR0QA/4ePzL8AAACcSURBVDiNxZMxFsAgCEMTnve/Mh0oCgJLlzoo+huMWIm7qQ3cXUHOWRk9ZKSBOeYAbS4TBAJtodMevnSARrUsX/sWqTodpZRc2CzFakXusqPnBOvadc/eG+w8uYeaObpb3eJuMh4WOLVqpbGSf9De1PfMqpAhp/FZG/72Wk8FQBns2isbMhsEPS0vBiI91sK81xSdT9l4Zo20IAAP2X8nSJvnDlcAAAAASUVORK5CYII="/>
 <mask id="plyny-7--atmosfera-p1-mask-156">
-<use xlink:href="#plyny-7--atmosfera-p1-source-6283"/>
+<use xlink:href="#plyny-7--atmosfera-p1-source-6093"/>
 </mask>
-<image id="plyny-7--atmosfera-p1-source-6291" x="0" y="0" width="33" height="38" xlink:href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACEAAAAmCAAAAABviq0LAAAAAmJLR0QA/4ePzL8AAACnSURBVDiNpZRLDsQgDENtNPe/crrh5xAjdZpVCS92FApEjwBAaATAkYyeo+4DIBecZEZRW4DkVzQFimhV2aFRS1CIsgUOwnfBrHHtozKZRNo4DNmqrODTxU7lpwK6CtGwRoPwo1eNquebS+yEM2HSKAfz5lxMG524tCEa9fl4l8gnZ+MDEf/8p0bCEduAXt25rXC/ZU0LTmB9xVyl9+p8c7KkyEfV9gOZiiFN80kILQAAAABJRU5ErkJggg=="/>
+<image id="plyny-7--atmosfera-p1-source-6215" x="0" y="0" width="33" height="38" xlink:href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACEAAAAmCAAAAABviq0LAAAAAmJLR0QA/4ePzL8AAACnSURBVDiNpZRLDsQgDENtNPe/crrh5xAjdZpVCS92FApEjwBAaATAkYyeo+4DIBecZEZRW4DkVzQFimhV2aFRS1CIsgUOwnfBrHHtozKZRNo4DNmqrODTxU7lpwK6CtGwRoPwo1eNquebS+yEM2HSKAfz5lxMG524tCEa9fl4l8gnZ+MDEf/8p0bCEduAXt25rXC/ZU0LTmB9xVyl9+p8c7KkyEfV9gOZiiFN80kILQAAAABJRU5ErkJggg=="/>
 <mask id="plyny-7--atmosfera-p1-mask-157">
-<use xlink:href="#plyny-7--atmosfera-p1-source-6291"/>
+<use xlink:href="#plyny-7--atmosfera-p1-source-6215"/>
 </mask>
-<image id="plyny-7--atmosfera-p1-source-6299" x="0" y="0" width="41" height="38" xlink:href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACkAAAAmCAAAAAB8Xe3/AAAAAmJLR0QA/4ePzL8AAADMSURBVDiNrVRBDgQhCCtk/v9l9qCjRYvrJtuLSSlQMMHQEAAMhGjP5IzpyQcWRX8DMC4bFBhSm4GXZiMk9ZnQq2yOuxV7e7M3W1RGNRNMcIDzmCdhq1nEsoW9e5W2KYuxAY9M1vClTG1ZbUnjOc7NjlyRC9K/Z1Li3udRmRy5IqUjV+TP3XOf7xO9fVylSzwqfc+Oi+4j+27zMZTK5sIZ11TbnNyf/p2MWFPW2yRDLtmt5G13wK6U/cI5KpvphGJeWmUz3/RxruU8fHU/5EEsTSMkp8gAAAAASUVORK5CYII="/>
+<image id="plyny-7--atmosfera-p1-source-6223" x="0" y="0" width="41" height="38" xlink:href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACkAAAAmCAAAAAB8Xe3/AAAAAmJLR0QA/4ePzL8AAADMSURBVDiNrVRBDgQhCCtk/v9l9qCjRYvrJtuLSSlQMMHQEAAMhGjP5IzpyQcWRX8DMC4bFBhSm4GXZiMk9ZnQq2yOuxV7e7M3W1RGNRNMcIDzmCdhq1nEsoW9e5W2KYuxAY9M1vClTG1ZbUnjOc7NjlyRC9K/Z1Li3udRmRy5IqUjV+TP3XOf7xO9fVylSzwqfc+Oi+4j+27zMZTK5sIZ11TbnNyf/p2MWFPW2yRDLtmt5G13wK6U/cI5KpvphGJeWmUz3/RxruU8fHU/5EEsTSMkp8gAAAAASUVORK5CYII="/>
 <mask id="plyny-7--atmosfera-p1-mask-158">
-<use xlink:href="#plyny-7--atmosfera-p1-source-6299"/>
+<use xlink:href="#plyny-7--atmosfera-p1-source-6223"/>
 </mask>
-<image id="plyny-7--atmosfera-p1-source-6307" x="0" y="0" width="20" height="56" xlink:href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABQAAAA4CAAAAADYjIecAAAAAmJLR0QA/4ePzL8AAACZSURBVDiN5ZNBEsMwCAMlpv//snpoigHL4weES5IdCTA4RA8BBCcCQAe78mEI7MEGOZ61+FsiTypsA1H75J+xiGOxZQmYIbp1INy0i1IFmrWccm5uhLoom982nXZN+YK8V5eDLVkY4e1EpZUw7qakgxmf6Vb/O9Zcpr2uuDcW5f1od/C32oQ8Kp87cM8ps2JtN7lWqzc4G/gCHvYgUfm5vZMAAAAASUVORK5CYII="/>
+<image id="plyny-7--atmosfera-p1-source-6231" x="0" y="0" width="20" height="56" xlink:href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABQAAAA4CAAAAADYjIecAAAAAmJLR0QA/4ePzL8AAACZSURBVDiN5ZNBEsMwCAMlpv//snpoigHL4weES5IdCTA4RA8BBCcCQAe78mEI7MEGOZ61+FsiTypsA1H75J+xiGOxZQmYIbp1INy0i1IFmrWccm5uhLoom982nXZN+YK8V5eDLVkY4e1EpZUw7qakgxmf6Vb/O9Zcpr2uuDcW5f1od/C32oQ8Kp87cM8ps2JtN7lWqzc4G/gCHvYgUfm5vZMAAAAASUVORK5CYII="/>
 <mask id="plyny-7--atmosfera-p1-mask-159">
-<use xlink:href="#plyny-7--atmosfera-p1-source-6307"/>
+<use xlink:href="#plyny-7--atmosfera-p1-source-6231"/>
 </mask>
-<image id="plyny-7--atmosfera-p1-source-6315" x="0" y="0" width="24" height="53" xlink:href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABgAAAA1CAAAAAB+LnTMAAAAAmJLR0QA/4ePzL8AAACYSURBVDiNrZTRDoUgDENXc///l+sDl7BCF7MoT7pDdwQMCBmMwHjCXp+l66j/h4D4DLACY+ADBysgilcOVkAVgX3mowNFYPWkvr5Yx6HSBCrQcJyrkQQq0HCYDcsJVKDhcGeSEqhAw2GP/WcUjEDLwQmMAimx/WDeAQdmY5eAA9xvH2ijUVi3FENuBvlSpETqsDYMabIc1Q0sNRpj28WQJAAAAABJRU5ErkJggg=="/>
+<image id="plyny-7--atmosfera-p1-source-6277" x="0" y="0" width="24" height="53" xlink:href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABgAAAA1CAAAAAB+LnTMAAAAAmJLR0QA/4ePzL8AAACYSURBVDiNrZTRDoUgDENXc///l+sDl7BCF7MoT7pDdwQMCBmMwHjCXp+l66j/h4D4DLACY+ADBysgilcOVkAVgX3mowNFYPWkvr5Yx6HSBCrQcJyrkQQq0HCYDcsJVKDhcGeSEqhAw2GP/WcUjEDLwQmMAimx/WDeAQdmY5eAA9xvH2ijUVi3FENuBvlSpETqsDYMabIc1Q0sNRpj28WQJAAAAABJRU5ErkJggg=="/>
 <mask id="plyny-7--atmosfera-p1-mask-160">
-<use xlink:href="#plyny-7--atmosfera-p1-source-6315"/>
+<use xlink:href="#plyny-7--atmosfera-p1-source-6277"/>
 </mask>
 <image id="plyny-7--atmosfera-p1-source-6323" x="0" y="0" width="33" height="54" xlink:href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACEAAAA2CAAAAABsXK+QAAAAAmJLR0QA/4ePzL8AAADXSURBVDiNvVNLEsUgCEuc3v/KvIVaEYN24TwWHYUYUj5AMzMIM0NxNxUHOAE4xQGA3hcg/crlTbx43iqE00llBptkYkX433kDBdooThMJFTaqzRAw4ZMs/zaO5LoB9WMrfHh6nzhoBp8BYFleG8BQsf6mjoTFZMVTQJW0+FhAd8ShylXptpXZBDUsicdW93wuCHVdLGQRw7PR0ew5jdzLkVdlzqIIzzo+IzbNmTjkf93TsZsRz6HLe03HdlQdR9LlWzr2GzM4smG7pOOwuC9HOvN93/Kl+AHoKzBbgtUakwAAAABJRU5ErkJggg=="/>
 <mask id="plyny-7--atmosfera-p1-mask-161">
@@ -1297,192 +1297,186 @@
 <use xlink:href="#plyny-7--atmosfera-p1-glyph-1-0" x="64.585448" y="100.854308"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#plyny-7--atmosfera-p1-glyph-2-0" x="74.535347" y="100.854308"/>
+<use xlink:href="#plyny-7--atmosfera-p1-glyph-2-0" x="74.534959" y="100.854308"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#plyny-7--atmosfera-p1-glyph-2-1" x="82.866779" y="100.854308"/>
-<use xlink:href="#plyny-7--atmosfera-p1-glyph-2-2" x="87.3163" y="100.854308"/>
-<use xlink:href="#plyny-7--atmosfera-p1-glyph-2-3" x="96.850301" y="100.854308"/>
-<use xlink:href="#plyny-7--atmosfera-p1-glyph-2-4" x="102.570942" y="100.854308"/>
-<use xlink:href="#plyny-7--atmosfera-p1-glyph-2-5" x="107.083959" y="100.854308"/>
-<use xlink:href="#plyny-7--atmosfera-p1-glyph-2-6" x="110.579839" y="100.854308"/>
-<use xlink:href="#plyny-7--atmosfera-p1-glyph-2-7" x="115.82366" y="100.854308"/>
-<use xlink:href="#plyny-7--atmosfera-p1-glyph-2-8" x="120.535551" y="100.854308"/>
+<use xlink:href="#plyny-7--atmosfera-p1-glyph-2-1" x="82.866392" y="100.854308"/>
+<use xlink:href="#plyny-7--atmosfera-p1-glyph-2-2" x="87.315912" y="100.854308"/>
+<use xlink:href="#plyny-7--atmosfera-p1-glyph-2-3" x="96.849914" y="100.854308"/>
+<use xlink:href="#plyny-7--atmosfera-p1-glyph-2-4" x="102.570554" y="100.854308"/>
+<use xlink:href="#plyny-7--atmosfera-p1-glyph-2-5" x="107.083571" y="100.854308"/>
+<use xlink:href="#plyny-7--atmosfera-p1-glyph-2-6" x="110.579451" y="100.854308"/>
+<use xlink:href="#plyny-7--atmosfera-p1-glyph-2-7" x="115.823272" y="100.854308"/>
+<use xlink:href="#plyny-7--atmosfera-p1-glyph-2-8" x="120.535163" y="100.854308"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#plyny-7--atmosfera-p1-glyph-3-0" x="129.409607" y="100.854308"/>
+<use xlink:href="#plyny-7--atmosfera-p1-glyph-3-0" x="129.40998" y="100.854308"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#plyny-7--atmosfera-p1-glyph-3-1" x="140.460064" y="100.854308"/>
-<use xlink:href="#plyny-7--atmosfera-p1-glyph-3-2" x="145.709875" y="100.854308"/>
-<use xlink:href="#plyny-7--atmosfera-p1-glyph-3-3" x="150.131841" y="100.854308"/>
-<use xlink:href="#plyny-7--atmosfera-p1-glyph-3-4" x="155.658399" y="100.854308"/>
-<use xlink:href="#plyny-7--atmosfera-p1-glyph-3-5" x="161.184957" y="100.854308"/>
-<use xlink:href="#plyny-7--atmosfera-p1-glyph-3-6" x="165.108538" y="100.854308"/>
-<use xlink:href="#plyny-7--atmosfera-p1-glyph-3-7" x="170.635096" y="100.854308"/>
+<use xlink:href="#plyny-7--atmosfera-p1-glyph-3-1" x="140.460438" y="100.854308"/>
+<use xlink:href="#plyny-7--atmosfera-p1-glyph-3-2" x="145.710249" y="100.854308"/>
+<use xlink:href="#plyny-7--atmosfera-p1-glyph-3-3" x="150.132214" y="100.854308"/>
+<use xlink:href="#plyny-7--atmosfera-p1-glyph-3-4" x="155.658772" y="100.854308"/>
+<use xlink:href="#plyny-7--atmosfera-p1-glyph-3-5" x="161.185331" y="100.854308"/>
+<use xlink:href="#plyny-7--atmosfera-p1-glyph-3-6" x="165.108911" y="100.854308"/>
+<use xlink:href="#plyny-7--atmosfera-p1-glyph-3-7" x="170.63547" y="100.854308"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#plyny-7--atmosfera-p1-glyph-3-8" x="179.208373" y="100.854308"/>
-<use xlink:href="#plyny-7--atmosfera-p1-glyph-3-9" x="184.182635" y="100.854308"/>
-<use xlink:href="#plyny-7--atmosfera-p1-glyph-3-10" x="189.709193" y="100.854308"/>
-<use xlink:href="#plyny-7--atmosfera-p1-glyph-3-11" x="194.683455" y="100.854308"/>
+<use xlink:href="#plyny-7--atmosfera-p1-glyph-3-8" x="179.208747" y="100.854308"/>
+<use xlink:href="#plyny-7--atmosfera-p1-glyph-3-9" x="184.183009" y="100.854308"/>
+<use xlink:href="#plyny-7--atmosfera-p1-glyph-3-10" x="189.709567" y="100.854308"/>
+<use xlink:href="#plyny-7--atmosfera-p1-glyph-3-11" x="194.683829" y="100.854308"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#plyny-7--atmosfera-p1-glyph-3-12" x="200.760849" y="100.854308"/>
-<use xlink:href="#plyny-7--atmosfera-p1-glyph-3-13" x="206.839704" y="100.854308"/>
-<use xlink:href="#plyny-7--atmosfera-p1-glyph-3-14" x="211.261669" y="100.854308"/>
-<use xlink:href="#plyny-7--atmosfera-p1-glyph-3-15" x="219.552105" y="100.854308"/>
-<use xlink:href="#plyny-7--atmosfera-p1-glyph-3-16" x="223.974071" y="100.854308"/>
+<use xlink:href="#plyny-7--atmosfera-p1-glyph-3-12" x="200.761223" y="100.854308"/>
+<use xlink:href="#plyny-7--atmosfera-p1-glyph-3-13" x="206.840077" y="100.854308"/>
+<use xlink:href="#plyny-7--atmosfera-p1-glyph-3-14" x="211.262043" y="100.854308"/>
+<use xlink:href="#plyny-7--atmosfera-p1-glyph-3-15" x="219.552479" y="100.854308"/>
+<use xlink:href="#plyny-7--atmosfera-p1-glyph-3-16" x="223.974444" y="100.854308"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#plyny-7--atmosfera-p1-glyph-3-17" x="230.051465" y="100.854308"/>
-<use xlink:href="#plyny-7--atmosfera-p1-glyph-3-10" x="235.578023" y="100.854308"/>
-<use xlink:href="#plyny-7--atmosfera-p1-glyph-3-18" x="240.552285" y="100.854308"/>
-<use xlink:href="#plyny-7--atmosfera-p1-glyph-3-19" x="246.078843" y="100.854308"/>
+<use xlink:href="#plyny-7--atmosfera-p1-glyph-3-17" x="230.051838" y="100.854308"/>
+<use xlink:href="#plyny-7--atmosfera-p1-glyph-3-10" x="235.578396" y="100.854308"/>
+<use xlink:href="#plyny-7--atmosfera-p1-glyph-3-18" x="240.552658" y="100.854308"/>
+<use xlink:href="#plyny-7--atmosfera-p1-glyph-3-19" x="246.079216" y="100.854308"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#plyny-7--atmosfera-p1-glyph-3-2" x="254.36662" y="100.854308"/>
-<use xlink:href="#plyny-7--atmosfera-p1-glyph-3-18" x="258.788586" y="100.854308"/>
-<use xlink:href="#plyny-7--atmosfera-p1-glyph-3-20" x="264.315144" y="100.854308"/>
-<use xlink:href="#plyny-7--atmosfera-p1-glyph-3-4" x="268.21117" y="100.854308"/>
-<use xlink:href="#plyny-7--atmosfera-p1-glyph-3-9" x="273.737728" y="100.854308"/>
-<use xlink:href="#plyny-7--atmosfera-p1-glyph-3-10" x="279.264286" y="100.854308"/>
+<use xlink:href="#plyny-7--atmosfera-p1-glyph-3-2" x="254.366994" y="100.854308"/>
+<use xlink:href="#plyny-7--atmosfera-p1-glyph-3-18" x="258.788959" y="100.854308"/>
+<use xlink:href="#plyny-7--atmosfera-p1-glyph-3-20" x="264.315518" y="100.854308"/>
+<use xlink:href="#plyny-7--atmosfera-p1-glyph-3-4" x="268.211543" y="100.854308"/>
+<use xlink:href="#plyny-7--atmosfera-p1-glyph-3-9" x="273.738102" y="100.854308"/>
+<use xlink:href="#plyny-7--atmosfera-p1-glyph-3-10" x="279.26466" y="100.854308"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#plyny-7--atmosfera-p1-glyph-3-21" x="287.562014" y="100.854308"/>
+<use xlink:href="#plyny-7--atmosfera-p1-glyph-3-21" x="287.552437" y="100.854308"/>
+<use xlink:href="#plyny-7--atmosfera-p1-glyph-3-22" x="292.526699" y="100.854308"/>
+<use xlink:href="#plyny-7--atmosfera-p1-glyph-3-22" x="297.500961" y="100.854308"/>
+<use xlink:href="#plyny-7--atmosfera-p1-glyph-3-22" x="302.475223" y="100.854308"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#plyny-7--atmosfera-p1-glyph-3-22" x="292.526326" y="100.854308"/>
-<use xlink:href="#plyny-7--atmosfera-p1-glyph-3-22" x="297.500587" y="100.854308"/>
-<use xlink:href="#plyny-7--atmosfera-p1-glyph-3-22" x="302.474849" y="100.854308"/>
+<use xlink:href="#plyny-7--atmosfera-p1-glyph-3-23" x="310.772951" y="100.854308"/>
+<use xlink:href="#plyny-7--atmosfera-p1-glyph-3-14" x="316.022762" y="100.854308"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#plyny-7--atmosfera-p1-glyph-3-23" x="310.772577" y="100.854308"/>
-<use xlink:href="#plyny-7--atmosfera-p1-glyph-3-14" x="316.022388" y="100.854308"/>
+<use xlink:href="#plyny-7--atmosfera-p1-glyph-3-3" x="327.626714" y="100.854308"/>
+<use xlink:href="#plyny-7--atmosfera-p1-glyph-3-8" x="333.153272" y="100.854308"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#plyny-7--atmosfera-p1-glyph-3-3" x="327.62634" y="100.854308"/>
-<use xlink:href="#plyny-7--atmosfera-p1-glyph-3-8" x="333.152899" y="100.854308"/>
+<use xlink:href="#plyny-7--atmosfera-p1-glyph-3-1" x="341.44105" y="100.854308"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#plyny-7--atmosfera-p1-glyph-3-1" x="341.440676" y="100.854308"/>
-</g>
-<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#plyny-7--atmosfera-p1-glyph-3-13" x="346.421824" y="100.854308"/>
-</g>
-<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#plyny-7--atmosfera-p1-glyph-3-24" x="350.833839" y="100.854308"/>
-<use xlink:href="#plyny-7--atmosfera-p1-glyph-3-14" x="354.757419" y="100.854308"/>
-<use xlink:href="#plyny-7--atmosfera-p1-glyph-3-25" x="363.047856" y="100.854308"/>
-<use xlink:href="#plyny-7--atmosfera-p1-glyph-3-20" x="365.811734" y="100.854308"/>
-<use xlink:href="#plyny-7--atmosfera-p1-glyph-3-4" x="369.70776" y="100.854308"/>
-<use xlink:href="#plyny-7--atmosfera-p1-glyph-3-16" x="375.234318" y="100.854308"/>
+<use xlink:href="#plyny-7--atmosfera-p1-glyph-3-13" x="346.412247" y="100.854308"/>
+<use xlink:href="#plyny-7--atmosfera-p1-glyph-3-24" x="350.834212" y="100.854308"/>
+<use xlink:href="#plyny-7--atmosfera-p1-glyph-3-14" x="354.757793" y="100.854308"/>
+<use xlink:href="#plyny-7--atmosfera-p1-glyph-3-25" x="363.048229" y="100.854308"/>
+<use xlink:href="#plyny-7--atmosfera-p1-glyph-3-20" x="365.812107" y="100.854308"/>
+<use xlink:href="#plyny-7--atmosfera-p1-glyph-3-4" x="369.708133" y="100.854308"/>
+<use xlink:href="#plyny-7--atmosfera-p1-glyph-3-16" x="375.234692" y="100.854308"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
 <use xlink:href="#plyny-7--atmosfera-p1-glyph-1-0" x="64.585448" y="112.794785"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#plyny-7--atmosfera-p1-glyph-3-26" x="74.535347" y="112.794785"/>
-<use xlink:href="#plyny-7--atmosfera-p1-glyph-3-20" x="82.134514" y="112.794785"/>
-<use xlink:href="#plyny-7--atmosfera-p1-glyph-3-27" x="86.03054" y="112.794785"/>
-<use xlink:href="#plyny-7--atmosfera-p1-glyph-3-25" x="90.452505" y="112.794785"/>
+<use xlink:href="#plyny-7--atmosfera-p1-glyph-3-26" x="74.534959" y="112.794785"/>
+<use xlink:href="#plyny-7--atmosfera-p1-glyph-3-20" x="82.134126" y="112.794785"/>
+<use xlink:href="#plyny-7--atmosfera-p1-glyph-3-27" x="86.030152" y="112.794785"/>
+<use xlink:href="#plyny-7--atmosfera-p1-glyph-3-25" x="90.452118" y="112.794785"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#plyny-7--atmosfera-p1-glyph-3-24" x="96.529899" y="112.794785"/>
-<use xlink:href="#plyny-7--atmosfera-p1-glyph-3-13" x="100.45348" y="112.794785"/>
+<use xlink:href="#plyny-7--atmosfera-p1-glyph-3-24" x="96.529512" y="112.794785"/>
+<use xlink:href="#plyny-7--atmosfera-p1-glyph-3-13" x="100.453092" y="112.794785"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#plyny-7--atmosfera-p1-glyph-3-12" x="108.188961" y="112.794785"/>
-<use xlink:href="#plyny-7--atmosfera-p1-glyph-3-13" x="114.267816" y="112.794785"/>
-<use xlink:href="#plyny-7--atmosfera-p1-glyph-3-14" x="118.689781" y="112.794785"/>
-<use xlink:href="#plyny-7--atmosfera-p1-glyph-3-15" x="126.980218" y="112.794785"/>
+<use xlink:href="#plyny-7--atmosfera-p1-glyph-3-12" x="108.188573" y="112.794785"/>
+<use xlink:href="#plyny-7--atmosfera-p1-glyph-3-13" x="114.267428" y="112.794785"/>
+<use xlink:href="#plyny-7--atmosfera-p1-glyph-3-14" x="118.689394" y="112.794785"/>
+<use xlink:href="#plyny-7--atmosfera-p1-glyph-3-15" x="126.97983" y="112.794785"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#plyny-7--atmosfera-p1-glyph-3-3" x="134.725649" y="112.794785"/>
-<use xlink:href="#plyny-7--atmosfera-p1-glyph-3-25" x="140.252208" y="112.794785"/>
-<use xlink:href="#plyny-7--atmosfera-p1-glyph-3-23" x="143.016086" y="112.794785"/>
-<use xlink:href="#plyny-7--atmosfera-p1-glyph-3-28" x="148.265897" y="112.794785"/>
+<use xlink:href="#plyny-7--atmosfera-p1-glyph-3-3" x="134.725261" y="112.794785"/>
+<use xlink:href="#plyny-7--atmosfera-p1-glyph-3-25" x="140.25182" y="112.794785"/>
+<use xlink:href="#plyny-7--atmosfera-p1-glyph-3-23" x="143.015698" y="112.794785"/>
+<use xlink:href="#plyny-7--atmosfera-p1-glyph-3-28" x="148.265509" y="112.794785"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#plyny-7--atmosfera-p1-glyph-2-9" x="156.966091" y="112.794785"/>
-<use xlink:href="#plyny-7--atmosfera-p1-glyph-2-7" x="162.686732" y="112.794785"/>
-<use xlink:href="#plyny-7--atmosfera-p1-glyph-2-8" x="167.398623" y="112.794785"/>
+<use xlink:href="#plyny-7--atmosfera-p1-glyph-2-9" x="156.968143" y="112.794785"/>
+<use xlink:href="#plyny-7--atmosfera-p1-glyph-2-7" x="162.688783" y="112.794785"/>
+<use xlink:href="#plyny-7--atmosfera-p1-glyph-2-8" x="167.400674" y="112.794785"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#plyny-7--atmosfera-p1-glyph-2-10" x="172.641508" y="112.794785"/>
-<use xlink:href="#plyny-7--atmosfera-p1-glyph-2-11" x="178.67963" y="112.794785"/>
-<use xlink:href="#plyny-7--atmosfera-p1-glyph-2-1" x="181.85803" y="112.794785"/>
-<use xlink:href="#plyny-7--atmosfera-p1-glyph-2-8" x="186.30755" y="112.794785"/>
-<use xlink:href="#plyny-7--atmosfera-p1-glyph-2-12" x="191.868851" y="112.794785"/>
-<use xlink:href="#plyny-7--atmosfera-p1-glyph-2-13" x="196.953333" y="112.794785"/>
-<use xlink:href="#plyny-7--atmosfera-p1-glyph-2-14" x="203.308935" y="112.794785"/>
+<use xlink:href="#plyny-7--atmosfera-p1-glyph-2-10" x="172.64356" y="112.794785"/>
+<use xlink:href="#plyny-7--atmosfera-p1-glyph-2-11" x="178.681681" y="112.794785"/>
+<use xlink:href="#plyny-7--atmosfera-p1-glyph-2-1" x="181.860081" y="112.794785"/>
+<use xlink:href="#plyny-7--atmosfera-p1-glyph-2-8" x="186.309601" y="112.794785"/>
+<use xlink:href="#plyny-7--atmosfera-p1-glyph-2-12" x="191.870903" y="112.794785"/>
+<use xlink:href="#plyny-7--atmosfera-p1-glyph-2-13" x="196.955384" y="112.794785"/>
+<use xlink:href="#plyny-7--atmosfera-p1-glyph-2-14" x="203.310986" y="112.794785"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#plyny-7--atmosfera-p1-glyph-2-4" x="210.298375" y="112.794785"/>
-<use xlink:href="#plyny-7--atmosfera-p1-glyph-2-14" x="214.811392" y="112.794785"/>
-<use xlink:href="#plyny-7--atmosfera-p1-glyph-2-15" x="217.989791" y="112.794785"/>
-<use xlink:href="#plyny-7--atmosfera-p1-glyph-2-16" x="221.168191" y="112.794785"/>
+<use xlink:href="#plyny-7--atmosfera-p1-glyph-2-4" x="210.300426" y="112.794785"/>
+<use xlink:href="#plyny-7--atmosfera-p1-glyph-2-14" x="214.813443" y="112.794785"/>
+<use xlink:href="#plyny-7--atmosfera-p1-glyph-2-15" x="217.991843" y="112.794785"/>
+<use xlink:href="#plyny-7--atmosfera-p1-glyph-2-16" x="221.170243" y="112.794785"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#plyny-7--atmosfera-p1-glyph-3-16" x="226.41063" y="112.794785"/>
+<use xlink:href="#plyny-7--atmosfera-p1-glyph-3-16" x="226.414064" y="112.794785"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
 <use xlink:href="#plyny-7--atmosfera-p1-glyph-1-0" x="64.585448" y="124.735263"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#plyny-7--atmosfera-p1-glyph-3-29" x="74.535347" y="124.735263"/>
+<use xlink:href="#plyny-7--atmosfera-p1-glyph-3-29" x="74.534959" y="124.735263"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#plyny-7--atmosfera-p1-glyph-3-2" x="81.170848" y="124.735263"/>
-<use xlink:href="#plyny-7--atmosfera-p1-glyph-3-3" x="85.592814" y="124.735263"/>
-<use xlink:href="#plyny-7--atmosfera-p1-glyph-3-4" x="91.119372" y="124.735263"/>
-<use xlink:href="#plyny-7--atmosfera-p1-glyph-3-30" x="96.64593" y="124.735263"/>
+<use xlink:href="#plyny-7--atmosfera-p1-glyph-3-2" x="81.170461" y="124.735263"/>
+<use xlink:href="#plyny-7--atmosfera-p1-glyph-3-3" x="85.592426" y="124.735263"/>
+<use xlink:href="#plyny-7--atmosfera-p1-glyph-3-4" x="91.118984" y="124.735263"/>
+<use xlink:href="#plyny-7--atmosfera-p1-glyph-3-30" x="96.645542" y="124.735263"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#plyny-7--atmosfera-p1-glyph-3-18" x="100.789282" y="124.735263"/>
+<use xlink:href="#plyny-7--atmosfera-p1-glyph-3-18" x="100.788894" y="124.735263"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#plyny-7--atmosfera-p1-glyph-3-14" x="109.629356" y="124.735263"/>
-<use xlink:href="#plyny-7--atmosfera-p1-glyph-3-19" x="117.919792" y="124.735263"/>
+<use xlink:href="#plyny-7--atmosfera-p1-glyph-3-14" x="109.628968" y="124.735263"/>
+<use xlink:href="#plyny-7--atmosfera-p1-glyph-3-19" x="117.919404" y="124.735263"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#plyny-7--atmosfera-p1-glyph-2-17" x="126.209499" y="124.735263"/>
-<use xlink:href="#plyny-7--atmosfera-p1-glyph-2-2" x="132.5651" y="124.735263"/>
-<use xlink:href="#plyny-7--atmosfera-p1-glyph-2-3" x="142.099102" y="124.735263"/>
-<use xlink:href="#plyny-7--atmosfera-p1-glyph-2-1" x="147.819743" y="124.735263"/>
-<use xlink:href="#plyny-7--atmosfera-p1-glyph-2-13" x="152.269263" y="124.735263"/>
-<use xlink:href="#plyny-7--atmosfera-p1-glyph-2-3" x="158.624865" y="124.735263"/>
-<use xlink:href="#plyny-7--atmosfera-p1-glyph-2-4" x="164.345506" y="124.735263"/>
-<use xlink:href="#plyny-7--atmosfera-p1-glyph-2-1" x="168.858522" y="124.735263"/>
+<use xlink:href="#plyny-7--atmosfera-p1-glyph-2-17" x="126.207182" y="124.735263"/>
+<use xlink:href="#plyny-7--atmosfera-p1-glyph-2-2" x="132.562783" y="124.735263"/>
+<use xlink:href="#plyny-7--atmosfera-p1-glyph-2-3" x="142.096785" y="124.735263"/>
+<use xlink:href="#plyny-7--atmosfera-p1-glyph-2-1" x="147.817426" y="124.735263"/>
+<use xlink:href="#plyny-7--atmosfera-p1-glyph-2-13" x="152.266946" y="124.735263"/>
+<use xlink:href="#plyny-7--atmosfera-p1-glyph-2-3" x="158.622548" y="124.735263"/>
+<use xlink:href="#plyny-7--atmosfera-p1-glyph-2-4" x="164.343189" y="124.735263"/>
+<use xlink:href="#plyny-7--atmosfera-p1-glyph-2-1" x="168.856205" y="124.735263"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#plyny-7--atmosfera-p1-glyph-3-31" x="176.622185" y="124.735263"/>
+<use xlink:href="#plyny-7--atmosfera-p1-glyph-3-31" x="176.619241" y="124.735263"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#plyny-7--atmosfera-p1-glyph-3-32" x="184.909962" y="124.735263"/>
-<use xlink:href="#plyny-7--atmosfera-p1-glyph-3-20" x="190.43652" y="124.735263"/>
-<use xlink:href="#plyny-7--atmosfera-p1-glyph-3-8" x="194.332546" y="124.735263"/>
-<use xlink:href="#plyny-7--atmosfera-p1-glyph-3-33" x="199.306808" y="124.735263"/>
-<use xlink:href="#plyny-7--atmosfera-p1-glyph-3-8" x="203.175279" y="124.735263"/>
+<use xlink:href="#plyny-7--atmosfera-p1-glyph-3-32" x="184.916969" y="124.735263"/>
+<use xlink:href="#plyny-7--atmosfera-p1-glyph-3-20" x="190.443528" y="124.735263"/>
+<use xlink:href="#plyny-7--atmosfera-p1-glyph-3-8" x="194.339553" y="124.735263"/>
+<use xlink:href="#plyny-7--atmosfera-p1-glyph-3-33" x="199.313815" y="124.735263"/>
+<use xlink:href="#plyny-7--atmosfera-p1-glyph-3-8" x="203.182286" y="124.735263"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#plyny-7--atmosfera-p1-glyph-3-6" x="211.463057" y="124.735263"/>
+<use xlink:href="#plyny-7--atmosfera-p1-glyph-3-6" x="211.470064" y="124.735263"/>
+<use xlink:href="#plyny-7--atmosfera-p1-glyph-3-10" x="216.996622" y="124.735263"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#plyny-7--atmosfera-p1-glyph-3-10" x="216.999565" y="124.735263"/>
+<use xlink:href="#plyny-7--atmosfera-p1-glyph-3-6" x="225.284399" y="124.735263"/>
+<use xlink:href="#plyny-7--atmosfera-p1-glyph-3-19" x="230.810958" y="124.735263"/>
+<use xlink:href="#plyny-7--atmosfera-p1-glyph-3-24" x="235.78522" y="124.735263"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#plyny-7--atmosfera-p1-glyph-3-6" x="225.287343" y="124.735263"/>
-<use xlink:href="#plyny-7--atmosfera-p1-glyph-3-19" x="230.813901" y="124.735263"/>
-<use xlink:href="#plyny-7--atmosfera-p1-glyph-3-24" x="235.788163" y="124.735263"/>
-</g>
-<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#plyny-7--atmosfera-p1-glyph-3-33" x="243.025259" y="124.735263"/>
-<use xlink:href="#plyny-7--atmosfera-p1-glyph-3-11" x="246.89373" y="124.735263"/>
-<use xlink:href="#plyny-7--atmosfera-p1-glyph-3-10" x="249.657608" y="124.735263"/>
-<use xlink:href="#plyny-7--atmosfera-p1-glyph-3-34" x="254.63187" y="124.735263"/>
-<use xlink:href="#plyny-7--atmosfera-p1-glyph-3-25" x="259.053836" y="124.735263"/>
-<use xlink:href="#plyny-7--atmosfera-p1-glyph-3-16" x="261.817714" y="124.735263"/>
+<use xlink:href="#plyny-7--atmosfera-p1-glyph-3-33" x="243.022316" y="124.735263"/>
+<use xlink:href="#plyny-7--atmosfera-p1-glyph-3-11" x="246.890787" y="124.735263"/>
+<use xlink:href="#plyny-7--atmosfera-p1-glyph-3-10" x="249.654665" y="124.735263"/>
+<use xlink:href="#plyny-7--atmosfera-p1-glyph-3-34" x="254.628927" y="124.735263"/>
+<use xlink:href="#plyny-7--atmosfera-p1-glyph-3-25" x="259.050892" y="124.735263"/>
+<use xlink:href="#plyny-7--atmosfera-p1-glyph-3-16" x="261.81477" y="124.735263"/>
 </g>
 <g fill="rgb(16.471863%, 42.74292%, 67.059326%)" fill-opacity="1">
 <use xlink:href="#plyny-7--atmosfera-p1-glyph-4-0" x="56.624131" y="151.219052"/>
@@ -1727,101 +1721,97 @@
 <use xlink:href="#plyny-7--atmosfera-p1-glyph-1-0" x="64.585448" y="358.372104"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#plyny-7--atmosfera-p1-glyph-3-35" x="74.535347" y="358.372104"/>
-<use xlink:href="#plyny-7--atmosfera-p1-glyph-3-36" x="80.614202" y="358.372104"/>
-<use xlink:href="#plyny-7--atmosfera-p1-glyph-3-37" x="83.37808" y="358.372104"/>
-<use xlink:href="#plyny-7--atmosfera-p1-glyph-3-13" x="86.417507" y="358.372104"/>
-<use xlink:href="#plyny-7--atmosfera-p1-glyph-3-14" x="90.839472" y="358.372104"/>
-<use xlink:href="#plyny-7--atmosfera-p1-glyph-3-13" x="99.129909" y="358.372104"/>
+<use xlink:href="#plyny-7--atmosfera-p1-glyph-3-35" x="74.534959" y="358.372104"/>
+<use xlink:href="#plyny-7--atmosfera-p1-glyph-3-36" x="80.613814" y="358.372104"/>
+<use xlink:href="#plyny-7--atmosfera-p1-glyph-3-37" x="83.377692" y="358.372104"/>
+<use xlink:href="#plyny-7--atmosfera-p1-glyph-3-13" x="86.417119" y="358.372104"/>
+<use xlink:href="#plyny-7--atmosfera-p1-glyph-3-14" x="90.839085" y="358.372104"/>
+<use xlink:href="#plyny-7--atmosfera-p1-glyph-3-13" x="99.129521" y="358.372104"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#plyny-7--atmosfera-p1-glyph-3-1" x="106.86539" y="358.372104"/>
+<use xlink:href="#plyny-7--atmosfera-p1-glyph-3-1" x="106.865002" y="358.372104"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#plyny-7--atmosfera-p1-glyph-3-6" x="115.428717" y="358.372104"/>
-<use xlink:href="#plyny-7--atmosfera-p1-glyph-3-13" x="120.955275" y="358.372104"/>
-<use xlink:href="#plyny-7--atmosfera-p1-glyph-3-37" x="125.37724" y="358.372104"/>
-<use xlink:href="#plyny-7--atmosfera-p1-glyph-3-6" x="128.416668" y="358.372104"/>
-<use xlink:href="#plyny-7--atmosfera-p1-glyph-3-36" x="133.943226" y="358.372104"/>
-<use xlink:href="#plyny-7--atmosfera-p1-glyph-3-27" x="136.707104" y="358.372104"/>
-<use xlink:href="#plyny-7--atmosfera-p1-glyph-3-5" x="141.129069" y="358.372104"/>
-<use xlink:href="#plyny-7--atmosfera-p1-glyph-3-25" x="145.05265" y="358.372104"/>
+<use xlink:href="#plyny-7--atmosfera-p1-glyph-3-6" x="115.428329" y="358.372104"/>
+<use xlink:href="#plyny-7--atmosfera-p1-glyph-3-13" x="120.954887" y="358.372104"/>
+<use xlink:href="#plyny-7--atmosfera-p1-glyph-3-37" x="125.376852" y="358.372104"/>
+<use xlink:href="#plyny-7--atmosfera-p1-glyph-3-6" x="128.41628" y="358.372104"/>
+<use xlink:href="#plyny-7--atmosfera-p1-glyph-3-36" x="133.942838" y="358.372104"/>
+<use xlink:href="#plyny-7--atmosfera-p1-glyph-3-27" x="136.706716" y="358.372104"/>
+<use xlink:href="#plyny-7--atmosfera-p1-glyph-3-5" x="141.128681" y="358.372104"/>
+<use xlink:href="#plyny-7--atmosfera-p1-glyph-3-25" x="145.052262" y="358.372104"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#plyny-7--atmosfera-p1-glyph-3-1" x="151.139994" y="358.372104"/>
-<use xlink:href="#plyny-7--atmosfera-p1-glyph-3-20" x="156.389805" y="358.372104"/>
-<use xlink:href="#plyny-7--atmosfera-p1-glyph-3-24" x="160.285831" y="358.372104"/>
-<use xlink:href="#plyny-7--atmosfera-p1-glyph-3-33" x="164.209412" y="358.372104"/>
-<use xlink:href="#plyny-7--atmosfera-p1-glyph-3-1" x="168.077883" y="358.372104"/>
+<use xlink:href="#plyny-7--atmosfera-p1-glyph-3-1" x="151.139607" y="358.372104"/>
+<use xlink:href="#plyny-7--atmosfera-p1-glyph-3-20" x="156.389418" y="358.372104"/>
+<use xlink:href="#plyny-7--atmosfera-p1-glyph-3-24" x="160.285443" y="358.372104"/>
+<use xlink:href="#plyny-7--atmosfera-p1-glyph-3-33" x="164.209024" y="358.372104"/>
+<use xlink:href="#plyny-7--atmosfera-p1-glyph-3-1" x="168.077495" y="358.372104"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#plyny-7--atmosfera-p1-glyph-3-15" x="173.04908" y="358.372104"/>
+<use xlink:href="#plyny-7--atmosfera-p1-glyph-3-15" x="173.048692" y="358.372104"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#plyny-7--atmosfera-p1-glyph-3-31" x="180.784561" y="358.372104"/>
+<use xlink:href="#plyny-7--atmosfera-p1-glyph-3-31" x="180.784173" y="358.372104"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#plyny-7--atmosfera-p1-glyph-2-1" x="189.076038" y="358.372104"/>
-<use xlink:href="#plyny-7--atmosfera-p1-glyph-2-7" x="193.525558" y="358.372104"/>
-<use xlink:href="#plyny-7--atmosfera-p1-glyph-2-3" x="198.237449" y="358.372104"/>
-<use xlink:href="#plyny-7--atmosfera-p1-glyph-2-19" x="203.95809" y="358.372104"/>
+<use xlink:href="#plyny-7--atmosfera-p1-glyph-2-1" x="189.071951" y="358.372104"/>
+<use xlink:href="#plyny-7--atmosfera-p1-glyph-2-7" x="193.521471" y="358.372104"/>
+<use xlink:href="#plyny-7--atmosfera-p1-glyph-2-3" x="198.233362" y="358.372104"/>
+<use xlink:href="#plyny-7--atmosfera-p1-glyph-2-19" x="203.954003" y="358.372104"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#plyny-7--atmosfera-p1-glyph-2-3" x="210.632107" y="358.372104"/>
-<use xlink:href="#plyny-7--atmosfera-p1-glyph-2-4" x="216.352748" y="358.372104"/>
-<use xlink:href="#plyny-7--atmosfera-p1-glyph-2-5" x="220.865765" y="358.372104"/>
-<use xlink:href="#plyny-7--atmosfera-p1-glyph-2-6" x="224.361645" y="358.372104"/>
-<use xlink:href="#plyny-7--atmosfera-p1-glyph-2-35" x="229.605466" y="358.372104"/>
-<use xlink:href="#plyny-7--atmosfera-p1-glyph-2-16" x="234.317357" y="358.372104"/>
+<use xlink:href="#plyny-7--atmosfera-p1-glyph-2-3" x="210.628021" y="358.372104"/>
+<use xlink:href="#plyny-7--atmosfera-p1-glyph-2-4" x="216.348661" y="358.372104"/>
+<use xlink:href="#plyny-7--atmosfera-p1-glyph-2-5" x="220.861678" y="358.372104"/>
+<use xlink:href="#plyny-7--atmosfera-p1-glyph-2-6" x="224.357558" y="358.372104"/>
+<use xlink:href="#plyny-7--atmosfera-p1-glyph-2-35" x="229.601379" y="358.372104"/>
+<use xlink:href="#plyny-7--atmosfera-p1-glyph-2-16" x="234.31327" y="358.372104"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#plyny-7--atmosfera-p1-glyph-3-16" x="239.55764" y="358.372104"/>
+<use xlink:href="#plyny-7--atmosfera-p1-glyph-3-16" x="239.557091" y="358.372104"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
 <use xlink:href="#plyny-7--atmosfera-p1-glyph-1-0" x="64.585448" y="370.312581"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#plyny-7--atmosfera-p1-glyph-3-17" x="74.535347" y="370.312581"/>
+<use xlink:href="#plyny-7--atmosfera-p1-glyph-3-17" x="74.534959" y="370.312581"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#plyny-7--atmosfera-p1-glyph-3-1" x="83.375421" y="370.312581"/>
-<use xlink:href="#plyny-7--atmosfera-p1-glyph-3-7" x="88.625232" y="370.312581"/>
-<use xlink:href="#plyny-7--atmosfera-p1-glyph-3-5" x="93.875043" y="370.312581"/>
-<use xlink:href="#plyny-7--atmosfera-p1-glyph-3-23" x="97.798624" y="370.312581"/>
+<use xlink:href="#plyny-7--atmosfera-p1-glyph-3-1" x="83.375033" y="370.312581"/>
+<use xlink:href="#plyny-7--atmosfera-p1-glyph-3-7" x="88.624844" y="370.312581"/>
+<use xlink:href="#plyny-7--atmosfera-p1-glyph-3-5" x="93.874655" y="370.312581"/>
+<use xlink:href="#plyny-7--atmosfera-p1-glyph-3-23" x="97.798236" y="370.312581"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#plyny-7--atmosfera-p1-glyph-3-8" x="102.779771" y="370.312581"/>
-<use xlink:href="#plyny-7--atmosfera-p1-glyph-3-4" x="107.754033" y="370.312581"/>
+<use xlink:href="#plyny-7--atmosfera-p1-glyph-3-8" x="102.779383" y="370.312581"/>
+<use xlink:href="#plyny-7--atmosfera-p1-glyph-3-4" x="107.753645" y="370.312581"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#plyny-7--atmosfera-p1-glyph-3-23" x="116.594107" y="370.312581"/>
-<use xlink:href="#plyny-7--atmosfera-p1-glyph-3-11" x="121.843918" y="370.312581"/>
-<use xlink:href="#plyny-7--atmosfera-p1-glyph-3-13" x="124.607796" y="370.312581"/>
-<use xlink:href="#plyny-7--atmosfera-p1-glyph-3-24" x="129.029761" y="370.312581"/>
-<use xlink:href="#plyny-7--atmosfera-p1-glyph-3-19" x="132.953342" y="370.312581"/>
+<use xlink:href="#plyny-7--atmosfera-p1-glyph-3-23" x="116.593719" y="370.312581"/>
+<use xlink:href="#plyny-7--atmosfera-p1-glyph-3-11" x="121.84353" y="370.312581"/>
+<use xlink:href="#plyny-7--atmosfera-p1-glyph-3-13" x="124.607408" y="370.312581"/>
+<use xlink:href="#plyny-7--atmosfera-p1-glyph-3-24" x="129.029374" y="370.312581"/>
+<use xlink:href="#plyny-7--atmosfera-p1-glyph-3-19" x="132.952954" y="370.312581"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#plyny-7--atmosfera-p1-glyph-3-33" x="141.24112" y="370.312581"/>
-<use xlink:href="#plyny-7--atmosfera-p1-glyph-3-13" x="145.109591" y="370.312581"/>
-<use xlink:href="#plyny-7--atmosfera-p1-glyph-3-32" x="149.531556" y="370.312581"/>
-<use xlink:href="#plyny-7--atmosfera-p1-glyph-3-11" x="155.058114" y="370.312581"/>
-<use xlink:href="#plyny-7--atmosfera-p1-glyph-3-8" x="157.821992" y="370.312581"/>
-<use xlink:href="#plyny-7--atmosfera-p1-glyph-3-33" x="162.796254" y="370.312581"/>
-<use xlink:href="#plyny-7--atmosfera-p1-glyph-3-10" x="166.664725" y="370.312581"/>
+<use xlink:href="#plyny-7--atmosfera-p1-glyph-3-33" x="141.240732" y="370.312581"/>
+<use xlink:href="#plyny-7--atmosfera-p1-glyph-3-13" x="145.109203" y="370.312581"/>
+<use xlink:href="#plyny-7--atmosfera-p1-glyph-3-32" x="149.531168" y="370.312581"/>
+<use xlink:href="#plyny-7--atmosfera-p1-glyph-3-11" x="155.057727" y="370.312581"/>
+<use xlink:href="#plyny-7--atmosfera-p1-glyph-3-8" x="157.821605" y="370.312581"/>
+<use xlink:href="#plyny-7--atmosfera-p1-glyph-3-33" x="162.795866" y="370.312581"/>
+<use xlink:href="#plyny-7--atmosfera-p1-glyph-3-10" x="166.664337" y="370.312581"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#plyny-7--atmosfera-p1-glyph-3-36" x="174.952503" y="370.312581"/>
+<use xlink:href="#plyny-7--atmosfera-p1-glyph-3-36" x="174.952115" y="370.312581"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#plyny-7--atmosfera-p1-glyph-3-33" x="181.039847" y="370.312581"/>
-<use xlink:href="#plyny-7--atmosfera-p1-glyph-3-11" x="184.908318" y="370.312581"/>
-</g>
-<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#plyny-7--atmosfera-p1-glyph-3-10" x="187.662246" y="370.312581"/>
-<use xlink:href="#plyny-7--atmosfera-p1-glyph-3-23" x="192.636508" y="370.312581"/>
-</g>
-<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#plyny-7--atmosfera-p1-glyph-3-16" x="197.896269" y="370.312581"/>
+<use xlink:href="#plyny-7--atmosfera-p1-glyph-3-33" x="181.039459" y="370.312581"/>
+<use xlink:href="#plyny-7--atmosfera-p1-glyph-3-11" x="184.90793" y="370.312581"/>
+<use xlink:href="#plyny-7--atmosfera-p1-glyph-3-10" x="187.671808" y="370.312581"/>
+<use xlink:href="#plyny-7--atmosfera-p1-glyph-3-23" x="192.64607" y="370.312581"/>
+<use xlink:href="#plyny-7--atmosfera-p1-glyph-3-16" x="197.895881" y="370.312581"/>
 </g>
 <g fill="rgb(16.471863%, 42.74292%, 67.059326%)" fill-opacity="1">
 <use xlink:href="#plyny-7--atmosfera-p1-glyph-4-11" x="56.624131" y="396.796371"/>
@@ -1851,88 +1841,88 @@
 <use xlink:href="#plyny-7--atmosfera-p1-glyph-1-0" x="64.585448" y="417.618046"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#plyny-7--atmosfera-p1-glyph-3-29" x="74.535347" y="417.618046"/>
+<use xlink:href="#plyny-7--atmosfera-p1-glyph-3-29" x="74.534959" y="417.618046"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#plyny-7--atmosfera-p1-glyph-3-2" x="81.170848" y="417.618046"/>
-<use xlink:href="#plyny-7--atmosfera-p1-glyph-3-3" x="85.592814" y="417.618046"/>
-<use xlink:href="#plyny-7--atmosfera-p1-glyph-3-4" x="91.119372" y="417.618046"/>
-<use xlink:href="#plyny-7--atmosfera-p1-glyph-3-30" x="96.64593" y="417.618046"/>
+<use xlink:href="#plyny-7--atmosfera-p1-glyph-3-2" x="81.170461" y="417.618046"/>
+<use xlink:href="#plyny-7--atmosfera-p1-glyph-3-3" x="85.592426" y="417.618046"/>
+<use xlink:href="#plyny-7--atmosfera-p1-glyph-3-4" x="91.118984" y="417.618046"/>
+<use xlink:href="#plyny-7--atmosfera-p1-glyph-3-30" x="96.645542" y="417.618046"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#plyny-7--atmosfera-p1-glyph-3-18" x="100.789282" y="417.618046"/>
+<use xlink:href="#plyny-7--atmosfera-p1-glyph-3-18" x="100.788894" y="417.618046"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#plyny-7--atmosfera-p1-glyph-3-6" x="109.629356" y="417.618046"/>
-<use xlink:href="#plyny-7--atmosfera-p1-glyph-3-10" x="115.155914" y="417.618046"/>
-<use xlink:href="#plyny-7--atmosfera-p1-glyph-3-3" x="120.130176" y="417.618046"/>
+<use xlink:href="#plyny-7--atmosfera-p1-glyph-3-6" x="109.628968" y="417.618046"/>
+<use xlink:href="#plyny-7--atmosfera-p1-glyph-3-10" x="115.155526" y="417.618046"/>
+<use xlink:href="#plyny-7--atmosfera-p1-glyph-3-3" x="120.129788" y="417.618046"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#plyny-7--atmosfera-p1-glyph-3-6" x="128.97025" y="417.618046"/>
-<use xlink:href="#plyny-7--atmosfera-p1-glyph-3-19" x="134.496808" y="417.618046"/>
-<use xlink:href="#plyny-7--atmosfera-p1-glyph-3-14" x="139.47107" y="417.618046"/>
-<use xlink:href="#plyny-7--atmosfera-p1-glyph-3-36" x="147.761506" y="417.618046"/>
+<use xlink:href="#plyny-7--atmosfera-p1-glyph-3-6" x="128.969862" y="417.618046"/>
+<use xlink:href="#plyny-7--atmosfera-p1-glyph-3-19" x="134.49642" y="417.618046"/>
+<use xlink:href="#plyny-7--atmosfera-p1-glyph-3-14" x="139.470682" y="417.618046"/>
+<use xlink:href="#plyny-7--atmosfera-p1-glyph-3-36" x="147.761118" y="417.618046"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#plyny-7--atmosfera-p1-glyph-3-6" x="153.8389" y="417.618046"/>
-<use xlink:href="#plyny-7--atmosfera-p1-glyph-3-19" x="159.365458" y="417.618046"/>
-<use xlink:href="#plyny-7--atmosfera-p1-glyph-3-24" x="164.33972" y="417.618046"/>
+<use xlink:href="#plyny-7--atmosfera-p1-glyph-3-6" x="153.848462" y="417.618046"/>
+<use xlink:href="#plyny-7--atmosfera-p1-glyph-3-19" x="159.375021" y="417.618046"/>
+<use xlink:href="#plyny-7--atmosfera-p1-glyph-3-24" x="164.349282" y="417.618046"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#plyny-7--atmosfera-p1-glyph-2-1" x="171.584312" y="417.618046"/>
-<use xlink:href="#plyny-7--atmosfera-p1-glyph-2-15" x="176.033832" y="417.618046"/>
-<use xlink:href="#plyny-7--atmosfera-p1-glyph-2-8" x="179.212232" y="417.618046"/>
-<use xlink:href="#plyny-7--atmosfera-p1-glyph-2-12" x="184.773533" y="417.618046"/>
-<use xlink:href="#plyny-7--atmosfera-p1-glyph-2-14" x="189.858015" y="417.618046"/>
+<use xlink:href="#plyny-7--atmosfera-p1-glyph-2-1" x="171.586379" y="417.618046"/>
+<use xlink:href="#plyny-7--atmosfera-p1-glyph-2-15" x="176.035899" y="417.618046"/>
+<use xlink:href="#plyny-7--atmosfera-p1-glyph-2-8" x="179.214299" y="417.618046"/>
+<use xlink:href="#plyny-7--atmosfera-p1-glyph-2-12" x="184.775601" y="417.618046"/>
+<use xlink:href="#plyny-7--atmosfera-p1-glyph-2-14" x="189.860082" y="417.618046"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#plyny-7--atmosfera-p1-glyph-2-39" x="196.847456" y="417.618046"/>
-<use xlink:href="#plyny-7--atmosfera-p1-glyph-2-3" x="203.203057" y="417.618046"/>
-<use xlink:href="#plyny-7--atmosfera-p1-glyph-2-15" x="208.923698" y="417.618046"/>
-<use xlink:href="#plyny-7--atmosfera-p1-glyph-2-40" x="212.102098" y="417.618046"/>
+<use xlink:href="#plyny-7--atmosfera-p1-glyph-2-39" x="196.849523" y="417.618046"/>
+<use xlink:href="#plyny-7--atmosfera-p1-glyph-2-3" x="203.205125" y="417.618046"/>
+<use xlink:href="#plyny-7--atmosfera-p1-glyph-2-15" x="208.925765" y="417.618046"/>
+<use xlink:href="#plyny-7--atmosfera-p1-glyph-2-40" x="212.104165" y="417.618046"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#plyny-7--atmosfera-p1-glyph-3-24" x="221.774269" y="417.618046"/>
-<use xlink:href="#plyny-7--atmosfera-p1-glyph-3-1" x="225.697849" y="417.618046"/>
+<use xlink:href="#plyny-7--atmosfera-p1-glyph-3-24" x="221.773283" y="417.618046"/>
+<use xlink:href="#plyny-7--atmosfera-p1-glyph-3-1" x="225.696864" y="417.618046"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#plyny-7--atmosfera-p1-glyph-3-8" x="230.669047" y="417.618046"/>
-<use xlink:href="#plyny-7--atmosfera-p1-glyph-3-4" x="235.643308" y="417.618046"/>
+<use xlink:href="#plyny-7--atmosfera-p1-glyph-3-8" x="230.668061" y="417.618046"/>
+<use xlink:href="#plyny-7--atmosfera-p1-glyph-3-4" x="235.642322" y="417.618046"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#plyny-7--atmosfera-p1-glyph-3-33" x="244.493333" y="417.618046"/>
-<use xlink:href="#plyny-7--atmosfera-p1-glyph-3-25" x="248.361804" y="417.618046"/>
-<use xlink:href="#plyny-7--atmosfera-p1-glyph-3-18" x="251.125682" y="417.618046"/>
-<use xlink:href="#plyny-7--atmosfera-p1-glyph-3-8" x="256.65224" y="417.618046"/>
-<use xlink:href="#plyny-7--atmosfera-p1-glyph-3-4" x="261.626502" y="417.618046"/>
-<use xlink:href="#plyny-7--atmosfera-p1-glyph-3-16" x="267.15306" y="417.618046"/>
+<use xlink:href="#plyny-7--atmosfera-p1-glyph-3-33" x="244.492347" y="417.618046"/>
+<use xlink:href="#plyny-7--atmosfera-p1-glyph-3-25" x="248.360818" y="417.618046"/>
+<use xlink:href="#plyny-7--atmosfera-p1-glyph-3-18" x="251.124696" y="417.618046"/>
+<use xlink:href="#plyny-7--atmosfera-p1-glyph-3-8" x="256.651254" y="417.618046"/>
+<use xlink:href="#plyny-7--atmosfera-p1-glyph-3-4" x="261.625516" y="417.618046"/>
+<use xlink:href="#plyny-7--atmosfera-p1-glyph-3-16" x="267.152074" y="417.618046"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
 <use xlink:href="#plyny-7--atmosfera-p1-glyph-1-0" x="64.585448" y="429.558524"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#plyny-7--atmosfera-p1-glyph-3-38" x="74.535347" y="429.558524"/>
-<use xlink:href="#plyny-7--atmosfera-p1-glyph-3-39" x="81.305471" y="429.558524"/>
-<use xlink:href="#plyny-7--atmosfera-p1-glyph-3-36" x="85.201496" y="429.558524"/>
+<use xlink:href="#plyny-7--atmosfera-p1-glyph-3-38" x="74.534959" y="429.558524"/>
+<use xlink:href="#plyny-7--atmosfera-p1-glyph-3-39" x="81.305083" y="429.558524"/>
+<use xlink:href="#plyny-7--atmosfera-p1-glyph-3-36" x="85.201109" y="429.558524"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#plyny-7--atmosfera-p1-glyph-3-18" x="91.27889" y="429.558524"/>
-<use xlink:href="#plyny-7--atmosfera-p1-glyph-3-11" x="96.805449" y="429.558524"/>
-<use xlink:href="#plyny-7--atmosfera-p1-glyph-3-10" x="99.569327" y="429.558524"/>
-<use xlink:href="#plyny-7--atmosfera-p1-glyph-3-3" x="104.543588" y="429.558524"/>
-<use xlink:href="#plyny-7--atmosfera-p1-glyph-3-36" x="110.070147" y="429.558524"/>
-<use xlink:href="#plyny-7--atmosfera-p1-glyph-3-6" x="112.834025" y="429.558524"/>
-<use xlink:href="#plyny-7--atmosfera-p1-glyph-3-15" x="118.360583" y="429.558524"/>
+<use xlink:href="#plyny-7--atmosfera-p1-glyph-3-18" x="91.278503" y="429.558524"/>
+<use xlink:href="#plyny-7--atmosfera-p1-glyph-3-11" x="96.805061" y="429.558524"/>
+<use xlink:href="#plyny-7--atmosfera-p1-glyph-3-10" x="99.568939" y="429.558524"/>
+<use xlink:href="#plyny-7--atmosfera-p1-glyph-3-3" x="104.543201" y="429.558524"/>
+<use xlink:href="#plyny-7--atmosfera-p1-glyph-3-36" x="110.069759" y="429.558524"/>
+<use xlink:href="#plyny-7--atmosfera-p1-glyph-3-6" x="112.833637" y="429.558524"/>
+<use xlink:href="#plyny-7--atmosfera-p1-glyph-3-15" x="118.360195" y="429.558524"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#plyny-7--atmosfera-p1-glyph-3-14" x="126.096064" y="429.558524"/>
-<use xlink:href="#plyny-7--atmosfera-p1-glyph-3-8" x="134.386501" y="429.558524"/>
-<use xlink:href="#plyny-7--atmosfera-p1-glyph-3-39" x="139.360762" y="429.558524"/>
-<use xlink:href="#plyny-7--atmosfera-p1-glyph-3-13" x="143.256788" y="429.558524"/>
-<use xlink:href="#plyny-7--atmosfera-p1-glyph-3-40" x="147.678754" y="429.558524"/>
+<use xlink:href="#plyny-7--atmosfera-p1-glyph-3-14" x="126.095676" y="429.558524"/>
+<use xlink:href="#plyny-7--atmosfera-p1-glyph-3-8" x="134.386113" y="429.558524"/>
+<use xlink:href="#plyny-7--atmosfera-p1-glyph-3-39" x="139.360375" y="429.558524"/>
+<use xlink:href="#plyny-7--atmosfera-p1-glyph-3-13" x="143.2564" y="429.558524"/>
+<use xlink:href="#plyny-7--atmosfera-p1-glyph-3-40" x="147.678366" y="429.558524"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#plyny-7--atmosfera-p1-glyph-5-0" x="153.760989" y="429.558524"/>
+<use xlink:href="#plyny-7--atmosfera-p1-glyph-5-0" x="153.75576" y="429.558524"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
 <use xlink:href="#plyny-7--atmosfera-p1-glyph-6-0" x="158.766901" y="431.050709"/>
@@ -1941,125 +1931,127 @@
 <use xlink:href="#plyny-7--atmosfera-p1-glyph-7-0" x="166.344685" y="429.558524"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#plyny-7--atmosfera-p1-glyph-2-23" x="176.84791" y="429.558524"/>
-<use xlink:href="#plyny-7--atmosfera-p1-glyph-2-21" x="182.568551" y="429.558524"/>
-<use xlink:href="#plyny-7--atmosfera-p1-glyph-2-21" x="188.289191" y="429.558524"/>
+<use xlink:href="#plyny-7--atmosfera-p1-glyph-2-23" x="176.85042" y="429.558524"/>
+<use xlink:href="#plyny-7--atmosfera-p1-glyph-2-21" x="182.571061" y="429.558524"/>
+<use xlink:href="#plyny-7--atmosfera-p1-glyph-2-21" x="188.291701" y="429.558524"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#plyny-7--atmosfera-p1-glyph-2-21" x="195.920328" y="429.558524"/>
+<use xlink:href="#plyny-7--atmosfera-p1-glyph-2-21" x="195.912887" y="429.558524"/>
+<use xlink:href="#plyny-7--atmosfera-p1-glyph-2-21" x="201.633528" y="429.558524"/>
+<use xlink:href="#plyny-7--atmosfera-p1-glyph-2-21" x="207.354169" y="429.558524"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#plyny-7--atmosfera-p1-glyph-2-21" x="201.631018" y="429.558524"/>
-<use xlink:href="#plyny-7--atmosfera-p1-glyph-2-21" x="207.351659" y="429.558524"/>
+<use xlink:href="#plyny-7--atmosfera-p1-glyph-2-41" x="216.88585" y="429.558524"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#plyny-7--atmosfera-p1-glyph-2-41" x="216.89329" y="429.558524"/>
+<use xlink:href="#plyny-7--atmosfera-p1-glyph-2-8" x="224.388239" y="429.558524"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#plyny-7--atmosfera-p1-glyph-2-8" x="224.395679" y="429.558524"/>
+<use xlink:href="#plyny-7--atmosfera-p1-glyph-2-42" x="233.770531" y="429.558524"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#plyny-7--atmosfera-p1-glyph-2-42" x="233.768021" y="429.558524"/>
+<use xlink:href="#plyny-7--atmosfera-p1-glyph-2-23" x="246.479414" y="429.558524"/>
+<use xlink:href="#plyny-7--atmosfera-p1-glyph-2-21" x="252.200055" y="429.558524"/>
+<use xlink:href="#plyny-7--atmosfera-p1-glyph-2-21" x="257.920696" y="429.558524"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#plyny-7--atmosfera-p1-glyph-2-23" x="246.476904" y="429.558524"/>
-<use xlink:href="#plyny-7--atmosfera-p1-glyph-2-21" x="252.197545" y="429.558524"/>
-<use xlink:href="#plyny-7--atmosfera-p1-glyph-2-21" x="257.918186" y="429.558524"/>
+<use xlink:href="#plyny-7--atmosfera-p1-glyph-2-24" x="267.452377" y="429.558524"/>
+<use xlink:href="#plyny-7--atmosfera-p1-glyph-2-41" x="273.490498" y="429.558524"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#plyny-7--atmosfera-p1-glyph-2-24" x="267.449867" y="429.558524"/>
-<use xlink:href="#plyny-7--atmosfera-p1-glyph-2-41" x="273.487988" y="429.558524"/>
+<use xlink:href="#plyny-7--atmosfera-p1-glyph-2-8" x="280.992887" y="429.558524"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#plyny-7--atmosfera-p1-glyph-2-8" x="280.990377" y="429.558524"/>
+<use xlink:href="#plyny-7--atmosfera-p1-glyph-3-41" x="289.867704" y="429.558524"/>
+<use xlink:href="#plyny-7--atmosfera-p1-glyph-3-32" x="293.736175" y="429.558524"/>
+<use xlink:href="#plyny-7--atmosfera-p1-glyph-3-39" x="299.262733" y="429.558524"/>
+<use xlink:href="#plyny-7--atmosfera-p1-glyph-3-13" x="303.158759" y="429.558524"/>
+<use xlink:href="#plyny-7--atmosfera-p1-glyph-3-24" x="307.580725" y="429.558524"/>
+<use xlink:href="#plyny-7--atmosfera-p1-glyph-3-6" x="311.504305" y="429.558524"/>
+<use xlink:href="#plyny-7--atmosfera-p1-glyph-3-15" x="317.030864" y="429.558524"/>
+<use xlink:href="#plyny-7--atmosfera-p1-glyph-3-37" x="321.452829" y="429.558524"/>
+<use xlink:href="#plyny-7--atmosfera-p1-glyph-3-36" x="324.492256" y="429.558524"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#plyny-7--atmosfera-p1-glyph-3-41" x="289.870447" y="429.558524"/>
-<use xlink:href="#plyny-7--atmosfera-p1-glyph-3-32" x="293.738918" y="429.558524"/>
-<use xlink:href="#plyny-7--atmosfera-p1-glyph-3-39" x="299.265476" y="429.558524"/>
-<use xlink:href="#plyny-7--atmosfera-p1-glyph-3-13" x="303.161502" y="429.558524"/>
-<use xlink:href="#plyny-7--atmosfera-p1-glyph-3-24" x="307.583468" y="429.558524"/>
-<use xlink:href="#plyny-7--atmosfera-p1-glyph-3-6" x="311.507048" y="429.558524"/>
-<use xlink:href="#plyny-7--atmosfera-p1-glyph-3-15" x="317.033607" y="429.558524"/>
-<use xlink:href="#plyny-7--atmosfera-p1-glyph-3-37" x="321.455572" y="429.558524"/>
-<use xlink:href="#plyny-7--atmosfera-p1-glyph-3-36" x="324.494999" y="429.558524"/>
+<use xlink:href="#plyny-7--atmosfera-p1-glyph-3-21" x="330.56965" y="429.558524"/>
+<use xlink:href="#plyny-7--atmosfera-p1-glyph-3-22" x="335.543912" y="429.558524"/>
+<use xlink:href="#plyny-7--atmosfera-p1-glyph-3-21" x="340.518174" y="429.558524"/>
+<use xlink:href="#plyny-7--atmosfera-p1-glyph-3-42" x="345.492436" y="429.558524"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#plyny-7--atmosfera-p1-glyph-3-21" x="330.572393" y="429.558524"/>
-<use xlink:href="#plyny-7--atmosfera-p1-glyph-3-22" x="335.546655" y="429.558524"/>
-<use xlink:href="#plyny-7--atmosfera-p1-glyph-3-21" x="340.520917" y="429.558524"/>
-<use xlink:href="#plyny-7--atmosfera-p1-glyph-3-42" x="345.495179" y="429.558524"/>
+<use xlink:href="#plyny-7--atmosfera-p1-glyph-3-18" x="353.790164" y="429.558524"/>
+<use xlink:href="#plyny-7--atmosfera-p1-glyph-3-38" x="359.316722" y="429.558524"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#plyny-7--atmosfera-p1-glyph-3-18" x="353.782956" y="429.558524"/>
-<use xlink:href="#plyny-7--atmosfera-p1-glyph-3-38" x="359.309514" y="429.558524"/>
-</g>
-<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#plyny-7--atmosfera-p1-glyph-3-10" x="365.810975" y="429.558524"/>
-<use xlink:href="#plyny-7--atmosfera-p1-glyph-3-43" x="370.785236" y="429.558524"/>
-<use xlink:href="#plyny-7--atmosfera-p1-glyph-3-16" x="374.653707" y="429.558524"/>
+<use xlink:href="#plyny-7--atmosfera-p1-glyph-3-10" x="365.808232" y="429.558524"/>
+<use xlink:href="#plyny-7--atmosfera-p1-glyph-3-43" x="370.782493" y="429.558524"/>
+<use xlink:href="#plyny-7--atmosfera-p1-glyph-3-16" x="374.650964" y="429.558524"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
 <use xlink:href="#plyny-7--atmosfera-p1-glyph-1-0" x="64.585448" y="441.499001"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#plyny-7--atmosfera-p1-glyph-3-44" x="74.535347" y="441.499001"/>
+<use xlink:href="#plyny-7--atmosfera-p1-glyph-3-44" x="74.534959" y="441.499001"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#plyny-7--atmosfera-p1-glyph-3-8" x="80.894101" y="441.499001"/>
-<use xlink:href="#plyny-7--atmosfera-p1-glyph-3-14" x="85.868363" y="441.499001"/>
+<use xlink:href="#plyny-7--atmosfera-p1-glyph-3-8" x="80.893713" y="441.499001"/>
+<use xlink:href="#plyny-7--atmosfera-p1-glyph-3-14" x="85.867975" y="441.499001"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#plyny-7--atmosfera-p1-glyph-3-4" x="93.880185" y="441.499001"/>
-<use xlink:href="#plyny-7--atmosfera-p1-glyph-3-33" x="99.406744" y="441.499001"/>
-<use xlink:href="#plyny-7--atmosfera-p1-glyph-3-8" x="103.275214" y="441.499001"/>
+<use xlink:href="#plyny-7--atmosfera-p1-glyph-3-4" x="93.879797" y="441.499001"/>
+<use xlink:href="#plyny-7--atmosfera-p1-glyph-3-33" x="99.406356" y="441.499001"/>
+<use xlink:href="#plyny-7--atmosfera-p1-glyph-3-8" x="103.274827" y="441.499001"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#plyny-7--atmosfera-p1-glyph-3-33" x="111.562992" y="441.499001"/>
-<use xlink:href="#plyny-7--atmosfera-p1-glyph-3-11" x="115.431463" y="441.499001"/>
-<use xlink:href="#plyny-7--atmosfera-p1-glyph-3-10" x="118.195341" y="441.499001"/>
-<use xlink:href="#plyny-7--atmosfera-p1-glyph-3-23" x="123.169603" y="441.499001"/>
-<use xlink:href="#plyny-7--atmosfera-p1-glyph-3-4" x="128.419414" y="441.499001"/>
+<use xlink:href="#plyny-7--atmosfera-p1-glyph-3-33" x="111.562604" y="441.499001"/>
+<use xlink:href="#plyny-7--atmosfera-p1-glyph-3-11" x="115.431075" y="441.499001"/>
+<use xlink:href="#plyny-7--atmosfera-p1-glyph-3-10" x="118.194953" y="441.499001"/>
+<use xlink:href="#plyny-7--atmosfera-p1-glyph-3-23" x="123.169215" y="441.499001"/>
+<use xlink:href="#plyny-7--atmosfera-p1-glyph-3-4" x="128.419026" y="441.499001"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#plyny-7--atmosfera-p1-glyph-3-8" x="137.259488" y="441.499001"/>
+<use xlink:href="#plyny-7--atmosfera-p1-glyph-3-8" x="137.2591" y="441.499001"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#plyny-7--atmosfera-p1-glyph-3-3" x="142.512364" y="441.499001"/>
-<use xlink:href="#plyny-7--atmosfera-p1-glyph-3-32" x="148.038922" y="441.499001"/>
+<use xlink:href="#plyny-7--atmosfera-p1-glyph-3-3" x="142.511976" y="441.499001"/>
+<use xlink:href="#plyny-7--atmosfera-p1-glyph-3-32" x="148.038534" y="441.499001"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#plyny-7--atmosfera-p1-glyph-3-8" x="153.844094" y="441.499001"/>
+<use xlink:href="#plyny-7--atmosfera-p1-glyph-3-8" x="153.843706" y="441.499001"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#plyny-7--atmosfera-p1-glyph-3-1" x="158.539742" y="441.499001"/>
-<use xlink:href="#plyny-7--atmosfera-p1-glyph-3-25" x="163.789553" y="441.499001"/>
-<use xlink:href="#plyny-7--atmosfera-p1-glyph-3-3" x="166.553431" y="441.499001"/>
-<use xlink:href="#plyny-7--atmosfera-p1-glyph-3-19" x="172.079989" y="441.499001"/>
+<use xlink:href="#plyny-7--atmosfera-p1-glyph-3-1" x="158.539354" y="441.499001"/>
+<use xlink:href="#plyny-7--atmosfera-p1-glyph-3-25" x="163.789165" y="441.499001"/>
+<use xlink:href="#plyny-7--atmosfera-p1-glyph-3-3" x="166.553043" y="441.499001"/>
+<use xlink:href="#plyny-7--atmosfera-p1-glyph-3-19" x="172.079601" y="441.499001"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#plyny-7--atmosfera-p1-glyph-2-23" x="180.371624" y="441.499001"/>
+<use xlink:href="#plyny-7--atmosfera-p1-glyph-2-23" x="180.367379" y="441.499001"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#plyny-7--atmosfera-p1-glyph-2-8" x="189.903306" y="441.499001"/>
-<use xlink:href="#plyny-7--atmosfera-p1-glyph-2-1" x="195.464607" y="441.499001"/>
-<use xlink:href="#plyny-7--atmosfera-p1-glyph-2-2" x="199.914127" y="441.499001"/>
-<use xlink:href="#plyny-7--atmosfera-p1-glyph-2-3" x="209.448129" y="441.499001"/>
-<use xlink:href="#plyny-7--atmosfera-p1-glyph-2-4" x="215.16877" y="441.499001"/>
-<use xlink:href="#plyny-7--atmosfera-p1-glyph-2-5" x="219.681786" y="441.499001"/>
-<use xlink:href="#plyny-7--atmosfera-p1-glyph-2-6" x="223.177667" y="441.499001"/>
-<use xlink:href="#plyny-7--atmosfera-p1-glyph-2-7" x="228.421488" y="441.499001"/>
-<use xlink:href="#plyny-7--atmosfera-p1-glyph-2-8" x="233.133379" y="441.499001"/>
+<use xlink:href="#plyny-7--atmosfera-p1-glyph-2-8" x="189.909011" y="441.499001"/>
+<use xlink:href="#plyny-7--atmosfera-p1-glyph-2-1" x="195.470312" y="441.499001"/>
+<use xlink:href="#plyny-7--atmosfera-p1-glyph-2-2" x="199.919832" y="441.499001"/>
+<use xlink:href="#plyny-7--atmosfera-p1-glyph-2-3" x="209.453834" y="441.499001"/>
+<use xlink:href="#plyny-7--atmosfera-p1-glyph-2-4" x="215.174475" y="441.499001"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#plyny-7--atmosfera-p1-glyph-2-20" x="242.505721" y="441.499001"/>
-<use xlink:href="#plyny-7--atmosfera-p1-glyph-2-8" x="246.955241" y="441.499001"/>
-<use xlink:href="#plyny-7--atmosfera-p1-glyph-2-1" x="252.516542" y="441.499001"/>
-<use xlink:href="#plyny-7--atmosfera-p1-glyph-2-2" x="256.966063" y="441.499001"/>
-<use xlink:href="#plyny-7--atmosfera-p1-glyph-2-25" x="266.500064" y="441.499001"/>
+<use xlink:href="#plyny-7--atmosfera-p1-glyph-2-5" x="219.677541" y="441.499001"/>
+<use xlink:href="#plyny-7--atmosfera-p1-glyph-2-6" x="223.173421" y="441.499001"/>
+<use xlink:href="#plyny-7--atmosfera-p1-glyph-2-7" x="228.417242" y="441.499001"/>
+<use xlink:href="#plyny-7--atmosfera-p1-glyph-2-8" x="233.129133" y="441.499001"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#plyny-7--atmosfera-p1-glyph-3-16" x="270.94946" y="441.499001"/>
+<use xlink:href="#plyny-7--atmosfera-p1-glyph-2-20" x="242.511426" y="441.499001"/>
+<use xlink:href="#plyny-7--atmosfera-p1-glyph-2-8" x="246.960946" y="441.499001"/>
+<use xlink:href="#plyny-7--atmosfera-p1-glyph-2-1" x="252.522247" y="441.499001"/>
+<use xlink:href="#plyny-7--atmosfera-p1-glyph-2-2" x="256.971768" y="441.499001"/>
+</g>
+<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
+<use xlink:href="#plyny-7--atmosfera-p1-glyph-2-25" x="266.495819" y="441.499001"/>
+</g>
+<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
+<use xlink:href="#plyny-7--atmosfera-p1-glyph-3-16" x="270.945339" y="441.499001"/>
 </g>
 <path fill-rule="nonzero" fill="rgb(82.58667%, 56.234741%, 51.293945%)" fill-opacity="1" d="M 56.625 494.589844 L 56.625 462.417969 C 56.625 461.046875 57.738281 459.929688 59.113281 459.929688 L 535.445312 459.929688 C 536.820312 459.929688 537.933594 461.046875 537.933594 462.417969 L 537.933594 494.589844 C 537.933594 495.964844 536.820312 497.078125 535.445312 497.078125 L 59.113281 497.078125 C 57.738281 497.078125 56.625 495.964844 56.625 494.589844 Z M 56.625 494.589844 "/>
 <path fill-rule="nonzero" fill="rgb(98.039246%, 98.039246%, 98.039246%)" fill-opacity="1" d="M 57.121094 494.589844 L 57.121094 462.417969 C 57.121094 461.320312 58.011719 460.429688 59.113281 460.429688 L 535.445312 460.429688 C 536.546875 460.429688 537.4375 461.320312 537.4375 462.417969 L 537.4375 494.589844 C 537.4375 495.6875 536.546875 496.578125 535.445312 496.578125 L 59.113281 496.578125 C 58.011719 496.578125 57.121094 495.6875 57.121094 494.589844 Z M 57.121094 494.589844 "/>
@@ -2076,27 +2068,27 @@
 <use xlink:href="#plyny-7--atmosfera-p1-glyph-2-45" x="108.382818" y="475.340841"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#plyny-7--atmosfera-p1-glyph-3-45" x="115.308757" y="475.340841"/>
+<use xlink:href="#plyny-7--atmosfera-p1-glyph-3-45" x="115.312555" y="475.340841"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#plyny-7--atmosfera-p1-glyph-3-33" x="122.491535" y="475.340841"/>
-<use xlink:href="#plyny-7--atmosfera-p1-glyph-3-14" x="126.360006" y="475.340841"/>
-<use xlink:href="#plyny-7--atmosfera-p1-glyph-3-8" x="134.650443" y="475.340841"/>
-<use xlink:href="#plyny-7--atmosfera-p1-glyph-3-24" x="139.624704" y="475.340841"/>
-<use xlink:href="#plyny-7--atmosfera-p1-glyph-3-46" x="143.548285" y="475.340841"/>
-<use xlink:href="#plyny-7--atmosfera-p1-glyph-3-47" x="146.587713" y="475.340841"/>
-<use xlink:href="#plyny-7--atmosfera-p1-glyph-3-20" x="151.009678" y="475.340841"/>
-<use xlink:href="#plyny-7--atmosfera-p1-glyph-3-10" x="154.905704" y="475.340841"/>
+<use xlink:href="#plyny-7--atmosfera-p1-glyph-3-33" x="122.495334" y="475.340841"/>
+<use xlink:href="#plyny-7--atmosfera-p1-glyph-3-14" x="126.363805" y="475.340841"/>
+<use xlink:href="#plyny-7--atmosfera-p1-glyph-3-8" x="134.654241" y="475.340841"/>
+<use xlink:href="#plyny-7--atmosfera-p1-glyph-3-24" x="139.628503" y="475.340841"/>
+<use xlink:href="#plyny-7--atmosfera-p1-glyph-3-46" x="143.552084" y="475.340841"/>
+<use xlink:href="#plyny-7--atmosfera-p1-glyph-3-47" x="146.591511" y="475.340841"/>
+<use xlink:href="#plyny-7--atmosfera-p1-glyph-3-20" x="151.013477" y="475.340841"/>
+<use xlink:href="#plyny-7--atmosfera-p1-glyph-3-10" x="154.909503" y="475.340841"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#plyny-7--atmosfera-p1-glyph-3-6" x="163.631303" y="475.340841"/>
-<use xlink:href="#plyny-7--atmosfera-p1-glyph-3-10" x="169.157861" y="475.340841"/>
+<use xlink:href="#plyny-7--atmosfera-p1-glyph-3-6" x="163.625152" y="475.340841"/>
+<use xlink:href="#plyny-7--atmosfera-p1-glyph-3-10" x="169.15171" y="475.340841"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#plyny-7--atmosfera-p1-glyph-3-21" x="177.87351" y="475.340841"/>
+<use xlink:href="#plyny-7--atmosfera-p1-glyph-3-21" x="177.877309" y="475.340841"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#plyny-7--atmosfera-p1-glyph-3-14" x="186.59911" y="475.340841"/>
+<use xlink:href="#plyny-7--atmosfera-p1-glyph-3-14" x="186.602909" y="475.340841"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
 <use xlink:href="#plyny-7--atmosfera-p1-glyph-8-0" x="194.889967" y="471.730233"/>
@@ -2206,39 +2198,47 @@
 <use xlink:href="#plyny-7--atmosfera-p1-glyph-3-36" x="94.438306" y="487.281319"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#plyny-7--atmosfera-p1-glyph-9-0" x="100.520742" y="487.281319"/>
-<use xlink:href="#plyny-7--atmosfera-p1-glyph-9-1" x="104.588088" y="487.281319"/>
-<use xlink:href="#plyny-7--atmosfera-p1-glyph-9-2" x="109.164601" y="487.281319"/>
-<use xlink:href="#plyny-7--atmosfera-p1-glyph-9-3" x="113.741113" y="487.281319"/>
-<use xlink:href="#plyny-7--atmosfera-p1-glyph-9-4" x="119.333563" y="487.281319"/>
-<use xlink:href="#plyny-7--atmosfera-p1-glyph-9-5" x="122.383773" y="487.281319"/>
-<use xlink:href="#plyny-7--atmosfera-p1-glyph-9-6" x="125.689165" y="487.281319"/>
+<use xlink:href="#plyny-7--atmosfera-p1-glyph-9-0" x="100.5157" y="487.281319"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#plyny-7--atmosfera-p1-glyph-3-41" x="134.270694" y="487.281319"/>
-<use xlink:href="#plyny-7--atmosfera-p1-glyph-3-2" x="138.139165" y="487.281319"/>
+<use xlink:href="#plyny-7--atmosfera-p1-glyph-9-1" x="104.592996" y="487.281319"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#plyny-7--atmosfera-p1-glyph-3-32" x="145.874646" y="487.281319"/>
-<use xlink:href="#plyny-7--atmosfera-p1-glyph-3-11" x="151.401205" y="487.281319"/>
-<use xlink:href="#plyny-7--atmosfera-p1-glyph-3-36" x="154.165083" y="487.281319"/>
-<use xlink:href="#plyny-7--atmosfera-p1-glyph-3-30" x="156.928961" y="487.281319"/>
-<use xlink:href="#plyny-7--atmosfera-p1-glyph-3-50" x="161.350926" y="487.281319"/>
+<use xlink:href="#plyny-7--atmosfera-p1-glyph-9-2" x="109.159558" y="487.281319"/>
+<use xlink:href="#plyny-7--atmosfera-p1-glyph-9-3" x="113.73607" y="487.281319"/>
+<use xlink:href="#plyny-7--atmosfera-p1-glyph-9-4" x="119.328521" y="487.281319"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#plyny-7--atmosfera-p1-glyph-3-23" x="167.42832" y="487.281319"/>
-<use xlink:href="#plyny-7--atmosfera-p1-glyph-3-20" x="172.678131" y="487.281319"/>
-<use xlink:href="#plyny-7--atmosfera-p1-glyph-3-1" x="176.574157" y="487.281319"/>
+<use xlink:href="#plyny-7--atmosfera-p1-glyph-9-5" x="122.388681" y="487.281319"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#plyny-7--atmosfera-p1-glyph-3-13" x="181.555304" y="487.281319"/>
-<use xlink:href="#plyny-7--atmosfera-p1-glyph-3-16" x="185.97727" y="487.281319"/>
-<use xlink:href="#plyny-7--atmosfera-p1-glyph-3-16" x="188.741148" y="487.281319"/>
+<use xlink:href="#plyny-7--atmosfera-p1-glyph-9-6" x="125.684122" y="487.281319"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#plyny-7--atmosfera-p1-glyph-3-16" x="191.495076" y="487.281319"/>
-<use xlink:href="#plyny-7--atmosfera-p1-glyph-3-43" x="194.258954" y="487.281319"/>
-<use xlink:href="#plyny-7--atmosfera-p1-glyph-3-16" x="198.127425" y="487.281319"/>
+<use xlink:href="#plyny-7--atmosfera-p1-glyph-3-41" x="134.26663" y="487.281319"/>
+<use xlink:href="#plyny-7--atmosfera-p1-glyph-3-2" x="138.135101" y="487.281319"/>
+</g>
+<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
+<use xlink:href="#plyny-7--atmosfera-p1-glyph-3-32" x="145.880532" y="487.281319"/>
+<use xlink:href="#plyny-7--atmosfera-p1-glyph-3-11" x="151.407091" y="487.281319"/>
+<use xlink:href="#plyny-7--atmosfera-p1-glyph-3-36" x="154.170969" y="487.281319"/>
+<use xlink:href="#plyny-7--atmosfera-p1-glyph-3-30" x="156.934847" y="487.281319"/>
+</g>
+<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
+<use xlink:href="#plyny-7--atmosfera-p1-glyph-3-50" x="161.346862" y="487.281319"/>
+</g>
+<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
+<use xlink:href="#plyny-7--atmosfera-p1-glyph-3-23" x="167.434206" y="487.281319"/>
+<use xlink:href="#plyny-7--atmosfera-p1-glyph-3-20" x="172.684017" y="487.281319"/>
+<use xlink:href="#plyny-7--atmosfera-p1-glyph-3-1" x="176.580043" y="487.281319"/>
+</g>
+<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
+<use xlink:href="#plyny-7--atmosfera-p1-glyph-3-13" x="181.55124" y="487.281319"/>
+<use xlink:href="#plyny-7--atmosfera-p1-glyph-3-16" x="185.973205" y="487.281319"/>
+<use xlink:href="#plyny-7--atmosfera-p1-glyph-3-16" x="188.737084" y="487.281319"/>
+<use xlink:href="#plyny-7--atmosfera-p1-glyph-3-16" x="191.500962" y="487.281319"/>
+<use xlink:href="#plyny-7--atmosfera-p1-glyph-3-43" x="194.26484" y="487.281319"/>
+<use xlink:href="#plyny-7--atmosfera-p1-glyph-3-16" x="198.133311" y="487.281319"/>
 </g>
 <g fill="rgb(16.471863%, 42.74292%, 67.059326%)" fill-opacity="1">
 <use xlink:href="#plyny-7--atmosfera-p1-glyph-4-17" x="56.624131" y="522.425575"/>
@@ -3006,25 +3006,25 @@
 <mask id="plyny-7--atmosfera-p2-mask-18">
 <use xlink:href="#plyny-7--atmosfera-p2-source-2956"/>
 </mask>
-<image id="plyny-7--atmosfera-p2-source-3192" x="0" y="0" width="22" height="83" xlink:href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABYAAABTCAAAAAC+Sqg4AAAAAmJLR0QA/4ePzL8AAACySURBVDiN7ZVBDoQwDAOd/P/P4QBbNXYS9QC35cZocFtROQZ9ArCSKg4AMMY3ZfuhcKXg7FjISkohy3OWOTv2d69cyTbCWSbbCJOs+94/C95tY3uVnG3LWOUxWzLgZcZByAG2FZ3uwCvZHa4O8/GSf6y46JmPlzSUt+2tJasDNaU0ZBcpux2EVR9rRnpmPiWnN/39w6RTdjDOurEptT7+tBClmSQbb/r7bKZ1ExDNvLz5BbpVIZA4tHrQAAAAAElFTkSuQmCC"/>
+<image id="plyny-7--atmosfera-p2-source-3154" x="0" y="0" width="22" height="83" xlink:href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABYAAABTCAAAAAC+Sqg4AAAAAmJLR0QA/4ePzL8AAACySURBVDiN7ZVBDoQwDAOd/P/P4QBbNXYS9QC35cZocFtROQZ9ArCSKg4AMMY3ZfuhcKXg7FjISkohy3OWOTv2d69cyTbCWSbbCJOs+94/C95tY3uVnG3LWOUxWzLgZcZByAG2FZ3uwCvZHa4O8/GSf6y46JmPlzSUt+2tJasDNaU0ZBcpux2EVR9rRnpmPiWnN/39w6RTdjDOurEptT7+tBClmSQbb/r7bKZ1ExDNvLz5BbpVIZA4tHrQAAAAAElFTkSuQmCC"/>
 <mask id="plyny-7--atmosfera-p2-mask-19">
-<use xlink:href="#plyny-7--atmosfera-p2-source-3192"/>
+<use xlink:href="#plyny-7--atmosfera-p2-source-3154"/>
 </mask>
-<image id="plyny-7--atmosfera-p2-source-3200" x="0" y="0" width="42" height="37" xlink:href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACoAAAAlCAAAAAAR/iRSAAAAAmJLR0QA/4ePzL8AAACsSURBVDiNtdTRDoUgCIBhcL7/K9uFRyP4UdtOXLSFX4ZGqsxoYkIlhAJLuKYwYLVyjDTEagfuPOWKfcX6oQfFKqfNKERK47TvZr2fh0/kChhiLaV207bwRw+cvFpWjamseeoJ8nTtDH1CDZlJm2P5rNzKQM+g29ddD1DrM93uERWw64N//DDf0LjckgzCxpST/u/BZ5afU8fFN0G/V/RQGHQsn9qYNasKJ7LDFyh2JE/LFUbcAAAAAElFTkSuQmCC"/>
+<image id="plyny-7--atmosfera-p2-source-3162" x="0" y="0" width="42" height="37" xlink:href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACoAAAAlCAAAAAAR/iRSAAAAAmJLR0QA/4ePzL8AAACsSURBVDiNtdTRDoUgCIBhcL7/K9uFRyP4UdtOXLSFX4ZGqsxoYkIlhAJLuKYwYLVyjDTEagfuPOWKfcX6oQfFKqfNKERK47TvZr2fh0/kChhiLaV207bwRw+cvFpWjamseeoJ8nTtDH1CDZlJm2P5rNzKQM+g29ddD1DrM93uERWw64N//DDf0LjckgzCxpST/u/BZ5afU8fFN0G/V/RQGHQsn9qYNasKJ7LDFyh2JE/LFUbcAAAAAElFTkSuQmCC"/>
 <mask id="plyny-7--atmosfera-p2-mask-20">
-<use xlink:href="#plyny-7--atmosfera-p2-source-3200"/>
+<use xlink:href="#plyny-7--atmosfera-p2-source-3162"/>
 </mask>
-<image id="plyny-7--atmosfera-p2-source-3208" x="0" y="0" width="48" height="37" xlink:href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAADAAAAAlCAAAAAAhcjVzAAAAAmJLR0QA/4ePzL8AAAB2SURBVDiN7ZXBDoAgDEM7wv//cj0oKN2cicHEA70Qmr11u4DhEPfDIMbVAgAjxrtUO6YiEL3RkQjg2bSjbESJ6810loZW0xkI3XNQkUZa71Ad6b4/YyCfJwZyeSAPmJDwEDBjhwUsYAE/AvR/aDaCR/9dwvfABmbpElDHOwV7AAAAAElFTkSuQmCC"/>
+<image id="plyny-7--atmosfera-p2-source-3170" x="0" y="0" width="48" height="37" xlink:href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAADAAAAAlCAAAAAAhcjVzAAAAAmJLR0QA/4ePzL8AAAB2SURBVDiN7ZXBDoAgDEM7wv//cj0oKN2cicHEA70Qmr11u4DhEPfDIMbVAgAjxrtUO6YiEL3RkQjg2bSjbESJ6810loZW0xkI3XNQkUZa71Ad6b4/YyCfJwZyeSAPmJDwEDBjhwUsYAE/AvR/aDaCR/9dwvfABmbpElDHOwV7AAAAAElFTkSuQmCC"/>
 <mask id="plyny-7--atmosfera-p2-mask-21">
-<use xlink:href="#plyny-7--atmosfera-p2-source-3208"/>
+<use xlink:href="#plyny-7--atmosfera-p2-source-3170"/>
 </mask>
-<image id="plyny-7--atmosfera-p2-source-3216" x="0" y="0" width="47" height="58" xlink:href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAC8AAAA6CAAAAAAFV19YAAAAAmJLR0QA/4ePzL8AAAC9SURBVEiJ7ZRBDsUgCEQZ0/tf2b8xEWEQTJOfLmTTVh6DNAAksz6eEBGRJ+VWa6n+f3ns3aoIVPSd3Nfqvfzltdn5nQ3PJ2Phu/kgIc8CuGQuAtNnjmw4uFMprhGa74S2EWre+Srz4YPf/MP9fkiW0eDD2wT8kbW0A97qH/JH1X5vvi6f8JUme6Ov3iut1Epdz/WL/EzANiLRj2/kBZoIXaIB7vanztUJCudbFMC3dJBcEGx1HoHgTJstxPI/C4MkbMc2DqcAAAAASUVORK5CYII="/>
+<image id="plyny-7--atmosfera-p2-source-3178" x="0" y="0" width="47" height="58" xlink:href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAC8AAAA6CAAAAAAFV19YAAAAAmJLR0QA/4ePzL8AAAC9SURBVEiJ7ZRBDsUgCEQZ0/tf2b8xEWEQTJOfLmTTVh6DNAAksz6eEBGRJ+VWa6n+f3ns3aoIVPSd3Nfqvfzltdn5nQ3PJ2Phu/kgIc8CuGQuAtNnjmw4uFMprhGa74S2EWre+Srz4YPf/MP9fkiW0eDD2wT8kbW0A97qH/JH1X5vvi6f8JUme6Ov3iut1Epdz/WL/EzANiLRj2/kBZoIXaIB7vanztUJCudbFMC3dJBcEGx1HoHgTJstxPI/C4MkbMc2DqcAAAAASUVORK5CYII="/>
 <mask id="plyny-7--atmosfera-p2-mask-22">
-<use xlink:href="#plyny-7--atmosfera-p2-source-3216"/>
+<use xlink:href="#plyny-7--atmosfera-p2-source-3178"/>
 </mask>
-<image id="plyny-7--atmosfera-p2-source-3224" x="0" y="0" width="24" height="55" xlink:href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABgAAAA3CAAAAAAz5tXHAAAAAmJLR0QA/4ePzL8AAABoSURBVDiN7ZM7DgAhCERnCPe/MtusrozY7K+SyrwnMiGRkAoAIMCKA1QR7UAvMfJTIx9F4oMQbjW/OkIxF/wURR7t6GF8uiqloX6pniQE+CqP1fiOmJbYhlvO9snwLbZ4IFh+D7464wABNhFaybic6AAAAABJRU5ErkJggg=="/>
+<image id="plyny-7--atmosfera-p2-source-3186" x="0" y="0" width="24" height="55" xlink:href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABgAAAA3CAAAAAAz5tXHAAAAAmJLR0QA/4ePzL8AAABoSURBVDiN7ZM7DgAhCERnCPe/MtusrozY7K+SyrwnMiGRkAoAIMCKA1QR7UAvMfJTIx9F4oMQbjW/OkIxF/wURR7t6GF8uiqloX6pniQE+CqP1fiOmJbYhlvO9snwLbZ4IFh+D7464wABNhFaybic6AAAAABJRU5ErkJggg=="/>
 <mask id="plyny-7--atmosfera-p2-mask-23">
-<use xlink:href="#plyny-7--atmosfera-p2-source-3224"/>
+<use xlink:href="#plyny-7--atmosfera-p2-source-3186"/>
 </mask>
 <image id="plyny-7--atmosfera-p2-source-3232" x="0" y="0" width="22" height="83" xlink:href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABYAAABTCAAAAAC+Sqg4AAAAAmJLR0QA/4ePzL8AAACzSURBVDiN7ZXBDsMwCENx/v+f2aFLBjZEmdbttJ6iJ8cFWhm4GUyeYWauGBfkC7CSw0o+5sFF/URgrHyIMHtneySESh30E5N7Vi/5wk2XWc5Y73ogjVqxE461FCZ+5i3zFpfjAnc4D27OFbd4v/XKe7z/+EP8uy+//rXvtYM2lM5NkHHMTVXvguPVfEyZ00pAOOc3qUGYtklWgw4c99tQkj212SRKu/xud1q9Ab2Al3exXR8MzyCVoUDCBQAAAABJRU5ErkJggg=="/>
 <mask id="plyny-7--atmosfera-p2-mask-24">
@@ -3102,9 +3102,9 @@
 <mask id="plyny-7--atmosfera-p2-mask-42">
 <use xlink:href="#plyny-7--atmosfera-p2-source-1438"/>
 </mask>
-<image id="plyny-7--atmosfera-p2-source-1522" x="0" y="0" width="40" height="58" xlink:href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACgAAAA6CAAAAADni0QhAAAAAmJLR0QA/4ePzL8AAADCSURBVEiJ7dXBDsMwCANQu+r//zK7bGsgNommaqfmUql5BSIFSgAAAgBA+HVGszmuY9PtQwKfCvsa33vrw9xf4wMf+Ds8zfvSc/xjal7J2cLhiz5iYQs4tq89TJQ2d7A6Bydn4OzkYQJiDAkowsnUZgRPMAyu0I70AqM8HQyA1PKoztWQI5JwkzxBjo9oYF5ZSqiS64giuUk9y75dB+ngVKaNWJOvJsVXerjVMyJkA9OvvNSc0l0HIQDOV1RfyPsH6Qt9FCN+UeXJuwAAAABJRU5ErkJggg=="/>
+<image id="plyny-7--atmosfera-p2-source-1484" x="0" y="0" width="40" height="58" xlink:href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACgAAAA6CAAAAADni0QhAAAAAmJLR0QA/4ePzL8AAADCSURBVEiJ7dXBDsMwCANQu+r//zK7bGsgNommaqfmUql5BSIFSgAAAgBA+HVGszmuY9PtQwKfCvsa33vrw9xf4wMf+Ds8zfvSc/xjal7J2cLhiz5iYQs4tq89TJQ2d7A6Bydn4OzkYQJiDAkowsnUZgRPMAyu0I70AqM8HQyA1PKoztWQI5JwkzxBjo9oYF5ZSqiS64giuUk9y75dB+ngVKaNWJOvJsVXerjVMyJkA9OvvNSc0l0HIQDOV1RfyPsH6Qt9FCN+UeXJuwAAAABJRU5ErkJggg=="/>
 <mask id="plyny-7--atmosfera-p2-mask-43">
-<use xlink:href="#plyny-7--atmosfera-p2-source-1522"/>
+<use xlink:href="#plyny-7--atmosfera-p2-source-1484"/>
 </mask>
 <image id="plyny-7--atmosfera-p2-source-1530" x="0" y="0" width="39" height="53" xlink:href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACcAAAA1CAAAAADn1q15AAAAAmJLR0QA/4ePzL8AAADUSURBVEiJpVXLEsQgCCM7/f9fZi9beaZ1kUsdyCSmKkAlBe5FqHwyjMQuDkEBsaiWhk8k2C8P0y0Axw+/v0DbxasPdDhOeOP6HerK//X/nGbgNbrxuTEnhqtOnOzAR3Hi6Q7un6ZvxWUnILiniBzOicbSyTtSqecScSDrqY/lRHPhrB/U29U/7Zqf+vC9YsI31xXtske6jcj5+3jn63rXrm6V3dft4krnSfuV5nLfgZMubeRlf2Tk5LnAJtPuPIK7Ru2Fsu3o6jwcJvByHObn9ANK5As+uCtcdLx9NgAAAABJRU5ErkJggg=="/>
 <mask id="plyny-7--atmosfera-p2-mask-44">
@@ -3215,294 +3215,296 @@
 <use xlink:href="#plyny-7--atmosfera-p2-glyph-0-0" x="64.585448" y="67.031445"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#plyny-7--atmosfera-p2-glyph-1-0" x="74.535347" y="67.031445"/>
+<use xlink:href="#plyny-7--atmosfera-p2-glyph-1-0" x="74.534959" y="67.031445"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#plyny-7--atmosfera-p2-glyph-1-1" x="81.538678" y="67.031445"/>
-<use xlink:href="#plyny-7--atmosfera-p2-glyph-1-2" x="87.259319" y="67.031445"/>
-<use xlink:href="#plyny-7--atmosfera-p2-glyph-1-2" x="91.97121" y="67.031445"/>
-<use xlink:href="#plyny-7--atmosfera-p2-glyph-1-3" x="96.683101" y="67.031445"/>
-<use xlink:href="#plyny-7--atmosfera-p2-glyph-1-4" x="99.861501" y="67.031445"/>
-<use xlink:href="#plyny-7--atmosfera-p2-glyph-1-5" x="104.945983" y="67.031445"/>
-<use xlink:href="#plyny-7--atmosfera-p2-glyph-1-6" x="110.189803" y="67.031445"/>
-<use xlink:href="#plyny-7--atmosfera-p2-glyph-1-6" x="113.368203" y="67.031445"/>
-<use xlink:href="#plyny-7--atmosfera-p2-glyph-1-3" x="116.546603" y="67.031445"/>
-<use xlink:href="#plyny-7--atmosfera-p2-glyph-1-7" x="119.725003" y="67.031445"/>
-<use xlink:href="#plyny-7--atmosfera-p2-glyph-1-1" x="126.080605" y="67.031445"/>
+<use xlink:href="#plyny-7--atmosfera-p2-glyph-1-1" x="81.538291" y="67.031445"/>
+<use xlink:href="#plyny-7--atmosfera-p2-glyph-1-2" x="87.258931" y="67.031445"/>
+<use xlink:href="#plyny-7--atmosfera-p2-glyph-1-2" x="91.970822" y="67.031445"/>
+<use xlink:href="#plyny-7--atmosfera-p2-glyph-1-3" x="96.682713" y="67.031445"/>
+<use xlink:href="#plyny-7--atmosfera-p2-glyph-1-4" x="99.861113" y="67.031445"/>
+<use xlink:href="#plyny-7--atmosfera-p2-glyph-1-5" x="104.945595" y="67.031445"/>
+<use xlink:href="#plyny-7--atmosfera-p2-glyph-1-6" x="110.189416" y="67.031445"/>
+<use xlink:href="#plyny-7--atmosfera-p2-glyph-1-6" x="113.367816" y="67.031445"/>
+<use xlink:href="#plyny-7--atmosfera-p2-glyph-1-3" x="116.546215" y="67.031445"/>
+<use xlink:href="#plyny-7--atmosfera-p2-glyph-1-7" x="119.724615" y="67.031445"/>
+<use xlink:href="#plyny-7--atmosfera-p2-glyph-1-1" x="126.080217" y="67.031445"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#plyny-7--atmosfera-p2-glyph-1-8" x="135.612286" y="67.031445"/>
+<use xlink:href="#plyny-7--atmosfera-p2-glyph-1-8" x="135.611899" y="67.031445"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#plyny-7--atmosfera-p2-glyph-1-1" x="142.286304" y="67.031445"/>
-<use xlink:href="#plyny-7--atmosfera-p2-glyph-1-9" x="148.006945" y="67.031445"/>
-<use xlink:href="#plyny-7--atmosfera-p2-glyph-1-10" x="154.045066" y="67.031445"/>
-<use xlink:href="#plyny-7--atmosfera-p2-glyph-1-11" x="160.400668" y="67.031445"/>
+<use xlink:href="#plyny-7--atmosfera-p2-glyph-1-1" x="142.285916" y="67.031445"/>
+<use xlink:href="#plyny-7--atmosfera-p2-glyph-1-9" x="148.006557" y="67.031445"/>
+<use xlink:href="#plyny-7--atmosfera-p2-glyph-1-10" x="154.044678" y="67.031445"/>
+<use xlink:href="#plyny-7--atmosfera-p2-glyph-1-11" x="160.40028" y="67.031445"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#plyny-7--atmosfera-p2-glyph-2-0" x="168.228393" y="67.031445"/>
+<use xlink:href="#plyny-7--atmosfera-p2-glyph-2-0" x="168.226812" y="67.031445"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#plyny-7--atmosfera-p2-glyph-2-1" x="176.516171" y="67.031445"/>
-<use xlink:href="#plyny-7--atmosfera-p2-glyph-2-2" x="180.384642" y="67.031445"/>
-<use xlink:href="#plyny-7--atmosfera-p2-glyph-2-3" x="184.280668" y="67.031445"/>
-<use xlink:href="#plyny-7--atmosfera-p2-glyph-2-4" x="189.807226" y="67.031445"/>
-<use xlink:href="#plyny-7--atmosfera-p2-glyph-2-5" x="195.333784" y="67.031445"/>
-<use xlink:href="#plyny-7--atmosfera-p2-glyph-2-6" x="198.097662" y="67.031445"/>
-<use xlink:href="#plyny-7--atmosfera-p2-glyph-2-7" x="202.519628" y="67.031445"/>
+<use xlink:href="#plyny-7--atmosfera-p2-glyph-2-1" x="176.51459" y="67.031445"/>
+<use xlink:href="#plyny-7--atmosfera-p2-glyph-2-2" x="180.383061" y="67.031445"/>
+<use xlink:href="#plyny-7--atmosfera-p2-glyph-2-3" x="184.279087" y="67.031445"/>
+<use xlink:href="#plyny-7--atmosfera-p2-glyph-2-4" x="189.805645" y="67.031445"/>
+<use xlink:href="#plyny-7--atmosfera-p2-glyph-2-5" x="195.332203" y="67.031445"/>
+<use xlink:href="#plyny-7--atmosfera-p2-glyph-2-6" x="198.096081" y="67.031445"/>
+<use xlink:href="#plyny-7--atmosfera-p2-glyph-2-7" x="202.518047" y="67.031445"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#plyny-7--atmosfera-p2-glyph-2-8" x="210.255109" y="67.031445"/>
-<use xlink:href="#plyny-7--atmosfera-p2-glyph-2-7" x="214.17869" y="67.031445"/>
+<use xlink:href="#plyny-7--atmosfera-p2-glyph-2-8" x="210.263478" y="67.031445"/>
+<use xlink:href="#plyny-7--atmosfera-p2-glyph-2-7" x="214.187059" y="67.031445"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#plyny-7--atmosfera-p2-glyph-2-2" x="221.924121" y="67.031445"/>
-<use xlink:href="#plyny-7--atmosfera-p2-glyph-2-1" x="225.820147" y="67.031445"/>
-<use xlink:href="#plyny-7--atmosfera-p2-glyph-2-3" x="229.688618" y="67.031445"/>
-<use xlink:href="#plyny-7--atmosfera-p2-glyph-2-1" x="235.215176" y="67.031445"/>
-<use xlink:href="#plyny-7--atmosfera-p2-glyph-2-9" x="239.083647" y="67.031445"/>
-<use xlink:href="#plyny-7--atmosfera-p2-glyph-2-10" x="241.847525" y="67.031445"/>
+<use xlink:href="#plyny-7--atmosfera-p2-glyph-2-2" x="221.92254" y="67.031445"/>
+<use xlink:href="#plyny-7--atmosfera-p2-glyph-2-1" x="225.818566" y="67.031445"/>
+<use xlink:href="#plyny-7--atmosfera-p2-glyph-2-3" x="229.687037" y="67.031445"/>
+<use xlink:href="#plyny-7--atmosfera-p2-glyph-2-1" x="235.213595" y="67.031445"/>
+<use xlink:href="#plyny-7--atmosfera-p2-glyph-2-9" x="239.082066" y="67.031445"/>
+<use xlink:href="#plyny-7--atmosfera-p2-glyph-2-10" x="241.845944" y="67.031445"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#plyny-7--atmosfera-p2-glyph-2-11" x="247.924919" y="67.031445"/>
-<use xlink:href="#plyny-7--atmosfera-p2-glyph-2-12" x="253.451478" y="67.031445"/>
-<use xlink:href="#plyny-7--atmosfera-p2-glyph-2-7" x="257.347503" y="67.031445"/>
-<use xlink:href="#plyny-7--atmosfera-p2-glyph-2-13" x="261.769469" y="67.031445"/>
-<use xlink:href="#plyny-7--atmosfera-p2-glyph-2-2" x="267.01928" y="67.031445"/>
-<use xlink:href="#plyny-7--atmosfera-p2-glyph-2-14" x="270.915306" y="67.031445"/>
-<use xlink:href="#plyny-7--atmosfera-p2-glyph-2-6" x="275.889567" y="67.031445"/>
-<use xlink:href="#plyny-7--atmosfera-p2-glyph-2-7" x="280.311533" y="67.031445"/>
-<use xlink:href="#plyny-7--atmosfera-p2-glyph-2-15" x="284.733498" y="67.031445"/>
-<use xlink:href="#plyny-7--atmosfera-p2-glyph-2-14" x="290.260056" y="67.031445"/>
+<use xlink:href="#plyny-7--atmosfera-p2-glyph-2-11" x="247.923338" y="67.031445"/>
+<use xlink:href="#plyny-7--atmosfera-p2-glyph-2-12" x="253.449896" y="67.031445"/>
+<use xlink:href="#plyny-7--atmosfera-p2-glyph-2-7" x="257.345922" y="67.031445"/>
+<use xlink:href="#plyny-7--atmosfera-p2-glyph-2-13" x="261.767888" y="67.031445"/>
+<use xlink:href="#plyny-7--atmosfera-p2-glyph-2-2" x="267.017699" y="67.031445"/>
+<use xlink:href="#plyny-7--atmosfera-p2-glyph-2-14" x="270.913725" y="67.031445"/>
+<use xlink:href="#plyny-7--atmosfera-p2-glyph-2-6" x="275.887986" y="67.031445"/>
+<use xlink:href="#plyny-7--atmosfera-p2-glyph-2-7" x="280.309952" y="67.031445"/>
+<use xlink:href="#plyny-7--atmosfera-p2-glyph-2-15" x="284.731917" y="67.031445"/>
+<use xlink:href="#plyny-7--atmosfera-p2-glyph-2-14" x="290.258475" y="67.031445"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#plyny-7--atmosfera-p2-glyph-2-16" x="298.547834" y="67.031445"/>
-<use xlink:href="#plyny-7--atmosfera-p2-glyph-2-17" x="304.074392" y="67.031445"/>
+<use xlink:href="#plyny-7--atmosfera-p2-glyph-2-16" x="298.546253" y="67.031445"/>
+<use xlink:href="#plyny-7--atmosfera-p2-glyph-2-17" x="304.072811" y="67.031445"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#plyny-7--atmosfera-p2-glyph-2-15" x="312.36217" y="67.031445"/>
-<use xlink:href="#plyny-7--atmosfera-p2-glyph-2-14" x="317.888728" y="67.031445"/>
-<use xlink:href="#plyny-7--atmosfera-p2-glyph-2-16" x="322.86299" y="67.031445"/>
-<use xlink:href="#plyny-7--atmosfera-p2-glyph-2-17" x="328.389548" y="67.031445"/>
-<use xlink:href="#plyny-7--atmosfera-p2-glyph-2-4" x="333.36381" y="67.031445"/>
-<use xlink:href="#plyny-7--atmosfera-p2-glyph-2-18" x="338.890368" y="67.031445"/>
-<use xlink:href="#plyny-7--atmosfera-p2-glyph-2-19" x="344.140179" y="67.031445"/>
+<use xlink:href="#plyny-7--atmosfera-p2-glyph-2-15" x="312.360589" y="67.031445"/>
+<use xlink:href="#plyny-7--atmosfera-p2-glyph-2-14" x="317.887147" y="67.031445"/>
+<use xlink:href="#plyny-7--atmosfera-p2-glyph-2-16" x="322.861409" y="67.031445"/>
+<use xlink:href="#plyny-7--atmosfera-p2-glyph-2-17" x="328.387967" y="67.031445"/>
+<use xlink:href="#plyny-7--atmosfera-p2-glyph-2-4" x="333.362229" y="67.031445"/>
+<use xlink:href="#plyny-7--atmosfera-p2-glyph-2-18" x="338.888787" y="67.031445"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#plyny-7--atmosfera-p2-glyph-2-20" x="348.564099" y="67.031445"/>
+<use xlink:href="#plyny-7--atmosfera-p2-glyph-2-19" x="344.148548" y="67.031445"/>
+</g>
+<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
+<use xlink:href="#plyny-7--atmosfera-p2-glyph-2-20" x="348.562518" y="67.031445"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
 <use xlink:href="#plyny-7--atmosfera-p2-glyph-0-0" x="64.585448" y="78.971922"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#plyny-7--atmosfera-p2-glyph-2-21" x="74.535347" y="78.971922"/>
+<use xlink:href="#plyny-7--atmosfera-p2-glyph-2-21" x="74.534959" y="78.971922"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#plyny-7--atmosfera-p2-glyph-2-1" x="81.718126" y="78.971922"/>
-<use xlink:href="#plyny-7--atmosfera-p2-glyph-2-22" x="85.586597" y="78.971922"/>
-<use xlink:href="#plyny-7--atmosfera-p2-glyph-2-17" x="93.877033" y="78.971922"/>
-<use xlink:href="#plyny-7--atmosfera-p2-glyph-2-8" x="98.851295" y="78.971922"/>
-<use xlink:href="#plyny-7--atmosfera-p2-glyph-2-23" x="102.774876" y="78.971922"/>
-<use xlink:href="#plyny-7--atmosfera-p2-glyph-2-24" x="105.814303" y="78.971922"/>
-<use xlink:href="#plyny-7--atmosfera-p2-glyph-2-2" x="110.236268" y="78.971922"/>
-<use xlink:href="#plyny-7--atmosfera-p2-glyph-2-5" x="114.132294" y="78.971922"/>
-<use xlink:href="#plyny-7--atmosfera-p2-glyph-2-6" x="116.896172" y="78.971922"/>
+<use xlink:href="#plyny-7--atmosfera-p2-glyph-2-1" x="81.717738" y="78.971922"/>
+<use xlink:href="#plyny-7--atmosfera-p2-glyph-2-22" x="85.586209" y="78.971922"/>
+<use xlink:href="#plyny-7--atmosfera-p2-glyph-2-17" x="93.876645" y="78.971922"/>
+<use xlink:href="#plyny-7--atmosfera-p2-glyph-2-8" x="98.850907" y="78.971922"/>
+<use xlink:href="#plyny-7--atmosfera-p2-glyph-2-23" x="102.774488" y="78.971922"/>
+<use xlink:href="#plyny-7--atmosfera-p2-glyph-2-24" x="105.813915" y="78.971922"/>
+<use xlink:href="#plyny-7--atmosfera-p2-glyph-2-2" x="110.23588" y="78.971922"/>
+<use xlink:href="#plyny-7--atmosfera-p2-glyph-2-5" x="114.131906" y="78.971922"/>
+<use xlink:href="#plyny-7--atmosfera-p2-glyph-2-6" x="116.895784" y="78.971922"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#plyny-7--atmosfera-p2-glyph-2-18" x="121.039524" y="78.971922"/>
-<use xlink:href="#plyny-7--atmosfera-p2-glyph-2-25" x="126.289335" y="78.971922"/>
+<use xlink:href="#plyny-7--atmosfera-p2-glyph-2-18" x="121.039136" y="78.971922"/>
+<use xlink:href="#plyny-7--atmosfera-p2-glyph-2-25" x="126.288947" y="78.971922"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#plyny-7--atmosfera-p2-glyph-2-1" x="134.862612" y="78.971922"/>
-<use xlink:href="#plyny-7--atmosfera-p2-glyph-2-26" x="138.731083" y="78.971922"/>
-<use xlink:href="#plyny-7--atmosfera-p2-glyph-2-27" x="141.494961" y="78.971922"/>
-<use xlink:href="#plyny-7--atmosfera-p2-glyph-2-18" x="146.469223" y="78.971922"/>
+<use xlink:href="#plyny-7--atmosfera-p2-glyph-2-1" x="134.862224" y="78.971922"/>
+<use xlink:href="#plyny-7--atmosfera-p2-glyph-2-26" x="138.730695" y="78.971922"/>
+<use xlink:href="#plyny-7--atmosfera-p2-glyph-2-27" x="141.494573" y="78.971922"/>
+<use xlink:href="#plyny-7--atmosfera-p2-glyph-2-18" x="146.468835" y="78.971922"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#plyny-7--atmosfera-p2-glyph-2-3" x="155.03255" y="78.971922"/>
-<use xlink:href="#plyny-7--atmosfera-p2-glyph-2-16" x="160.559108" y="78.971922"/>
-<use xlink:href="#plyny-7--atmosfera-p2-glyph-2-2" x="166.085666" y="78.971922"/>
-<use xlink:href="#plyny-7--atmosfera-p2-glyph-2-28" x="169.981692" y="78.971922"/>
-<use xlink:href="#plyny-7--atmosfera-p2-glyph-2-9" x="174.403657" y="78.971922"/>
+<use xlink:href="#plyny-7--atmosfera-p2-glyph-2-3" x="155.032162" y="78.971922"/>
+<use xlink:href="#plyny-7--atmosfera-p2-glyph-2-16" x="160.55872" y="78.971922"/>
+<use xlink:href="#plyny-7--atmosfera-p2-glyph-2-2" x="166.085278" y="78.971922"/>
+<use xlink:href="#plyny-7--atmosfera-p2-glyph-2-28" x="169.981304" y="78.971922"/>
+<use xlink:href="#plyny-7--atmosfera-p2-glyph-2-9" x="174.403269" y="78.971922"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#plyny-7--atmosfera-p2-glyph-2-8" x="180.481051" y="78.971922"/>
-<use xlink:href="#plyny-7--atmosfera-p2-glyph-2-26" x="184.404632" y="78.971922"/>
-<use xlink:href="#plyny-7--atmosfera-p2-glyph-2-17" x="187.16851" y="78.971922"/>
-<use xlink:href="#plyny-7--atmosfera-p2-glyph-2-3" x="192.142772" y="78.971922"/>
-<use xlink:href="#plyny-7--atmosfera-p2-glyph-2-11" x="197.66933" y="78.971922"/>
+<use xlink:href="#plyny-7--atmosfera-p2-glyph-2-8" x="180.480663" y="78.971922"/>
+<use xlink:href="#plyny-7--atmosfera-p2-glyph-2-26" x="184.404244" y="78.971922"/>
+<use xlink:href="#plyny-7--atmosfera-p2-glyph-2-17" x="187.168122" y="78.971922"/>
+<use xlink:href="#plyny-7--atmosfera-p2-glyph-2-3" x="192.142384" y="78.971922"/>
+<use xlink:href="#plyny-7--atmosfera-p2-glyph-2-11" x="197.668942" y="78.971922"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#plyny-7--atmosfera-p2-glyph-2-7" x="203.474502" y="78.971922"/>
-<use xlink:href="#plyny-7--atmosfera-p2-glyph-2-6" x="207.896468" y="78.971922"/>
+<use xlink:href="#plyny-7--atmosfera-p2-glyph-2-7" x="203.474114" y="78.971922"/>
+<use xlink:href="#plyny-7--atmosfera-p2-glyph-2-6" x="207.89608" y="78.971922"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#plyny-7--atmosfera-p2-glyph-2-2" x="215.631949" y="78.971922"/>
-<use xlink:href="#plyny-7--atmosfera-p2-glyph-2-1" x="219.527975" y="78.971922"/>
-<use xlink:href="#plyny-7--atmosfera-p2-glyph-2-3" x="223.396446" y="78.971922"/>
-<use xlink:href="#plyny-7--atmosfera-p2-glyph-2-1" x="228.923004" y="78.971922"/>
-<use xlink:href="#plyny-7--atmosfera-p2-glyph-2-5" x="232.791475" y="78.971922"/>
+<use xlink:href="#plyny-7--atmosfera-p2-glyph-2-2" x="215.631561" y="78.971922"/>
+<use xlink:href="#plyny-7--atmosfera-p2-glyph-2-1" x="219.527587" y="78.971922"/>
+<use xlink:href="#plyny-7--atmosfera-p2-glyph-2-3" x="223.396058" y="78.971922"/>
+<use xlink:href="#plyny-7--atmosfera-p2-glyph-2-1" x="228.922616" y="78.971922"/>
+<use xlink:href="#plyny-7--atmosfera-p2-glyph-2-5" x="232.791087" y="78.971922"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#plyny-7--atmosfera-p2-glyph-2-13" x="238.868869" y="78.971922"/>
-<use xlink:href="#plyny-7--atmosfera-p2-glyph-2-19" x="244.11868" y="78.971922"/>
-<use xlink:href="#plyny-7--atmosfera-p2-glyph-2-8" x="249.368491" y="78.971922"/>
-<use xlink:href="#plyny-7--atmosfera-p2-glyph-2-17" x="253.292071" y="78.971922"/>
-<use xlink:href="#plyny-7--atmosfera-p2-glyph-2-18" x="258.266333" y="78.971922"/>
+<use xlink:href="#plyny-7--atmosfera-p2-glyph-2-13" x="238.868481" y="78.971922"/>
+<use xlink:href="#plyny-7--atmosfera-p2-glyph-2-19" x="244.118292" y="78.971922"/>
+<use xlink:href="#plyny-7--atmosfera-p2-glyph-2-8" x="249.368103" y="78.971922"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#plyny-7--atmosfera-p2-glyph-2-25" x="263.526095" y="78.971922"/>
+<use xlink:href="#plyny-7--atmosfera-p2-glyph-2-17" x="253.301634" y="78.971922"/>
+<use xlink:href="#plyny-7--atmosfera-p2-glyph-2-18" x="258.275896" y="78.971922"/>
+<use xlink:href="#plyny-7--atmosfera-p2-glyph-2-25" x="263.525707" y="78.971922"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#plyny-7--atmosfera-p2-glyph-1-12" x="272.225907" y="78.971922"/>
-<use xlink:href="#plyny-7--atmosfera-p2-glyph-1-13" x="277.946548" y="78.971922"/>
-<use xlink:href="#plyny-7--atmosfera-p2-glyph-1-14" x="283.667189" y="78.971922"/>
+<use xlink:href="#plyny-7--atmosfera-p2-glyph-1-12" x="272.228341" y="78.971922"/>
+<use xlink:href="#plyny-7--atmosfera-p2-glyph-1-13" x="277.948981" y="78.971922"/>
+<use xlink:href="#plyny-7--atmosfera-p2-glyph-1-14" x="283.669622" y="78.971922"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#plyny-7--atmosfera-p2-glyph-1-15" x="293.19887" y="78.971922"/>
-<use xlink:href="#plyny-7--atmosfera-p2-glyph-1-15" x="302.732872" y="78.971922"/>
+<use xlink:href="#plyny-7--atmosfera-p2-glyph-1-15" x="293.201303" y="78.971922"/>
+<use xlink:href="#plyny-7--atmosfera-p2-glyph-1-15" x="302.735305" y="78.971922"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#plyny-7--atmosfera-p2-glyph-2-20" x="312.267207" y="78.971922"/>
+<use xlink:href="#plyny-7--atmosfera-p2-glyph-2-20" x="312.269307" y="78.971922"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
 <use xlink:href="#plyny-7--atmosfera-p2-glyph-0-0" x="64.585448" y="90.9124"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#plyny-7--atmosfera-p2-glyph-2-29" x="74.535347" y="90.9124"/>
-<use xlink:href="#plyny-7--atmosfera-p2-glyph-2-1" x="80.061905" y="90.9124"/>
-<use xlink:href="#plyny-7--atmosfera-p2-glyph-2-27" x="83.930376" y="90.9124"/>
-<use xlink:href="#plyny-7--atmosfera-p2-glyph-2-2" x="88.904638" y="90.9124"/>
-<use xlink:href="#plyny-7--atmosfera-p2-glyph-2-14" x="92.800664" y="90.9124"/>
+<use xlink:href="#plyny-7--atmosfera-p2-glyph-2-29" x="74.534959" y="90.9124"/>
+<use xlink:href="#plyny-7--atmosfera-p2-glyph-2-1" x="80.061517" y="90.9124"/>
+<use xlink:href="#plyny-7--atmosfera-p2-glyph-2-27" x="83.929988" y="90.9124"/>
+<use xlink:href="#plyny-7--atmosfera-p2-glyph-2-2" x="88.90425" y="90.9124"/>
+<use xlink:href="#plyny-7--atmosfera-p2-glyph-2-14" x="92.800276" y="90.9124"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#plyny-7--atmosfera-p2-glyph-2-30" x="101.088441" y="90.9124"/>
-<use xlink:href="#plyny-7--atmosfera-p2-glyph-2-7" x="104.127869" y="90.9124"/>
-<use xlink:href="#plyny-7--atmosfera-p2-glyph-2-16" x="108.549834" y="90.9124"/>
-<use xlink:href="#plyny-7--atmosfera-p2-glyph-2-15" x="114.076392" y="90.9124"/>
-<use xlink:href="#plyny-7--atmosfera-p2-glyph-2-17" x="119.60295" y="90.9124"/>
-<use xlink:href="#plyny-7--atmosfera-p2-glyph-2-1" x="124.577212" y="90.9124"/>
-<use xlink:href="#plyny-7--atmosfera-p2-glyph-2-18" x="128.445683" y="90.9124"/>
+<use xlink:href="#plyny-7--atmosfera-p2-glyph-2-30" x="101.088054" y="90.9124"/>
+<use xlink:href="#plyny-7--atmosfera-p2-glyph-2-7" x="104.127481" y="90.9124"/>
+<use xlink:href="#plyny-7--atmosfera-p2-glyph-2-16" x="108.549446" y="90.9124"/>
+<use xlink:href="#plyny-7--atmosfera-p2-glyph-2-15" x="114.076004" y="90.9124"/>
+<use xlink:href="#plyny-7--atmosfera-p2-glyph-2-17" x="119.602563" y="90.9124"/>
+<use xlink:href="#plyny-7--atmosfera-p2-glyph-2-1" x="124.576824" y="90.9124"/>
+<use xlink:href="#plyny-7--atmosfera-p2-glyph-2-18" x="128.445295" y="90.9124"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#plyny-7--atmosfera-p2-glyph-2-27" x="133.148217" y="90.9124"/>
-<use xlink:href="#plyny-7--atmosfera-p2-glyph-2-31" x="138.122479" y="90.9124"/>
+<use xlink:href="#plyny-7--atmosfera-p2-glyph-2-27" x="133.147829" y="90.9124"/>
+<use xlink:href="#plyny-7--atmosfera-p2-glyph-2-31" x="138.122091" y="90.9124"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#plyny-7--atmosfera-p2-glyph-2-32" x="144.199872" y="90.9124"/>
+<use xlink:href="#plyny-7--atmosfera-p2-glyph-2-32" x="144.199485" y="90.9124"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#plyny-7--atmosfera-p2-glyph-2-27" x="152.48765" y="90.9124"/>
-<use xlink:href="#plyny-7--atmosfera-p2-glyph-2-1" x="157.461912" y="90.9124"/>
-<use xlink:href="#plyny-7--atmosfera-p2-glyph-2-22" x="161.330383" y="90.9124"/>
+<use xlink:href="#plyny-7--atmosfera-p2-glyph-2-27" x="152.487262" y="90.9124"/>
+<use xlink:href="#plyny-7--atmosfera-p2-glyph-2-1" x="157.461524" y="90.9124"/>
+<use xlink:href="#plyny-7--atmosfera-p2-glyph-2-22" x="161.329995" y="90.9124"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#plyny-7--atmosfera-p2-glyph-2-33" x="172.934335" y="90.9124"/>
+<use xlink:href="#plyny-7--atmosfera-p2-glyph-2-33" x="172.933947" y="90.9124"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#plyny-7--atmosfera-p2-glyph-2-34" x="183.994743" y="90.9124"/>
-<use xlink:href="#plyny-7--atmosfera-p2-glyph-2-35" x="188.969005" y="90.9124"/>
-<use xlink:href="#plyny-7--atmosfera-p2-glyph-2-36" x="193.943267" y="90.9124"/>
+<use xlink:href="#plyny-7--atmosfera-p2-glyph-2-34" x="183.994355" y="90.9124"/>
+<use xlink:href="#plyny-7--atmosfera-p2-glyph-2-35" x="188.968617" y="90.9124"/>
+<use xlink:href="#plyny-7--atmosfera-p2-glyph-2-36" x="193.942879" y="90.9124"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#plyny-7--atmosfera-p2-glyph-2-22" x="202.231044" y="90.9124"/>
-<use xlink:href="#plyny-7--atmosfera-p2-glyph-2-22" x="210.521481" y="90.9124"/>
+<use xlink:href="#plyny-7--atmosfera-p2-glyph-2-22" x="202.230656" y="90.9124"/>
+<use xlink:href="#plyny-7--atmosfera-p2-glyph-2-22" x="210.521093" y="90.9124"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#plyny-7--atmosfera-p2-glyph-2-37" x="222.125433" y="90.9124"/>
-<use xlink:href="#plyny-7--atmosfera-p2-glyph-2-38" x="229.586825" y="90.9124"/>
+<use xlink:href="#plyny-7--atmosfera-p2-glyph-2-37" x="222.125045" y="90.9124"/>
+<use xlink:href="#plyny-7--atmosfera-p2-glyph-2-38" x="229.586438" y="90.9124"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#plyny-7--atmosfera-p2-glyph-2-33" x="237.874603" y="90.9124"/>
+<use xlink:href="#plyny-7--atmosfera-p2-glyph-2-33" x="237.874215" y="90.9124"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#plyny-7--atmosfera-p2-glyph-2-32" x="248.935011" y="90.9124"/>
-<use xlink:href="#plyny-7--atmosfera-p2-glyph-2-36" x="253.909273" y="90.9124"/>
-<use xlink:href="#plyny-7--atmosfera-p2-glyph-2-32" x="258.883535" y="90.9124"/>
-<use xlink:href="#plyny-7--atmosfera-p2-glyph-2-39" x="263.857796" y="90.9124"/>
+<use xlink:href="#plyny-7--atmosfera-p2-glyph-2-32" x="248.934623" y="90.9124"/>
+<use xlink:href="#plyny-7--atmosfera-p2-glyph-2-36" x="253.908885" y="90.9124"/>
+<use xlink:href="#plyny-7--atmosfera-p2-glyph-2-32" x="258.883147" y="90.9124"/>
+<use xlink:href="#plyny-7--atmosfera-p2-glyph-2-39" x="263.857409" y="90.9124"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#plyny-7--atmosfera-p2-glyph-2-40" x="272.145574" y="90.9124"/>
-<use xlink:href="#plyny-7--atmosfera-p2-glyph-2-41" x="277.672132" y="90.9124"/>
+<use xlink:href="#plyny-7--atmosfera-p2-glyph-2-40" x="272.145186" y="90.9124"/>
+<use xlink:href="#plyny-7--atmosfera-p2-glyph-2-41" x="277.671744" y="90.9124"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#plyny-7--atmosfera-p2-glyph-2-27" x="284.163642" y="90.9124"/>
-<use xlink:href="#plyny-7--atmosfera-p2-glyph-2-20" x="289.137904" y="90.9124"/>
+<use xlink:href="#plyny-7--atmosfera-p2-glyph-2-27" x="284.163254" y="90.9124"/>
+<use xlink:href="#plyny-7--atmosfera-p2-glyph-2-20" x="289.137516" y="90.9124"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
 <use xlink:href="#plyny-7--atmosfera-p2-glyph-0-0" x="64.585448" y="102.852877"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#plyny-7--atmosfera-p2-glyph-2-42" x="74.535347" y="102.852877"/>
-<use xlink:href="#plyny-7--atmosfera-p2-glyph-2-15" x="82.134514" y="102.852877"/>
-<use xlink:href="#plyny-7--atmosfera-p2-glyph-2-7" x="87.661072" y="102.852877"/>
-<use xlink:href="#plyny-7--atmosfera-p2-glyph-2-43" x="92.083038" y="102.852877"/>
-<use xlink:href="#plyny-7--atmosfera-p2-glyph-2-15" x="96.006619" y="102.852877"/>
-<use xlink:href="#plyny-7--atmosfera-p2-glyph-2-9" x="101.533177" y="102.852877"/>
+<use xlink:href="#plyny-7--atmosfera-p2-glyph-2-42" x="74.534959" y="102.852877"/>
+<use xlink:href="#plyny-7--atmosfera-p2-glyph-2-15" x="82.134126" y="102.852877"/>
+<use xlink:href="#plyny-7--atmosfera-p2-glyph-2-7" x="87.660685" y="102.852877"/>
+<use xlink:href="#plyny-7--atmosfera-p2-glyph-2-43" x="92.08265" y="102.852877"/>
+<use xlink:href="#plyny-7--atmosfera-p2-glyph-2-15" x="96.006231" y="102.852877"/>
+<use xlink:href="#plyny-7--atmosfera-p2-glyph-2-9" x="101.532789" y="102.852877"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#plyny-7--atmosfera-p2-glyph-2-4" x="107.610571" y="102.852877"/>
-<use xlink:href="#plyny-7--atmosfera-p2-glyph-2-27" x="113.137129" y="102.852877"/>
-<use xlink:href="#plyny-7--atmosfera-p2-glyph-2-2" x="118.111391" y="102.852877"/>
-<use xlink:href="#plyny-7--atmosfera-p2-glyph-2-17" x="122.007417" y="102.852877"/>
-<use xlink:href="#plyny-7--atmosfera-p2-glyph-2-22" x="126.981678" y="102.852877"/>
-<use xlink:href="#plyny-7--atmosfera-p2-glyph-2-7" x="135.272115" y="102.852877"/>
-<use xlink:href="#plyny-7--atmosfera-p2-glyph-2-1" x="139.69408" y="102.852877"/>
-<use xlink:href="#plyny-7--atmosfera-p2-glyph-2-2" x="143.562551" y="102.852877"/>
-<use xlink:href="#plyny-7--atmosfera-p2-glyph-2-19" x="147.458577" y="102.852877"/>
+<use xlink:href="#plyny-7--atmosfera-p2-glyph-2-4" x="107.610183" y="102.852877"/>
+<use xlink:href="#plyny-7--atmosfera-p2-glyph-2-27" x="113.136741" y="102.852877"/>
+<use xlink:href="#plyny-7--atmosfera-p2-glyph-2-2" x="118.111003" y="102.852877"/>
+<use xlink:href="#plyny-7--atmosfera-p2-glyph-2-17" x="122.007029" y="102.852877"/>
+<use xlink:href="#plyny-7--atmosfera-p2-glyph-2-22" x="126.981291" y="102.852877"/>
+<use xlink:href="#plyny-7--atmosfera-p2-glyph-2-7" x="135.271727" y="102.852877"/>
+<use xlink:href="#plyny-7--atmosfera-p2-glyph-2-1" x="139.693692" y="102.852877"/>
+<use xlink:href="#plyny-7--atmosfera-p2-glyph-2-2" x="143.562163" y="102.852877"/>
+<use xlink:href="#plyny-7--atmosfera-p2-glyph-2-19" x="147.458189" y="102.852877"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#plyny-7--atmosfera-p2-glyph-2-30" x="156.021904" y="102.852877"/>
+<use xlink:href="#plyny-7--atmosfera-p2-glyph-2-30" x="156.031466" y="102.852877"/>
+<use xlink:href="#plyny-7--atmosfera-p2-glyph-2-8" x="159.070894" y="102.852877"/>
+<use xlink:href="#plyny-7--atmosfera-p2-glyph-2-17" x="162.994474" y="102.852877"/>
+<use xlink:href="#plyny-7--atmosfera-p2-glyph-2-3" x="167.968736" y="102.852877"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#plyny-7--atmosfera-p2-glyph-2-8" x="159.071281" y="102.852877"/>
-<use xlink:href="#plyny-7--atmosfera-p2-glyph-2-17" x="162.994862" y="102.852877"/>
-<use xlink:href="#plyny-7--atmosfera-p2-glyph-2-3" x="167.969124" y="102.852877"/>
+<use xlink:href="#plyny-7--atmosfera-p2-glyph-2-13" x="176.80881" y="102.852877"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#plyny-7--atmosfera-p2-glyph-2-13" x="176.809198" y="102.852877"/>
+<use xlink:href="#plyny-7--atmosfera-p2-glyph-2-44" x="181.780007" y="102.852877"/>
+<use xlink:href="#plyny-7--atmosfera-p2-glyph-2-1" x="186.201973" y="102.852877"/>
+<use xlink:href="#plyny-7--atmosfera-p2-glyph-2-43" x="190.070444" y="102.852877"/>
+<use xlink:href="#plyny-7--atmosfera-p2-glyph-2-5" x="193.994024" y="102.852877"/>
+<use xlink:href="#plyny-7--atmosfera-p2-glyph-2-15" x="196.757902" y="102.852877"/>
+<use xlink:href="#plyny-7--atmosfera-p2-glyph-2-17" x="202.284461" y="102.852877"/>
+<use xlink:href="#plyny-7--atmosfera-p2-glyph-2-3" x="207.258723" y="102.852877"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#plyny-7--atmosfera-p2-glyph-2-44" x="181.780395" y="102.852877"/>
-<use xlink:href="#plyny-7--atmosfera-p2-glyph-2-1" x="186.20236" y="102.852877"/>
-<use xlink:href="#plyny-7--atmosfera-p2-glyph-2-43" x="190.070831" y="102.852877"/>
-<use xlink:href="#plyny-7--atmosfera-p2-glyph-2-5" x="193.994412" y="102.852877"/>
-<use xlink:href="#plyny-7--atmosfera-p2-glyph-2-15" x="196.75829" y="102.852877"/>
-<use xlink:href="#plyny-7--atmosfera-p2-glyph-2-17" x="202.284849" y="102.852877"/>
-<use xlink:href="#plyny-7--atmosfera-p2-glyph-2-3" x="207.25911" y="102.852877"/>
+<use xlink:href="#plyny-7--atmosfera-p2-glyph-1-9" x="216.098796" y="102.852877"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#plyny-7--atmosfera-p2-glyph-1-9" x="216.102167" y="102.852877"/>
+<use xlink:href="#plyny-7--atmosfera-p2-glyph-1-1" x="221.818502" y="102.852877"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#plyny-7--atmosfera-p2-glyph-1-1" x="221.821873" y="102.852877"/>
+<use xlink:href="#plyny-7--atmosfera-p2-glyph-1-16" x="227.220727" y="102.852877"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#plyny-7--atmosfera-p2-glyph-1-16" x="227.224097" y="102.852877"/>
+<use xlink:href="#plyny-7--atmosfera-p2-glyph-1-1" x="232.940432" y="102.852877"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#plyny-7--atmosfera-p2-glyph-1-1" x="232.943803" y="102.852877"/>
+<use xlink:href="#plyny-7--atmosfera-p2-glyph-1-16" x="238.342657" y="102.852877"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#plyny-7--atmosfera-p2-glyph-1-16" x="238.346028" y="102.852877"/>
+<use xlink:href="#plyny-7--atmosfera-p2-glyph-1-17" x="244.072312" y="102.852877"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#plyny-7--atmosfera-p2-glyph-1-17" x="244.065733" y="102.852877"/>
+<use xlink:href="#plyny-7--atmosfera-p2-glyph-1-18" x="253.127174" y="102.852877"/>
+<use xlink:href="#plyny-7--atmosfera-p2-glyph-1-19" x="257.576694" y="102.852877"/>
+<use xlink:href="#plyny-7--atmosfera-p2-glyph-1-20" x="263.137996" y="102.852877"/>
+<use xlink:href="#plyny-7--atmosfera-p2-glyph-1-5" x="269.493597" y="102.852877"/>
+<use xlink:href="#plyny-7--atmosfera-p2-glyph-1-2" x="274.737418" y="102.852877"/>
+<use xlink:href="#plyny-7--atmosfera-p2-glyph-1-1" x="279.449309" y="102.852877"/>
+<use xlink:href="#plyny-7--atmosfera-p2-glyph-1-3" x="285.16995" y="102.852877"/>
+<use xlink:href="#plyny-7--atmosfera-p2-glyph-1-21" x="288.34835" y="102.852877"/>
+<use xlink:href="#plyny-7--atmosfera-p2-glyph-1-20" x="294.703952" y="102.852877"/>
+<use xlink:href="#plyny-7--atmosfera-p2-glyph-1-22" x="301.059554" y="102.852877"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#plyny-7--atmosfera-p2-glyph-1-18" x="253.120594" y="102.852877"/>
-<use xlink:href="#plyny-7--atmosfera-p2-glyph-1-19" x="257.570115" y="102.852877"/>
-<use xlink:href="#plyny-7--atmosfera-p2-glyph-1-20" x="263.131416" y="102.852877"/>
-<use xlink:href="#plyny-7--atmosfera-p2-glyph-1-5" x="269.487018" y="102.852877"/>
-<use xlink:href="#plyny-7--atmosfera-p2-glyph-1-2" x="274.730839" y="102.852877"/>
-<use xlink:href="#plyny-7--atmosfera-p2-glyph-1-1" x="279.44273" y="102.852877"/>
-<use xlink:href="#plyny-7--atmosfera-p2-glyph-1-3" x="285.16337" y="102.852877"/>
-<use xlink:href="#plyny-7--atmosfera-p2-glyph-1-21" x="288.34177" y="102.852877"/>
-<use xlink:href="#plyny-7--atmosfera-p2-glyph-1-20" x="294.697372" y="102.852877"/>
-<use xlink:href="#plyny-7--atmosfera-p2-glyph-1-22" x="301.052974" y="102.852877"/>
-<use xlink:href="#plyny-7--atmosfera-p2-glyph-1-23" x="304.231374" y="102.852877"/>
+<use xlink:href="#plyny-7--atmosfera-p2-glyph-1-23" x="304.228003" y="102.852877"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#plyny-7--atmosfera-p2-glyph-2-20" x="308.681568" y="102.852877"/>
+<use xlink:href="#plyny-7--atmosfera-p2-glyph-2-20" x="308.677523" y="102.852877"/>
 </g>
 </svg>

@@ -725,9 +725,9 @@
 <mask id="plyny-7--vakuum-p1-mask-32">
 <use xlink:href="#plyny-7--vakuum-p1-source-6421"/>
 </mask>
-<image id="plyny-7--vakuum-p1-source-6505" x="0" y="0" width="31" height="55" xlink:href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAB8AAAA3CAAAAADROs6+AAAAAmJLR0QA/4ePzL8AAADmSURBVDiNnVVBEsQgCEs6/f+X2cMqCk3sznpoKwmgGCyACMgRAeAGgACf6PfF8dEJ08qNKZzBNUvGPmc3tFk15XISYQ25BnXOBq9Vh4S3XYWC912HMoqqFFupqyh1rXs8LG24s/57yP3nodDWn/ElUqIr0A0hoJpKCTBdLq3PnF49diNcLwW7HMCC2yjT3xHY9OxxzaEIXPUlM/MFTwoPS5+Pw/G+nr/t34o7BlV/OVyxdNW3VjYtNxlOH9zxg8Z+05cPYP1HFKvPqP4uQ8ZvhLz/5bW43f+HvRPj/yNVNvQX8g7PTB8iz0M/f7L69AAAAABJRU5ErkJggg=="/>
+<image id="plyny-7--vakuum-p1-source-6467" x="0" y="0" width="31" height="55" xlink:href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAB8AAAA3CAAAAADROs6+AAAAAmJLR0QA/4ePzL8AAADmSURBVDiNnVVBEsQgCEs6/f+X2cMqCk3sznpoKwmgGCyACMgRAeAGgACf6PfF8dEJ08qNKZzBNUvGPmc3tFk15XISYQ25BnXOBq9Vh4S3XYWC912HMoqqFFupqyh1rXs8LG24s/57yP3nodDWn/ElUqIr0A0hoJpKCTBdLq3PnF49diNcLwW7HMCC2yjT3xHY9OxxzaEIXPUlM/MFTwoPS5+Pw/G+nr/t34o7BlV/OVyxdNW3VjYtNxlOH9zxg8Z+05cPYP1HFKvPqP4uQ8ZvhLz/5bW43f+HvRPj/yNVNvQX8g7PTB8iz0M/f7L69AAAAABJRU5ErkJggg=="/>
 <mask id="plyny-7--vakuum-p1-mask-33">
-<use xlink:href="#plyny-7--vakuum-p1-source-6505"/>
+<use xlink:href="#plyny-7--vakuum-p1-source-6467"/>
 </mask>
 <image id="plyny-7--vakuum-p1-source-6513" x="0" y="0" width="45" height="53" xlink:href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAC0AAAA1CAAAAADw9D2wAAAAAmJLR0QA/4ePzL8AAADoSURBVEiJvZXBDsQgCETB7P//MntZFHBGTdyWSyszeaK2qCZz6HjNcgNmHk+6fyVaTcSwnj9lK65k3qOQaXR+gAaVVHgcu3sNdxWs0viou1fwrqEdNPIe3Rw+FHg66LusbgS3nP/HN2jlidx4nTFLKjGIzm4ETzm2SkPo4p7hOUN30NAZFXeFlzE/nU1bAqaqvtB9cCmTeMse8Fm7ZjscSPfs0IKv2NQNJ71n0+ZD2fj//zhqyBwtzcXsIS20dRfrT5mNgnXngxtw4aaHjtxrs2ifWvfmcReriO3Mooc7XeY/8LrM/60cX/3ULl7Ffe+JAAAAAElFTkSuQmCC"/>
 <mask id="plyny-7--vakuum-p1-mask-34">
@@ -797,13 +797,13 @@
 <mask id="plyny-7--vakuum-p1-mask-50">
 <use xlink:href="#plyny-7--vakuum-p1-source-935"/>
 </mask>
-<image id="plyny-7--vakuum-p1-source-1057" x="0" y="0" width="40" height="58" xlink:href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACgAAAA6CAAAAADni0QhAAAAAmJLR0QA/4ePzL8AAADCSURBVEiJ7dXBDsMwCANQu+r//zK7bGsgNommaqfmUql5BSIFSgAAAgBA+HVGszmuY9PtQwKfCvsa33vrw9xf4wMf+Ds8zfvSc/xjal7J2cLhiz5iYQs4tq89TJQ2d7A6Bydn4OzkYQJiDAkowsnUZgRPMAyu0I70AqM8HQyA1PKoztWQI5JwkzxBjo9oYF5ZSqiS64giuUk9y75dB+ngVKaNWJOvJsVXerjVMyJkA9OvvNSc0l0HIQDOV1RfyPsH6Qt9FCN+UeXJuwAAAABJRU5ErkJggg=="/>
+<image id="plyny-7--vakuum-p1-source-981" x="0" y="0" width="40" height="58" xlink:href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACgAAAA6CAAAAADni0QhAAAAAmJLR0QA/4ePzL8AAADCSURBVEiJ7dXBDsMwCANQu+r//zK7bGsgNommaqfmUql5BSIFSgAAAgBA+HVGszmuY9PtQwKfCvsa33vrw9xf4wMf+Ds8zfvSc/xjal7J2cLhiz5iYQs4tq89TJQ2d7A6Bydn4OzkYQJiDAkowsnUZgRPMAyu0I70AqM8HQyA1PKoztWQI5JwkzxBjo9oYF5ZSqiS64giuUk9y75dB+ngVKaNWJOvJsVXerjVMyJkA9OvvNSc0l0HIQDOV1RfyPsH6Qt9FCN+UeXJuwAAAABJRU5ErkJggg=="/>
 <mask id="plyny-7--vakuum-p1-mask-51">
-<use xlink:href="#plyny-7--vakuum-p1-source-1057"/>
+<use xlink:href="#plyny-7--vakuum-p1-source-981"/>
 </mask>
-<image id="plyny-7--vakuum-p1-source-1065" x="0" y="0" width="32" height="55" xlink:href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACAAAAA3CAAAAABIwhcLAAAAAmJLR0QA/4ePzL8AAADESURBVDiNvVTLDsMwCIvR/v+X2WGNeBhCq0nl0hY7mFBgLTZV94ECD24maPRLjZtlQsazhJIbAx4JWvhAeBJFwunaGPD16fTYqAKv2aNKhjRBBFcHX1J42OjGRok7htS4saTB4V/q85cINW02aRO4wvQRsCMMv3nKQTehbSaZGunONc+GvyX2XPS3mCK8QTgP7AOJtl5zqW+3XKchx8Wjvxz8xFIK0uu70Wuy0LUQx5/WDcqNEPC8YcK+QHHG5x8emWPuL3QwMUyo0E1gAAAAAElFTkSuQmCC"/>
+<image id="plyny-7--vakuum-p1-source-1027" x="0" y="0" width="32" height="55" xlink:href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACAAAAA3CAAAAABIwhcLAAAAAmJLR0QA/4ePzL8AAADESURBVDiNvVTLDsMwCIvR/v+X2WGNeBhCq0nl0hY7mFBgLTZV94ECD24maPRLjZtlQsazhJIbAx4JWvhAeBJFwunaGPD16fTYqAKv2aNKhjRBBFcHX1J42OjGRok7htS4saTB4V/q85cINW02aRO4wvQRsCMMv3nKQTehbSaZGunONc+GvyX2XPS3mCK8QTgP7AOJtl5zqW+3XKchx8Wjvxz8xFIK0uu70Wuy0LUQx5/WDcqNEPC8YcK+QHHG5x8emWPuL3QwMUyo0E1gAAAAAElFTkSuQmCC"/>
 <mask id="plyny-7--vakuum-p1-mask-52">
-<use xlink:href="#plyny-7--vakuum-p1-source-1065"/>
+<use xlink:href="#plyny-7--vakuum-p1-source-1027"/>
 </mask>
 <image id="plyny-7--vakuum-p1-source-1073" x="0" y="0" width="64" height="37" xlink:href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAEAAAAAlCAAAAADXO7DrAAAAAmJLR0QA/4ePzL8AAACGSURBVEiJ7ZY7DsAwCEMfvf+d6VIphpT0K7VDstmQJ8OSGAA4AIaqpke2uYrQl3oLuwN4Alm7vmP3AJeatBa2lDfhO6kTNhEWAJPtpcWN7AY4aBzd1x2JjGEL2/oEd04EFEnrAV5P8BRwY4K/jTABEzABE/ApIH4JrjxMmx2ed/FP29/vYAU6AyJI6PDDpQAAAABJRU5ErkJggg=="/>
 <mask id="plyny-7--vakuum-p1-mask-53">
@@ -1373,229 +1373,237 @@
 <use xlink:href="#plyny-7--vakuum-p1-glyph-1-0" x="64.585448" y="98.273447"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#plyny-7--vakuum-p1-glyph-2-0" x="74.535347" y="98.273447"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-2-0" x="74.534959" y="98.273447"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#plyny-7--vakuum-p1-glyph-2-1" x="82.229947" y="98.273447"/>
-<use xlink:href="#plyny-7--vakuum-p1-glyph-2-2" x="87.791249" y="98.273447"/>
-<use xlink:href="#plyny-7--vakuum-p1-glyph-2-3" x="93.82937" y="98.273447"/>
-<use xlink:href="#plyny-7--vakuum-p1-glyph-2-3" x="100.184972" y="98.273447"/>
-<use xlink:href="#plyny-7--vakuum-p1-glyph-2-4" x="106.540574" y="98.273447"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-2-1" x="82.22956" y="98.273447"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-2-2" x="87.790861" y="98.273447"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-2-3" x="93.828982" y="98.273447"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-2-3" x="100.184584" y="98.273447"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-2-4" x="106.540186" y="98.273447"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#plyny-7--vakuum-p1-glyph-3-0" x="119.391791" y="98.273447"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-3-0" x="119.387704" y="98.273447"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#plyny-7--vakuum-p1-glyph-3-1" x="130.442248" y="98.273447"/>
-<use xlink:href="#plyny-7--vakuum-p1-glyph-3-2" x="135.968806" y="98.273447"/>
-<use xlink:href="#plyny-7--vakuum-p1-glyph-3-3" x="139.864832" y="98.273447"/>
-<use xlink:href="#plyny-7--vakuum-p1-glyph-3-4" x="144.839094" y="98.273447"/>
-<use xlink:href="#plyny-7--vakuum-p1-glyph-3-5" x="148.762675" y="98.273447"/>
-<use xlink:href="#plyny-7--vakuum-p1-glyph-3-3" x="152.631146" y="98.273447"/>
-<use xlink:href="#plyny-7--vakuum-p1-glyph-3-2" x="157.605408" y="98.273447"/>
-<use xlink:href="#plyny-7--vakuum-p1-glyph-3-6" x="161.501434" y="98.273447"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-3-1" x="130.448112" y="98.273447"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-3-2" x="135.97467" y="98.273447"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-3-3" x="139.870696" y="98.273447"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-3-4" x="144.844958" y="98.273447"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-3-5" x="148.768538" y="98.273447"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-3-3" x="152.637009" y="98.273447"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-3-2" x="157.611271" y="98.273447"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-3-6" x="161.507297" y="98.273447"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#plyny-7--vakuum-p1-glyph-3-7" x="167.588778" y="98.273447"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-3-7" x="167.584691" y="98.273447"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#plyny-7--vakuum-p1-glyph-3-8" x="172.559975" y="98.273447"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-3-8" x="172.555888" y="98.273447"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#plyny-7--vakuum-p1-glyph-3-9" x="180.295456" y="98.273447"/>
-<use xlink:href="#plyny-7--vakuum-p1-glyph-3-5" x="185.545267" y="98.273447"/>
-<use xlink:href="#plyny-7--vakuum-p1-glyph-3-8" x="189.413738" y="98.273447"/>
-<use xlink:href="#plyny-7--vakuum-p1-glyph-3-2" x="193.835703" y="98.273447"/>
-<use xlink:href="#plyny-7--vakuum-p1-glyph-3-10" x="197.731729" y="98.273447"/>
-<use xlink:href="#plyny-7--vakuum-p1-glyph-3-11" x="202.153695" y="98.273447"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-3-9" x="180.291369" y="98.273447"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#plyny-7--vakuum-p1-glyph-3-5" x="213.757647" y="98.273447"/>
-<use xlink:href="#plyny-7--vakuum-p1-glyph-3-10" x="217.626118" y="98.273447"/>
-<use xlink:href="#plyny-7--vakuum-p1-glyph-3-11" x="222.048083" y="98.273447"/>
-<use xlink:href="#plyny-7--vakuum-p1-glyph-3-12" x="230.338519" y="98.273447"/>
-<use xlink:href="#plyny-7--vakuum-p1-glyph-3-13" x="234.760485" y="98.273447"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-3-5" x="185.55113" y="98.273447"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-3-8" x="189.419601" y="98.273447"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#plyny-7--vakuum-p1-glyph-2-5" x="241.973701" y="98.273447"/>
-<use xlink:href="#plyny-7--vakuum-p1-glyph-2-6" x="248.329303" y="98.273447"/>
-<use xlink:href="#plyny-7--vakuum-p1-glyph-2-7" x="253.573124" y="98.273447"/>
-<use xlink:href="#plyny-7--vakuum-p1-glyph-2-8" x="257.069004" y="98.273447"/>
-<use xlink:href="#plyny-7--vakuum-p1-glyph-2-9" x="261.582021" y="98.273447"/>
-<use xlink:href="#plyny-7--vakuum-p1-glyph-2-3" x="267.302662" y="98.273447"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-3-2" x="193.831616" y="98.273447"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#plyny-7--vakuum-p1-glyph-2-10" x="277.469304" y="98.273447"/>
-<use xlink:href="#plyny-7--vakuum-p1-glyph-2-11" x="282.553786" y="98.273447"/>
-<use xlink:href="#plyny-7--vakuum-p1-glyph-2-12" x="288.115087" y="98.273447"/>
-<use xlink:href="#plyny-7--vakuum-p1-glyph-2-5" x="294.470689" y="98.273447"/>
-<use xlink:href="#plyny-7--vakuum-p1-glyph-2-13" x="300.826291" y="98.273447"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-3-10" x="197.737593" y="98.273447"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#plyny-7--vakuum-p1-glyph-2-14" x="309.881152" y="98.273447"/>
-<use xlink:href="#plyny-7--vakuum-p1-glyph-2-11" x="314.965633" y="98.273447"/>
-<use xlink:href="#plyny-7--vakuum-p1-glyph-2-8" x="320.526935" y="98.273447"/>
-<use xlink:href="#plyny-7--vakuum-p1-glyph-2-15" x="325.039951" y="98.273447"/>
-<use xlink:href="#plyny-7--vakuum-p1-glyph-2-16" x="329.489472" y="98.273447"/>
-<use xlink:href="#plyny-7--vakuum-p1-glyph-2-17" x="332.667872" y="98.273447"/>
-<use xlink:href="#plyny-7--vakuum-p1-glyph-2-6" x="337.752353" y="98.273447"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-3-11" x="202.149608" y="98.273447"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#plyny-7--vakuum-p1-glyph-3-14" x="342.99883" y="98.273447"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-3-5" x="213.76351" y="98.273447"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-3-10" x="217.631981" y="98.273447"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-3-11" x="222.053947" y="98.273447"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-3-12" x="230.344383" y="98.273447"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-3-13" x="234.766348" y="98.273447"/>
+</g>
+<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
+<use xlink:href="#plyny-7--vakuum-p1-glyph-2-5" x="241.97589" y="98.273447"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-2-6" x="248.331492" y="98.273447"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-2-7" x="253.575312" y="98.273447"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-2-8" x="257.071193" y="98.273447"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-2-9" x="261.584209" y="98.273447"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-2-3" x="267.30485" y="98.273447"/>
+</g>
+<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
+<use xlink:href="#plyny-7--vakuum-p1-glyph-2-10" x="277.471493" y="98.273447"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-2-11" x="282.555974" y="98.273447"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-2-12" x="288.117275" y="98.273447"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-2-5" x="294.472877" y="98.273447"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-2-13" x="300.828479" y="98.273447"/>
+</g>
+<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
+<use xlink:href="#plyny-7--vakuum-p1-glyph-2-14" x="309.883341" y="98.273447"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-2-11" x="314.967822" y="98.273447"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-2-8" x="320.529123" y="98.273447"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-2-15" x="325.04214" y="98.273447"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-2-16" x="329.49166" y="98.273447"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-2-17" x="332.67006" y="98.273447"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-2-6" x="337.754542" y="98.273447"/>
+</g>
+<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
+<use xlink:href="#plyny-7--vakuum-p1-glyph-3-14" x="342.998362" y="98.273447"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
 <use xlink:href="#plyny-7--vakuum-p1-glyph-1-0" x="64.585448" y="110.213924"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#plyny-7--vakuum-p1-glyph-3-15" x="74.535347" y="110.213924"/>
-<use xlink:href="#plyny-7--vakuum-p1-glyph-3-16" x="80.061905" y="110.213924"/>
-<use xlink:href="#plyny-7--vakuum-p1-glyph-3-3" x="82.825783" y="110.213924"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-3-15" x="74.534959" y="110.213924"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-3-16" x="80.061517" y="110.213924"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-3-3" x="82.825395" y="110.213924"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#plyny-7--vakuum-p1-glyph-3-7" x="87.521431" y="110.213924"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-3-7" x="87.521043" y="110.213924"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#plyny-7--vakuum-p1-glyph-3-3" x="92.492628" y="110.213924"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-3-3" x="92.49224" y="110.213924"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#plyny-7--vakuum-p1-glyph-3-1" x="100.790356" y="110.213924"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-3-1" x="100.789968" y="110.213924"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#plyny-7--vakuum-p1-glyph-3-3" x="106.585578" y="110.213924"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-3-3" x="106.58519" y="110.213924"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#plyny-7--vakuum-p1-glyph-3-17" x="111.838454" y="110.213924"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-3-17" x="111.838066" y="110.213924"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#plyny-7--vakuum-p1-glyph-3-18" x="115.981805" y="110.213924"/>
-<use xlink:href="#plyny-7--vakuum-p1-glyph-3-19" x="121.508363" y="110.213924"/>
-<use xlink:href="#plyny-7--vakuum-p1-glyph-3-20" x="126.482625" y="110.213924"/>
-<use xlink:href="#plyny-7--vakuum-p1-glyph-3-21" x="130.90459" y="110.213924"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-3-18" x="115.981417" y="110.213924"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-3-19" x="121.507975" y="110.213924"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-3-20" x="126.482237" y="110.213924"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-3-21" x="130.904203" y="110.213924"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#plyny-7--vakuum-p1-glyph-3-20" x="136.991935" y="110.213924"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-3-20" x="136.991547" y="110.213924"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#plyny-7--vakuum-p1-glyph-3-16" x="144.727416" y="110.213924"/>
-<use xlink:href="#plyny-7--vakuum-p1-glyph-3-22" x="147.491294" y="110.213924"/>
-<use xlink:href="#plyny-7--vakuum-p1-glyph-3-5" x="152.465556" y="110.213924"/>
-<use xlink:href="#plyny-7--vakuum-p1-glyph-3-23" x="156.334027" y="110.213924"/>
-<use xlink:href="#plyny-7--vakuum-p1-glyph-3-24" x="159.097905" y="110.213924"/>
-<use xlink:href="#plyny-7--vakuum-p1-glyph-3-4" x="164.624463" y="110.213924"/>
-<use xlink:href="#plyny-7--vakuum-p1-glyph-3-9" x="168.548044" y="110.213924"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-3-16" x="144.727028" y="110.213924"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-3-22" x="147.490906" y="110.213924"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-3-5" x="152.465168" y="110.213924"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-3-23" x="156.333639" y="110.213924"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-3-24" x="159.097517" y="110.213924"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-3-4" x="164.624075" y="110.213924"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-3-9" x="168.547656" y="110.213924"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#plyny-7--vakuum-p1-glyph-3-10" x="173.519241" y="110.213924"/>
-<use xlink:href="#plyny-7--vakuum-p1-glyph-3-18" x="177.941206" y="110.213924"/>
-<use xlink:href="#plyny-7--vakuum-p1-glyph-3-3" x="183.467765" y="110.213924"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-3-10" x="173.518853" y="110.213924"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-3-18" x="177.940819" y="110.213924"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-3-3" x="183.467377" y="110.213924"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#plyny-7--vakuum-p1-glyph-4-0" x="191.756777" y="110.213924"/>
-<use xlink:href="#plyny-7--vakuum-p1-glyph-4-1" x="196.33329" y="110.213924"/>
-<use xlink:href="#plyny-7--vakuum-p1-glyph-4-2" x="201.417771" y="110.213924"/>
-<use xlink:href="#plyny-7--vakuum-p1-glyph-4-3" x="205.994284" y="110.213924"/>
-<use xlink:href="#plyny-7--vakuum-p1-glyph-4-3" x="211.33275" y="110.213924"/>
-<use xlink:href="#plyny-7--vakuum-p1-glyph-4-4" x="216.671216" y="110.213924"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-4-0" x="191.755154" y="110.213924"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-4-1" x="196.331667" y="110.213924"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-4-2" x="201.416148" y="110.213924"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-4-3" x="205.992661" y="110.213924"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-4-3" x="211.331127" y="110.213924"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-4-4" x="216.669593" y="110.213924"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#plyny-7--vakuum-p1-glyph-3-0" x="224.871502" y="110.213924"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-3-0" x="224.876346" y="110.213924"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#plyny-7--vakuum-p1-glyph-3-1" x="235.921959" y="110.213924"/>
-<use xlink:href="#plyny-7--vakuum-p1-glyph-3-2" x="241.448518" y="110.213924"/>
-<use xlink:href="#plyny-7--vakuum-p1-glyph-3-19" x="245.344543" y="110.213924"/>
-<use xlink:href="#plyny-7--vakuum-p1-glyph-3-20" x="250.318805" y="110.213924"/>
-<use xlink:href="#plyny-7--vakuum-p1-glyph-3-25" x="254.740771" y="110.213924"/>
-<use xlink:href="#plyny-7--vakuum-p1-glyph-3-24" x="260.267329" y="110.213924"/>
-<use xlink:href="#plyny-7--vakuum-p1-glyph-3-26" x="265.793887" y="110.213924"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-3-1" x="235.926803" y="110.213924"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-3-2" x="241.453361" y="110.213924"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-3-19" x="245.349387" y="110.213924"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-3-20" x="250.323649" y="110.213924"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-3-25" x="254.745614" y="110.213924"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-3-24" x="260.272173" y="110.213924"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-3-26" x="265.798731" y="110.213924"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#plyny-7--vakuum-p1-glyph-3-14" x="270.217807" y="110.213924"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-3-14" x="270.222651" y="110.213924"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
 <use xlink:href="#plyny-7--vakuum-p1-glyph-1-0" x="64.585448" y="122.155401"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#plyny-7--vakuum-p1-glyph-3-27" x="74.535347" y="122.155401"/>
-<use xlink:href="#plyny-7--vakuum-p1-glyph-3-3" x="82.134514" y="122.155401"/>
-<use xlink:href="#plyny-7--vakuum-p1-glyph-3-9" x="87.108776" y="122.155401"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-3-27" x="74.534959" y="122.155401"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-3-3" x="82.134126" y="122.155401"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-3-9" x="87.108388" y="122.155401"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#plyny-7--vakuum-p1-glyph-3-3" x="92.079973" y="122.155401"/>
-<use xlink:href="#plyny-7--vakuum-p1-glyph-3-24" x="97.054235" y="122.155401"/>
-<use xlink:href="#plyny-7--vakuum-p1-glyph-3-22" x="102.580793" y="122.155401"/>
-<use xlink:href="#plyny-7--vakuum-p1-glyph-3-16" x="107.555055" y="122.155401"/>
-<use xlink:href="#plyny-7--vakuum-p1-glyph-3-10" x="110.318933" y="122.155401"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-3-3" x="92.079585" y="122.155401"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-3-24" x="97.053847" y="122.155401"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-3-22" x="102.580405" y="122.155401"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-3-16" x="107.554667" y="122.155401"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-3-10" x="110.318545" y="122.155401"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#plyny-7--vakuum-p1-glyph-3-7" x="118.054414" y="122.155401"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-3-7" x="118.054026" y="122.155401"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#plyny-7--vakuum-p1-glyph-3-22" x="122.756948" y="122.155401"/>
-<use xlink:href="#plyny-7--vakuum-p1-glyph-3-9" x="127.73121" y="122.155401"/>
-<use xlink:href="#plyny-7--vakuum-p1-glyph-3-28" x="132.981021" y="122.155401"/>
-<use xlink:href="#plyny-7--vakuum-p1-glyph-3-28" x="138.507579" y="122.155401"/>
-<use xlink:href="#plyny-7--vakuum-p1-glyph-3-11" x="144.034137" y="122.155401"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-3-22" x="122.75656" y="122.155401"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-3-9" x="127.730822" y="122.155401"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-3-28" x="132.980633" y="122.155401"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-3-28" x="138.507191" y="122.155401"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-3-11" x="144.033749" y="122.155401"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#plyny-7--vakuum-p1-glyph-3-24" x="155.638089" y="122.155401"/>
-<use xlink:href="#plyny-7--vakuum-p1-glyph-3-8" x="161.164647" y="122.155401"/>
-<use xlink:href="#plyny-7--vakuum-p1-glyph-3-16" x="165.586613" y="122.155401"/>
-<use xlink:href="#plyny-7--vakuum-p1-glyph-3-20" x="168.350491" y="122.155401"/>
-<use xlink:href="#plyny-7--vakuum-p1-glyph-3-8" x="172.772456" y="122.155401"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-3-24" x="155.637701" y="122.155401"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-3-8" x="161.164259" y="122.155401"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-3-16" x="165.586225" y="122.155401"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-3-20" x="168.350103" y="122.155401"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-3-8" x="172.772068" y="122.155401"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#plyny-7--vakuum-p1-glyph-3-7" x="180.507937" y="122.155401"/>
-<use xlink:href="#plyny-7--vakuum-p1-glyph-3-29" x="185.757748" y="122.155401"/>
-<use xlink:href="#plyny-7--vakuum-p1-glyph-3-5" x="191.007559" y="122.155401"/>
-<use xlink:href="#plyny-7--vakuum-p1-glyph-3-7" x="194.87603" y="122.155401"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-3-7" x="180.50755" y="122.155401"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-3-29" x="185.757361" y="122.155401"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-3-5" x="191.007172" y="122.155401"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-3-7" x="194.875642" y="122.155401"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#plyny-7--vakuum-p1-glyph-3-3" x="199.857178" y="122.155401"/>
-<use xlink:href="#plyny-7--vakuum-p1-glyph-3-13" x="204.83144" y="122.155401"/>
-<use xlink:href="#plyny-7--vakuum-p1-glyph-3-23" x="208.727465" y="122.155401"/>
-<use xlink:href="#plyny-7--vakuum-p1-glyph-3-5" x="211.491344" y="122.155401"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-3-3" x="199.85679" y="122.155401"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-3-13" x="204.831052" y="122.155401"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-3-23" x="208.727078" y="122.155401"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-3-5" x="211.490956" y="122.155401"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#plyny-7--vakuum-p1-glyph-3-30" x="218.67333" y="122.155401"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-3-30" x="218.672942" y="122.155401"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#plyny-7--vakuum-p1-glyph-3-7" x="226.961108" y="122.155401"/>
-<use xlink:href="#plyny-7--vakuum-p1-glyph-3-31" x="232.210919" y="122.155401"/>
-<use xlink:href="#plyny-7--vakuum-p1-glyph-3-25" x="236.632884" y="122.155401"/>
-<use xlink:href="#plyny-7--vakuum-p1-glyph-3-29" x="242.159442" y="122.155401"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-3-7" x="226.96072" y="122.155401"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-3-31" x="232.210531" y="122.155401"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-3-25" x="236.632496" y="122.155401"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-3-29" x="242.159055" y="122.155401"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#plyny-7--vakuum-p1-glyph-3-20" x="250.722769" y="122.155401"/>
-<use xlink:href="#plyny-7--vakuum-p1-glyph-3-32" x="255.144735" y="122.155401"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-3-20" x="250.722381" y="122.155401"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-3-32" x="255.144347" y="122.155401"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#plyny-7--vakuum-p1-glyph-3-26" x="260.402629" y="122.155401"/>
-<use xlink:href="#plyny-7--vakuum-p1-glyph-3-7" x="265.65244" y="122.155401"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-3-26" x="260.402242" y="122.155401"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-3-7" x="265.652053" y="122.155401"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#plyny-7--vakuum-p1-glyph-3-19" x="270.345023" y="122.155401"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-3-19" x="270.344636" y="122.155401"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#plyny-7--vakuum-p1-glyph-3-24" x="278.632801" y="122.155401"/>
-<use xlink:href="#plyny-7--vakuum-p1-glyph-3-12" x="284.159359" y="122.155401"/>
-<use xlink:href="#plyny-7--vakuum-p1-glyph-3-9" x="288.581325" y="122.155401"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-3-24" x="278.632413" y="122.155401"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-3-12" x="284.158971" y="122.155401"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-3-9" x="288.580937" y="122.155401"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#plyny-7--vakuum-p1-glyph-3-3" x="293.562472" y="122.155401"/>
-<use xlink:href="#plyny-7--vakuum-p1-glyph-3-16" x="298.536734" y="122.155401"/>
-<use xlink:href="#plyny-7--vakuum-p1-glyph-3-23" x="301.300612" y="122.155401"/>
-<use xlink:href="#plyny-7--vakuum-p1-glyph-3-9" x="304.06449" y="122.155401"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-3-3" x="293.562084" y="122.155401"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-3-16" x="298.536346" y="122.155401"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-3-23" x="301.300224" y="122.155401"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-3-9" x="304.064102" y="122.155401"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#plyny-7--vakuum-p1-glyph-3-11" x="312.627817" y="122.155401"/>
-<use xlink:href="#plyny-7--vakuum-p1-glyph-3-3" x="320.918253" y="122.155401"/>
-<use xlink:href="#plyny-7--vakuum-p1-glyph-3-16" x="325.892515" y="122.155401"/>
-<use xlink:href="#plyny-7--vakuum-p1-glyph-3-8" x="328.656393" y="122.155401"/>
-<use xlink:href="#plyny-7--vakuum-p1-glyph-3-9" x="333.078359" y="122.155401"/>
-<use xlink:href="#plyny-7--vakuum-p1-glyph-3-28" x="338.32817" y="122.155401"/>
-<use xlink:href="#plyny-7--vakuum-p1-glyph-3-16" x="343.854728" y="122.155401"/>
-<use xlink:href="#plyny-7--vakuum-p1-glyph-3-14" x="346.618606" y="122.155401"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-3-11" x="312.627429" y="122.155401"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-3-3" x="320.917865" y="122.155401"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-3-16" x="325.892127" y="122.155401"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-3-8" x="328.656005" y="122.155401"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-3-9" x="333.077971" y="122.155401"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-3-28" x="338.327782" y="122.155401"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-3-16" x="343.85434" y="122.155401"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-3-14" x="346.618218" y="122.155401"/>
 </g>
 <g fill="rgb(16.471863%, 42.74292%, 67.059326%)" fill-opacity="1">
 <use xlink:href="#plyny-7--vakuum-p1-glyph-5-0" x="56.624131" y="149.400264"/>
@@ -1749,7 +1757,7 @@
 <use xlink:href="#plyny-7--vakuum-p1-glyph-6-0" x="276.459758" y="207.891125"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#plyny-7--vakuum-p1-glyph-7-0" x="282.679194" y="207.891125"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-7-0" x="282.6791" y="207.891125"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
 <use xlink:href="#plyny-7--vakuum-p1-glyph-3-35" x="290.458732" y="211.501734"/>
@@ -1829,7 +1837,7 @@
 <use xlink:href="#plyny-7--vakuum-p1-glyph-6-0" x="248.18215" y="223.413247"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#plyny-7--vakuum-p1-glyph-7-0" x="254.401586" y="223.413247"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-7-0" x="254.401492" y="223.413247"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
 <use xlink:href="#plyny-7--vakuum-p1-glyph-3-30" x="262.181124" y="227.024854"/>
@@ -1842,7 +1850,7 @@
 <use xlink:href="#plyny-7--vakuum-p1-glyph-6-0" x="280.419941" y="223.413247"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#plyny-7--vakuum-p1-glyph-7-1" x="286.638378" y="223.413247"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-7-1" x="286.639283" y="223.413247"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
 <use xlink:href="#plyny-7--vakuum-p1-glyph-3-35" x="294.418915" y="227.024854"/>
@@ -1912,15 +1920,15 @@
 <use xlink:href="#plyny-7--vakuum-p1-glyph-8-0" x="246.841781" y="242.547974"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#plyny-7--vakuum-p1-glyph-3-33" x="257.897334" y="242.547974"/>
-<use xlink:href="#plyny-7--vakuum-p1-glyph-3-34" x="262.871596" y="242.547974"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-3-33" x="257.894793" y="242.547974"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-3-34" x="262.869055" y="242.547974"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
 <use xlink:href="#plyny-7--vakuum-p1-glyph-6-0" x="267.845235" y="238.936367"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#plyny-7--vakuum-p1-glyph-7-2" x="274.064671" y="238.936367"/>
-<use xlink:href="#plyny-7--vakuum-p1-glyph-7-3" x="278.031425" y="238.936367"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-7-2" x="274.064577" y="238.936367"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-7-3" x="278.031332" y="238.936367"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
 <use xlink:href="#plyny-7--vakuum-p1-glyph-3-35" x="285.811384" y="242.547974"/>
@@ -2218,314 +2226,324 @@
 <use xlink:href="#plyny-7--vakuum-p1-glyph-1-0" x="64.585448" y="442.818397"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#plyny-7--vakuum-p1-glyph-3-27" x="74.535347" y="442.818397"/>
-<use xlink:href="#plyny-7--vakuum-p1-glyph-3-7" x="82.134514" y="442.818397"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-3-27" x="74.534959" y="442.818397"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-3-7" x="82.134126" y="442.818397"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#plyny-7--vakuum-p1-glyph-3-12" x="87.105711" y="442.818397"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-3-12" x="87.105323" y="442.818397"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#plyny-7--vakuum-p1-glyph-3-9" x="94.841192" y="442.818397"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-3-9" x="94.840805" y="442.818397"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#plyny-7--vakuum-p1-glyph-3-3" x="99.82234" y="442.818397"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-3-3" x="99.821952" y="442.818397"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#plyny-7--vakuum-p1-glyph-3-7" x="104.517988" y="442.818397"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-3-7" x="104.5176" y="442.818397"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#plyny-7--vakuum-p1-glyph-3-3" x="109.489185" y="442.818397"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-3-3" x="109.488797" y="442.818397"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#plyny-7--vakuum-p1-glyph-3-7" x="114.184833" y="442.818397"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-3-7" x="114.184445" y="442.818397"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#plyny-7--vakuum-p1-glyph-3-10" x="119.16598" y="442.818397"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-3-10" x="119.165592" y="442.818397"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#plyny-7--vakuum-p1-glyph-3-1" x="126.901461" y="442.818397"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-3-1" x="126.901074" y="442.818397"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#plyny-7--vakuum-p1-glyph-3-3" x="132.706634" y="442.818397"/>
-<use xlink:href="#plyny-7--vakuum-p1-glyph-3-16" x="137.680895" y="442.818397"/>
-<use xlink:href="#plyny-7--vakuum-p1-glyph-3-3" x="140.444774" y="442.818397"/>
-<use xlink:href="#plyny-7--vakuum-p1-glyph-3-9" x="145.419035" y="442.818397"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-3-3" x="132.706246" y="442.818397"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-3-16" x="137.680508" y="442.818397"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-3-3" x="140.444386" y="442.818397"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-3-9" x="145.418648" y="442.818397"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#plyny-7--vakuum-p1-glyph-3-3" x="150.390232" y="442.818397"/>
-<use xlink:href="#plyny-7--vakuum-p1-glyph-3-28" x="155.364494" y="442.818397"/>
-<use xlink:href="#plyny-7--vakuum-p1-glyph-3-16" x="160.891052" y="442.818397"/>
-<use xlink:href="#plyny-7--vakuum-p1-glyph-3-8" x="163.654931" y="442.818397"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-3-3" x="150.389845" y="442.818397"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-3-28" x="155.364106" y="442.818397"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-3-16" x="160.890665" y="442.818397"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-3-8" x="163.654543" y="442.818397"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#plyny-7--vakuum-p1-glyph-3-4" x="171.390412" y="442.818397"/>
-<use xlink:href="#plyny-7--vakuum-p1-glyph-3-1" x="175.313992" y="442.818397"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-3-4" x="171.390024" y="442.818397"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-3-1" x="175.313605" y="442.818397"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#plyny-7--vakuum-p1-glyph-3-3" x="181.119165" y="442.818397"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-3-3" x="181.118777" y="442.818397"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#plyny-7--vakuum-p1-glyph-3-37" x="186.640704" y="442.818397"/>
-<use xlink:href="#plyny-7--vakuum-p1-glyph-3-23" x="189.680131" y="442.818397"/>
-<use xlink:href="#plyny-7--vakuum-p1-glyph-3-16" x="192.444009" y="442.818397"/>
-<use xlink:href="#plyny-7--vakuum-p1-glyph-3-23" x="195.207887" y="442.818397"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-3-37" x="186.640316" y="442.818397"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-3-23" x="189.679743" y="442.818397"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-3-16" x="192.443621" y="442.818397"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-3-23" x="195.2075" y="442.818397"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#plyny-7--vakuum-p1-glyph-3-22" x="201.295232" y="442.818397"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-3-22" x="201.294844" y="442.818397"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#plyny-7--vakuum-p1-glyph-3-7" x="209.583009" y="442.818397"/>
-<use xlink:href="#plyny-7--vakuum-p1-glyph-3-29" x="214.83282" y="442.818397"/>
-<use xlink:href="#plyny-7--vakuum-p1-glyph-3-36" x="220.082631" y="442.818397"/>
-<use xlink:href="#plyny-7--vakuum-p1-glyph-3-8" x="224.504597" y="442.818397"/>
-<use xlink:href="#plyny-7--vakuum-p1-glyph-3-2" x="228.926562" y="442.818397"/>
-<use xlink:href="#plyny-7--vakuum-p1-glyph-3-1" x="232.822588" y="442.818397"/>
-<use xlink:href="#plyny-7--vakuum-p1-glyph-3-22" x="238.349146" y="442.818397"/>
-<use xlink:href="#plyny-7--vakuum-p1-glyph-3-16" x="243.323408" y="442.818397"/>
-<use xlink:href="#plyny-7--vakuum-p1-glyph-3-23" x="246.087286" y="442.818397"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-3-7" x="209.582621" y="442.818397"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-3-29" x="214.832432" y="442.818397"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-3-36" x="220.082243" y="442.818397"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-3-8" x="224.504209" y="442.818397"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-3-2" x="228.926174" y="442.818397"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-3-1" x="232.8222" y="442.818397"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-3-22" x="238.348758" y="442.818397"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-3-16" x="243.32302" y="442.818397"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-3-23" x="246.086898" y="442.818397"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#plyny-7--vakuum-p1-glyph-3-7" x="252.16468" y="442.818397"/>
-<use xlink:href="#plyny-7--vakuum-p1-glyph-3-20" x="257.414491" y="442.818397"/>
-<use xlink:href="#plyny-7--vakuum-p1-glyph-3-25" x="261.836456" y="442.818397"/>
-<use xlink:href="#plyny-7--vakuum-p1-glyph-3-28" x="267.363015" y="442.818397"/>
-<use xlink:href="#plyny-7--vakuum-p1-glyph-3-17" x="272.889573" y="442.818397"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-3-7" x="252.164292" y="442.818397"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-3-20" x="257.414103" y="442.818397"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-3-25" x="261.836068" y="442.818397"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-3-28" x="267.362627" y="442.818397"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-3-17" x="272.889185" y="442.818397"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#plyny-7--vakuum-p1-glyph-3-18" x="277.032924" y="442.818397"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-3-18" x="277.032536" y="442.818397"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#plyny-7--vakuum-p1-glyph-2-12" x="285.877304" y="442.818397"/>
-<use xlink:href="#plyny-7--vakuum-p1-glyph-2-9" x="292.232906" y="442.818397"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-2-12" x="285.87261" y="442.818397"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-2-9" x="292.228212" y="442.818397"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#plyny-7--vakuum-p1-glyph-2-25" x="297.63513" y="442.818397"/>
-<use xlink:href="#plyny-7--vakuum-p1-glyph-2-5" x="303.673252" y="442.818397"/>
-<use xlink:href="#plyny-7--vakuum-p1-glyph-2-16" x="310.028854" y="442.818397"/>
-<use xlink:href="#plyny-7--vakuum-p1-glyph-2-15" x="313.207254" y="442.818397"/>
-<use xlink:href="#plyny-7--vakuum-p1-glyph-2-26" x="317.656774" y="442.818397"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-2-25" x="297.630437" y="442.818397"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-2-5" x="303.668558" y="442.818397"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-2-16" x="310.02416" y="442.818397"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-2-15" x="313.20256" y="442.818397"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-2-26" x="317.65208" y="442.818397"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#plyny-7--vakuum-p1-glyph-3-14" x="322.366924" y="442.818397"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-3-14" x="322.363971" y="442.818397"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
 <use xlink:href="#plyny-7--vakuum-p1-glyph-1-0" x="64.585448" y="454.758874"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#plyny-7--vakuum-p1-glyph-3-35" x="74.535347" y="454.758874"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-3-35" x="74.534959" y="454.758874"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#plyny-7--vakuum-p1-glyph-3-3" x="81.026857" y="454.758874"/>
-<use xlink:href="#plyny-7--vakuum-p1-glyph-3-16" x="86.001118" y="454.758874"/>
-<use xlink:href="#plyny-7--vakuum-p1-glyph-3-3" x="88.764997" y="454.758874"/>
-<use xlink:href="#plyny-7--vakuum-p1-glyph-3-9" x="93.739258" y="454.758874"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-3-3" x="81.026469" y="454.758874"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-3-16" x="86.000731" y="454.758874"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-3-3" x="88.764609" y="454.758874"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-3-9" x="93.738871" y="454.758874"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#plyny-7--vakuum-p1-glyph-3-3" x="98.710455" y="454.758874"/>
-<use xlink:href="#plyny-7--vakuum-p1-glyph-3-28" x="103.684717" y="454.758874"/>
-<use xlink:href="#plyny-7--vakuum-p1-glyph-3-16" x="109.211275" y="454.758874"/>
-<use xlink:href="#plyny-7--vakuum-p1-glyph-3-8" x="111.975154" y="454.758874"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-3-3" x="98.710068" y="454.758874"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-3-28" x="103.684329" y="454.758874"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-3-16" x="109.210888" y="454.758874"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-3-8" x="111.974766" y="454.758874"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#plyny-7--vakuum-p1-glyph-2-5" x="119.716396" y="454.758874"/>
-<use xlink:href="#plyny-7--vakuum-p1-glyph-2-6" x="126.071998" y="454.758874"/>
-<use xlink:href="#plyny-7--vakuum-p1-glyph-2-27" x="131.315818" y="454.758874"/>
-<use xlink:href="#plyny-7--vakuum-p1-glyph-2-22" x="135.828835" y="454.758874"/>
-<use xlink:href="#plyny-7--vakuum-p1-glyph-2-28" x="139.007235" y="454.758874"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-2-5" x="119.720197" y="454.758874"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-2-6" x="126.075799" y="454.758874"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-2-27" x="131.31962" y="454.758874"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-2-22" x="135.832636" y="454.758874"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#plyny-7--vakuum-p1-glyph-2-9" x="148.856397" y="454.758874"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-2-28" x="139.001086" y="454.758874"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#plyny-7--vakuum-p1-glyph-2-12" x="154.895453" y="454.758874"/>
-<use xlink:href="#plyny-7--vakuum-p1-glyph-2-12" x="161.251055" y="454.758874"/>
-<use xlink:href="#plyny-7--vakuum-p1-glyph-2-29" x="167.606657" y="454.758874"/>
-<use xlink:href="#plyny-7--vakuum-p1-glyph-2-22" x="172.850478" y="454.758874"/>
-<use xlink:href="#plyny-7--vakuum-p1-glyph-2-16" x="176.028878" y="454.758874"/>
-<use xlink:href="#plyny-7--vakuum-p1-glyph-2-15" x="179.207278" y="454.758874"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-2-9" x="148.860198" y="454.758874"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#plyny-7--vakuum-p1-glyph-3-30" x="186.970598" y="454.758874"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-2-12" x="154.899255" y="454.758874"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-2-12" x="161.254857" y="454.758874"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-2-29" x="167.610459" y="454.758874"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-2-22" x="172.854279" y="454.758874"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-2-16" x="176.032679" y="454.758874"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#plyny-7--vakuum-p1-glyph-3-22" x="195.258376" y="454.758874"/>
-<use xlink:href="#plyny-7--vakuum-p1-glyph-3-24" x="200.232638" y="454.758874"/>
-<use xlink:href="#plyny-7--vakuum-p1-glyph-3-23" x="205.759196" y="454.758874"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-2-15" x="179.201129" y="454.758874"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#plyny-7--vakuum-p1-glyph-3-33" x="211.83659" y="454.758874"/>
-<use xlink:href="#plyny-7--vakuum-p1-glyph-3-46" x="216.810852" y="454.758874"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-3-30" x="186.974115" y="454.758874"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#plyny-7--vakuum-p1-glyph-3-9" x="225.10858" y="454.758874"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-3-22" x="195.261893" y="454.758874"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-3-24" x="200.236155" y="454.758874"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-3-23" x="205.762713" y="454.758874"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#plyny-7--vakuum-p1-glyph-3-3" x="230.079777" y="454.758874"/>
-<use xlink:href="#plyny-7--vakuum-p1-glyph-3-24" x="235.054039" y="454.758874"/>
-<use xlink:href="#plyny-7--vakuum-p1-glyph-3-21" x="240.580597" y="454.758874"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-3-33" x="211.840107" y="454.758874"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-3-46" x="216.814369" y="454.758874"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#plyny-7--vakuum-p1-glyph-3-38" x="246.657991" y="454.758874"/>
-<use xlink:href="#plyny-7--vakuum-p1-glyph-3-47" x="250.526462" y="454.758874"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-3-9" x="225.102146" y="454.758874"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#plyny-7--vakuum-p1-glyph-3-24" x="258.814239" y="454.758874"/>
-<use xlink:href="#plyny-7--vakuum-p1-glyph-3-22" x="264.340797" y="454.758874"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-3-3" x="230.083294" y="454.758874"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-3-24" x="235.057556" y="454.758874"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-3-21" x="240.584114" y="454.758874"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#plyny-7--vakuum-p1-glyph-3-9" x="272.638525" y="454.758874"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-3-38" x="246.661508" y="454.758874"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-3-47" x="250.529979" y="454.758874"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#plyny-7--vakuum-p1-glyph-3-22" x="277.331109" y="454.758874"/>
-<use xlink:href="#plyny-7--vakuum-p1-glyph-3-31" x="282.30537" y="454.758874"/>
-<use xlink:href="#plyny-7--vakuum-p1-glyph-3-25" x="286.727336" y="454.758874"/>
-<use xlink:href="#plyny-7--vakuum-p1-glyph-3-10" x="292.253894" y="454.758874"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-3-24" x="258.817756" y="454.758874"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-3-22" x="264.344314" y="454.758874"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#plyny-7--vakuum-p1-glyph-3-4" x="299.989375" y="454.758874"/>
-<use xlink:href="#plyny-7--vakuum-p1-glyph-3-5" x="303.912956" y="454.758874"/>
-<use xlink:href="#plyny-7--vakuum-p1-glyph-3-2" x="307.781427" y="454.758874"/>
-<use xlink:href="#plyny-7--vakuum-p1-glyph-3-22" x="311.677453" y="454.758874"/>
-<use xlink:href="#plyny-7--vakuum-p1-glyph-3-24" x="316.651714" y="454.758874"/>
-<use xlink:href="#plyny-7--vakuum-p1-glyph-3-12" x="322.178273" y="454.758874"/>
-<use xlink:href="#plyny-7--vakuum-p1-glyph-3-42" x="326.600238" y="454.758874"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-3-9" x="272.632092" y="454.758874"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#plyny-7--vakuum-p1-glyph-3-37" x="333.792175" y="454.758874"/>
-<use xlink:href="#plyny-7--vakuum-p1-glyph-3-8" x="336.831603" y="454.758874"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-3-22" x="277.334626" y="454.758874"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-3-31" x="282.308887" y="454.758874"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-3-25" x="286.730853" y="454.758874"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-3-10" x="292.257411" y="454.758874"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#plyny-7--vakuum-p1-glyph-3-24" x="344.567084" y="454.758874"/>
-<use xlink:href="#plyny-7--vakuum-p1-glyph-3-8" x="350.093642" y="454.758874"/>
-<use xlink:href="#plyny-7--vakuum-p1-glyph-3-25" x="354.515607" y="454.758874"/>
-<use xlink:href="#plyny-7--vakuum-p1-glyph-3-3" x="360.042166" y="454.758874"/>
-<use xlink:href="#plyny-7--vakuum-p1-glyph-3-9" x="365.016427" y="454.758874"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-3-4" x="299.992892" y="454.758874"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-3-5" x="303.916473" y="454.758874"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-3-2" x="307.784944" y="454.758874"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-3-22" x="311.68097" y="454.758874"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-3-24" x="316.655231" y="454.758874"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-3-12" x="322.18179" y="454.758874"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-3-42" x="326.603755" y="454.758874"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#plyny-7--vakuum-p1-glyph-3-19" x="369.70901" y="454.758874"/>
-<use xlink:href="#plyny-7--vakuum-p1-glyph-3-20" x="374.683272" y="454.758874"/>
-<use xlink:href="#plyny-7--vakuum-p1-glyph-3-22" x="379.105238" y="454.758874"/>
-<use xlink:href="#plyny-7--vakuum-p1-glyph-3-16" x="384.079499" y="454.758874"/>
-<use xlink:href="#plyny-7--vakuum-p1-glyph-3-3" x="386.843378" y="454.758874"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-3-37" x="333.785742" y="454.758874"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-3-8" x="336.825169" y="454.758874"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#plyny-7--vakuum-p1-glyph-3-2" x="395.131155" y="454.758874"/>
-<use xlink:href="#plyny-7--vakuum-p1-glyph-3-3" x="399.027181" y="454.758874"/>
-<use xlink:href="#plyny-7--vakuum-p1-glyph-3-20" x="404.001443" y="454.758874"/>
-<use xlink:href="#plyny-7--vakuum-p1-glyph-3-5" x="408.423408" y="454.758874"/>
-<use xlink:href="#plyny-7--vakuum-p1-glyph-3-2" x="412.291879" y="454.758874"/>
-<use xlink:href="#plyny-7--vakuum-p1-glyph-3-18" x="416.187905" y="454.758874"/>
-<use xlink:href="#plyny-7--vakuum-p1-glyph-3-24" x="421.714463" y="454.758874"/>
-<use xlink:href="#plyny-7--vakuum-p1-glyph-3-3" x="427.241021" y="454.758874"/>
-<use xlink:href="#plyny-7--vakuum-p1-glyph-3-28" x="432.215283" y="454.758874"/>
-<use xlink:href="#plyny-7--vakuum-p1-glyph-3-5" x="437.741841" y="454.758874"/>
-<use xlink:href="#plyny-7--vakuum-p1-glyph-3-14" x="441.610312" y="454.758874"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-3-24" x="344.56065" y="454.758874"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-3-8" x="350.087208" y="454.758874"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-3-25" x="354.509174" y="454.758874"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-3-3" x="360.035732" y="454.758874"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-3-9" x="365.009994" y="454.758874"/>
+</g>
+<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
+<use xlink:href="#plyny-7--vakuum-p1-glyph-3-19" x="369.712527" y="454.758874"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-3-20" x="374.686789" y="454.758874"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-3-22" x="379.108755" y="454.758874"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-3-16" x="384.083016" y="454.758874"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-3-3" x="386.846895" y="454.758874"/>
+</g>
+<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
+<use xlink:href="#plyny-7--vakuum-p1-glyph-3-2" x="395.134672" y="454.758874"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-3-3" x="399.030698" y="454.758874"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-3-20" x="404.00496" y="454.758874"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-3-5" x="408.426925" y="454.758874"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-3-2" x="412.295396" y="454.758874"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-3-18" x="416.191422" y="454.758874"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-3-24" x="421.71798" y="454.758874"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-3-3" x="427.244538" y="454.758874"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-3-28" x="432.2188" y="454.758874"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-3-5" x="437.745358" y="454.758874"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-3-14" x="441.613829" y="454.758874"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
 <use xlink:href="#plyny-7--vakuum-p1-glyph-1-0" x="64.585448" y="466.699352"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#plyny-7--vakuum-p1-glyph-3-27" x="74.535347" y="466.699352"/>
-<use xlink:href="#plyny-7--vakuum-p1-glyph-3-48" x="82.134514" y="466.699352"/>
-<use xlink:href="#plyny-7--vakuum-p1-glyph-3-7" x="87.661072" y="466.699352"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-3-27" x="74.534959" y="466.699352"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-3-48" x="82.134126" y="466.699352"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-3-7" x="87.660685" y="466.699352"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#plyny-7--vakuum-p1-glyph-3-3" x="92.632269" y="466.699352"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-3-3" x="92.631882" y="466.699352"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#plyny-7--vakuum-p1-glyph-3-25" x="97.885145" y="466.699352"/>
-<use xlink:href="#plyny-7--vakuum-p1-glyph-3-49" x="103.411703" y="466.699352"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-3-25" x="97.884757" y="466.699352"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-3-49" x="103.411316" y="466.699352"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#plyny-7--vakuum-p1-glyph-2-1" x="109.491831" y="466.699352"/>
-<use xlink:href="#plyny-7--vakuum-p1-glyph-2-15" x="115.053133" y="466.699352"/>
-<use xlink:href="#plyny-7--vakuum-p1-glyph-2-4" x="119.502653" y="466.699352"/>
-<use xlink:href="#plyny-7--vakuum-p1-glyph-2-9" x="129.036655" y="466.699352"/>
-<use xlink:href="#plyny-7--vakuum-p1-glyph-2-8" x="134.757296" y="466.699352"/>
-<use xlink:href="#plyny-7--vakuum-p1-glyph-2-30" x="139.270312" y="466.699352"/>
-<use xlink:href="#plyny-7--vakuum-p1-glyph-2-13" x="142.766192" y="466.699352"/>
-<use xlink:href="#plyny-7--vakuum-p1-glyph-2-19" x="148.010013" y="466.699352"/>
-<use xlink:href="#plyny-7--vakuum-p1-glyph-2-16" x="152.721904" y="466.699352"/>
-<use xlink:href="#plyny-7--vakuum-p1-glyph-2-17" x="155.900304" y="466.699352"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-2-1" x="109.48871" y="466.699352"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-2-15" x="115.050011" y="466.699352"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-2-4" x="119.499531" y="466.699352"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-2-9" x="129.033533" y="466.699352"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-2-8" x="134.754174" y="466.699352"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-2-30" x="139.26719" y="466.699352"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-2-13" x="142.763071" y="466.699352"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-2-19" x="148.006891" y="466.699352"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-2-16" x="152.718782" y="466.699352"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-2-17" x="155.897182" y="466.699352"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#plyny-7--vakuum-p1-glyph-2-2" x="160.66637" y="466.699352"/>
-<use xlink:href="#plyny-7--vakuum-p1-glyph-2-31" x="166.704491" y="466.699352"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-2-2" x="160.663248" y="466.699352"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-2-31" x="166.701369" y="466.699352"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#plyny-7--vakuum-p1-glyph-2-15" x="176.553653" y="466.699352"/>
-<use xlink:href="#plyny-7--vakuum-p1-glyph-2-22" x="181.003173" y="466.699352"/>
-<use xlink:href="#plyny-7--vakuum-p1-glyph-2-1" x="184.181573" y="466.699352"/>
-<use xlink:href="#plyny-7--vakuum-p1-glyph-2-2" x="189.742875" y="466.699352"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-2-15" x="176.550531" y="466.699352"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-2-22" x="181.000051" y="466.699352"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-2-1" x="184.178451" y="466.699352"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-2-2" x="189.739753" y="466.699352"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#plyny-7--vakuum-p1-glyph-3-5" x="199.094852" y="466.699352"/>
-<use xlink:href="#plyny-7--vakuum-p1-glyph-3-16" x="202.963323" y="466.699352"/>
-<use xlink:href="#plyny-7--vakuum-p1-glyph-3-22" x="205.727201" y="466.699352"/>
-<use xlink:href="#plyny-7--vakuum-p1-glyph-3-36" x="210.701463" y="466.699352"/>
-<use xlink:href="#plyny-7--vakuum-p1-glyph-3-21" x="215.123429" y="466.699352"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-3-5" x="199.09139" y="466.699352"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-3-16" x="202.959861" y="466.699352"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-3-22" x="205.723739" y="466.699352"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-3-36" x="210.698001" y="466.699352"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-3-21" x="215.119966" y="466.699352"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#plyny-7--vakuum-p1-glyph-3-24" x="221.200823" y="466.699352"/>
-<use xlink:href="#plyny-7--vakuum-p1-glyph-3-22" x="226.727381" y="466.699352"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-3-24" x="221.19736" y="466.699352"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-3-22" x="226.723918" y="466.699352"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#plyny-7--vakuum-p1-glyph-3-9" x="235.015158" y="466.699352"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-3-9" x="235.021646" y="466.699352"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#plyny-7--vakuum-p1-glyph-3-3" x="239.996306" y="466.699352"/>
-<use xlink:href="#plyny-7--vakuum-p1-glyph-3-28" x="244.970568" y="466.699352"/>
-<use xlink:href="#plyny-7--vakuum-p1-glyph-3-16" x="250.497126" y="466.699352"/>
-<use xlink:href="#plyny-7--vakuum-p1-glyph-3-8" x="253.261004" y="466.699352"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-3-3" x="239.992843" y="466.699352"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-3-28" x="244.967105" y="466.699352"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-3-16" x="250.493663" y="466.699352"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-3-8" x="253.257541" y="466.699352"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#plyny-7--vakuum-p1-glyph-3-20" x="260.996485" y="466.699352"/>
-<use xlink:href="#plyny-7--vakuum-p1-glyph-3-7" x="265.418451" y="466.699352"/>
-<use xlink:href="#plyny-7--vakuum-p1-glyph-3-24" x="270.668262" y="466.699352"/>
-<use xlink:href="#plyny-7--vakuum-p1-glyph-3-12" x="276.19482" y="466.699352"/>
-<use xlink:href="#plyny-7--vakuum-p1-glyph-3-37" x="280.616785" y="466.699352"/>
-<use xlink:href="#plyny-7--vakuum-p1-glyph-3-50" x="283.656212" y="466.699352"/>
-<use xlink:href="#plyny-7--vakuum-p1-glyph-3-9" x="287.579793" y="466.699352"/>
-<use xlink:href="#plyny-7--vakuum-p1-glyph-3-28" x="292.829604" y="466.699352"/>
-<use xlink:href="#plyny-7--vakuum-p1-glyph-3-6" x="298.356162" y="466.699352"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-3-20" x="260.993023" y="466.699352"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-3-7" x="265.414988" y="466.699352"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-3-24" x="270.664799" y="466.699352"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-3-12" x="276.191357" y="466.699352"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-3-37" x="280.613322" y="466.699352"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-3-50" x="283.65275" y="466.699352"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-3-9" x="287.576331" y="466.699352"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-3-28" x="292.826142" y="466.699352"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-3-6" x="298.3527" y="466.699352"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#plyny-7--vakuum-p1-glyph-3-28" x="304.433556" y="466.699352"/>
-<use xlink:href="#plyny-7--vakuum-p1-glyph-3-7" x="309.960114" y="466.699352"/>
-<use xlink:href="#plyny-7--vakuum-p1-glyph-3-24" x="315.209925" y="466.699352"/>
-<use xlink:href="#plyny-7--vakuum-p1-glyph-3-23" x="320.736484" y="466.699352"/>
-<use xlink:href="#plyny-7--vakuum-p1-glyph-3-5" x="323.500362" y="466.699352"/>
-<use xlink:href="#plyny-7--vakuum-p1-glyph-3-13" x="327.368833" y="466.699352"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-3-28" x="304.430094" y="466.699352"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-3-7" x="309.956652" y="466.699352"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#plyny-7--vakuum-p1-glyph-3-24" x="334.578374" y="466.699352"/>
-<use xlink:href="#plyny-7--vakuum-p1-glyph-3-8" x="340.104933" y="466.699352"/>
-<use xlink:href="#plyny-7--vakuum-p1-glyph-3-24" x="344.526898" y="466.699352"/>
-<use xlink:href="#plyny-7--vakuum-p1-glyph-3-21" x="350.053456" y="466.699352"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-3-24" x="315.216413" y="466.699352"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-3-23" x="320.742972" y="466.699352"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#plyny-7--vakuum-p1-glyph-3-1" x="356.140801" y="466.699352"/>
-<use xlink:href="#plyny-7--vakuum-p1-glyph-3-2" x="361.667359" y="466.699352"/>
-<use xlink:href="#plyny-7--vakuum-p1-glyph-3-3" x="365.563385" y="466.699352"/>
-<use xlink:href="#plyny-7--vakuum-p1-glyph-3-5" x="370.537646" y="466.699352"/>
-<use xlink:href="#plyny-7--vakuum-p1-glyph-3-23" x="374.406117" y="466.699352"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-3-5" x="323.496899" y="466.699352"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-3-13" x="327.36537" y="466.699352"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#plyny-7--vakuum-p1-glyph-3-36" x="380.483511" y="466.699352"/>
-<use xlink:href="#plyny-7--vakuum-p1-glyph-3-8" x="384.905477" y="466.699352"/>
-<use xlink:href="#plyny-7--vakuum-p1-glyph-3-11" x="389.327442" y="466.699352"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-3-24" x="334.584862" y="466.699352"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-3-8" x="340.11142" y="466.699352"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-3-24" x="344.533386" y="466.699352"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-3-21" x="350.059944" y="466.699352"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#plyny-7--vakuum-p1-glyph-3-28" x="397.339264" y="466.699352"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-3-1" x="356.137338" y="466.699352"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-3-2" x="361.663896" y="466.699352"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-3-3" x="365.559922" y="466.699352"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-3-5" x="370.534184" y="466.699352"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-3-23" x="374.402655" y="466.699352"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#plyny-7--vakuum-p1-glyph-3-5" x="406.179338" y="466.699352"/>
-<use xlink:href="#plyny-7--vakuum-p1-glyph-3-16" x="410.047809" y="466.699352"/>
-<use xlink:href="#plyny-7--vakuum-p1-glyph-3-22" x="412.811687" y="466.699352"/>
-<use xlink:href="#plyny-7--vakuum-p1-glyph-3-36" x="417.785949" y="466.699352"/>
-<use xlink:href="#plyny-7--vakuum-p1-glyph-3-23" x="422.207915" y="466.699352"/>
-<use xlink:href="#plyny-7--vakuum-p1-glyph-3-5" x="424.971793" y="466.699352"/>
-<use xlink:href="#plyny-7--vakuum-p1-glyph-3-14" x="428.840264" y="466.699352"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-3-36" x="380.480049" y="466.699352"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-3-8" x="384.902014" y="466.699352"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-3-11" x="389.323979" y="466.699352"/>
+</g>
+<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
+<use xlink:href="#plyny-7--vakuum-p1-glyph-3-28" x="397.335802" y="466.699352"/>
+</g>
+<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
+<use xlink:href="#plyny-7--vakuum-p1-glyph-3-5" x="406.185826" y="466.699352"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-3-16" x="410.054297" y="466.699352"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-3-22" x="412.818175" y="466.699352"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-3-36" x="417.792437" y="466.699352"/>
+</g>
+<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
+<use xlink:href="#plyny-7--vakuum-p1-glyph-3-23" x="422.204452" y="466.699352"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-3-5" x="424.96833" y="466.699352"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-3-14" x="428.836801" y="466.699352"/>
 </g>
 <g fill="rgb(16.471863%, 42.74292%, 67.059326%)" fill-opacity="1">
 <use xlink:href="#plyny-7--vakuum-p1-glyph-5-24" x="56.624131" y="493.945214"/>
@@ -2665,497 +2683,507 @@
 <use xlink:href="#plyny-7--vakuum-p1-glyph-1-0" x="64.585448" y="617.834535"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#plyny-7--vakuum-p1-glyph-2-0" x="74.535347" y="617.834535"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-2-0" x="74.534959" y="617.834535"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#plyny-7--vakuum-p1-glyph-2-28" x="82.229947" y="617.834535"/>
-<use xlink:href="#plyny-7--vakuum-p1-glyph-2-8" x="88.268069" y="617.834535"/>
-<use xlink:href="#plyny-7--vakuum-p1-glyph-2-1" x="92.781085" y="617.834535"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-2-28" x="82.22956" y="617.834535"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-2-8" x="88.267681" y="617.834535"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-2-1" x="92.780697" y="617.834535"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#plyny-7--vakuum-p1-glyph-2-25" x="98.023971" y="617.834535"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-2-25" x="98.023583" y="617.834535"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#plyny-7--vakuum-p1-glyph-2-1" x="103.42526" y="617.834535"/>
-<use xlink:href="#plyny-7--vakuum-p1-glyph-2-14" x="108.986561" y="617.834535"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-2-1" x="103.424872" y="617.834535"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-2-14" x="108.986174" y="617.834535"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#plyny-7--vakuum-p1-glyph-3-30" x="117.389226" y="617.834535"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-3-30" x="117.394121" y="617.834535"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#plyny-7--vakuum-p1-glyph-3-7" x="125.677004" y="617.834535"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-3-7" x="125.681899" y="617.834535"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#plyny-7--vakuum-p1-glyph-3-8" x="130.658151" y="617.834535"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-3-8" x="130.653096" y="617.834535"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-3-24" x="135.075061" y="617.834535"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#plyny-7--vakuum-p1-glyph-3-24" x="135.070166" y="617.834535"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-3-5" x="140.323006" y="617.834535"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-3-23" x="144.191477" y="617.834535"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-3-16" x="146.955355" y="617.834535"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-3-19" x="149.719233" y="617.834535"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-3-5" x="154.693495" y="617.834535"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-3-3" x="158.561965" y="617.834535"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-3-2" x="163.536227" y="617.834535"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#plyny-7--vakuum-p1-glyph-3-5" x="140.328061" y="617.834535"/>
-<use xlink:href="#plyny-7--vakuum-p1-glyph-3-23" x="144.196532" y="617.834535"/>
-<use xlink:href="#plyny-7--vakuum-p1-glyph-3-16" x="146.96041" y="617.834535"/>
-<use xlink:href="#plyny-7--vakuum-p1-glyph-3-19" x="149.724288" y="617.834535"/>
-<use xlink:href="#plyny-7--vakuum-p1-glyph-3-5" x="154.69855" y="617.834535"/>
-<use xlink:href="#plyny-7--vakuum-p1-glyph-3-3" x="158.567021" y="617.834535"/>
-<use xlink:href="#plyny-7--vakuum-p1-glyph-3-2" x="163.541283" y="617.834535"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-3-4" x="170.745769" y="617.834535"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-3-24" x="174.66935" y="617.834535"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-3-21" x="180.195908" y="617.834535"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-3-31" x="182.959786" y="617.834535"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-3-21" x="187.381751" y="617.834535"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#plyny-7--vakuum-p1-glyph-3-4" x="170.750824" y="617.834535"/>
-<use xlink:href="#plyny-7--vakuum-p1-glyph-3-24" x="174.674405" y="617.834535"/>
-<use xlink:href="#plyny-7--vakuum-p1-glyph-3-21" x="180.200963" y="617.834535"/>
-<use xlink:href="#plyny-7--vakuum-p1-glyph-3-31" x="182.964841" y="617.834535"/>
-<use xlink:href="#plyny-7--vakuum-p1-glyph-3-21" x="187.386807" y="617.834535"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-3-5" x="193.469096" y="617.834535"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-3-16" x="197.337567" y="617.834535"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-3-22" x="200.101445" y="617.834535"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-3-9" x="205.075707" y="617.834535"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#plyny-7--vakuum-p1-glyph-3-5" x="193.464201" y="617.834535"/>
-<use xlink:href="#plyny-7--vakuum-p1-glyph-3-16" x="197.332672" y="617.834535"/>
-<use xlink:href="#plyny-7--vakuum-p1-glyph-3-22" x="200.09655" y="617.834535"/>
-<use xlink:href="#plyny-7--vakuum-p1-glyph-3-9" x="205.070812" y="617.834535"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-3-28" x="213.639033" y="617.834535"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-3-7" x="219.165592" y="617.834535"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-3-24" x="224.415403" y="617.834535"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-3-23" x="229.941961" y="617.834535"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-3-5" x="232.705839" y="617.834535"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-3-13" x="236.57431" y="617.834535"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-3-6" x="240.470336" y="617.834535"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#plyny-7--vakuum-p1-glyph-3-28" x="213.634138" y="617.834535"/>
-<use xlink:href="#plyny-7--vakuum-p1-glyph-3-7" x="219.160697" y="617.834535"/>
-<use xlink:href="#plyny-7--vakuum-p1-glyph-3-24" x="224.410508" y="617.834535"/>
-<use xlink:href="#plyny-7--vakuum-p1-glyph-3-23" x="229.937066" y="617.834535"/>
-<use xlink:href="#plyny-7--vakuum-p1-glyph-3-5" x="232.700944" y="617.834535"/>
-<use xlink:href="#plyny-7--vakuum-p1-glyph-3-13" x="236.569415" y="617.834535"/>
-<use xlink:href="#plyny-7--vakuum-p1-glyph-3-6" x="240.465441" y="617.834535"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-3-22" x="246.54773" y="617.834535"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-3-5" x="251.521991" y="617.834535"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-3-11" x="255.390462" y="617.834535"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-3-3" x="263.680899" y="617.834535"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-3-4" x="268.655161" y="617.834535"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-3-45" x="272.578741" y="617.834535"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-3-10" x="275.618169" y="617.834535"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-3-2" x="280.040134" y="617.834535"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-3-23" x="283.93616" y="617.834535"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-3-17" x="286.700038" y="617.834535"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#plyny-7--vakuum-p1-glyph-3-22" x="246.552785" y="617.834535"/>
-<use xlink:href="#plyny-7--vakuum-p1-glyph-3-5" x="251.527047" y="617.834535"/>
-<use xlink:href="#plyny-7--vakuum-p1-glyph-3-11" x="255.395518" y="617.834535"/>
-<use xlink:href="#plyny-7--vakuum-p1-glyph-3-3" x="263.685954" y="617.834535"/>
-<use xlink:href="#plyny-7--vakuum-p1-glyph-3-4" x="268.660216" y="617.834535"/>
-<use xlink:href="#plyny-7--vakuum-p1-glyph-3-45" x="272.583797" y="617.834535"/>
-<use xlink:href="#plyny-7--vakuum-p1-glyph-3-10" x="275.623224" y="617.834535"/>
-<use xlink:href="#plyny-7--vakuum-p1-glyph-3-2" x="280.045189" y="617.834535"/>
-<use xlink:href="#plyny-7--vakuum-p1-glyph-3-23" x="283.941215" y="617.834535"/>
-<use xlink:href="#plyny-7--vakuum-p1-glyph-3-17" x="286.705093" y="617.834535"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-3-9" x="290.843389" y="617.834535"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-3-26" x="296.0932" y="617.834535"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#plyny-7--vakuum-p1-glyph-3-9" x="290.848445" y="617.834535"/>
-<use xlink:href="#plyny-7--vakuum-p1-glyph-3-26" x="296.098256" y="617.834535"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-3-5" x="304.666478" y="617.834535"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-3-16" x="308.534949" y="617.834535"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-3-22" x="311.298827" y="617.834535"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-3-9" x="316.273089" y="617.834535"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#plyny-7--vakuum-p1-glyph-3-5" x="304.661583" y="617.834535"/>
-<use xlink:href="#plyny-7--vakuum-p1-glyph-3-16" x="308.530054" y="617.834535"/>
-<use xlink:href="#plyny-7--vakuum-p1-glyph-3-22" x="311.293932" y="617.834535"/>
-<use xlink:href="#plyny-7--vakuum-p1-glyph-3-9" x="316.268193" y="617.834535"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-3-24" x="324.836415" y="617.834535"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-3-22" x="330.362974" y="617.834535"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-3-5" x="335.337235" y="617.834535"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-3-16" x="339.205706" y="617.834535"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-3-22" x="341.969584" y="617.834535"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-3-36" x="346.943846" y="617.834535"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-3-21" x="351.365812" y="617.834535"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#plyny-7--vakuum-p1-glyph-3-24" x="324.83152" y="617.834535"/>
-<use xlink:href="#plyny-7--vakuum-p1-glyph-3-22" x="330.358078" y="617.834535"/>
-<use xlink:href="#plyny-7--vakuum-p1-glyph-3-5" x="335.33234" y="617.834535"/>
-<use xlink:href="#plyny-7--vakuum-p1-glyph-3-16" x="339.200811" y="617.834535"/>
-<use xlink:href="#plyny-7--vakuum-p1-glyph-3-22" x="341.964689" y="617.834535"/>
-<use xlink:href="#plyny-7--vakuum-p1-glyph-3-36" x="346.938951" y="617.834535"/>
-<use xlink:href="#plyny-7--vakuum-p1-glyph-3-21" x="351.360917" y="617.834535"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-3-1" x="357.443205" y="617.834535"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-3-2" x="362.969764" y="617.834535"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-3-22" x="366.86579" y="617.834535"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-3-17" x="371.840051" y="617.834535"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#plyny-7--vakuum-p1-glyph-3-1" x="357.43831" y="617.834535"/>
-<use xlink:href="#plyny-7--vakuum-p1-glyph-3-2" x="362.964869" y="617.834535"/>
-<use xlink:href="#plyny-7--vakuum-p1-glyph-3-22" x="366.860894" y="617.834535"/>
-<use xlink:href="#plyny-7--vakuum-p1-glyph-3-17" x="371.835156" y="617.834535"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-3-18" x="375.983403" y="617.834535"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#plyny-7--vakuum-p1-glyph-3-18" x="375.988458" y="617.834535"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-3-25" x="384.823477" y="617.834535"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-3-3" x="390.350035" y="617.834535"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#plyny-7--vakuum-p1-glyph-3-25" x="384.828532" y="617.834535"/>
-<use xlink:href="#plyny-7--vakuum-p1-glyph-3-3" x="390.35509" y="617.834535"/>
-</g>
-<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#plyny-7--vakuum-p1-glyph-3-7" x="395.050738" y="617.834535"/>
-<use xlink:href="#plyny-7--vakuum-p1-glyph-3-24" x="400.300549" y="617.834535"/>
-<use xlink:href="#plyny-7--vakuum-p1-glyph-3-23" x="405.827107" y="617.834535"/>
-<use xlink:href="#plyny-7--vakuum-p1-glyph-3-5" x="408.590986" y="617.834535"/>
-<use xlink:href="#plyny-7--vakuum-p1-glyph-3-13" x="412.459457" y="617.834535"/>
-<use xlink:href="#plyny-7--vakuum-p1-glyph-3-14" x="416.355482" y="617.834535"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-3-7" x="395.055633" y="617.834535"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-3-24" x="400.305444" y="617.834535"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-3-23" x="405.832003" y="617.834535"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-3-5" x="408.595881" y="617.834535"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-3-13" x="412.464352" y="617.834535"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-3-14" x="416.360377" y="617.834535"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
 <use xlink:href="#plyny-7--vakuum-p1-glyph-1-0" x="64.585448" y="629.775012"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#plyny-7--vakuum-p1-glyph-2-21" x="74.535347" y="629.775012"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-2-21" x="74.534959" y="629.775012"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#plyny-7--vakuum-p1-glyph-2-6" x="81.538678" y="629.775012"/>
-<use xlink:href="#plyny-7--vakuum-p1-glyph-2-19" x="86.782499" y="629.775012"/>
-<use xlink:href="#plyny-7--vakuum-p1-glyph-2-4" x="91.49439" y="629.775012"/>
-<use xlink:href="#plyny-7--vakuum-p1-glyph-2-9" x="101.028392" y="629.775012"/>
-<use xlink:href="#plyny-7--vakuum-p1-glyph-2-8" x="106.749033" y="629.775012"/>
-<use xlink:href="#plyny-7--vakuum-p1-glyph-2-2" x="111.262049" y="629.775012"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-2-6" x="81.538291" y="629.775012"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-2-19" x="86.782111" y="629.775012"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-2-4" x="91.494002" y="629.775012"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-2-9" x="101.028004" y="629.775012"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-2-8" x="106.748645" y="629.775012"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-2-2" x="111.261661" y="629.775012"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#plyny-7--vakuum-p1-glyph-2-1" x="116.663339" y="629.775012"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-2-1" x="116.662951" y="629.775012"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#plyny-7--vakuum-p1-glyph-3-30" x="125.541311" y="629.775012"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-3-30" x="125.537768" y="629.775012"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#plyny-7--vakuum-p1-glyph-3-11" x="133.829089" y="629.775012"/>
-<use xlink:href="#plyny-7--vakuum-p1-glyph-3-8" x="142.119525" y="629.775012"/>
-<use xlink:href="#plyny-7--vakuum-p1-glyph-3-20" x="146.541491" y="629.775012"/>
-<use xlink:href="#plyny-7--vakuum-p1-glyph-3-23" x="150.963456" y="629.775012"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-3-11" x="133.835496" y="629.775012"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-3-8" x="142.125932" y="629.775012"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#plyny-7--vakuum-p1-glyph-3-4" x="157.04085" y="629.775012"/>
-<use xlink:href="#plyny-7--vakuum-p1-glyph-3-5" x="160.964431" y="629.775012"/>
-<use xlink:href="#plyny-7--vakuum-p1-glyph-3-12" x="164.832902" y="629.775012"/>
-<use xlink:href="#plyny-7--vakuum-p1-glyph-3-24" x="169.254867" y="629.775012"/>
-<use xlink:href="#plyny-7--vakuum-p1-glyph-3-22" x="174.781425" y="629.775012"/>
-<use xlink:href="#plyny-7--vakuum-p1-glyph-3-11" x="179.755687" y="629.775012"/>
-<use xlink:href="#plyny-7--vakuum-p1-glyph-3-23" x="188.046123" y="629.775012"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-3-20" x="146.537947" y="629.775012"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-3-23" x="150.959913" y="629.775012"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#plyny-7--vakuum-p1-glyph-3-37" x="194.123517" y="629.775012"/>
-<use xlink:href="#plyny-7--vakuum-p1-glyph-3-8" x="197.162945" y="629.775012"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-3-4" x="157.047257" y="629.775012"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-3-5" x="160.970838" y="629.775012"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-3-12" x="164.839309" y="629.775012"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-3-24" x="169.261274" y="629.775012"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-3-22" x="174.787832" y="629.775012"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-3-11" x="179.762094" y="629.775012"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-3-23" x="188.05253" y="629.775012"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#plyny-7--vakuum-p1-glyph-3-7" x="204.908376" y="629.775012"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-3-37" x="194.129924" y="629.775012"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-3-8" x="197.169352" y="629.775012"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#plyny-7--vakuum-p1-glyph-3-22" x="209.600959" y="629.775012"/>
-<use xlink:href="#plyny-7--vakuum-p1-glyph-3-9" x="214.575221" y="629.775012"/>
-<use xlink:href="#plyny-7--vakuum-p1-glyph-3-28" x="219.825032" y="629.775012"/>
-<use xlink:href="#plyny-7--vakuum-p1-glyph-3-28" x="225.35159" y="629.775012"/>
-<use xlink:href="#plyny-7--vakuum-p1-glyph-3-11" x="230.878149" y="629.775012"/>
-<use xlink:href="#plyny-7--vakuum-p1-glyph-3-6" x="239.168585" y="629.775012"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-3-7" x="204.904833" y="629.775012"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#plyny-7--vakuum-p1-glyph-3-24" x="245.245979" y="629.775012"/>
-<use xlink:href="#plyny-7--vakuum-p1-glyph-3-8" x="250.772537" y="629.775012"/>
-<use xlink:href="#plyny-7--vakuum-p1-glyph-3-1" x="255.194502" y="629.775012"/>
-<use xlink:href="#plyny-7--vakuum-p1-glyph-3-2" x="260.721061" y="629.775012"/>
-<use xlink:href="#plyny-7--vakuum-p1-glyph-3-3" x="264.617086" y="629.775012"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-3-22" x="209.607366" y="629.775012"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-3-9" x="214.581628" y="629.775012"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-3-28" x="219.831439" y="629.775012"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-3-28" x="225.357997" y="629.775012"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-3-11" x="230.884556" y="629.775012"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-3-6" x="239.174992" y="629.775012"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#plyny-7--vakuum-p1-glyph-3-17" x="269.869962" y="629.775012"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-3-24" x="245.252386" y="629.775012"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-3-8" x="250.778944" y="629.775012"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-3-1" x="255.200909" y="629.775012"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-3-2" x="260.727468" y="629.775012"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-3-3" x="264.623493" y="629.775012"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#plyny-7--vakuum-p1-glyph-3-18" x="274.013314" y="629.775012"/>
-<use xlink:href="#plyny-7--vakuum-p1-glyph-3-19" x="279.539872" y="629.775012"/>
-<use xlink:href="#plyny-7--vakuum-p1-glyph-3-20" x="284.514134" y="629.775012"/>
-<use xlink:href="#plyny-7--vakuum-p1-glyph-3-21" x="288.936099" y="629.775012"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-3-17" x="269.876369" y="629.775012"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#plyny-7--vakuum-p1-glyph-3-37" x="295.013493" y="629.775012"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-3-18" x="274.019721" y="629.775012"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-3-19" x="279.546279" y="629.775012"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-3-20" x="284.520541" y="629.775012"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-3-21" x="288.942506" y="629.775012"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#plyny-7--vakuum-p1-glyph-3-21" x="298.062871" y="629.775012"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-3-37" x="295.0199" y="629.775012"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-3-21" x="298.059327" y="629.775012"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-3-11" x="300.823205" y="629.775012"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#plyny-7--vakuum-p1-glyph-3-11" x="300.816798" y="629.775012"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-3-5" x="312.427157" y="629.775012"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-3-8" x="316.295628" y="629.775012"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-3-1" x="320.717594" y="629.775012"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-3-16" x="326.244152" y="629.775012"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-3-3" x="329.00803" y="629.775012"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#plyny-7--vakuum-p1-glyph-3-5" x="312.430701" y="629.775012"/>
-<use xlink:href="#plyny-7--vakuum-p1-glyph-3-8" x="316.299172" y="629.775012"/>
-<use xlink:href="#plyny-7--vakuum-p1-glyph-3-1" x="320.721137" y="629.775012"/>
-<use xlink:href="#plyny-7--vakuum-p1-glyph-3-16" x="326.247695" y="629.775012"/>
-<use xlink:href="#plyny-7--vakuum-p1-glyph-3-3" x="329.011574" y="629.775012"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-3-38" x="337.295808" y="629.775012"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-3-7" x="341.164279" y="629.775012"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#plyny-7--vakuum-p1-glyph-3-38" x="337.299351" y="629.775012"/>
-<use xlink:href="#plyny-7--vakuum-p1-glyph-3-7" x="341.167822" y="629.775012"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-3-22" x="345.866812" y="629.775012"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-3-9" x="350.841074" y="629.775012"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-3-28" x="356.090885" y="629.775012"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-3-28" x="361.617443" y="629.775012"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-3-11" x="367.144001" y="629.775012"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#plyny-7--vakuum-p1-glyph-3-22" x="345.860405" y="629.775012"/>
-<use xlink:href="#plyny-7--vakuum-p1-glyph-3-9" x="350.834667" y="629.775012"/>
-<use xlink:href="#plyny-7--vakuum-p1-glyph-3-28" x="356.084478" y="629.775012"/>
-<use xlink:href="#plyny-7--vakuum-p1-glyph-3-28" x="361.611036" y="629.775012"/>
-<use xlink:href="#plyny-7--vakuum-p1-glyph-3-11" x="367.137594" y="629.775012"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-3-24" x="378.747954" y="629.775012"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-3-8" x="384.274512" y="629.775012"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-3-7" x="388.696477" y="629.775012"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#plyny-7--vakuum-p1-glyph-3-24" x="378.751497" y="629.775012"/>
-<use xlink:href="#plyny-7--vakuum-p1-glyph-3-8" x="384.278055" y="629.775012"/>
-<use xlink:href="#plyny-7--vakuum-p1-glyph-3-7" x="388.700021" y="629.775012"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-3-8" x="393.667674" y="629.775012"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-3-25" x="398.08964" y="629.775012"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-3-8" x="403.616198" y="629.775012"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#plyny-7--vakuum-p1-glyph-3-8" x="393.671218" y="629.775012"/>
-<use xlink:href="#plyny-7--vakuum-p1-glyph-3-25" x="398.093183" y="629.775012"/>
-<use xlink:href="#plyny-7--vakuum-p1-glyph-3-8" x="403.619741" y="629.775012"/>
-</g>
-<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#plyny-7--vakuum-p1-glyph-3-5" x="411.355222" y="629.775012"/>
-<use xlink:href="#plyny-7--vakuum-p1-glyph-3-8" x="415.223693" y="629.775012"/>
-<use xlink:href="#plyny-7--vakuum-p1-glyph-3-1" x="419.645659" y="629.775012"/>
-<use xlink:href="#plyny-7--vakuum-p1-glyph-3-16" x="425.172217" y="629.775012"/>
-<use xlink:href="#plyny-7--vakuum-p1-glyph-3-3" x="427.936095" y="629.775012"/>
-<use xlink:href="#plyny-7--vakuum-p1-glyph-3-42" x="432.910357" y="629.775012"/>
-<use xlink:href="#plyny-7--vakuum-p1-glyph-3-14" x="436.778828" y="629.775012"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-3-5" x="411.351679" y="629.775012"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-3-8" x="415.22015" y="629.775012"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-3-1" x="419.642115" y="629.775012"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-3-16" x="425.168674" y="629.775012"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-3-3" x="427.932552" y="629.775012"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-3-42" x="432.906813" y="629.775012"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-3-14" x="436.775284" y="629.775012"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
 <use xlink:href="#plyny-7--vakuum-p1-glyph-1-0" x="64.585448" y="641.71549"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#plyny-7--vakuum-p1-glyph-2-32" x="74.535347" y="641.71549"/>
-<use xlink:href="#plyny-7--vakuum-p1-glyph-2-11" x="81.527108" y="641.71549"/>
-<use xlink:href="#plyny-7--vakuum-p1-glyph-2-19" x="87.088409" y="641.71549"/>
-<use xlink:href="#plyny-7--vakuum-p1-glyph-2-9" x="91.8003" y="641.71549"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-2-32" x="74.534959" y="641.71549"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-2-11" x="81.52672" y="641.71549"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-2-19" x="87.088022" y="641.71549"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-2-9" x="91.799913" y="641.71549"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#plyny-7--vakuum-p1-glyph-2-25" x="97.202525" y="641.71549"/>
-<use xlink:href="#plyny-7--vakuum-p1-glyph-2-2" x="103.240646" y="641.71549"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-2-25" x="97.202137" y="641.71549"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-2-2" x="103.240259" y="641.71549"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#plyny-7--vakuum-p1-glyph-2-1" x="108.641936" y="641.71549"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-2-1" x="108.641548" y="641.71549"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#plyny-7--vakuum-p1-glyph-3-30" x="117.519068" y="641.71549"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-3-30" x="117.516365" y="641.71549"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#plyny-7--vakuum-p1-glyph-3-32" x="125.806846" y="641.71549"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-3-32" x="125.814093" y="641.71549"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#plyny-7--vakuum-p1-glyph-3-8" x="131.612018" y="641.71549"/>
-<use xlink:href="#plyny-7--vakuum-p1-glyph-3-20" x="136.033983" y="641.71549"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-3-8" x="131.609315" y="641.71549"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-3-20" x="136.03128" y="641.71549"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#plyny-7--vakuum-p1-glyph-3-7" x="143.769465" y="641.71549"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-3-7" x="143.766761" y="641.71549"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#plyny-7--vakuum-p1-glyph-3-22" x="148.471998" y="641.71549"/>
-<use xlink:href="#plyny-7--vakuum-p1-glyph-3-9" x="153.44626" y="641.71549"/>
-<use xlink:href="#plyny-7--vakuum-p1-glyph-3-28" x="158.696071" y="641.71549"/>
-<use xlink:href="#plyny-7--vakuum-p1-glyph-3-22" x="164.222629" y="641.71549"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-3-22" x="148.469295" y="641.71549"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-3-9" x="153.443557" y="641.71549"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-3-28" x="158.693368" y="641.71549"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-3-22" x="164.219926" y="641.71549"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#plyny-7--vakuum-p1-glyph-3-32" x="172.510407" y="641.71549"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-3-32" x="172.507704" y="641.71549"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#plyny-7--vakuum-p1-glyph-3-29" x="177.758351" y="641.71549"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-3-29" x="177.755648" y="641.71549"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#plyny-7--vakuum-p1-glyph-3-4" x="186.331628" y="641.71549"/>
-<use xlink:href="#plyny-7--vakuum-p1-glyph-3-8" x="190.255209" y="641.71549"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-3-4" x="186.328925" y="641.71549"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-3-8" x="190.252506" y="641.71549"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#plyny-7--vakuum-p1-glyph-3-7" x="197.99069" y="641.71549"/>
-<use xlink:href="#plyny-7--vakuum-p1-glyph-3-16" x="203.240501" y="641.71549"/>
-<use xlink:href="#plyny-7--vakuum-p1-glyph-3-19" x="206.004379" y="641.71549"/>
-<use xlink:href="#plyny-7--vakuum-p1-glyph-3-9" x="210.978641" y="641.71549"/>
-<use xlink:href="#plyny-7--vakuum-p1-glyph-3-24" x="216.228452" y="641.71549"/>
-<use xlink:href="#plyny-7--vakuum-p1-glyph-3-3" x="221.75501" y="641.71549"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-3-7" x="197.987987" y="641.71549"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-3-16" x="203.237798" y="641.71549"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-3-19" x="206.001676" y="641.71549"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-3-9" x="210.975938" y="641.71549"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-3-24" x="216.225749" y="641.71549"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-3-3" x="221.752307" y="641.71549"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#plyny-7--vakuum-p1-glyph-3-4" x="230.042788" y="641.71549"/>
-<use xlink:href="#plyny-7--vakuum-p1-glyph-3-1" x="233.966369" y="641.71549"/>
-<use xlink:href="#plyny-7--vakuum-p1-glyph-3-19" x="239.492927" y="641.71549"/>
-<use xlink:href="#plyny-7--vakuum-p1-glyph-3-16" x="244.467189" y="641.71549"/>
-<use xlink:href="#plyny-7--vakuum-p1-glyph-3-23" x="247.231067" y="641.71549"/>
-<use xlink:href="#plyny-7--vakuum-p1-glyph-3-16" x="249.994945" y="641.71549"/>
-<use xlink:href="#plyny-7--vakuum-p1-glyph-3-3" x="252.758823" y="641.71549"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-3-4" x="230.040085" y="641.71549"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-3-1" x="233.963665" y="641.71549"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-3-19" x="239.490224" y="641.71549"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-3-16" x="244.464485" y="641.71549"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-3-23" x="247.228364" y="641.71549"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-3-16" x="249.992242" y="641.71549"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-3-3" x="252.75612" y="641.71549"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#plyny-7--vakuum-p1-glyph-3-38" x="261.046601" y="641.71549"/>
-<use xlink:href="#plyny-7--vakuum-p1-glyph-3-9" x="264.915072" y="641.71549"/>
-<use xlink:href="#plyny-7--vakuum-p1-glyph-3-29" x="270.164883" y="641.71549"/>
-<use xlink:href="#plyny-7--vakuum-p1-glyph-3-4" x="275.414693" y="641.71549"/>
-<use xlink:href="#plyny-7--vakuum-p1-glyph-3-16" x="279.338274" y="641.71549"/>
-<use xlink:href="#plyny-7--vakuum-p1-glyph-3-21" x="282.102152" y="641.71549"/>
-<use xlink:href="#plyny-7--vakuum-p1-glyph-3-9" x="284.866031" y="641.71549"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-3-38" x="261.043897" y="641.71549"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-3-9" x="264.912368" y="641.71549"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#plyny-7--vakuum-p1-glyph-3-32" x="293.439308" y="641.71549"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-3-29" x="270.17213" y="641.71549"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-3-4" x="275.421941" y="641.71549"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-3-16" x="279.345522" y="641.71549"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-3-21" x="282.1094" y="641.71549"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-3-9" x="284.873278" y="641.71549"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#plyny-7--vakuum-p1-glyph-3-29" x="298.687252" y="641.71549"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-3-32" x="293.436605" y="641.71549"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#plyny-7--vakuum-p1-glyph-3-20" x="307.250579" y="641.71549"/>
-<use xlink:href="#plyny-7--vakuum-p1-glyph-3-1" x="311.672544" y="641.71549"/>
-<use xlink:href="#plyny-7--vakuum-p1-glyph-3-48" x="317.199102" y="641.71549"/>
-<use xlink:href="#plyny-7--vakuum-p1-glyph-3-4" x="322.725661" y="641.71549"/>
-<use xlink:href="#plyny-7--vakuum-p1-glyph-3-3" x="326.649241" y="641.71549"/>
-<use xlink:href="#plyny-7--vakuum-p1-glyph-3-32" x="331.623503" y="641.71549"/>
-<use xlink:href="#plyny-7--vakuum-p1-glyph-3-23" x="337.150061" y="641.71549"/>
-<use xlink:href="#plyny-7--vakuum-p1-glyph-3-16" x="339.91394" y="641.71549"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-3-29" x="298.684549" y="641.71549"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#plyny-7--vakuum-p1-glyph-3-18" x="345.991333" y="641.71549"/>
-<use xlink:href="#plyny-7--vakuum-p1-glyph-3-3" x="351.517892" y="641.71549"/>
-<use xlink:href="#plyny-7--vakuum-p1-glyph-3-13" x="356.492153" y="641.71549"/>
-<use xlink:href="#plyny-7--vakuum-p1-glyph-3-8" x="360.388179" y="641.71549"/>
-<use xlink:href="#plyny-7--vakuum-p1-glyph-3-24" x="364.810145" y="641.71549"/>
-<use xlink:href="#plyny-7--vakuum-p1-glyph-3-21" x="370.336703" y="641.71549"/>
-<use xlink:href="#plyny-7--vakuum-p1-glyph-3-42" x="373.100581" y="641.71549"/>
-<use xlink:href="#plyny-7--vakuum-p1-glyph-3-14" x="376.969052" y="641.71549"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-3-20" x="307.247876" y="641.71549"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-3-1" x="311.669841" y="641.71549"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-3-48" x="317.196399" y="641.71549"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-3-4" x="322.722957" y="641.71549"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-3-3" x="326.646538" y="641.71549"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-3-32" x="331.6208" y="641.71549"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-3-23" x="337.147358" y="641.71549"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-3-16" x="339.911236" y="641.71549"/>
+</g>
+<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
+<use xlink:href="#plyny-7--vakuum-p1-glyph-3-18" x="345.998581" y="641.71549"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-3-3" x="351.525139" y="641.71549"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-3-13" x="356.499401" y="641.71549"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-3-8" x="360.395427" y="641.71549"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-3-24" x="364.817392" y="641.71549"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-3-21" x="370.34395" y="641.71549"/>
+</g>
+<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
+<use xlink:href="#plyny-7--vakuum-p1-glyph-3-42" x="373.097878" y="641.71549"/>
+</g>
+<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
+<use xlink:href="#plyny-7--vakuum-p1-glyph-3-14" x="376.976299" y="641.71549"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
 <use xlink:href="#plyny-7--vakuum-p1-glyph-1-0" x="64.585448" y="653.656966"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#plyny-7--vakuum-p1-glyph-2-0" x="74.535347" y="653.656966"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-2-0" x="74.534959" y="653.656966"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#plyny-7--vakuum-p1-glyph-2-6" x="82.229947" y="653.656966"/>
-<use xlink:href="#plyny-7--vakuum-p1-glyph-2-8" x="87.473768" y="653.656966"/>
-<use xlink:href="#plyny-7--vakuum-p1-glyph-2-4" x="91.986785" y="653.656966"/>
-<use xlink:href="#plyny-7--vakuum-p1-glyph-2-24" x="101.520786" y="653.656966"/>
-<use xlink:href="#plyny-7--vakuum-p1-glyph-2-19" x="104.699186" y="653.656966"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-2-6" x="82.22956" y="653.656966"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-2-8" x="87.47338" y="653.656966"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-2-4" x="91.986397" y="653.656966"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-2-24" x="101.520399" y="653.656966"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-2-19" x="104.698799" y="653.656966"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#plyny-7--vakuum-p1-glyph-3-30" x="112.725898" y="653.656966"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-3-30" x="112.724205" y="653.656966"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#plyny-7--vakuum-p1-glyph-3-4" x="121.013676" y="653.656966"/>
-<use xlink:href="#plyny-7--vakuum-p1-glyph-3-9" x="124.937256" y="653.656966"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-3-4" x="121.011983" y="653.656966"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-3-9" x="124.935564" y="653.656966"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#plyny-7--vakuum-p1-glyph-3-3" x="129.918404" y="653.656966"/>
-<use xlink:href="#plyny-7--vakuum-p1-glyph-3-2" x="134.892666" y="653.656966"/>
-<use xlink:href="#plyny-7--vakuum-p1-glyph-3-3" x="138.788692" y="653.656966"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-3-3" x="129.916711" y="653.656966"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-3-2" x="134.890973" y="653.656966"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-3-3" x="138.786999" y="653.656966"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#plyny-7--vakuum-p1-glyph-3-7" x="147.076469" y="653.656966"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-3-7" x="147.074777" y="653.656966"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#plyny-7--vakuum-p1-glyph-3-22" x="151.769052" y="653.656966"/>
-<use xlink:href="#plyny-7--vakuum-p1-glyph-3-9" x="156.743314" y="653.656966"/>
-<use xlink:href="#plyny-7--vakuum-p1-glyph-3-28" x="161.993125" y="653.656966"/>
-<use xlink:href="#plyny-7--vakuum-p1-glyph-3-28" x="167.519683" y="653.656966"/>
-<use xlink:href="#plyny-7--vakuum-p1-glyph-3-11" x="173.046241" y="653.656966"/>
-<use xlink:href="#plyny-7--vakuum-p1-glyph-3-6" x="181.336678" y="653.656966"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-3-22" x="151.77731" y="653.656966"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#plyny-7--vakuum-p1-glyph-3-9" x="187.424022" y="653.656966"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-3-9" x="156.741621" y="653.656966"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#plyny-7--vakuum-p1-glyph-3-3" x="192.395219" y="653.656966"/>
-<use xlink:href="#plyny-7--vakuum-p1-glyph-3-4" x="197.369481" y="653.656966"/>
-<use xlink:href="#plyny-7--vakuum-p1-glyph-3-11" x="201.293062" y="653.656966"/>
-<use xlink:href="#plyny-7--vakuum-p1-glyph-3-3" x="209.583498" y="653.656966"/>
-<use xlink:href="#plyny-7--vakuum-p1-glyph-3-24" x="214.55776" y="653.656966"/>
-<use xlink:href="#plyny-7--vakuum-p1-glyph-3-22" x="220.084318" y="653.656966"/>
-<use xlink:href="#plyny-7--vakuum-p1-glyph-3-28" x="225.05858" y="653.656966"/>
-<use xlink:href="#plyny-7--vakuum-p1-glyph-3-5" x="230.585138" y="653.656966"/>
-<use xlink:href="#plyny-7--vakuum-p1-glyph-3-23" x="234.453609" y="653.656966"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-3-28" x="162.001383" y="653.656966"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-3-28" x="167.527941" y="653.656966"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-3-11" x="173.054499" y="653.656966"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-3-6" x="181.344936" y="653.656966"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#plyny-7--vakuum-p1-glyph-3-1" x="240.531003" y="653.656966"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-3-9" x="187.42233" y="653.656966"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#plyny-7--vakuum-p1-glyph-3-3" x="246.336175" y="653.656966"/>
-<use xlink:href="#plyny-7--vakuum-p1-glyph-3-5" x="251.310437" y="653.656966"/>
-<use xlink:href="#plyny-7--vakuum-p1-glyph-3-13" x="255.178908" y="653.656966"/>
-<use xlink:href="#plyny-7--vakuum-p1-glyph-3-8" x="259.074934" y="653.656966"/>
-<use xlink:href="#plyny-7--vakuum-p1-glyph-3-32" x="263.496899" y="653.656966"/>
-<use xlink:href="#plyny-7--vakuum-p1-glyph-3-28" x="269.023457" y="653.656966"/>
-<use xlink:href="#plyny-7--vakuum-p1-glyph-3-37" x="274.550016" y="653.656966"/>
-<use xlink:href="#plyny-7--vakuum-p1-glyph-3-21" x="277.589443" y="653.656966"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-3-3" x="192.393527" y="653.656966"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-3-4" x="197.367788" y="653.656966"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-3-11" x="201.291369" y="653.656966"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-3-3" x="209.581806" y="653.656966"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-3-24" x="214.556067" y="653.656966"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-3-22" x="220.082626" y="653.656966"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-3-28" x="225.056887" y="653.656966"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-3-5" x="230.583446" y="653.656966"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-3-23" x="234.451916" y="653.656966"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#plyny-7--vakuum-p1-glyph-3-4" x="283.666837" y="653.656966"/>
-<use xlink:href="#plyny-7--vakuum-p1-glyph-3-9" x="287.590417" y="653.656966"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-3-1" x="240.52931" y="653.656966"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#plyny-7--vakuum-p1-glyph-3-22" x="292.292951" y="653.656966"/>
-<use xlink:href="#plyny-7--vakuum-p1-glyph-3-45" x="297.267213" y="653.656966"/>
-<use xlink:href="#plyny-7--vakuum-p1-glyph-3-22" x="300.30664" y="653.656966"/>
-<use xlink:href="#plyny-7--vakuum-p1-glyph-3-24" x="305.280902" y="653.656966"/>
-<use xlink:href="#plyny-7--vakuum-p1-glyph-3-25" x="310.80746" y="653.656966"/>
-<use xlink:href="#plyny-7--vakuum-p1-glyph-3-2" x="316.334018" y="653.656966"/>
-<use xlink:href="#plyny-7--vakuum-p1-glyph-3-29" x="320.230044" y="653.656966"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-3-3" x="246.334483" y="653.656966"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-3-5" x="251.308744" y="653.656966"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-3-13" x="255.177215" y="653.656966"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-3-8" x="259.073241" y="653.656966"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-3-32" x="263.495207" y="653.656966"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-3-28" x="269.021765" y="653.656966"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-3-37" x="274.548323" y="653.656966"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-3-21" x="277.58775" y="653.656966"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#plyny-7--vakuum-p1-glyph-3-14" x="324.644013" y="653.656966"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-3-4" x="283.665144" y="653.656966"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-3-9" x="287.588725" y="653.656966"/>
+</g>
+<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
+<use xlink:href="#plyny-7--vakuum-p1-glyph-3-22" x="292.291259" y="653.656966"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-3-45" x="297.26552" y="653.656966"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-3-22" x="300.304948" y="653.656966"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-3-24" x="305.279209" y="653.656966"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-3-25" x="310.805768" y="653.656966"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-3-2" x="316.332326" y="653.656966"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-3-29" x="320.228352" y="653.656966"/>
+</g>
+<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
+<use xlink:href="#plyny-7--vakuum-p1-glyph-3-14" x="324.652271" y="653.656966"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
 <use xlink:href="#plyny-7--vakuum-p1-glyph-1-0" x="64.585448" y="665.597443"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#plyny-7--vakuum-p1-glyph-2-33" x="74.535347" y="665.597443"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-2-33" x="74.534959" y="665.597443"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#plyny-7--vakuum-p1-glyph-2-9" x="83.18426" y="665.597443"/>
-<use xlink:href="#plyny-7--vakuum-p1-glyph-2-5" x="88.904901" y="665.597443"/>
-<use xlink:href="#plyny-7--vakuum-p1-glyph-2-34" x="95.260502" y="665.597443"/>
-<use xlink:href="#plyny-7--vakuum-p1-glyph-2-6" x="100.344984" y="665.597443"/>
-<use xlink:href="#plyny-7--vakuum-p1-glyph-2-19" x="105.588805" y="665.597443"/>
-<use xlink:href="#plyny-7--vakuum-p1-glyph-2-25" x="110.300696" y="665.597443"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-2-9" x="83.183872" y="665.597443"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-2-5" x="88.904513" y="665.597443"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-2-34" x="95.260115" y="665.597443"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-2-6" x="100.344596" y="665.597443"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-2-19" x="105.588417" y="665.597443"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-2-25" x="110.300308" y="665.597443"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#plyny-7--vakuum-p1-glyph-2-9" x="116.020401" y="665.597443"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-2-9" x="116.020013" y="665.597443"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#plyny-7--vakuum-p1-glyph-2-25" x="121.422626" y="665.597443"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-2-25" x="121.422238" y="665.597443"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#plyny-7--vakuum-p1-glyph-2-11" x="126.823915" y="665.597443"/>
-<use xlink:href="#plyny-7--vakuum-p1-glyph-2-5" x="132.385217" y="665.597443"/>
-<use xlink:href="#plyny-7--vakuum-p1-glyph-2-24" x="138.740818" y="665.597443"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-2-11" x="126.823527" y="665.597443"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-2-5" x="132.384829" y="665.597443"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-2-24" x="138.740431" y="665.597443"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#plyny-7--vakuum-p1-glyph-2-35" x="145.730259" y="665.597443"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-2-35" x="145.729871" y="665.597443"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#plyny-7--vakuum-p1-glyph-2-9" x="152.404277" y="665.597443"/>
-<use xlink:href="#plyny-7--vakuum-p1-glyph-2-15" x="158.124917" y="665.597443"/>
-<use xlink:href="#plyny-7--vakuum-p1-glyph-2-19" x="162.574438" y="665.597443"/>
-<use xlink:href="#plyny-7--vakuum-p1-glyph-2-1" x="167.286329" y="665.597443"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-2-9" x="152.403889" y="665.597443"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-2-15" x="158.12453" y="665.597443"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-2-19" x="162.57405" y="665.597443"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-2-1" x="167.285941" y="665.597443"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#plyny-7--vakuum-p1-glyph-2-25" x="172.529214" y="665.597443"/>
-<use xlink:href="#plyny-7--vakuum-p1-glyph-2-16" x="178.567336" y="665.597443"/>
-<use xlink:href="#plyny-7--vakuum-p1-glyph-2-5" x="181.745736" y="665.597443"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-2-25" x="172.528826" y="665.597443"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-2-16" x="178.566948" y="665.597443"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-2-5" x="181.745348" y="665.597443"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#plyny-7--vakuum-p1-glyph-3-30" x="191.418189" y="665.597443"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-3-30" x="191.414465" y="665.597443"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#plyny-7--vakuum-p1-glyph-3-7" x="199.705967" y="665.597443"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-3-7" x="199.712193" y="665.597443"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#plyny-7--vakuum-p1-glyph-3-4" x="208.279244" y="665.597443"/>
-<use xlink:href="#plyny-7--vakuum-p1-glyph-3-19" x="212.202825" y="665.597443"/>
-<use xlink:href="#plyny-7--vakuum-p1-glyph-3-36" x="217.177086" y="665.597443"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-3-4" x="208.27552" y="665.597443"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-3-19" x="212.199101" y="665.597443"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-3-36" x="217.173363" y="665.597443"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#plyny-7--vakuum-p1-glyph-3-9" x="221.320438" y="665.597443"/>
-<use xlink:href="#plyny-7--vakuum-p1-glyph-3-28" x="226.570249" y="665.597443"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-3-9" x="221.316714" y="665.597443"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-3-28" x="226.566525" y="665.597443"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#plyny-7--vakuum-p1-glyph-3-32" x="235.410323" y="665.597443"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-3-32" x="235.406599" y="665.597443"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#plyny-7--vakuum-p1-glyph-3-8" x="241.215495" y="665.597443"/>
-<use xlink:href="#plyny-7--vakuum-p1-glyph-3-20" x="245.63746" y="665.597443"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-3-8" x="241.211771" y="665.597443"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-3-20" x="245.633737" y="665.597443"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#plyny-7--vakuum-p1-glyph-3-7" x="253.372942" y="665.597443"/>
-<use xlink:href="#plyny-7--vakuum-p1-glyph-3-20" x="258.622753" y="665.597443"/>
-<use xlink:href="#plyny-7--vakuum-p1-glyph-3-25" x="263.044718" y="665.597443"/>
-<use xlink:href="#plyny-7--vakuum-p1-glyph-3-28" x="268.571276" y="665.597443"/>
-<use xlink:href="#plyny-7--vakuum-p1-glyph-3-17" x="274.097834" y="665.597443"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-3-7" x="253.369218" y="665.597443"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-3-20" x="258.619029" y="665.597443"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-3-25" x="263.040994" y="665.597443"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-3-28" x="268.567552" y="665.597443"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-3-17" x="274.094111" y="665.597443"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#plyny-7--vakuum-p1-glyph-3-18" x="278.241186" y="665.597443"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-3-18" x="278.247413" y="665.597443"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#plyny-7--vakuum-p1-glyph-3-28" x="283.48913" y="665.597443"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-3-28" x="283.495357" y="665.597443"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#plyny-7--vakuum-p1-glyph-3-37" x="292.339155" y="665.597443"/>
-<use xlink:href="#plyny-7--vakuum-p1-glyph-3-21" x="295.378582" y="665.597443"/>
-<use xlink:href="#plyny-7--vakuum-p1-glyph-3-25" x="298.14246" y="665.597443"/>
-<use xlink:href="#plyny-7--vakuum-p1-glyph-3-16" x="303.669018" y="665.597443"/>
-<use xlink:href="#plyny-7--vakuum-p1-glyph-3-3" x="306.432896" y="665.597443"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-3-37" x="292.335431" y="665.597443"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-3-21" x="295.374858" y="665.597443"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-3-25" x="298.138736" y="665.597443"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-3-16" x="303.665294" y="665.597443"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-3-3" x="306.429173" y="665.597443"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#plyny-7--vakuum-p1-glyph-3-25" x="314.720674" y="665.597443"/>
-<use xlink:href="#plyny-7--vakuum-p1-glyph-3-10" x="320.247232" y="665.597443"/>
-<use xlink:href="#plyny-7--vakuum-p1-glyph-3-16" x="324.669197" y="665.597443"/>
-<use xlink:href="#plyny-7--vakuum-p1-glyph-3-8" x="327.433076" y="665.597443"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-3-25" x="314.71695" y="665.597443"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-3-10" x="320.243508" y="665.597443"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-3-16" x="324.665474" y="665.597443"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-3-8" x="327.429352" y="665.597443"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#plyny-7--vakuum-p1-glyph-3-7" x="335.168557" y="665.597443"/>
-<use xlink:href="#plyny-7--vakuum-p1-glyph-3-29" x="340.418368" y="665.597443"/>
-<use xlink:href="#plyny-7--vakuum-p1-glyph-3-25" x="345.668179" y="665.597443"/>
-<use xlink:href="#plyny-7--vakuum-p1-glyph-3-2" x="351.194737" y="665.597443"/>
-<use xlink:href="#plyny-7--vakuum-p1-glyph-3-31" x="355.090763" y="665.597443"/>
-<use xlink:href="#plyny-7--vakuum-p1-glyph-3-21" x="359.512728" y="665.597443"/>
-<use xlink:href="#plyny-7--vakuum-p1-glyph-3-14" x="362.276606" y="665.597443"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-3-7" x="335.164833" y="665.597443"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-3-29" x="340.414644" y="665.597443"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-3-25" x="345.664455" y="665.597443"/>
+</g>
+<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
+<use xlink:href="#plyny-7--vakuum-p1-glyph-3-2" x="351.200964" y="665.597443"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-3-31" x="355.09699" y="665.597443"/>
+</g>
+<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
+<use xlink:href="#plyny-7--vakuum-p1-glyph-3-21" x="359.509004" y="665.597443"/>
+<use xlink:href="#plyny-7--vakuum-p1-glyph-3-14" x="362.272883" y="665.597443"/>
 </g>
 </svg>

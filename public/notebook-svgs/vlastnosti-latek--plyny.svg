@@ -487,13 +487,13 @@
 <mask id="vlastnosti-latek--plyny-p1-mask-22">
 <use xlink:href="#vlastnosti-latek--plyny-p1-source-1119"/>
 </mask>
-<image id="vlastnosti-latek--plyny-p1-source-1165" x="0" y="0" width="32" height="55" xlink:href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACAAAAA3CAAAAABIwhcLAAAAAmJLR0QA/4ePzL8AAADESURBVDiNvVTLDsMwCIvR/v+X2WGNeBhCq0nl0hY7mFBgLTZV94ECD24maPRLjZtlQsazhJIbAx4JWvhAeBJFwunaGPD16fTYqAKv2aNKhjRBBFcHX1J42OjGRok7htS4saTB4V/q85cINW02aRO4wvQRsCMMv3nKQTehbSaZGunONc+GvyX2XPS3mCK8QTgP7AOJtl5zqW+3XKchx8Wjvxz8xFIK0uu70Wuy0LUQx5/WDcqNEPC8YcK+QHHG5x8emWPuL3QwMUyo0E1gAAAAAElFTkSuQmCC"/>
+<image id="vlastnosti-latek--plyny-p1-source-1241" x="0" y="0" width="32" height="55" xlink:href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACAAAAA3CAAAAABIwhcLAAAAAmJLR0QA/4ePzL8AAADESURBVDiNvVTLDsMwCIvR/v+X2WGNeBhCq0nl0hY7mFBgLTZV94ECD24maPRLjZtlQsazhJIbAx4JWvhAeBJFwunaGPD16fTYqAKv2aNKhjRBBFcHX1J42OjGRok7htS4saTB4V/q85cINW02aRO4wvQRsCMMv3nKQTehbSaZGunONc+GvyX2XPS3mCK8QTgP7AOJtl5zqW+3XKchx8Wjvxz8xFIK0uu70Wuy0LUQx5/WDcqNEPC8YcK+QHHG5x8emWPuL3QwMUyo0E1gAAAAAElFTkSuQmCC"/>
 <mask id="vlastnosti-latek--plyny-p1-mask-23">
-<use xlink:href="#vlastnosti-latek--plyny-p1-source-1165"/>
+<use xlink:href="#vlastnosti-latek--plyny-p1-source-1241"/>
 </mask>
-<image id="vlastnosti-latek--plyny-p1-source-1211" x="0" y="0" width="41" height="58" xlink:href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACkAAAA6CAAAAAAISS8fAAAAAmJLR0QA/4ePzL8AAACDSURBVEiJ7ZbBDsAgCEOL8f9/ubtsCzBkbIk3elJ4kZogUQAAIABAkGgyy2qNKviBFOBy+eLzTBZutMNnk03mmlEw7OyApFpJQvI+i5b1PgmI6NpckNTmLDrWoNOogr66BDuGZCJLZqNhe4f0XGqyyc2knVLuyZmwPP825sPxp3qdPADq2hV45oaIawAAAABJRU5ErkJggg=="/>
+<image id="vlastnosti-latek--plyny-p1-source-1249" x="0" y="0" width="41" height="58" xlink:href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACkAAAA6CAAAAAAISS8fAAAAAmJLR0QA/4ePzL8AAACDSURBVEiJ7ZbBDsAgCEOL8f9/ubtsCzBkbIk3elJ4kZogUQAAIABAkGgyy2qNKviBFOBy+eLzTBZutMNnk03mmlEw7OyApFpJQvI+i5b1PgmI6NpckNTmLDrWoNOogr66BDuGZCJLZqNhe4f0XGqyyc2knVLuyZmwPP825sPxp3qdPADq2hV45oaIawAAAABJRU5ErkJggg=="/>
 <mask id="vlastnosti-latek--plyny-p1-mask-24">
-<use xlink:href="#vlastnosti-latek--plyny-p1-source-1211"/>
+<use xlink:href="#vlastnosti-latek--plyny-p1-source-1249"/>
 </mask>
 <image id="vlastnosti-latek--plyny-p1-source-1257" x="0" y="0" width="37" height="39" xlink:href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACUAAAAnCAAAAACtPd7UAAAAAmJLR0QA/4ePzL8AAACWSURBVDiN1ZRRDoAgDENb7n/n+SO4jQ40MTHux9k9WxQiEcp6wyBTMnnCxHDufWeLZ8Y1Q1HRCVljCXmVNeT0hvQBJNr6jbC6tLazAsx5LYunlQpEz+E9r1ep3RsCgH2wrn9TxTaHerjbeqNsUPtI3j6rqE/rGDQ9Tz5X4rx+C2SR6UROioAe/r+SXfL2IWn9lG0Ao34A0XkmPX+oaiQAAAAASUVORK5CYII="/>
 <mask id="vlastnosti-latek--plyny-p1-mask-25">
@@ -930,245 +930,241 @@
 <use xlink:href="#vlastnosti-latek--plyny-p1-glyph-1-0" x="64.585448" y="102.210658"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-0" x="74.535347" y="102.210658"/>
-<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-1" x="82.272289" y="102.210658"/>
-<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-2" x="86.694254" y="102.210658"/>
-<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-3" x="92.220812" y="102.210658"/>
-<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-4" x="97.195074" y="102.210658"/>
-<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-5" x="101.61704" y="102.210658"/>
-<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-6" x="107.143598" y="102.210658"/>
-<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-7" x="110.183025" y="102.210658"/>
-<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-8" x="114.604991" y="102.210658"/>
-<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-7" x="122.895427" y="102.210658"/>
+<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-0" x="74.534959" y="102.210658"/>
+<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-1" x="82.271901" y="102.210658"/>
+<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-2" x="86.693866" y="102.210658"/>
+<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-3" x="92.220425" y="102.210658"/>
+<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-4" x="97.194686" y="102.210658"/>
+<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-5" x="101.616652" y="102.210658"/>
+<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-6" x="107.14321" y="102.210658"/>
+<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-7" x="110.182637" y="102.210658"/>
+<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-8" x="114.604603" y="102.210658"/>
+<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-7" x="122.895039" y="102.210658"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-6" x="130.630908" y="102.210658"/>
-<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-7" x="133.670335" y="102.210658"/>
+<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-6" x="130.63052" y="102.210658"/>
+<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-7" x="133.669948" y="102.210658"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-9" x="141.405816" y="102.210658"/>
-<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-10" x="146.932375" y="102.210658"/>
-<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-11" x="149.696253" y="102.210658"/>
-<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-8" x="153.619834" y="102.210658"/>
-<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-7" x="161.91027" y="102.210658"/>
-<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-2" x="166.332235" y="102.210658"/>
-<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-7" x="171.858794" y="102.210658"/>
-<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-8" x="176.280759" y="102.210658"/>
+<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-9" x="141.405429" y="102.210658"/>
+<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-10" x="146.931987" y="102.210658"/>
+<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-11" x="149.695865" y="102.210658"/>
+<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-8" x="153.619446" y="102.210658"/>
+<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-7" x="161.909882" y="102.210658"/>
+<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-2" x="166.331848" y="102.210658"/>
+<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-7" x="171.858406" y="102.210658"/>
+<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-8" x="176.280371" y="102.210658"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-3-0" x="187.888482" y="102.210658"/>
+<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-3-0" x="187.884323" y="102.210658"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-12" x="197.083299" y="102.210658"/>
-<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-1" x="200.95177" y="102.210658"/>
+<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-12" x="197.087638" y="102.210658"/>
+<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-1" x="200.956109" y="102.210658"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-3" x="208.687251" y="102.210658"/>
-<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-2" x="213.661513" y="102.210658"/>
-<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-13" x="219.188071" y="102.210658"/>
-<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-14" x="224.162333" y="102.210658"/>
-<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-15" x="226.926211" y="102.210658"/>
-<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-16" x="229.690089" y="102.210658"/>
+<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-3" x="208.69159" y="102.210658"/>
+<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-2" x="213.665852" y="102.210658"/>
+<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-13" x="219.19241" y="102.210658"/>
+<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-14" x="224.166672" y="102.210658"/>
+<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-15" x="226.93055" y="102.210658"/>
+<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-16" x="229.694428" y="102.210658"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-17" x="233.833441" y="102.210658"/>
+<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-17" x="233.83778" y="102.210658"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-18" x="238.814588" y="102.210658"/>
+<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-18" x="238.808977" y="102.210658"/>
+<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-19" x="243.230942" y="102.210658"/>
+<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-20" x="248.7575" y="102.210658"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-19" x="243.226603" y="102.210658"/>
+<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-4-0" x="257.045278" y="102.210658"/>
+<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-4-1" x="261.62179" y="102.210658"/>
+<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-4-2" x="266.706272" y="102.210658"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-20" x="248.763112" y="102.210658"/>
-</g>
-<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-4-0" x="257.048367" y="102.210658"/>
-<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-4-1" x="261.624879" y="102.210658"/>
-<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-4-2" x="266.709361" y="102.210658"/>
-</g>
-<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-21" x="271.593676" y="102.210658"/>
-<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-22" x="275.462147" y="102.210658"/>
+<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-21" x="271.589558" y="102.210658"/>
+<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-22" x="275.458029" y="102.210658"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
 <use xlink:href="#vlastnosti-latek--plyny-p1-glyph-1-0" x="64.585448" y="114.151136"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-23" x="74.535347" y="114.151136"/>
-<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-7" x="81.99674" y="114.151136"/>
-<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-8" x="86.418705" y="114.151136"/>
-<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-3" x="94.709141" y="114.151136"/>
+<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-23" x="74.534959" y="114.151136"/>
+<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-7" x="81.996352" y="114.151136"/>
+<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-8" x="86.418317" y="114.151136"/>
+<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-3" x="94.708754" y="114.151136"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-6" x="100.230681" y="114.151136"/>
-<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-10" x="103.270108" y="114.151136"/>
+<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-6" x="100.230293" y="114.151136"/>
+<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-10" x="103.26972" y="114.151136"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-11" x="109.357452" y="114.151136"/>
-<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-24" x="113.281033" y="114.151136"/>
-<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-25" x="117.149504" y="114.151136"/>
-<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-14" x="122.123766" y="114.151136"/>
-<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-26" x="124.887644" y="114.151136"/>
+<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-11" x="109.357064" y="114.151136"/>
+<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-24" x="113.280645" y="114.151136"/>
+<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-25" x="117.149116" y="114.151136"/>
+<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-14" x="122.123378" y="114.151136"/>
+<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-26" x="124.887256" y="114.151136"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-24" x="133.450971" y="114.151136"/>
-<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-27" x="137.319442" y="114.151136"/>
+<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-24" x="133.450583" y="114.151136"/>
+<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-27" x="137.319054" y="114.151136"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-3" x="142.012025" y="114.151136"/>
-<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-28" x="146.986286" y="114.151136"/>
+<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-3" x="142.011637" y="114.151136"/>
+<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-28" x="146.985899" y="114.151136"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-3" x="154.205779" y="114.151136"/>
-<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-2" x="159.18004" y="114.151136"/>
-<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-15" x="164.706599" y="114.151136"/>
+<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-3" x="154.205391" y="114.151136"/>
+<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-2" x="159.179653" y="114.151136"/>
+<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-15" x="164.706211" y="114.151136"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-11" x="170.783993" y="114.151136"/>
-<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-24" x="174.707573" y="114.151136"/>
-<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-25" x="178.576044" y="114.151136"/>
-<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-14" x="183.550306" y="114.151136"/>
-<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-26" x="186.314184" y="114.151136"/>
+<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-11" x="170.783605" y="114.151136"/>
+<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-24" x="174.707185" y="114.151136"/>
+<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-25" x="178.575656" y="114.151136"/>
+<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-14" x="183.549918" y="114.151136"/>
+<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-26" x="186.313796" y="114.151136"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-20" x="194.877511" y="114.151136"/>
-<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-29" x="199.851773" y="114.151136"/>
+<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-20" x="194.877123" y="114.151136"/>
+<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-29" x="199.851385" y="114.151136"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-6" x="205.935559" y="114.151136"/>
-<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-7" x="208.974986" y="114.151136"/>
-<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-8" x="213.396951" y="114.151136"/>
-<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-22" x="221.687388" y="114.151136"/>
+<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-6" x="205.935171" y="114.151136"/>
+<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-7" x="208.974598" y="114.151136"/>
+<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-8" x="213.396564" y="114.151136"/>
+<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-22" x="221.687" y="114.151136"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
 <use xlink:href="#vlastnosti-latek--plyny-p1-glyph-1-0" x="64.585448" y="126.091613"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-30" x="74.535347" y="126.091613"/>
-<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-31" x="81.99674" y="126.091613"/>
-<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-32" x="86.418705" y="126.091613"/>
-<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-33" x="91.945263" y="126.091613"/>
+<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-30" x="74.534959" y="126.091613"/>
+<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-31" x="81.996352" y="126.091613"/>
+<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-32" x="86.418317" y="126.091613"/>
+<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-33" x="91.944875" y="126.091613"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-27" x="100.50859" y="126.091613"/>
-<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-33" x="105.758401" y="126.091613"/>
-<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-9" x="111.008212" y="126.091613"/>
-<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-14" x="116.53477" y="126.091613"/>
-<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-2" x="119.298648" y="126.091613"/>
-<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-10" x="124.825207" y="126.091613"/>
+<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-27" x="100.508202" y="126.091613"/>
+<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-33" x="105.758013" y="126.091613"/>
+<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-9" x="111.007824" y="126.091613"/>
+<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-14" x="116.534382" y="126.091613"/>
+<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-2" x="119.29826" y="126.091613"/>
+<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-10" x="124.824819" y="126.091613"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-16" x="130.912551" y="126.091613"/>
+<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-16" x="130.912163" y="126.091613"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-7" x="135.324566" y="126.091613"/>
-<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-14" x="139.746531" y="126.091613"/>
-<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-26" x="142.510409" y="126.091613"/>
+<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-7" x="135.324178" y="126.091613"/>
+<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-14" x="139.746143" y="126.091613"/>
+<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-26" x="142.510021" y="126.091613"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-9" x="151.083687" y="126.091613"/>
-<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-28" x="156.610245" y="126.091613"/>
-<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-20" x="160.506271" y="126.091613"/>
-<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-11" x="165.480532" y="126.091613"/>
-<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-24" x="169.404113" y="126.091613"/>
-<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-20" x="173.272584" y="126.091613"/>
-<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-28" x="178.246846" y="126.091613"/>
-<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-34" x="182.142872" y="126.091613"/>
+<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-9" x="151.083299" y="126.091613"/>
+<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-28" x="156.609857" y="126.091613"/>
+<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-20" x="160.505883" y="126.091613"/>
+<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-11" x="165.480145" y="126.091613"/>
+<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-24" x="169.403725" y="126.091613"/>
+<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-20" x="173.272196" y="126.091613"/>
+<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-28" x="178.246458" y="126.091613"/>
+<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-34" x="182.142484" y="126.091613"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-17" x="188.220266" y="126.091613"/>
-<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-24" x="193.470077" y="126.091613"/>
-<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-7" x="197.338548" y="126.091613"/>
-<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-28" x="201.760513" y="126.091613"/>
-<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-26" x="205.656539" y="126.091613"/>
+<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-17" x="188.219878" y="126.091613"/>
+<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-24" x="193.469689" y="126.091613"/>
+<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-7" x="197.33816" y="126.091613"/>
+<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-28" x="201.760125" y="126.091613"/>
+<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-26" x="205.656151" y="126.091613"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-8" x="214.219866" y="126.091613"/>
-<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-3" x="222.510302" y="126.091613"/>
+<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-8" x="214.219478" y="126.091613"/>
+<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-3" x="222.509914" y="126.091613"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-6" x="228.041792" y="126.091613"/>
-<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-10" x="231.081219" y="126.091613"/>
+<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-6" x="228.041404" y="126.091613"/>
+<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-10" x="231.080831" y="126.091613"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-17" x="237.158613" y="126.091613"/>
+<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-17" x="237.158225" y="126.091613"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-32" x="245.72194" y="126.091613"/>
-<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-15" x="251.248498" y="126.091613"/>
-<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-11" x="254.012376" y="126.091613"/>
-<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-9" x="257.935957" y="126.091613"/>
+<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-32" x="245.721552" y="126.091613"/>
+<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-15" x="251.24811" y="126.091613"/>
+<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-11" x="254.011988" y="126.091613"/>
+<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-9" x="257.935569" y="126.091613"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-20" x="263.741129" y="126.091613"/>
-<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-1" x="268.715391" y="126.091613"/>
-<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-15" x="273.137356" y="126.091613"/>
-<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-16" x="275.901234" y="126.091613"/>
-<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-15" x="280.3232" y="126.091613"/>
-<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-22" x="283.087078" y="126.091613"/>
+<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-20" x="263.740741" y="126.091613"/>
+<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-1" x="268.715003" y="126.091613"/>
+<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-15" x="273.136968" y="126.091613"/>
+<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-16" x="275.900846" y="126.091613"/>
+<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-15" x="280.322812" y="126.091613"/>
+<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-22" x="283.08669" y="126.091613"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
 <use xlink:href="#vlastnosti-latek--plyny-p1-glyph-1-0" x="64.585448" y="138.032091"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-35" x="74.535347" y="138.032091"/>
-<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-9" x="80.061905" y="138.032091"/>
+<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-35" x="74.534959" y="138.032091"/>
+<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-9" x="80.061517" y="138.032091"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-20" x="85.867077" y="138.032091"/>
-<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-14" x="90.841339" y="138.032091"/>
-<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-7" x="93.605217" y="138.032091"/>
-<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-4" x="98.027183" y="138.032091"/>
-<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-2" x="102.449148" y="138.032091"/>
-<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-36" x="107.975706" y="138.032091"/>
+<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-20" x="85.866689" y="138.032091"/>
+<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-14" x="90.840951" y="138.032091"/>
+<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-7" x="93.604829" y="138.032091"/>
+<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-4" x="98.026795" y="138.032091"/>
+<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-2" x="102.44876" y="138.032091"/>
+<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-36" x="107.975318" y="138.032091"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-11" x="115.711187" y="138.032091"/>
+<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-11" x="115.7108" y="138.032091"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-17" x="122.948284" y="138.032091"/>
+<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-17" x="122.947896" y="138.032091"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-3" x="127.650818" y="138.032091"/>
-<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-9" x="132.625079" y="138.032091"/>
-<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-3" x="138.151638" y="138.032091"/>
-<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-14" x="143.125899" y="138.032091"/>
-<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-15" x="145.889777" y="138.032091"/>
+<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-3" x="127.65043" y="138.032091"/>
+<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-9" x="132.624692" y="138.032091"/>
+<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-3" x="138.15125" y="138.032091"/>
+<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-14" x="143.125512" y="138.032091"/>
+<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-15" x="145.88939" y="138.032091"/>
+<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-2" x="148.653268" y="138.032091"/>
+<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-3" x="154.179826" y="138.032091"/>
+<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-8" x="159.154088" y="138.032091"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-2" x="148.643705" y="138.032091"/>
-<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-3" x="154.170263" y="138.032091"/>
-<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-8" x="159.144525" y="138.032091"/>
-<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-15" x="167.434961" y="138.032091"/>
+<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-15" x="167.434574" y="138.032091"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-9" x="173.522306" y="138.032091"/>
-<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-3" x="179.048864" y="138.032091"/>
-<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-24" x="184.023126" y="138.032091"/>
-<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-37" x="187.891597" y="138.032091"/>
-<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-10" x="191.787623" y="138.032091"/>
+<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-9" x="173.521918" y="138.032091"/>
+<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-3" x="179.048476" y="138.032091"/>
+<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-24" x="184.022738" y="138.032091"/>
+<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-37" x="187.891209" y="138.032091"/>
+<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-10" x="191.787235" y="138.032091"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-8" x="197.865017" y="138.032091"/>
-<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-7" x="206.155453" y="138.032091"/>
-<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-1" x="210.577418" y="138.032091"/>
-<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-15" x="214.999384" y="138.032091"/>
+<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-8" x="197.864629" y="138.032091"/>
+<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-7" x="206.155065" y="138.032091"/>
+<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-1" x="210.57703" y="138.032091"/>
+<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-15" x="214.998996" y="138.032091"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-3-1" x="221.076118" y="138.032091"/>
-<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-3-2" x="225.525638" y="138.032091"/>
-<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-3-3" x="230.769459" y="138.032091"/>
-<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-3-4" x="236.80758" y="138.032091"/>
-<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-3-1" x="243.163182" y="138.032091"/>
-<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-3-5" x="247.612702" y="138.032091"/>
-<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-3-6" x="250.791102" y="138.032091"/>
+<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-3-1" x="221.07639" y="138.032091"/>
+<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-3-2" x="225.52591" y="138.032091"/>
+<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-3-3" x="230.769731" y="138.032091"/>
+<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-3-4" x="236.807852" y="138.032091"/>
+<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-3-1" x="243.163454" y="138.032091"/>
+<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-3-5" x="247.612974" y="138.032091"/>
+<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-3-6" x="250.791374" y="138.032091"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-3-7" x="256.828288" y="138.032091"/>
+<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-3-7" x="256.82856" y="138.032091"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-22" x="262.865292" y="138.032091"/>
+<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-22" x="262.866681" y="138.032091"/>
 </g>
 <g fill="rgb(16.471863%, 42.74292%, 67.059326%)" fill-opacity="1">
 <use xlink:href="#vlastnosti-latek--plyny-p1-glyph-5-0" x="56.624131" y="165.277953"/>
@@ -1242,319 +1238,317 @@
 <use xlink:href="#vlastnosti-latek--plyny-p1-glyph-1-0" x="64.585448" y="319.540333"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-23" x="74.535347" y="319.540333"/>
-<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-7" x="81.99674" y="319.540333"/>
-<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-8" x="86.418705" y="319.540333"/>
-<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-3" x="94.709141" y="319.540333"/>
+<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-23" x="74.534959" y="319.540333"/>
+<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-7" x="81.996352" y="319.540333"/>
+<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-8" x="86.418317" y="319.540333"/>
+<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-3" x="94.708754" y="319.540333"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-6" x="100.230681" y="319.540333"/>
-<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-10" x="103.270108" y="319.540333"/>
+<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-6" x="100.230293" y="319.540333"/>
+<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-10" x="103.26972" y="319.540333"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-27" x="109.357452" y="319.540333"/>
-<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-14" x="114.607263" y="319.540333"/>
-<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-3" x="117.371141" y="319.540333"/>
-<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-11" x="122.345403" y="319.540333"/>
-<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-24" x="126.268984" y="319.540333"/>
-<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-2" x="130.137455" y="319.540333"/>
-<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-10" x="135.664013" y="319.540333"/>
+<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-27" x="109.357064" y="319.540333"/>
+<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-14" x="114.606875" y="319.540333"/>
+<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-3" x="117.370754" y="319.540333"/>
+<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-11" x="122.345015" y="319.540333"/>
+<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-24" x="126.268596" y="319.540333"/>
+<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-2" x="130.137067" y="319.540333"/>
+<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-10" x="135.663625" y="319.540333"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-24" x="141.741407" y="319.540333"/>
-<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-27" x="145.609878" y="319.540333"/>
+<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-24" x="141.741019" y="319.540333"/>
+<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-27" x="145.60949" y="319.540333"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-3" x="150.302461" y="319.540333"/>
-<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-28" x="155.276723" y="319.540333"/>
-<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-22" x="159.172749" y="319.540333"/>
+<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-3" x="150.302073" y="319.540333"/>
+<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-28" x="155.276335" y="319.540333"/>
+<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-22" x="159.172361" y="319.540333"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
 <use xlink:href="#vlastnosti-latek--plyny-p1-glyph-1-0" x="64.585448" y="331.48081"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-23" x="74.535347" y="331.48081"/>
-<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-7" x="81.99674" y="331.48081"/>
-<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-8" x="86.418705" y="331.48081"/>
-<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-3" x="94.709141" y="331.48081"/>
+<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-23" x="74.534959" y="331.48081"/>
+<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-7" x="81.996352" y="331.48081"/>
+<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-8" x="86.418317" y="331.48081"/>
+<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-3" x="94.708754" y="331.48081"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-6" x="100.230681" y="331.48081"/>
-<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-10" x="103.270108" y="331.48081"/>
+<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-6" x="100.230293" y="331.48081"/>
+<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-10" x="103.26972" y="331.48081"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-11" x="109.357452" y="331.48081"/>
-<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-24" x="113.281033" y="331.48081"/>
-<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-25" x="117.149504" y="331.48081"/>
-<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-14" x="122.123766" y="331.48081"/>
-<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-26" x="124.887644" y="331.48081"/>
+<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-11" x="109.357064" y="331.48081"/>
+<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-24" x="113.280645" y="331.48081"/>
+<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-25" x="117.149116" y="331.48081"/>
+<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-14" x="122.123378" y="331.48081"/>
+<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-26" x="124.887256" y="331.48081"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-20" x="133.450971" y="331.48081"/>
-<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-29" x="138.425232" y="331.48081"/>
+<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-20" x="133.450583" y="331.48081"/>
+<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-29" x="138.424845" y="331.48081"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-6" x="144.499068" y="331.48081"/>
-<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-7" x="147.538495" y="331.48081"/>
-<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-8" x="151.960461" y="331.48081"/>
+<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-6" x="144.49868" y="331.48081"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-38" x="163.574363" y="331.48081"/>
+<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-7" x="147.548058" y="331.48081"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-27" x="171.862141" y="331.48081"/>
-<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-33" x="177.111952" y="331.48081"/>
-<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-9" x="182.361763" y="331.48081"/>
-<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-14" x="187.888321" y="331.48081"/>
-<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-2" x="190.652199" y="331.48081"/>
-<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-10" x="196.178757" y="331.48081"/>
+<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-8" x="151.960073" y="331.48081"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-17" x="202.256151" y="331.48081"/>
+<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-38" x="163.573976" y="331.48081"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-3" x="206.958685" y="331.48081"/>
-<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-31" x="211.932947" y="331.48081"/>
-<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-32" x="216.354912" y="331.48081"/>
-<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-26" x="221.88147" y="331.48081"/>
+<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-27" x="171.861753" y="331.48081"/>
+<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-33" x="177.111564" y="331.48081"/>
+<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-9" x="182.361375" y="331.48081"/>
+<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-14" x="187.887933" y="331.48081"/>
+<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-2" x="190.651811" y="331.48081"/>
+<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-10" x="196.17837" y="331.48081"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-32" x="230.444797" y="331.48081"/>
-<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-20" x="235.971355" y="331.48081"/>
-<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-11" x="240.945617" y="331.48081"/>
-<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-24" x="244.869198" y="331.48081"/>
-<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-5" x="248.737669" y="331.48081"/>
-<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-9" x="254.264227" y="331.48081"/>
-<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-2" x="259.790785" y="331.48081"/>
-<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-26" x="265.317343" y="331.48081"/>
+<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-17" x="202.255763" y="331.48081"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-9" x="273.88067" y="331.48081"/>
-<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-28" x="279.407228" y="331.48081"/>
-<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-20" x="283.303254" y="331.48081"/>
-<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-11" x="288.277516" y="331.48081"/>
-<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-24" x="292.201097" y="331.48081"/>
-<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-20" x="296.069568" y="331.48081"/>
-<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-28" x="301.04383" y="331.48081"/>
-<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-22" x="304.939855" y="331.48081"/>
+<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-3" x="206.958297" y="331.48081"/>
+<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-31" x="211.932559" y="331.48081"/>
+<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-32" x="216.354524" y="331.48081"/>
+<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-26" x="221.881082" y="331.48081"/>
+</g>
+<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
+<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-32" x="230.444409" y="331.48081"/>
+<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-20" x="235.970967" y="331.48081"/>
+<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-11" x="240.945229" y="331.48081"/>
+<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-24" x="244.86881" y="331.48081"/>
+<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-5" x="248.737281" y="331.48081"/>
+<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-9" x="254.263839" y="331.48081"/>
+<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-2" x="259.790397" y="331.48081"/>
+<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-26" x="265.316956" y="331.48081"/>
+</g>
+<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
+<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-9" x="273.880282" y="331.48081"/>
+<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-28" x="279.406841" y="331.48081"/>
+<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-20" x="283.302866" y="331.48081"/>
+<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-11" x="288.277128" y="331.48081"/>
+<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-24" x="292.200709" y="331.48081"/>
+<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-20" x="296.06918" y="331.48081"/>
+<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-28" x="301.043442" y="331.48081"/>
+<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-22" x="304.939468" y="331.48081"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
 <use xlink:href="#vlastnosti-latek--plyny-p1-glyph-1-0" x="64.585448" y="343.421288"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-39" x="74.535347" y="343.421288"/>
-<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-11" x="79.647383" y="343.421288"/>
-<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-20" x="83.570964" y="343.421288"/>
-<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-5" x="88.545226" y="343.421288"/>
+<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-39" x="74.534959" y="343.421288"/>
+<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-11" x="79.646996" y="343.421288"/>
+<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-20" x="83.570576" y="343.421288"/>
+<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-5" x="88.544838" y="343.421288"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-11" x="97.3853" y="343.421288"/>
-<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-24" x="101.308881" y="343.421288"/>
-<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-14" x="105.177352" y="343.421288"/>
-<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-3" x="107.94123" y="343.421288"/>
-<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-4" x="112.915492" y="343.421288"/>
-<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-15" x="117.337457" y="343.421288"/>
-<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-24" x="120.101335" y="343.421288"/>
-<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-7" x="123.969806" y="343.421288"/>
-<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-14" x="128.391771" y="343.421288"/>
-<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-2" x="131.15565" y="343.421288"/>
-<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-18" x="136.682208" y="343.421288"/>
+<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-11" x="97.384912" y="343.421288"/>
+<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-24" x="101.308493" y="343.421288"/>
+<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-14" x="105.176964" y="343.421288"/>
+<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-3" x="107.940842" y="343.421288"/>
+<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-4" x="112.915104" y="343.421288"/>
+<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-15" x="117.337069" y="343.421288"/>
+<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-24" x="120.100947" y="343.421288"/>
+<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-7" x="123.969418" y="343.421288"/>
+<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-14" x="128.391384" y="343.421288"/>
+<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-2" x="131.155262" y="343.421288"/>
+<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-18" x="136.68182" y="343.421288"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-12" x="144.417689" y="343.421288"/>
-<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-2" x="148.28616" y="343.421288"/>
-<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-3" x="153.812718" y="343.421288"/>
+<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-12" x="144.417301" y="343.421288"/>
+<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-2" x="148.285772" y="343.421288"/>
+<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-3" x="153.81233" y="343.421288"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-28" x="162.110446" y="343.421288"/>
-<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-20" x="166.006472" y="343.421288"/>
-<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-1" x="170.980734" y="343.421288"/>
-<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-32" x="175.402699" y="343.421288"/>
-<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-10" x="180.929257" y="343.421288"/>
+<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-28" x="162.110058" y="343.421288"/>
+<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-20" x="166.006084" y="343.421288"/>
+<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-1" x="170.980346" y="343.421288"/>
+<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-32" x="175.402311" y="343.421288"/>
+<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-10" x="180.92887" y="343.421288"/>
+<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-14" x="183.692748" y="343.421288"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-14" x="183.683185" y="343.421288"/>
+<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-20" x="189.770142" y="343.421288"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-20" x="189.770529" y="343.421288"/>
+<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-32" x="195.013067" y="343.421288"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-32" x="195.013455" y="343.421288"/>
+<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-17" x="203.863091" y="343.421288"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-17" x="203.863479" y="343.421288"/>
-</g>
-<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-3" x="208.556062" y="343.421288"/>
-<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-9" x="213.530324" y="343.421288"/>
-<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-3" x="219.056882" y="343.421288"/>
-<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-14" x="224.031144" y="343.421288"/>
-<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-15" x="226.795022" y="343.421288"/>
-<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-2" x="229.5589" y="343.421288"/>
-<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-21" x="235.085458" y="343.421288"/>
-<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-22" x="238.953929" y="343.421288"/>
+<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-3" x="208.555674" y="343.421288"/>
+<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-9" x="213.529936" y="343.421288"/>
+<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-3" x="219.056494" y="343.421288"/>
+<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-14" x="224.030756" y="343.421288"/>
+<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-15" x="226.794634" y="343.421288"/>
+<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-2" x="229.558512" y="343.421288"/>
+<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-21" x="235.085071" y="343.421288"/>
+<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-22" x="238.953542" y="343.421288"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
 <use xlink:href="#vlastnosti-latek--plyny-p1-glyph-1-0" x="64.585448" y="355.362764"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-39" x="74.535347" y="355.362764"/>
-<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-11" x="79.647383" y="355.362764"/>
-<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-20" x="83.570964" y="355.362764"/>
-<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-5" x="88.545226" y="355.362764"/>
+<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-39" x="74.534959" y="355.362764"/>
+<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-11" x="79.646996" y="355.362764"/>
+<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-20" x="83.570576" y="355.362764"/>
+<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-5" x="88.544838" y="355.362764"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-24" x="97.3853" y="355.362764"/>
-<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-7" x="101.253771" y="355.362764"/>
-<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-17" x="105.675736" y="355.362764"/>
-<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-5" x="110.925547" y="355.362764"/>
-<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-24" x="116.452105" y="355.362764"/>
-<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-18" x="120.320576" y="355.362764"/>
+<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-24" x="97.384912" y="355.362764"/>
+<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-7" x="101.253383" y="355.362764"/>
+<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-17" x="105.675348" y="355.362764"/>
+<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-5" x="110.925159" y="355.362764"/>
+<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-24" x="116.451718" y="355.362764"/>
+<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-18" x="120.320189" y="355.362764"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-38" x="128.066008" y="355.362764"/>
+<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-38" x="128.06562" y="355.362764"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-32" x="136.353786" y="355.362764"/>
-<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-3" x="141.880344" y="355.362764"/>
+<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-32" x="136.353398" y="355.362764"/>
+<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-3" x="141.879956" y="355.362764"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-6" x="147.401883" y="355.362764"/>
-<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-10" x="150.44131" y="355.362764"/>
+<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-6" x="147.401495" y="355.362764"/>
+<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-10" x="150.440922" y="355.362764"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-11" x="156.528655" y="355.362764"/>
-<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-7" x="160.452235" y="355.362764"/>
+<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-11" x="156.528267" y="355.362764"/>
+<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-7" x="160.451848" y="355.362764"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-9" x="168.187717" y="355.362764"/>
-<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-37" x="173.714275" y="355.362764"/>
-<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-7" x="177.610301" y="355.362764"/>
-<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-14" x="182.032266" y="355.362764"/>
-<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-18" x="184.796144" y="355.362764"/>
-<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-27" x="189.21811" y="355.362764"/>
+<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-9" x="168.187329" y="355.362764"/>
+<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-37" x="173.713887" y="355.362764"/>
+<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-7" x="177.609913" y="355.362764"/>
+<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-14" x="182.031878" y="355.362764"/>
+<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-18" x="184.795756" y="355.362764"/>
+<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-27" x="189.217722" y="355.362764"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-3" x="193.910693" y="355.362764"/>
-<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-24" x="198.884954" y="355.362764"/>
-<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-22" x="202.753425" y="355.362764"/>
+<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-3" x="193.910305" y="355.362764"/>
+<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-24" x="198.884567" y="355.362764"/>
+<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-22" x="202.753038" y="355.362764"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
 <use xlink:href="#vlastnosti-latek--plyny-p1-glyph-1-0" x="64.585448" y="367.303241"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-40" x="74.535347" y="367.303241"/>
-<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-3" x="82.134514" y="367.303241"/>
+<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-40" x="74.534959" y="367.303241"/>
+<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-3" x="82.134126" y="367.303241"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-6" x="87.656053" y="367.303241"/>
+<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-6" x="87.665616" y="367.303241"/>
+<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-10" x="90.705043" y="367.303241"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-10" x="90.705431" y="367.303241"/>
+<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-11" x="96.782437" y="367.303241"/>
+<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-7" x="100.706018" y="367.303241"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-11" x="96.782825" y="367.303241"/>
-<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-7" x="100.706406" y="367.303241"/>
+<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-2" x="108.441499" y="367.303241"/>
+<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-3" x="113.968057" y="367.303241"/>
+<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-29" x="118.942319" y="367.303241"/>
+<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-28" x="124.468877" y="367.303241"/>
+<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-3" x="128.364903" y="367.303241"/>
+<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-24" x="133.339165" y="367.303241"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-2" x="108.441887" y="367.303241"/>
-<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-3" x="113.968445" y="367.303241"/>
-<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-29" x="118.942707" y="367.303241"/>
-<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-28" x="124.469265" y="367.303241"/>
-<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-3" x="128.365291" y="367.303241"/>
-<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-24" x="133.339553" y="367.303241"/>
+<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-32" x="140.521152" y="367.303241"/>
+<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-20" x="146.04771" y="367.303241"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-32" x="140.52154" y="367.303241"/>
-<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-20" x="146.048098" y="367.303241"/>
+<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-11" x="154.345438" y="367.303241"/>
+<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-24" x="158.269019" y="367.303241"/>
+<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-37" x="162.13749" y="367.303241"/>
+<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-10" x="166.033516" y="367.303241"/>
+<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-17" x="168.797394" y="367.303241"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-11" x="154.345826" y="367.303241"/>
-<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-24" x="158.269407" y="367.303241"/>
-<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-37" x="162.137878" y="367.303241"/>
-<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-10" x="166.033903" y="367.303241"/>
-<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-17" x="168.797782" y="367.303241"/>
+<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-3" x="173.489977" y="367.303241"/>
+<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-4" x="178.464239" y="367.303241"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-3" x="173.490365" y="367.303241"/>
-<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-4" x="178.464627" y="367.303241"/>
+<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-17" x="182.60759" y="367.303241"/>
+<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-33" x="187.857401" y="367.303241"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-17" x="182.607978" y="367.303241"/>
-<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-33" x="187.857789" y="367.303241"/>
-</g>
-<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-22" x="192.281709" y="367.303241"/>
+<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-22" x="192.281321" y="367.303241"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
 <use xlink:href="#vlastnosti-latek--plyny-p1-glyph-1-0" x="64.585448" y="379.243719"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-40" x="74.535347" y="379.243719"/>
-<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-3" x="82.134514" y="379.243719"/>
+<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-40" x="74.534959" y="379.243719"/>
+<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-3" x="82.134126" y="379.243719"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-6" x="87.656053" y="379.243719"/>
+<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-6" x="87.665616" y="379.243719"/>
+<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-10" x="90.705043" y="379.243719"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-10" x="90.705431" y="379.243719"/>
+<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-11" x="96.782437" y="379.243719"/>
+<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-7" x="100.706018" y="379.243719"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-11" x="96.782825" y="379.243719"/>
-<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-7" x="100.706406" y="379.243719"/>
+<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-28" x="108.441499" y="379.243719"/>
+<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-20" x="112.337525" y="379.243719"/>
+<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-1" x="117.311787" y="379.243719"/>
+<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-32" x="121.733752" y="379.243719"/>
+<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-36" x="127.26031" y="379.243719"/>
+<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-14" x="131.682276" y="379.243719"/>
+<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-15" x="134.446154" y="379.243719"/>
+<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-24" x="137.210032" y="379.243719"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-28" x="108.441887" y="379.243719"/>
-<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-20" x="112.337913" y="379.243719"/>
-<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-1" x="117.312175" y="379.243719"/>
-<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-32" x="121.73414" y="379.243719"/>
-<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-36" x="127.260698" y="379.243719"/>
-<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-14" x="131.682664" y="379.243719"/>
-<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-15" x="134.446542" y="379.243719"/>
-<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-24" x="137.21042" y="379.243719"/>
+<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-38" x="144.392019" y="379.243719"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-38" x="144.392407" y="379.243719"/>
+<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-2" x="152.679796" y="379.243719"/>
+<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-3" x="158.206355" y="379.243719"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-2" x="152.680184" y="379.243719"/>
-<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-3" x="158.206742" y="379.243719"/>
+<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-14" x="166.504083" y="379.243719"/>
+<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-15" x="169.267961" y="379.243719"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-14" x="166.50447" y="379.243719"/>
+<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-29" x="172.021888" y="379.243719"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-15" x="169.258398" y="379.243719"/>
-<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-29" x="172.022276" y="379.243719"/>
+<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-20" x="177.827061" y="379.243719"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-20" x="177.827448" y="379.243719"/>
+<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-27" x="182.522708" y="379.243719"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-27" x="182.523096" y="379.243719"/>
+<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-20" x="187.503856" y="379.243719"/>
+<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-14" x="192.478118" y="379.243719"/>
+<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-2" x="195.241996" y="379.243719"/>
+<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-36" x="200.768554" y="379.243719"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-20" x="187.504244" y="379.243719"/>
-<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-14" x="192.478506" y="379.243719"/>
-<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-2" x="195.242384" y="379.243719"/>
-<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-36" x="200.768942" y="379.243719"/>
+<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-8" x="208.504035" y="379.243719"/>
+<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-3" x="216.794472" y="379.243719"/>
+<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-14" x="221.768733" y="379.243719"/>
+<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-18" x="224.532612" y="379.243719"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-8" x="208.504423" y="379.243719"/>
-<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-3" x="216.794859" y="379.243719"/>
-<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-14" x="221.769121" y="379.243719"/>
-<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-18" x="224.532999" y="379.243719"/>
-</g>
-<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-8" x="232.26848" y="379.243719"/>
-<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-2" x="240.558917" y="379.243719"/>
-<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-20" x="246.085475" y="379.243719"/>
-<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-31" x="251.059737" y="379.243719"/>
-<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-11" x="255.481702" y="379.243719"/>
-<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-24" x="259.405283" y="379.243719"/>
-<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-27" x="263.273754" y="379.243719"/>
-<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-10" x="268.523565" y="379.243719"/>
-<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-22" x="271.287443" y="379.243719"/>
+<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-8" x="232.268093" y="379.243719"/>
+<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-2" x="240.558529" y="379.243719"/>
+<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-20" x="246.085087" y="379.243719"/>
+<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-31" x="251.059349" y="379.243719"/>
+<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-11" x="255.481314" y="379.243719"/>
+<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-24" x="259.404895" y="379.243719"/>
+<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-27" x="263.273366" y="379.243719"/>
+<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-10" x="268.523177" y="379.243719"/>
+<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-22" x="271.287055" y="379.243719"/>
 </g>
 <g fill="rgb(16.471863%, 42.74292%, 67.059326%)" fill-opacity="1">
 <use xlink:href="#vlastnosti-latek--plyny-p1-glyph-5-14" x="56.624131" y="406.489581"/>
@@ -1636,16 +1630,16 @@
 <use xlink:href="#vlastnosti-latek--plyny-p1-glyph-1-0" x="64.585448" y="468.388297"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-3-8" x="74.535347" y="468.388297"/>
-<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-3-7" x="83.502676" y="468.388297"/>
-<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-3-9" x="89.540797" y="468.388297"/>
-<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-3-10" x="94.053814" y="468.388297"/>
-<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-3-11" x="97.232213" y="468.388297"/>
-<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-3-3" x="100.410613" y="468.388297"/>
+<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-3-8" x="74.534959" y="468.388297"/>
+<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-3-7" x="83.502288" y="468.388297"/>
+<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-3-9" x="89.540409" y="468.388297"/>
+<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-3-10" x="94.053426" y="468.388297"/>
+<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-3-11" x="97.231826" y="468.388297"/>
+<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-3-3" x="100.410226" y="468.388297"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-12" x="109.762502" y="468.388297"/>
-<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-0" x="113.630973" y="468.388297"/>
+<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-12" x="109.761863" y="468.388297"/>
+<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-0" x="113.630334" y="468.388297"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
 <use xlink:href="#vlastnosti-latek--plyny-p1-glyph-9-0" x="121.368387" y="469.880483"/>
@@ -1698,15 +1692,15 @@
 <use xlink:href="#vlastnosti-latek--plyny-p1-glyph-1-0" x="64.585448" y="480.328775"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-3-12" x="74.535347" y="480.328775"/>
-<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-3-4" x="83.308593" y="480.328775"/>
-<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-3-9" x="89.664195" y="480.328775"/>
-<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-3-11" x="94.177212" y="480.328775"/>
-<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-3-3" x="97.355612" y="480.328775"/>
+<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-3-12" x="74.534959" y="480.328775"/>
+<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-3-4" x="83.308206" y="480.328775"/>
+<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-3-9" x="89.663807" y="480.328775"/>
+<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-3-11" x="94.176824" y="480.328775"/>
+<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-3-3" x="97.355224" y="480.328775"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-12" x="106.709216" y="480.328775"/>
-<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-23" x="110.577687" y="480.328775"/>
+<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-12" x="106.706861" y="480.328775"/>
+<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-23" x="110.575332" y="480.328775"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
 <use xlink:href="#vlastnosti-latek--plyny-p1-glyph-9-0" x="118.038437" y="481.821959"/>
@@ -1753,19 +1747,19 @@
 <use xlink:href="#vlastnosti-latek--plyny-p1-glyph-1-0" x="64.585448" y="492.269252"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-3-13" x="74.535347" y="492.269252"/>
+<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-3-13" x="74.534959" y="492.269252"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-3-14" x="82.229947" y="492.269252"/>
+<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-3-14" x="82.22956" y="492.269252"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-3-15" x="88.269004" y="492.269252"/>
-<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-3-11" x="94.624606" y="492.269252"/>
-<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-3-3" x="97.803006" y="492.269252"/>
+<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-3-15" x="88.268616" y="492.269252"/>
+<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-3-11" x="94.624218" y="492.269252"/>
+<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-3-3" x="97.802618" y="492.269252"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-12" x="107.156671" y="492.269252"/>
-<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-43" x="111.025142" y="492.269252"/>
+<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-12" x="107.154255" y="492.269252"/>
+<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-43" x="111.022726" y="492.269252"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
 <use xlink:href="#vlastnosti-latek--plyny-p1-glyph-9-0" x="118.485892" y="493.762436"/>
@@ -1778,11 +1772,7 @@
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
 <use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-2" x="138.420227" y="492.269252"/>
-</g>
-<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-7" x="143.956735" y="492.269252"/>
-</g>
-<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
+<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-7" x="143.946785" y="492.269252"/>
 <use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-6" x="148.36875" y="492.269252"/>
 <use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-14" x="151.408178" y="492.269252"/>
 <use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-7" x="154.172056" y="492.269252"/>
@@ -1816,27 +1806,27 @@
 <use xlink:href="#vlastnosti-latek--plyny-p1-glyph-1-0" x="64.585448" y="504.20973"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-3-16" x="74.535347" y="504.20973"/>
-<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-3-17" x="83.128887" y="504.20973"/>
-<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-3-5" x="89.167009" y="504.20973"/>
-<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-3-15" x="92.345409" y="504.20973"/>
+<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-3-16" x="74.534959" y="504.20973"/>
+<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-3-17" x="83.1285" y="504.20973"/>
+<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-3-5" x="89.166621" y="504.20973"/>
+<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-3-15" x="92.345021" y="504.20973"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-3-4" x="102.512051" y="504.20973"/>
-<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-3-18" x="108.867653" y="504.20973"/>
-<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-3-10" x="115.223255" y="504.20973"/>
-<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-3-5" x="118.401655" y="504.20973"/>
-<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-3-19" x="121.580055" y="504.20973"/>
-<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-3-5" x="126.664536" y="504.20973"/>
-<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-3-1" x="129.842936" y="504.20973"/>
+<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-3-4" x="102.511663" y="504.20973"/>
+<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-3-18" x="108.867265" y="504.20973"/>
+<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-3-10" x="115.222867" y="504.20973"/>
+<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-3-5" x="118.401267" y="504.20973"/>
+<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-3-19" x="121.579667" y="504.20973"/>
+<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-3-5" x="126.664148" y="504.20973"/>
+<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-3-1" x="129.842548" y="504.20973"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-3-20" x="133.97404" y="504.20973"/>
+<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-3-20" x="133.973653" y="504.20973"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-12" x="143.487484" y="504.20973"/>
-<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-44" x="147.355955" y="504.20973"/>
-<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-0" x="154.540601" y="504.20973"/>
+<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-12" x="143.484498" y="504.20973"/>
+<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-44" x="147.352969" y="504.20973"/>
+<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-0" x="154.537614" y="504.20973"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
 <use xlink:href="#vlastnosti-latek--plyny-p1-glyph-9-0" x="162.27863" y="505.702914"/>
@@ -1894,25 +1884,25 @@
 <use xlink:href="#vlastnosti-latek--plyny-p1-glyph-1-0" x="64.585448" y="516.151206"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-3-13" x="74.535347" y="516.151206"/>
+<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-3-13" x="74.534959" y="516.151206"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-3-14" x="82.229947" y="516.151206"/>
+<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-3-14" x="82.22956" y="516.151206"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-3-15" x="88.269004" y="516.151206"/>
-<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-3-6" x="94.624606" y="516.151206"/>
-<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-3-11" x="100.980208" y="516.151206"/>
+<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-3-15" x="88.268616" y="516.151206"/>
+<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-3-6" x="94.624218" y="516.151206"/>
+<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-3-11" x="100.97982" y="516.151206"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-3-21" x="107.969648" y="516.151206"/>
-<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-3-22" x="114.32525" y="516.151206"/>
-<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-3-23" x="119.886552" y="516.151206"/>
-<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-3-24" x="124.598443" y="516.151206"/>
+<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-3-21" x="107.969261" y="516.151206"/>
+<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-3-22" x="114.324862" y="516.151206"/>
+<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-3-23" x="119.886164" y="516.151206"/>
+<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-3-24" x="124.598055" y="516.151206"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-12" x="133.477659" y="516.151206"/>
-<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-43" x="137.34613" y="516.151206"/>
+<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-12" x="133.472872" y="516.151206"/>
+<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-43" x="137.341343" y="516.151206"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
 <use xlink:href="#vlastnosti-latek--plyny-p1-glyph-9-0" x="144.80688" y="517.643391"/>
@@ -1927,7 +1917,11 @@
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
 <use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-9" x="172.488106" y="516.151206"/>
 <use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-14" x="178.014665" y="516.151206"/>
-<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-33" x="180.778543" y="516.151206"/>
+</g>
+<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
+<use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-33" x="180.768592" y="516.151206"/>
+</g>
+<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
 <use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-2" x="186.028354" y="516.151206"/>
 <use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-2" x="191.554912" y="516.151206"/>
 <use xlink:href="#vlastnosti-latek--plyny-p1-glyph-2-25" x="197.08147" y="516.151206"/>

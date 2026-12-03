@@ -1490,9 +1490,9 @@
 <mask id="mikrosvet--atom-a-jeho-modely-p1-mask-92">
 <use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-source-7801"/>
 </mask>
-<image id="mikrosvet--atom-a-jeho-modely-p1-source-7985" x="0" y="0" width="22" height="83" xlink:href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABYAAABTCAAAAAC+Sqg4AAAAAmJLR0QA/4ePzL8AAACySURBVDiN7ZVBDoQwDAOd/P/P4QBbNXYS9QC35cZocFtROQZ9ArCSKg4AMMY3ZfuhcKXg7FjISkohy3OWOTv2d69cyTbCWSbbCJOs+94/C95tY3uVnG3LWOUxWzLgZcZByAG2FZ3uwCvZHa4O8/GSf6y46JmPlzSUt+2tJasDNaU0ZBcpux2EVR9rRnpmPiWnN/39w6RTdjDOurEptT7+tBClmSQbb/r7bKZ1ExDNvLz5BbpVIZA4tHrQAAAAAElFTkSuQmCC"/>
+<image id="mikrosvet--atom-a-jeho-modely-p1-source-8023" x="0" y="0" width="22" height="83" xlink:href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABYAAABTCAAAAAC+Sqg4AAAAAmJLR0QA/4ePzL8AAACySURBVDiN7ZVBDoQwDAOd/P/P4QBbNXYS9QC35cZocFtROQZ9ArCSKg4AMMY3ZfuhcKXg7FjISkohy3OWOTv2d69cyTbCWSbbCJOs+94/C95tY3uVnG3LWOUxWzLgZcZByAG2FZ3uwCvZHa4O8/GSf6y46JmPlzSUt+2tJasDNaU0ZBcpux2EVR9rRnpmPiWnN/39w6RTdjDOurEptT7+tBClmSQbb/r7bKZ1ExDNvLz5BbpVIZA4tHrQAAAAAElFTkSuQmCC"/>
 <mask id="mikrosvet--atom-a-jeho-modely-p1-mask-93">
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-source-7985"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-source-8023"/>
 </mask>
 <image id="mikrosvet--atom-a-jeho-modely-p1-source-8031" x="0" y="0" width="47" height="53" xlink:href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAC8AAAA1CAAAAAD0Ae2NAAAAAmJLR0QA/4ePzL8AAACySURBVEiJ7ZbLDoUgDETbG///l3s3PjqdAXFB1MRuDHimtEYG3NaI9ek43Ce2URiGA0ySxSgqbRaHgvJDyqgTmk/r1z6oPSsdFgHz+D2q4NeppUYongKbOecxBnhYYEL+y3wu6An1fPw03kf4vFnn1uMjPHjHpfwuePIvnOD8DYO0hv9Uwam/Wd6A5HuS75wa4oVo4FhQnBekyJYqeFQU/5V8x6Uftl8+/ma+cT95zf/zB5CgImkK2b5mAAAAAElFTkSuQmCC"/>
 <mask id="mikrosvet--atom-a-jeho-modely-p1-mask-94">
@@ -1976,81 +1976,85 @@
 <use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-14" x="220.910591" y="97.636222"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-2-0" x="226.984931" y="97.636222"/>
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-2-1" x="233.023053" y="97.636222"/>
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-2-0" x="239.061174" y="97.636222"/>
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-2-2" x="245.099295" y="97.636222"/>
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-2-3" x="248.277695" y="97.636222"/>
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-2-4" x="251.773576" y="97.636222"/>
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-2-5" x="257.017396" y="97.636222"/>
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-2-6" x="260.195796" y="97.636222"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-2-0" x="226.987985" y="97.636222"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-2-1" x="233.026106" y="97.636222"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-2-0" x="239.064227" y="97.636222"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-2-2" x="245.102349" y="97.636222"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-2-3" x="248.280749" y="97.636222"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-2-4" x="251.776629" y="97.636222"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-2-5" x="257.02045" y="97.636222"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-2-6" x="260.19885" y="97.636222"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-16" x="265.755777" y="97.636222"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-16" x="265.760151" y="97.636222"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-17" x="271.83317" y="97.636222"/>
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-6" x="279.570112" y="97.636222"/>
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-18" x="284.544374" y="97.636222"/>
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-3" x="288.966339" y="97.636222"/>
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-19" x="294.492898" y="97.636222"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-17" x="271.837545" y="97.636222"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-6" x="279.574487" y="97.636222"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-18" x="284.548749" y="97.636222"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-3" x="288.970714" y="97.636222"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-19" x="294.497272" y="97.636222"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-20" x="303.056224" y="97.636222"/>
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-8" x="308.582783" y="97.636222"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-20" x="303.060599" y="97.636222"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-8" x="308.587157" y="97.636222"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-7" x="313.288381" y="97.636222"/>
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-19" x="318.538192" y="97.636222"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-7" x="313.282805" y="97.636222"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-19" x="318.532616" y="97.636222"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-11" x="327.101519" y="97.636222"/>
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-8" x="335.391955" y="97.636222"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-11" x="327.105894" y="97.636222"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-8" x="335.39633" y="97.636222"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-3" x="340.644831" y="97.636222"/>
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-2" x="346.171389" y="97.636222"/>
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-21" x="350.593354" y="97.636222"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-3" x="340.639255" y="97.636222"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-2" x="346.165813" y="97.636222"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-21" x="350.587779" y="97.636222"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-21" x="356.670748" y="97.636222"/>
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-22" x="359.434626" y="97.636222"/>
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-23" x="363.856592" y="97.636222"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-21" x="356.665173" y="97.636222"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-22" x="359.429051" y="97.636222"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-23" x="363.851016" y="97.636222"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-2" x="369.661764" y="97.636222"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-2" x="369.656188" y="97.636222"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-7" x="377.397245" y="97.636222"/>
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-24" x="382.647056" y="97.636222"/>
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-4" x="387.896867" y="97.636222"/>
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-7" x="391.820448" y="97.636222"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-7" x="377.391669" y="97.636222"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-24" x="382.64148" y="97.636222"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-4" x="387.891291" y="97.636222"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-10" x="396.791645" y="97.636222"/>
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-5" x="401.21361" y="97.636222"/>
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-21" x="405.082081" y="97.636222"/>
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-8" x="407.845959" y="97.636222"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-7" x="391.824823" y="97.636222"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-7" x="412.541607" y="97.636222"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-10" x="396.79602" y="97.636222"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-5" x="401.217985" y="97.636222"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-21" x="405.086456" y="97.636222"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-8" x="407.850334" y="97.636222"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-6" x="417.244141" y="97.636222"/>
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-21" x="422.218403" y="97.636222"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-7" x="412.545982" y="97.636222"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-23" x="428.295797" y="97.636222"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-6" x="417.238565" y="97.636222"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-21" x="422.212827" y="97.636222"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-8" x="434.100969" y="97.636222"/>
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-25" x="439.07523" y="97.636222"/>
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-12" x="444.325041" y="97.636222"/>
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-4" x="449.8516" y="97.636222"/>
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-24" x="453.77518" y="97.636222"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-23" x="428.300171" y="97.636222"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-16" x="458.1991" y="97.636222"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-8" x="434.095393" y="97.636222"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-25" x="439.069655" y="97.636222"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-12" x="444.319466" y="97.636222"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-4" x="449.846024" y="97.636222"/>
+</g>
+<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-24" x="453.779555" y="97.636222"/>
+</g>
+<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-16" x="458.193524" y="97.636222"/>
 </g>
 <g fill="rgb(16.471863%, 42.74292%, 67.059326%)" fill-opacity="1">
 <use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-3-0" x="56.624131" y="122.524951"/>
@@ -2090,205 +2094,203 @@
 <use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-4-0" x="64.585448" y="145.042564"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-26" x="74.535347" y="145.042564"/>
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-2" x="81.857767" y="145.042564"/>
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-27" x="86.279732" y="145.042564"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-26" x="74.534959" y="145.042564"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-2" x="81.857379" y="145.042564"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-27" x="86.279345" y="145.042564"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-25" x="90.423084" y="145.042564"/>
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-19" x="95.672895" y="145.042564"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-25" x="90.422696" y="145.042564"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-19" x="95.672507" y="145.042564"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-28" x="104.236222" y="145.042564"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-28" x="104.245784" y="145.042564"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-21" x="109.772342" y="145.042564"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-8" x="112.536221" y="145.042564"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-21" x="109.77273" y="145.042564"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-29" x="117.500532" y="145.042564"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-8" x="121.922497" y="145.042564"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-30" x="126.896759" y="145.042564"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-16" x="129.936186" y="145.042564"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-8" x="112.526658" y="145.042564"/>
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-29" x="117.50092" y="145.042564"/>
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-8" x="121.922885" y="145.042564"/>
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-30" x="126.897147" y="145.042564"/>
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-16" x="129.936574" y="145.042564"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-0" x="136.023531" y="145.042564"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-0" x="136.023919" y="145.042564"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-8" x="142.515041" y="145.042564"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-8" x="142.515428" y="145.042564"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-3" x="147.767916" y="145.042564"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-21" x="153.294474" y="145.042564"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-2" x="156.058353" y="145.042564"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-3" x="147.768304" y="145.042564"/>
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-21" x="153.294862" y="145.042564"/>
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-2" x="156.05874" y="145.042564"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-20" x="163.793834" y="145.042564"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-10" x="169.320392" y="145.042564"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-31" x="173.742357" y="145.042564"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-20" x="163.794222" y="145.042564"/>
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-10" x="169.32078" y="145.042564"/>
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-31" x="173.742745" y="145.042564"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-4" x="180.0953" y="145.042564"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-2" x="184.018881" y="145.042564"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-4" x="180.095688" y="145.042564"/>
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-2" x="184.019269" y="145.042564"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-7" x="191.754362" y="145.042564"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-32" x="197.004173" y="145.042564"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-2" x="200.927754" y="145.042564"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-7" x="191.75475" y="145.042564"/>
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-32" x="197.004561" y="145.042564"/>
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-2" x="200.928142" y="145.042564"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-4" x="208.673186" y="145.042564"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-25" x="212.596767" y="145.042564"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-21" x="217.846578" y="145.042564"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-33" x="220.610456" y="145.042564"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-3" x="225.584717" y="145.042564"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-33" x="231.111276" y="145.042564"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-4" x="208.673574" y="145.042564"/>
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-25" x="212.597154" y="145.042564"/>
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-21" x="217.846965" y="145.042564"/>
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-33" x="220.610843" y="145.042564"/>
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-3" x="225.585105" y="145.042564"/>
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-33" x="231.111663" y="145.042564"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-29" x="239.399053" y="145.042564"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-29" x="239.399441" y="145.042564"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-2-7" x="247.134534" y="145.042564"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-2-4" x="253.490136" y="145.042564"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-2-8" x="258.733957" y="145.042564"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-2-9" x="265.089559" y="145.042564"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-2-5" x="270.33338" y="145.042564"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-2-10" x="273.51178" y="145.042564"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-2-11" x="276.69018" y="145.042564"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-2-4" x="281.1397" y="145.042564"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-2-5" x="286.383521" y="145.042564"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-2-7" x="289.561921" y="145.042564"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-2-12" x="295.917522" y="145.042564"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-2-13" x="301.955644" y="145.042564"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-2-7" x="247.134425" y="145.042564"/>
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-2-4" x="253.490026" y="145.042564"/>
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-2-8" x="258.733847" y="145.042564"/>
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-2-9" x="265.089449" y="145.042564"/>
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-2-5" x="270.33327" y="145.042564"/>
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-2-10" x="273.51167" y="145.042564"/>
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-2-11" x="276.69007" y="145.042564"/>
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-2-4" x="281.13959" y="145.042564"/>
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-2-5" x="286.383411" y="145.042564"/>
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-2-7" x="289.561811" y="145.042564"/>
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-2-12" x="295.917413" y="145.042564"/>
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-2-13" x="301.955534" y="145.042564"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-2-14" x="306.721709" y="145.042564"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-2-14" x="306.721599" y="145.042564"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-2-15" x="316.888352" y="145.042564"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-2-16" x="321.972833" y="145.042564"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-2-17" x="327.534135" y="145.042564"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-2-11" x="332.047151" y="145.042564"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-2-10" x="336.496671" y="145.042564"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-2-13" x="339.675071" y="145.042564"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-2-15" x="316.888242" y="145.042564"/>
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-2-16" x="321.972723" y="145.042564"/>
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-2-17" x="327.534025" y="145.042564"/>
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-2-11" x="332.047041" y="145.042564"/>
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-2-10" x="336.496562" y="145.042564"/>
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-2-13" x="339.674961" y="145.042564"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-34" x="348.073068" y="145.042564"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-34" x="348.074657" y="145.042564"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-5-0" x="356.360846" y="145.042564"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-5-1" x="361.445328" y="145.042564"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-5-2" x="364.75072" y="145.042564"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-5-3" x="369.835201" y="145.042564"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-5-2" x="377.97109" y="145.042564"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-5-4" x="383.055572" y="145.042564"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-5-0" x="356.364574" y="145.042564"/>
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-5-1" x="361.449056" y="145.042564"/>
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-5-2" x="364.754448" y="145.042564"/>
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-5-3" x="369.838929" y="145.042564"/>
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-5-2" x="377.974819" y="145.042564"/>
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-5-4" x="383.0593" y="145.042564"/>
-</g>
-<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-16" x="387.126161" y="145.042564"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-16" x="387.122917" y="145.042564"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
 <use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-4-0" x="64.585448" y="156.983042"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-35" x="74.535347" y="156.983042"/>
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-33" x="80.614202" y="156.983042"/>
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-3" x="85.588463" y="156.983042"/>
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-20" x="91.115022" y="156.983042"/>
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-19" x="96.64158" y="156.983042"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-35" x="74.534959" y="156.983042"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-33" x="80.613814" y="156.983042"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-3" x="85.588076" y="156.983042"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-20" x="91.114634" y="156.983042"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-19" x="96.641192" y="156.983042"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-2" x="105.204907" y="156.983042"/>
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-36" x="109.626872" y="156.983042"/>
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-23" x="114.876683" y="156.983042"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-2" x="105.204519" y="156.983042"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-36" x="109.626484" y="156.983042"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-23" x="114.876295" y="156.983042"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-2" x="120.681855" y="156.983042"/>
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-15" x="125.10382" y="156.983042"/>
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-14" x="128.999846" y="156.983042"/>
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-11" x="131.763724" y="156.983042"/>
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-2" x="140.054161" y="156.983042"/>
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-20" x="144.476126" y="156.983042"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-2" x="120.681467" y="156.983042"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-15" x="125.103433" y="156.983042"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-14" x="128.999458" y="156.983042"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-11" x="131.763337" y="156.983042"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-2" x="140.053773" y="156.983042"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-20" x="144.475738" y="156.983042"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-5" x="149.72407" y="156.983042"/>
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-37" x="153.592541" y="156.983042"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-5" x="149.723683" y="156.983042"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-37" x="153.592154" y="156.983042"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-31" x="159.669935" y="156.983042"/>
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-2" x="162.709363" y="156.983042"/>
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-20" x="167.131328" y="156.983042"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-31" x="159.669547" y="156.983042"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-2" x="162.708975" y="156.983042"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-20" x="167.13094" y="156.983042"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-38" x="175.981352" y="156.983042"/>
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-7" x="181.507911" y="156.983042"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-38" x="175.980965" y="156.983042"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-7" x="181.507523" y="156.983042"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-6" x="186.200494" y="156.983042"/>
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-13" x="191.174756" y="156.983042"/>
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-6" x="196.701314" y="156.983042"/>
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-16" x="201.675576" y="156.983042"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-6" x="186.200106" y="156.983042"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-13" x="191.174368" y="156.983042"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-6" x="196.700926" y="156.983042"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-16" x="201.675188" y="156.983042"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-0" x="207.752969" y="156.983042"/>
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-15" x="214.523093" y="156.983042"/>
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-6" x="218.419119" y="156.983042"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-0" x="207.752582" y="156.983042"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-15" x="214.522705" y="156.983042"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-6" x="218.418731" y="156.983042"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-7" x="223.124717" y="156.983042"/>
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-3" x="228.374528" y="156.983042"/>
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-6" x="233.901087" y="156.983042"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-7" x="223.12433" y="156.983042"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-3" x="228.374141" y="156.983042"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-6" x="233.900699" y="156.983042"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-9" x="242.188864" y="156.983042"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-9" x="242.188476" y="156.983042"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-24" x="247.436808" y="156.983042"/>
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-21" x="252.686619" y="156.983042"/>
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-6" x="255.450497" y="156.983042"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-24" x="247.436421" y="156.983042"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-21" x="252.686232" y="156.983042"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-6" x="255.45011" y="156.983042"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-23" x="263.738275" y="156.983042"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-23" x="263.737887" y="156.983042"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-8" x="269.543447" y="156.983042"/>
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-5" x="274.517709" y="156.983042"/>
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-7" x="278.38618" y="156.983042"/>
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-15" x="283.635991" y="156.983042"/>
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-29" x="287.532017" y="156.983042"/>
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-2" x="291.953982" y="156.983042"/>
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-20" x="296.375948" y="156.983042"/>
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-6" x="301.902506" y="156.983042"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-8" x="269.543059" y="156.983042"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-5" x="274.517321" y="156.983042"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-7" x="278.385792" y="156.983042"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-15" x="283.635603" y="156.983042"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-29" x="287.531629" y="156.983042"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-2" x="291.953594" y="156.983042"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-20" x="296.37556" y="156.983042"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-6" x="301.902118" y="156.983042"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-6" x="310.190283" y="156.983042"/>
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-18" x="315.164545" y="156.983042"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-6" x="310.189896" y="156.983042"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-18" x="315.164157" y="156.983042"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-23" x="322.909977" y="156.983042"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-23" x="322.909589" y="156.983042"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-8" x="328.705198" y="156.983042"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-8" x="328.704811" y="156.983042"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-39" x="337.002926" y="156.983042"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-39" x="337.002539" y="156.983042"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-40" x="343.628971" y="156.983042"/>
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-40" x="348.603233" y="156.983042"/>
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-40" x="353.577495" y="156.983042"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-40" x="343.628583" y="156.983042"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-40" x="348.602845" y="156.983042"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-40" x="353.577107" y="156.983042"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-21" x="361.865272" y="156.983042"/>
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-2" x="364.62915" y="156.983042"/>
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-5" x="369.051116" y="156.983042"/>
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-2" x="372.919587" y="156.983042"/>
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-27" x="377.341552" y="156.983042"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-21" x="361.874835" y="156.983042"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-13" x="381.484903" y="156.983042"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-2" x="364.628762" y="156.983042"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-5" x="369.050728" y="156.983042"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-2" x="372.919199" y="156.983042"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-27" x="377.341164" y="156.983042"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-16" x="387.021412" y="156.983042"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-13" x="381.494466" y="156.983042"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-16" x="387.021024" y="156.983042"/>
 </g>
 <g fill="rgb(16.471863%, 42.74292%, 67.059326%)" fill-opacity="1">
 <use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-3-0" x="56.624131" y="182.450068"/>
@@ -2323,140 +2325,142 @@
 <use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-4-0" x="64.585448" y="203.461513"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-41" x="74.535347" y="203.461513"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-41" x="74.534959" y="203.461513"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-5" x="81.718126" y="203.461513"/>
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-8" x="85.586597" y="203.461513"/>
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-11" x="90.560858" y="203.461513"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-5" x="81.717738" y="203.461513"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-8" x="85.586209" y="203.461513"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-11" x="90.560471" y="203.461513"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-24" x="98.572681" y="203.461513"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-24" x="98.572293" y="203.461513"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-31" x="107.145958" y="203.461513"/>
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-4" x="110.185385" y="203.461513"/>
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-8" x="114.108966" y="203.461513"/>
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-12" x="119.083228" y="203.461513"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-31" x="107.14557" y="203.461513"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-4" x="110.184998" y="203.461513"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-8" x="114.108578" y="203.461513"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-12" x="119.08284" y="203.461513"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-2-18" x="127.923414" y="203.461513"/>
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-2-19" x="133.961535" y="203.461513"/>
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-2-5" x="140.317137" y="203.461513"/>
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-2-10" x="143.495537" y="203.461513"/>
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-2-15" x="146.673937" y="203.461513"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-2-18" x="127.922914" y="203.461513"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-2-19" x="133.961035" y="203.461513"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-2-5" x="140.316637" y="203.461513"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-2-10" x="143.495037" y="203.461513"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-2-15" x="146.673437" y="203.461513"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-2-18" x="151.440003" y="203.461513"/>
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-2-1" x="157.478124" y="203.461513"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-2-18" x="151.439503" y="203.461513"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-2-1" x="157.477624" y="203.461513"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-16" x="163.515126" y="203.461513"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-16" x="163.515745" y="203.461513"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-17" x="169.59252" y="203.461513"/>
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-6" x="177.329462" y="203.461513"/>
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-18" x="182.303724" y="203.461513"/>
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-3" x="186.725689" y="203.461513"/>
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-19" x="192.252247" y="203.461513"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-17" x="169.593139" y="203.461513"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-6" x="177.330081" y="203.461513"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-18" x="182.304343" y="203.461513"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-3" x="186.726308" y="203.461513"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-19" x="192.252866" y="203.461513"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-23" x="200.825524" y="203.461513"/>
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-15" x="206.352083" y="203.461513"/>
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-7" x="210.248108" y="203.461513"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-23" x="200.816193" y="203.461513"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-15" x="206.342751" y="203.461513"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-2" x="215.219305" y="203.461513"/>
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-25" x="219.641271" y="203.461513"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-7" x="210.248728" y="203.461513"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-11" x="228.204598" y="203.461513"/>
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-33" x="236.495034" y="203.461513"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-2" x="215.219925" y="203.461513"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-25" x="219.64189" y="203.461513"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-4" x="244.782812" y="203.461513"/>
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-7" x="248.706392" y="203.461513"/>
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-42" x="253.956203" y="203.461513"/>
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-31" x="259.482762" y="203.461513"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-11" x="228.205217" y="203.461513"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-33" x="236.495653" y="203.461513"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-3" x="265.845655" y="203.461513"/>
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-15" x="271.372213" y="203.461513"/>
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-12" x="275.268239" y="203.461513"/>
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-13" x="280.794797" y="203.461513"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-4" x="244.783431" y="203.461513"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-7" x="248.707012" y="203.461513"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-42" x="253.956823" y="203.461513"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-31" x="259.483381" y="203.461513"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-6" x="289.634871" y="203.461513"/>
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-5" x="294.609133" y="203.461513"/>
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-8" x="298.477604" y="203.461513"/>
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-11" x="303.451866" y="203.461513"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-3" x="265.846274" y="203.461513"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-15" x="271.372833" y="203.461513"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-12" x="275.268858" y="203.461513"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-13" x="280.795417" y="203.461513"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-12" x="311.463688" y="203.461513"/>
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-16" x="316.990246" y="203.461513"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-6" x="289.635491" y="203.461513"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-5" x="294.609752" y="203.461513"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-8" x="298.478223" y="203.461513"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-11" x="303.452485" y="203.461513"/>
+</g>
+<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-12" x="311.464308" y="203.461513"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-16" x="316.990866" y="203.461513"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
 <use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-4-0" x="64.585448" y="215.40199"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-41" x="74.535347" y="215.40199"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-41" x="74.534959" y="215.40199"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-5" x="81.718126" y="215.40199"/>
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-8" x="85.586597" y="215.40199"/>
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-11" x="90.560858" y="215.40199"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-5" x="81.717738" y="215.40199"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-8" x="85.586209" y="215.40199"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-11" x="90.560471" y="215.40199"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-24" x="98.572681" y="215.40199"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-24" x="98.572293" y="215.40199"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-4" x="107.145958" y="215.40199"/>
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-2" x="111.069539" y="215.40199"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-4" x="107.14557" y="215.40199"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-2" x="111.069151" y="215.40199"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-20" x="118.80502" y="215.40199"/>
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-2" x="124.331578" y="215.40199"/>
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-3" x="128.753544" y="215.40199"/>
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-10" x="134.280102" y="215.40199"/>
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-21" x="138.702067" y="215.40199"/>
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-43" x="141.465945" y="215.40199"/>
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-37" x="144.229823" y="215.40199"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-20" x="118.804632" y="215.40199"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-2" x="124.33119" y="215.40199"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-3" x="128.753156" y="215.40199"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-10" x="134.279714" y="215.40199"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-21" x="138.701679" y="215.40199"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-43" x="141.465558" y="215.40199"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-37" x="144.229436" y="215.40199"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-31" x="150.307217" y="215.40199"/>
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-2" x="153.346645" y="215.40199"/>
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-20" x="157.76861" y="215.40199"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-31" x="150.30683" y="215.40199"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-2" x="153.346257" y="215.40199"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-20" x="157.768222" y="215.40199"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-25" x="166.608684" y="215.40199"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-25" x="166.608296" y="215.40199"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-8" x="171.579881" y="215.40199"/>
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-11" x="176.554143" y="215.40199"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-8" x="171.579493" y="215.40199"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-11" x="176.553755" y="215.40199"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-9" x="184.575916" y="215.40199"/>
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-14" x="190.102474" y="215.40199"/>
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-20" x="192.866352" y="215.40199"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-9" x="184.575528" y="215.40199"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-14" x="190.102086" y="215.40199"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-20" x="192.865964" y="215.40199"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-12" x="198.114296" y="215.40199"/>
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-31" x="203.640855" y="215.40199"/>
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-43" x="206.680282" y="215.40199"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-12" x="198.113909" y="215.40199"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-31" x="203.640467" y="215.40199"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-43" x="206.679894" y="215.40199"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-3" x="212.757676" y="215.40199"/>
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-8" x="218.284234" y="215.40199"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-3" x="212.757288" y="215.40199"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-8" x="218.283846" y="215.40199"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-11" x="226.572012" y="215.40199"/>
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-8" x="234.862448" y="215.40199"/>
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-21" x="239.83671" y="215.40199"/>
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-2" x="242.600588" y="215.40199"/>
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-25" x="247.022553" y="215.40199"/>
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-12" x="252.272364" y="215.40199"/>
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-21" x="257.798922" y="215.40199"/>
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-16" x="260.562801" y="215.40199"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-11" x="226.571624" y="215.40199"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-8" x="234.86206" y="215.40199"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-21" x="239.836322" y="215.40199"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-2" x="242.6002" y="215.40199"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-25" x="247.022165" y="215.40199"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-12" x="252.271976" y="215.40199"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-21" x="257.798535" y="215.40199"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-16" x="260.562413" y="215.40199"/>
 </g>
 <g fill="rgb(16.471863%, 42.74292%, 67.059326%)" fill-opacity="1">
 <use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-3-26" x="56.624131" y="240.868017"/>
@@ -2589,210 +2593,208 @@
 <use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-6-22" x="373.442714" y="306.135636"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-7-0" x="377.017455" y="306.135636"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-7-0" x="377.020679" y="306.135636"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-6-23" x="384.175749" y="306.135636"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-6-23" x="384.179712" y="306.135636"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
 <use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-4-0" x="64.585448" y="345.979177"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-44" x="74.535347" y="345.979177"/>
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-13" x="81.719992" y="345.979177"/>
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-8" x="87.246551" y="345.979177"/>
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-11" x="92.220812" y="345.979177"/>
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-4" x="100.511249" y="345.979177"/>
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-8" x="104.43483" y="345.979177"/>
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-20" x="109.409091" y="345.979177"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-44" x="74.534959" y="345.979177"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-13" x="81.719605" y="345.979177"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-8" x="87.246163" y="345.979177"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-11" x="92.220425" y="345.979177"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-4" x="100.510861" y="345.979177"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-8" x="104.434442" y="345.979177"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-20" x="109.408704" y="345.979177"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-8" x="118.249165" y="345.979177"/>
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-9" x="123.223427" y="345.979177"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-8" x="118.248777" y="345.979177"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-9" x="123.223039" y="345.979177"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-31" x="129.307213" y="345.979177"/>
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-2" x="132.346641" y="345.979177"/>
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-7" x="136.768606" y="345.979177"/>
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-14" x="142.018417" y="345.979177"/>
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-21" x="144.782295" y="345.979177"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-31" x="129.306825" y="345.979177"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-2" x="132.346253" y="345.979177"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-7" x="136.768218" y="345.979177"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-14" x="142.018029" y="345.979177"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-21" x="144.781907" y="345.979177"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-2-4" x="150.859518" y="345.979177"/>
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-2-5" x="156.103339" y="345.979177"/>
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-2-4" x="159.281739" y="345.979177"/>
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-2-18" x="164.52556" y="345.979177"/>
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-2-11" x="170.563681" y="345.979177"/>
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-2-20" x="175.013201" y="345.979177"/>
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-2-21" x="179.725092" y="345.979177"/>
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-2-7" x="185.445733" y="345.979177"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-2-4" x="150.859301" y="345.979177"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-2-5" x="156.103122" y="345.979177"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-2-4" x="159.281522" y="345.979177"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-2-18" x="164.525343" y="345.979177"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-2-11" x="170.563464" y="345.979177"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-2-20" x="175.012984" y="345.979177"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-2-21" x="179.724875" y="345.979177"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-2-7" x="185.445516" y="345.979177"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-45" x="195.114693" y="345.979177"/>
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-29" x="198.983164" y="345.979177"/>
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-33" x="203.40513" y="345.979177"/>
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-23" x="208.379391" y="345.979177"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-45" x="195.114634" y="345.979177"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-29" x="198.983104" y="345.979177"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-33" x="203.40507" y="345.979177"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-23" x="208.379332" y="345.979177"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-8" x="214.184563" y="345.979177"/>
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-15" x="219.158825" y="345.979177"/>
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-20" x="223.054851" y="345.979177"/>
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-33" x="228.581409" y="345.979177"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-8" x="214.184504" y="345.979177"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-15" x="219.158766" y="345.979177"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-20" x="223.054791" y="345.979177"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-33" x="228.58135" y="345.979177"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-46" x="236.869187" y="345.979177"/>
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-33" x="241.291152" y="345.979177"/>
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-4" x="246.265414" y="345.979177"/>
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-5" x="250.188995" y="345.979177"/>
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-14" x="254.057466" y="345.979177"/>
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-27" x="256.821344" y="345.979177"/>
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-2" x="261.243309" y="345.979177"/>
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-47" x="265.665275" y="345.979177"/>
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-16" x="269.533746" y="345.979177"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-46" x="236.869127" y="345.979177"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-33" x="241.291093" y="345.979177"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-4" x="246.265354" y="345.979177"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-5" x="250.188935" y="345.979177"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-14" x="254.057406" y="345.979177"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-27" x="256.821284" y="345.979177"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-2" x="261.24325" y="345.979177"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-47" x="265.665215" y="345.979177"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-16" x="269.533686" y="345.979177"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
 <use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-4-0" x="64.585448" y="357.919654"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-41" x="74.535347" y="357.919654"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-41" x="74.534959" y="357.919654"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-5" x="81.718126" y="357.919654"/>
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-8" x="85.586597" y="357.919654"/>
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-11" x="90.560858" y="357.919654"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-5" x="81.717738" y="357.919654"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-8" x="85.586209" y="357.919654"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-11" x="90.560471" y="357.919654"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-31" x="102.164811" y="357.919654"/>
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-2" x="105.204238" y="357.919654"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-31" x="102.164423" y="357.919654"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-2" x="105.20385" y="357.919654"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-25" x="112.94967" y="357.919654"/>
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-21" x="118.19948" y="357.919654"/>
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-6" x="120.963359" y="357.919654"/>
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-3" x="125.93762" y="357.919654"/>
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-20" x="131.464179" y="357.919654"/>
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-10" x="136.990737" y="357.919654"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-25" x="112.949282" y="357.919654"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-21" x="118.199093" y="357.919654"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-6" x="120.962971" y="357.919654"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-3" x="125.937233" y="357.919654"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-20" x="131.463791" y="357.919654"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-10" x="136.990349" y="357.919654"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-20" x="144.726218" y="357.919654"/>
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-6" x="150.252776" y="357.919654"/>
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-9" x="155.227038" y="357.919654"/>
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-14" x="160.753596" y="357.919654"/>
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-5" x="163.517474" y="357.919654"/>
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-33" x="167.385945" y="357.919654"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-20" x="144.72583" y="357.919654"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-6" x="150.252388" y="357.919654"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-9" x="155.22665" y="357.919654"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-14" x="160.753208" y="357.919654"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-5" x="163.517087" y="357.919654"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-33" x="167.385557" y="357.919654"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-25" x="175.673723" y="357.919654"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-25" x="175.673335" y="357.919654"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-6" x="180.376256" y="357.919654"/>
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-23" x="185.350518" y="357.919654"/>
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-25" x="190.877076" y="357.919654"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-6" x="180.375869" y="357.919654"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-23" x="185.35013" y="357.919654"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-25" x="190.876689" y="357.919654"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-6" x="195.56966" y="357.919654"/>
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-37" x="200.543921" y="357.919654"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-6" x="195.569272" y="357.919654"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-37" x="200.543534" y="357.919654"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-3" x="206.621315" y="357.919654"/>
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-8" x="212.147873" y="357.919654"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-3" x="206.620927" y="357.919654"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-8" x="212.147486" y="357.919654"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-20" x="220.445602" y="357.919654"/>
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-43" x="225.97216" y="357.919654"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-20" x="220.445214" y="357.919654"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-43" x="225.971772" y="357.919654"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-18" x="228.73565" y="357.919654"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-18" x="228.726087" y="357.919654"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-31" x="236.471131" y="357.919654"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-4" x="239.510559" y="357.919654"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-8" x="243.434139" y="357.919654"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-12" x="248.408401" y="357.919654"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-31" x="236.471519" y="357.919654"/>
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-4" x="239.510946" y="357.919654"/>
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-8" x="243.434527" y="357.919654"/>
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-12" x="248.408789" y="357.919654"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-5-5" x="257.248475" y="357.919654"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-5-5" x="257.249123" y="357.919654"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-5-2" x="260.935337" y="357.919654"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-5-6" x="266.019819" y="357.919654"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-5-4" x="270.087165" y="357.919654"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-5-7" x="274.15451" y="357.919654"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-5-1" x="278.731023" y="357.919654"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-5-8" x="282.036415" y="357.919654"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-5-2" x="260.935985" y="357.919654"/>
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-5-6" x="266.020467" y="357.919654"/>
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-5-4" x="270.087812" y="357.919654"/>
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-5-7" x="274.155158" y="357.919654"/>
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-5-1" x="278.73167" y="357.919654"/>
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-5-8" x="282.037062" y="357.919654"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-29" x="290.67273" y="357.919654"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-33" x="295.094696" y="357.919654"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-23" x="300.068958" y="357.919654"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-29" x="290.675468" y="357.919654"/>
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-33" x="295.097434" y="357.919654"/>
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-23" x="300.071695" y="357.919654"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-8" x="305.87413" y="357.919654"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-15" x="310.848392" y="357.919654"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-20" x="314.744417" y="357.919654"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-22" x="320.270976" y="357.919654"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-8" x="305.876867" y="357.919654"/>
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-15" x="310.851129" y="357.919654"/>
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-20" x="314.747155" y="357.919654"/>
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-22" x="320.273713" y="357.919654"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-2" x="328.006457" y="357.919654"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-21" x="332.428422" y="357.919654"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-2" x="335.1923" y="357.919654"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-25" x="339.614266" y="357.919654"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-5" x="344.864077" y="357.919654"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-15" x="348.732548" y="357.919654"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-8" x="352.628574" y="357.919654"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-20" x="357.602835" y="357.919654"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-2" x="328.009194" y="357.919654"/>
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-21" x="332.43116" y="357.919654"/>
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-2" x="335.195038" y="357.919654"/>
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-25" x="339.617003" y="357.919654"/>
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-5" x="344.866814" y="357.919654"/>
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-15" x="348.735285" y="357.919654"/>
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-8" x="352.631311" y="357.919654"/>
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-20" x="357.605573" y="357.919654"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-24" x="362.85078" y="357.919654"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-24" x="362.853517" y="357.919654"/>
-</g>
-<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-16" x="367.277437" y="357.919654"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-16" x="367.274699" y="357.919654"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
 <use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-4-0" x="64.585448" y="369.860132"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-48" x="74.535347" y="369.860132"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-48" x="74.534959" y="369.860132"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-24" x="81.170848" y="369.860132"/>
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-7" x="86.420659" y="369.860132"/>
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-15" x="91.67047" y="369.860132"/>
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-33" x="95.566496" y="369.860132"/>
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-27" x="100.540758" y="369.860132"/>
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-2" x="104.962723" y="369.860132"/>
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-20" x="109.384689" y="369.860132"/>
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-8" x="114.911247" y="369.860132"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-24" x="81.170461" y="369.860132"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-7" x="86.420271" y="369.860132"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-15" x="91.670082" y="369.860132"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-33" x="95.566108" y="369.860132"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-27" x="100.54037" y="369.860132"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-2" x="104.962336" y="369.860132"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-20" x="109.384301" y="369.860132"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-8" x="114.910859" y="369.860132"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-49" x="123.199025" y="369.860132"/>
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-12" x="130.521445" y="369.860132"/>
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-5" x="136.048003" y="369.860132"/>
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-13" x="139.916474" y="369.860132"/>
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-2" x="145.443032" y="369.860132"/>
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-15" x="149.864997" y="369.860132"/>
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-30" x="153.761023" y="369.860132"/>
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-8" x="156.800451" y="369.860132"/>
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-15" x="161.774712" y="369.860132"/>
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-3" x="165.670738" y="369.860132"/>
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-8" x="171.197296" y="369.860132"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-49" x="123.198637" y="369.860132"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-12" x="130.521057" y="369.860132"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-5" x="136.047615" y="369.860132"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-13" x="139.916086" y="369.860132"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-2" x="145.442644" y="369.860132"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-15" x="149.86461" y="369.860132"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-30" x="153.760635" y="369.860132"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-8" x="156.800063" y="369.860132"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-15" x="161.774324" y="369.860132"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-3" x="165.67035" y="369.860132"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-8" x="171.196909" y="369.860132"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-7" x="175.892944" y="369.860132"/>
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-19" x="181.142755" y="369.860132"/>
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-11" x="186.392566" y="369.860132"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-7" x="175.892556" y="369.860132"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-19" x="181.142367" y="369.860132"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-11" x="186.392178" y="369.860132"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-23" x="198.006469" y="369.860132"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-23" x="198.006081" y="369.860132"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-8" x="203.80169" y="369.860132"/>
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-25" x="208.775952" y="369.860132"/>
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-12" x="214.025763" y="369.860132"/>
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-4" x="219.552321" y="369.860132"/>
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-2" x="223.475902" y="369.860132"/>
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-11" x="227.897868" y="369.860132"/>
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-16" x="236.188304" y="369.860132"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-8" x="203.801303" y="369.860132"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-25" x="208.775564" y="369.860132"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-12" x="214.025375" y="369.860132"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-4" x="219.551934" y="369.860132"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-2" x="223.475514" y="369.860132"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-11" x="227.89748" y="369.860132"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-16" x="236.187916" y="369.860132"/>
 </g>
 <g fill="rgb(16.471863%, 42.74292%, 67.059326%)" fill-opacity="1">
 <use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-3-34" x="56.624131" y="395.327158"/>
@@ -2882,311 +2884,317 @@
 <use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-4-0" x="64.585448" y="545.737222"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-0" x="74.535347" y="545.737222"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-0" x="74.534959" y="545.737222"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-8" x="81.026857" y="545.737222"/>
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-25" x="86.001118" y="545.737222"/>
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-12" x="91.250929" y="545.737222"/>
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-4" x="96.777488" y="545.737222"/>
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-50" x="100.701068" y="545.737222"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-8" x="81.026469" y="545.737222"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-25" x="86.000731" y="545.737222"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-12" x="91.250542" y="545.737222"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-4" x="96.7771" y="545.737222"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-50" x="100.700681" y="545.737222"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-6" x="106.788413" y="545.737222"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-6" x="106.788025" y="545.737222"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-21" x="111.762287" y="545.737222"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-21" x="111.752724" y="545.737222"/>
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-30" x="114.516602" y="545.737222"/>
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-6" x="117.55603" y="545.737222"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-30" x="114.516214" y="545.737222"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-46" x="125.853758" y="545.737222"/>
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-33" x="130.275723" y="545.737222"/>
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-4" x="135.249985" y="545.737222"/>
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-5" x="139.173566" y="545.737222"/>
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-14" x="143.042037" y="545.737222"/>
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-27" x="145.805915" y="545.737222"/>
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-2" x="150.22788" y="545.737222"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-6" x="117.565592" y="545.737222"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-23" x="157.963361" y="545.737222"/>
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-15" x="163.489919" y="545.737222"/>
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-8" x="167.385945" y="545.737222"/>
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-21" x="172.360207" y="545.737222"/>
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-22" x="175.124085" y="545.737222"/>
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-5" x="179.546051" y="545.737222"/>
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-33" x="183.414522" y="545.737222"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-46" x="125.85337" y="545.737222"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-33" x="130.275335" y="545.737222"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-4" x="135.249597" y="545.737222"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-5" x="139.173178" y="545.737222"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-14" x="143.041649" y="545.737222"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-27" x="145.805527" y="545.737222"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-2" x="150.227492" y="545.737222"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-7" x="188.110169" y="545.737222"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-23" x="157.962973" y="545.737222"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-15" x="163.489532" y="545.737222"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-8" x="167.385557" y="545.737222"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-21" x="172.359819" y="545.737222"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-22" x="175.123697" y="545.737222"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-5" x="179.545663" y="545.737222"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-33" x="183.414134" y="545.737222"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-6" x="192.802753" y="545.737222"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-7" x="188.109782" y="545.737222"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-31" x="198.334242" y="545.737222"/>
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-43" x="201.37367" y="545.737222"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-6" x="192.802365" y="545.737222"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-5" x="207.451063" y="545.737222"/>
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-2" x="211.319534" y="545.737222"/>
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-20" x="215.7415" y="545.737222"/>
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-25" x="221.268058" y="545.737222"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-31" x="198.333854" y="545.737222"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-43" x="201.373282" y="545.737222"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-8" x="226.239255" y="545.737222"/>
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-12" x="231.213517" y="545.737222"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-5" x="207.450676" y="545.737222"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-2" x="211.319147" y="545.737222"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-20" x="215.741112" y="545.737222"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-25" x="221.26767" y="545.737222"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-29" x="240.063541" y="545.737222"/>
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-21" x="244.485507" y="545.737222"/>
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-6" x="247.249385" y="545.737222"/>
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-5" x="252.223647" y="545.737222"/>
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-8" x="256.092118" y="545.737222"/>
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-12" x="261.066379" y="545.737222"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-8" x="226.238867" y="545.737222"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-12" x="231.213129" y="545.737222"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-30" x="269.906453" y="545.737222"/>
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-51" x="272.945881" y="545.737222"/>
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-21" x="277.920142" y="545.737222"/>
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-14" x="280.684021" y="545.737222"/>
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-43" x="283.447899" y="545.737222"/>
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-16" x="286.211777" y="545.737222"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-29" x="240.063153" y="545.737222"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-21" x="244.485119" y="545.737222"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-6" x="247.248997" y="545.737222"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-5" x="252.223259" y="545.737222"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-8" x="256.09173" y="545.737222"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-12" x="261.065991" y="545.737222"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-48" x="292.289171" y="545.737222"/>
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-10" x="299.750563" y="545.737222"/>
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-5" x="304.172529" y="545.737222"/>
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-32" x="308.041" y="545.737222"/>
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-14" x="311.96458" y="545.737222"/>
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-20" x="314.728459" y="545.737222"/>
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-6" x="320.255017" y="545.737222"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-30" x="269.906065" y="545.737222"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-51" x="272.945493" y="545.737222"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-21" x="277.919755" y="545.737222"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-14" x="280.683633" y="545.737222"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-43" x="283.447511" y="545.737222"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-16" x="286.211389" y="545.737222"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-23" x="328.542794" y="545.737222"/>
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-15" x="334.069353" y="545.737222"/>
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-8" x="337.965378" y="545.737222"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-48" x="292.288783" y="545.737222"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-10" x="299.750176" y="545.737222"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-5" x="304.172141" y="545.737222"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-32" x="308.040612" y="545.737222"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-14" x="311.964193" y="545.737222"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-20" x="314.728071" y="545.737222"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-6" x="320.254629" y="545.737222"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-31" x="343.496868" y="545.737222"/>
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-3" x="346.536295" y="545.737222"/>
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-2" x="352.062854" y="545.737222"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-23" x="328.542407" y="545.737222"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-15" x="334.068965" y="545.737222"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-8" x="337.964991" y="545.737222"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-15" x="359.798335" y="545.737222"/>
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-8" x="363.694361" y="545.737222"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-31" x="343.49648" y="545.737222"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-3" x="346.535908" y="545.737222"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-2" x="352.062466" y="545.737222"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-7" x="368.390009" y="545.737222"/>
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-20" x="373.63982" y="545.737222"/>
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-10" x="379.166378" y="545.737222"/>
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-37" x="383.588343" y="545.737222"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-15" x="359.797947" y="545.737222"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-8" x="363.693973" y="545.737222"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-2-7" x="389.669068" y="545.737222"/>
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-2-9" x="396.02467" y="545.737222"/>
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-2-18" x="401.268491" y="545.737222"/>
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-2-11" x="407.306612" y="545.737222"/>
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-2-4" x="411.756132" y="545.737222"/>
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-2-20" x="416.999953" y="545.737222"/>
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-2-22" x="421.711844" y="545.737222"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-7" x="368.389621" y="545.737222"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-20" x="373.639432" y="545.737222"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-10" x="379.16599" y="545.737222"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-37" x="383.587955" y="545.737222"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-2-17" x="430.766705" y="545.737222"/>
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-2-4" x="435.279722" y="545.737222"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-2-7" x="389.665349" y="545.737222"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-2-9" x="396.020951" y="545.737222"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-2-18" x="401.264772" y="545.737222"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-2-11" x="407.302893" y="545.737222"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-2-4" x="411.752413" y="545.737222"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-2-20" x="416.996234" y="545.737222"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-2-22" x="421.708125" y="545.737222"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-2-21" x="444.334583" y="545.737222"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-2-17" x="430.762987" y="545.737222"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-2-4" x="435.276003" y="545.737222"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-2-8" x="450.37364" y="545.737222"/>
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-2-20" x="456.729242" y="545.737222"/>
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-2-6" x="461.441133" y="545.737222"/>
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-2-23" x="467.002434" y="545.737222"/>
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-2-2" x="472.086916" y="545.737222"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-2-21" x="444.340815" y="545.737222"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-16" x="475.265961" y="545.737222"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-2-8" x="450.369921" y="545.737222"/>
+</g>
+<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-2-20" x="456.735473" y="545.737222"/>
+</g>
+<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-2-6" x="461.437414" y="545.737222"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-2-23" x="466.998715" y="545.737222"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-2-2" x="472.083197" y="545.737222"/>
+</g>
+<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-16" x="475.261597" y="545.737222"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
 <use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-4-0" x="64.585448" y="557.6777"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-52" x="74.535347" y="557.6777"/>
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-33" x="80.614202" y="557.6777"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-52" x="74.534959" y="557.6777"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-33" x="80.613814" y="557.6777"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-7" x="85.309849" y="557.6777"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-7" x="85.309462" y="557.6777"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-10" x="90.290997" y="557.6777"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-10" x="90.290609" y="557.6777"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-15" x="94.712575" y="557.6777"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-50" x="98.6086" y="557.6777"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-15" x="94.703012" y="557.6777"/>
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-50" x="98.599038" y="557.6777"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-2-18" x="104.685994" y="557.6777"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-2-5" x="110.724116" y="557.6777"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-2-6" x="113.902515" y="557.6777"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-2-8" x="119.463817" y="557.6777"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-2-7" x="125.819419" y="557.6777"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-2-12" x="132.175021" y="557.6777"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-2-18" x="104.683679" y="557.6777"/>
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-2-5" x="110.721801" y="557.6777"/>
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-2-6" x="113.9002" y="557.6777"/>
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-2-8" x="119.461502" y="557.6777"/>
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-2-7" x="125.817104" y="557.6777"/>
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-2-12" x="132.172706" y="557.6777"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-2-7" x="142.024182" y="557.6777"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-2-16" x="148.379784" y="557.6777"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-2-24" x="153.941086" y="557.6777"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-2-7" x="142.021867" y="557.6777"/>
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-2-16" x="148.377469" y="557.6777"/>
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-2-24" x="153.938771" y="557.6777"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-2-21" x="160.615103" y="557.6777"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-2-21" x="160.612788" y="557.6777"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-2-3" x="166.972576" y="557.6777"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-2-3" x="166.970261" y="557.6777"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-2-6" x="174.279497" y="557.6777"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-2-6" x="174.277182" y="557.6777"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-2-14" x="183.651839" y="557.6777"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-2-25" x="190.007441" y="557.6777"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-2-21" x="199.541443" y="557.6777"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-2-11" x="205.262083" y="557.6777"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-2-7" x="209.711604" y="557.6777"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-2-21" x="216.067206" y="557.6777"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-2-17" x="221.787846" y="557.6777"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-2-11" x="226.300863" y="557.6777"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-2-14" x="183.649524" y="557.6777"/>
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-2-25" x="190.005126" y="557.6777"/>
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-2-21" x="199.539128" y="557.6777"/>
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-2-11" x="205.259768" y="557.6777"/>
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-2-7" x="209.709289" y="557.6777"/>
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-2-21" x="216.064891" y="557.6777"/>
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-2-17" x="221.785531" y="557.6777"/>
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-2-11" x="226.298548" y="557.6777"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-2-3" x="234.561424" y="557.6777"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-2-4" x="238.057304" y="557.6777"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-2-3" x="234.559109" y="557.6777"/>
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-2-4" x="238.054989" y="557.6777"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-2-17" x="247.112166" y="557.6777"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-2-21" x="251.625182" y="557.6777"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-2-19" x="257.345823" y="557.6777"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-2-17" x="263.701425" y="557.6777"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-2-11" x="268.214441" y="557.6777"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-2-26" x="272.663961" y="557.6777"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-2-4" x="277.375852" y="557.6777"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-2-8" x="282.619673" y="557.6777"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-2-9" x="288.975275" y="557.6777"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-2-7" x="294.219096" y="557.6777"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-2-6" x="300.574698" y="557.6777"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-2-17" x="247.119801" y="557.6777"/>
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-2-21" x="251.632818" y="557.6777"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-2-0" x="309.94704" y="557.6777"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-2-19" x="257.343508" y="557.6777"/>
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-2-17" x="263.69911" y="557.6777"/>
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-2-11" x="268.212126" y="557.6777"/>
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-2-26" x="272.661646" y="557.6777"/>
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-2-4" x="277.373537" y="557.6777"/>
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-2-8" x="282.617358" y="557.6777"/>
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-2-9" x="288.97296" y="557.6777"/>
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-2-7" x="294.216781" y="557.6777"/>
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-2-6" x="300.572383" y="557.6777"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-2-25" x="319.806152" y="557.6777"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-2-6" x="329.340154" y="557.6777"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-2-5" x="334.901455" y="557.6777"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-2-0" x="309.954675" y="557.6777"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-2-22" x="338.069905" y="557.6777"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-2-25" x="343.313725" y="557.6777"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-2-25" x="319.803837" y="557.6777"/>
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-2-6" x="329.337839" y="557.6777"/>
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-2-5" x="334.89914" y="557.6777"/>
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-2-22" x="338.07754" y="557.6777"/>
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-2-25" x="343.321361" y="557.6777"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-2-3" x="356.668718" y="557.6777"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-2-16" x="360.164599" y="557.6777"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-2-8" x="365.7259" y="557.6777"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-2-26" x="372.081502" y="557.6777"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-2-4" x="376.793393" y="557.6777"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-2-3" x="356.666403" y="557.6777"/>
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-2-16" x="360.162284" y="557.6777"/>
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-2-8" x="365.723585" y="557.6777"/>
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-2-26" x="372.079187" y="557.6777"/>
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-2-4" x="376.791078" y="557.6777"/>
-</g>
-<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-16" x="382.032356" y="557.6777"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-16" x="382.037214" y="557.6777"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
 <use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-4-0" x="64.585448" y="569.618177"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-41" x="74.535347" y="569.618177"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-41" x="74.534959" y="569.618177"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-5" x="81.718126" y="569.618177"/>
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-8" x="85.586597" y="569.618177"/>
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-11" x="90.560858" y="569.618177"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-5" x="81.717738" y="569.618177"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-8" x="85.586209" y="569.618177"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-11" x="90.560471" y="569.618177"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-31" x="102.164811" y="569.618177"/>
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-2" x="105.204238" y="569.618177"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-31" x="102.164423" y="569.618177"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-2" x="105.20385" y="569.618177"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-29" x="112.94967" y="569.618177"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-29" x="112.949282" y="569.618177"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-7" x="120.685151" y="569.618177"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-7" x="120.684763" y="569.618177"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-2" x="125.656348" y="569.618177"/>
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-21" x="130.078313" y="569.618177"/>
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-25" x="132.842191" y="569.618177"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-2" x="125.65596" y="569.618177"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-21" x="130.077925" y="569.618177"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-25" x="132.841803" y="569.618177"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-22" x="137.813388" y="569.618177"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-22" x="137.813" y="569.618177"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-46" x="145.548869" y="569.618177"/>
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-33" x="149.970835" y="569.618177"/>
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-4" x="154.945097" y="569.618177"/>
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-5" x="158.868677" y="569.618177"/>
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-14" x="162.737148" y="569.618177"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-46" x="145.558432" y="569.618177"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-23" x="168.824493" y="569.618177"/>
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-15" x="174.351051" y="569.618177"/>
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-33" x="178.247077" y="569.618177"/>
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-29" x="183.221339" y="569.618177"/>
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-3" x="187.643304" y="569.618177"/>
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-20" x="193.169862" y="569.618177"/>
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-19" x="198.69642" y="569.618177"/>
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-53" x="203.946231" y="569.618177"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-33" x="149.970447" y="569.618177"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-4" x="154.944709" y="569.618177"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-5" x="158.86829" y="569.618177"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-14" x="162.736761" y="569.618177"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-2" x="210.023625" y="569.618177"/>
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-21" x="214.445591" y="569.618177"/>
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-2" x="217.209469" y="569.618177"/>
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-25" x="221.631434" y="569.618177"/>
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-5" x="226.881245" y="569.618177"/>
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-15" x="230.749716" y="569.618177"/>
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-8" x="234.645742" y="569.618177"/>
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-20" x="239.620004" y="569.618177"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-23" x="168.824105" y="569.618177"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-15" x="174.350663" y="569.618177"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-33" x="178.246689" y="569.618177"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-29" x="183.220951" y="569.618177"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-3" x="187.642916" y="569.618177"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-20" x="193.169474" y="569.618177"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-19" x="198.696033" y="569.618177"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-53" x="203.945844" y="569.618177"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-24" x="244.867948" y="569.618177"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-2" x="210.023237" y="569.618177"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-21" x="214.445203" y="569.618177"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-2" x="217.209081" y="569.618177"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-25" x="221.631046" y="569.618177"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-5" x="226.880857" y="569.618177"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-15" x="230.749328" y="569.618177"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-8" x="234.645354" y="569.618177"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-20" x="239.619616" y="569.618177"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-8" x="253.431275" y="569.618177"/>
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-9" x="258.405537" y="569.618177"/>
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-43" x="263.932095" y="569.618177"/>
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-13" x="266.695973" y="569.618177"/>
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-6" x="272.222531" y="569.618177"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-24" x="244.86756" y="569.618177"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-31" x="277.754021" y="569.618177"/>
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-43" x="280.793448" y="569.618177"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-8" x="253.430887" y="569.618177"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-9" x="258.405149" y="569.618177"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-43" x="263.931707" y="569.618177"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-13" x="266.695585" y="569.618177"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-6" x="272.222143" y="569.618177"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-31" x="286.870842" y="569.618177"/>
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-6" x="289.910269" y="569.618177"/>
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-25" x="294.884531" y="569.618177"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-31" x="277.753633" y="569.618177"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-43" x="280.79306" y="569.618177"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-8" x="299.855728" y="569.618177"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-31" x="286.870454" y="569.618177"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-6" x="289.909882" y="569.618177"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-25" x="294.884143" y="569.618177"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-23" x="308.153456" y="569.618177"/>
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-21" x="313.680014" y="569.618177"/>
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-6" x="316.443893" y="569.618177"/>
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-20" x="321.418154" y="569.618177"/>
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-2" x="326.944713" y="569.618177"/>
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-5" x="331.366678" y="569.618177"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-8" x="299.85534" y="569.618177"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-24" x="334.956535" y="569.618177"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-23" x="308.153068" y="569.618177"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-21" x="313.679627" y="569.618177"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-6" x="316.443505" y="569.618177"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-20" x="321.417767" y="569.618177"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-2" x="326.944325" y="569.618177"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-5" x="331.36629" y="569.618177"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-16" x="339.380455" y="569.618177"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-24" x="334.956147" y="569.618177"/>
+</g>
+<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-16" x="339.380067" y="569.618177"/>
 </g>
 <g fill="rgb(16.471863%, 42.74292%, 67.059326%)" fill-opacity="1">
 <use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-3-38" x="56.624131" y="595.085203"/>
@@ -3217,261 +3225,249 @@
 <use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-4-0" x="64.585448" y="616.096648"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-54" x="74.535347" y="616.096648"/>
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-21" x="81.305471" y="616.096648"/>
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-2" x="84.069349" y="616.096648"/>
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-25" x="88.491314" y="616.096648"/>
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-5" x="93.741125" y="616.096648"/>
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-15" x="97.609596" y="616.096648"/>
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-8" x="101.505622" y="616.096648"/>
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-20" x="106.479884" y="616.096648"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-54" x="74.534959" y="616.096648"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-21" x="81.305083" y="616.096648"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-2" x="84.068961" y="616.096648"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-25" x="88.490926" y="616.096648"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-5" x="93.740737" y="616.096648"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-15" x="97.609208" y="616.096648"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-8" x="101.505234" y="616.096648"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-20" x="106.479496" y="616.096648"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-24" x="111.727828" y="616.096648"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-24" x="111.72744" y="616.096648"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-8" x="120.301105" y="616.096648"/>
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-9" x="125.275367" y="616.096648"/>
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-43" x="130.801925" y="616.096648"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-8" x="120.300717" y="616.096648"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-9" x="125.274979" y="616.096648"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-43" x="130.801537" y="616.096648"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-13" x="133.565416" y="616.096648"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-6" x="139.091974" y="616.096648"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-13" x="133.555853" y="616.096648"/>
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-6" x="139.082411" y="616.096648"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-31" x="144.613513" y="616.096648"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-43" x="147.65294" y="616.096648"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-31" x="144.613901" y="616.096648"/>
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-43" x="147.653328" y="616.096648"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-23" x="153.730334" y="616.096648"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-23" x="153.730722" y="616.096648"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-8" x="159.535506" y="616.096648"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-8" x="159.535894" y="616.096648"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-2-19" x="167.823284" y="616.096648"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-2-20" x="174.178886" y="616.096648"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-2-15" x="178.890777" y="616.096648"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-2-10" x="183.975258" y="616.096648"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-2-11" x="187.153658" y="616.096648"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-2-19" x="167.825883" y="616.096648"/>
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-2-20" x="174.181485" y="616.096648"/>
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-2-15" x="178.893376" y="616.096648"/>
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-2-10" x="183.977857" y="616.096648"/>
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-2-11" x="187.156257" y="616.096648"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-2-12" x="191.284763" y="616.096648"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-2-13" x="197.322884" y="616.096648"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-2-12" x="191.287362" y="616.096648"/>
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-2-13" x="197.325483" y="616.096648"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-2-14" x="202.088949" y="616.096648"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-2-14" x="202.091549" y="616.096648"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-2-8" x="212.265542" y="616.096648"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-2-20" x="218.621144" y="616.096648"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-2-6" x="223.333035" y="616.096648"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-2-14" x="228.894337" y="616.096648"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-2-16" x="235.249938" y="616.096648"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-2-13" x="240.81124" y="616.096648"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-2-8" x="212.258191" y="616.096648"/>
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-2-20" x="218.613793" y="616.096648"/>
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-2-6" x="223.325684" y="616.096648"/>
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-2-14" x="228.886985" y="616.096648"/>
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-2-16" x="235.242587" y="616.096648"/>
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-2-13" x="240.803889" y="616.096648"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-2-14" x="245.577305" y="616.096648"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-2-14" x="245.569954" y="616.096648"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-2-27" x="255.743948" y="616.096648"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-2-17" x="260.193468" y="616.096648"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-2-5" x="264.706485" y="616.096648"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-2-19" x="267.884885" y="616.096648"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-2-28" x="274.240486" y="616.096648"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-2-18" x="280.596088" y="616.096648"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-2-27" x="255.746547" y="616.096648"/>
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-2-17" x="260.196067" y="616.096648"/>
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-2-5" x="264.709084" y="616.096648"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-2-16" x="285.997378" y="616.096648"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-2-13" x="291.558679" y="616.096648"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-2-19" x="267.877533" y="616.096648"/>
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-2-28" x="274.233135" y="616.096648"/>
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-2-18" x="280.588737" y="616.096648"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-2-14" x="296.324745" y="616.096648"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-2-29" x="302.680346" y="616.096648"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-2-16" x="285.999977" y="616.096648"/>
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-2-13" x="291.561278" y="616.096648"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-37" x="307.129867" y="616.096648"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-2-14" x="296.327344" y="616.096648"/>
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-2-29" x="302.682946" y="616.096648"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-20" x="313.207261" y="616.096648"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-2" x="318.733819" y="616.096648"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-37" x="307.128457" y="616.096648"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-21" x="326.4693" y="616.096648"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-14" x="329.233178" y="616.096648"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-9" x="331.997056" y="616.096648"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-20" x="313.205851" y="616.096648"/>
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-2" x="318.732409" y="616.096648"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-8" x="337.802228" y="616.096648"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-21" x="326.467891" y="616.096648"/>
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-14" x="329.231769" y="616.096648"/>
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-9" x="331.995647" y="616.096648"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-7" x="342.497876" y="616.096648"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-8" x="337.800819" y="616.096648"/>
-</g>
-<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-7" x="342.496467" y="616.096648"/>
-</g>
-<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-8" x="347.477614" y="616.096648"/>
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-21" x="352.451876" y="616.096648"/>
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-20" x="355.215754" y="616.096648"/>
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-10" x="360.742312" y="616.096648"/>
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-16" x="365.164278" y="616.096648"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-8" x="347.469073" y="616.096648"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-21" x="352.443335" y="616.096648"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-20" x="355.207213" y="616.096648"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-10" x="360.733771" y="616.096648"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-16" x="365.155737" y="616.096648"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
 <use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-4-0" x="64.585448" y="628.037126"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-0" x="74.535347" y="628.037126"/>
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-1" x="81.305471" y="628.037126"/>
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-14" x="85.201496" y="628.037126"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-0" x="74.534959" y="628.037126"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-1" x="81.305083" y="628.037126"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-14" x="85.201109" y="628.037126"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-23" x="91.27889" y="628.037126"/>
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-1" x="96.805449" y="628.037126"/>
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-2" x="100.701474" y="628.037126"/>
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-27" x="105.12344" y="628.037126"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-23" x="91.278503" y="628.037126"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-1" x="96.805061" y="628.037126"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-2" x="100.701087" y="628.037126"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-27" x="105.123052" y="628.037126"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-13" x="109.266791" y="628.037126"/>
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-8" x="114.793349" y="628.037126"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-13" x="109.266403" y="628.037126"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-8" x="114.792962" y="628.037126"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-3" x="120.046225" y="628.037126"/>
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-12" x="125.572783" y="628.037126"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-3" x="120.045837" y="628.037126"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-12" x="125.572396" y="628.037126"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-11" x="134.412857" y="628.037126"/>
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-2" x="142.703294" y="628.037126"/>
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-29" x="147.125259" y="628.037126"/>
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-14" x="151.547225" y="628.037126"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-11" x="134.41247" y="628.037126"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-2" x="142.702906" y="628.037126"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-29" x="147.124871" y="628.037126"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-14" x="151.546837" y="628.037126"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-4" x="157.624618" y="628.037126"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-4" x="157.634181" y="628.037126"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-21" x="161.557762" y="628.037126"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-12" x="164.32164" y="628.037126"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-23" x="169.848198" y="628.037126"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-25" x="175.374756" y="628.037126"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-21" x="161.55815" y="628.037126"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-6" x="180.06734" y="628.037126"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-11" x="185.041601" y="628.037126"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-14" x="193.332038" y="628.037126"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-12" x="164.312077" y="628.037126"/>
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-23" x="169.838636" y="628.037126"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-6" x="199.409432" y="628.037126"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-5" x="204.383693" y="628.037126"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-8" x="208.252164" y="628.037126"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-11" x="213.226426" y="628.037126"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-25" x="175.375144" y="628.037126"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-5-9" x="224.830378" y="628.037126"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-5-10" x="229.406891" y="628.037126"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-5-6" x="234.237388" y="628.037126"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-5-0" x="238.304733" y="628.037126"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-5-11" x="243.389215" y="628.037126"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-5-12" x="247.583553" y="628.037126"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-5-13" x="252.922019" y="628.037126"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-6" x="180.067727" y="628.037126"/>
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-11" x="185.041989" y="628.037126"/>
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-14" x="193.332425" y="628.037126"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-5-7" x="255.982179" y="628.037126"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-6" x="199.409819" y="628.037126"/>
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-5" x="204.384081" y="628.037126"/>
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-8" x="208.252552" y="628.037126"/>
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-11" x="213.226814" y="628.037126"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-5-14" x="264.111019" y="628.037126"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-5-7" x="269.703469" y="628.037126"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-5-15" x="274.279982" y="628.037126"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-5-9" x="224.834547" y="628.037126"/>
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-5-10" x="229.411059" y="628.037126"/>
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-5-6" x="234.241556" y="628.037126"/>
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-5-0" x="238.308902" y="628.037126"/>
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-5-11" x="243.393383" y="628.037126"/>
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-5-12" x="247.587721" y="628.037126"/>
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-5-13" x="252.926187" y="628.037126"/>
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-5-7" x="255.976397" y="628.037126"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-5-2" x="278.349019" y="628.037126"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-5-14" x="264.115187" y="628.037126"/>
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-5-7" x="269.707638" y="628.037126"/>
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-5-15" x="274.28415" y="628.037126"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-5-16" x="286.995779" y="628.037126"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-5-2" x="278.353188" y="628.037126"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-5-2" x="291.572785" y="628.037126"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-5-17" x="296.657266" y="628.037126"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-5-18" x="301.741748" y="628.037126"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-5-19" x="304.283989" y="628.037126"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-5-12" x="308.860501" y="628.037126"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-5-13" x="314.198967" y="628.037126"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-5-7" x="317.249177" y="628.037126"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-5-16" x="286.989997" y="628.037126"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-30" x="325.885492" y="628.037126"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-8" x="328.92492" y="628.037126"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-5" x="333.899181" y="628.037126"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-8" x="337.767652" y="628.037126"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-20" x="342.741914" y="628.037126"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-5-2" x="291.567003" y="628.037126"/>
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-5-17" x="296.651484" y="628.037126"/>
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-5-18" x="301.735966" y="628.037126"/>
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-5-19" x="304.278206" y="628.037126"/>
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-5-12" x="308.854719" y="628.037126"/>
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-5-13" x="314.193185" y="628.037126"/>
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-5-7" x="317.243395" y="628.037126"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-45" x="351.581988" y="628.037126"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-4" x="355.450459" y="628.037126"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-7" x="359.37404" y="628.037126"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-30" x="325.886643" y="628.037126"/>
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-8" x="328.92607" y="628.037126"/>
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-5" x="333.900332" y="628.037126"/>
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-8" x="337.768803" y="628.037126"/>
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-20" x="342.743065" y="628.037126"/>
-</g>
-<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-45" x="351.583139" y="628.037126"/>
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-4" x="355.45161" y="628.037126"/>
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-7" x="359.37519" y="628.037126"/>
-</g>
-<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-10" x="364.356338" y="628.037126"/>
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-5" x="368.778303" y="628.037126"/>
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-21" x="372.646774" y="628.037126"/>
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-8" x="375.410652" y="628.037126"/>
-</g>
-<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-47" x="380.374964" y="628.037126"/>
-</g>
-<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-16" x="384.253385" y="628.037126"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-10" x="364.355187" y="628.037126"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-5" x="368.777153" y="628.037126"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-21" x="372.645624" y="628.037126"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-8" x="375.409502" y="628.037126"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-47" x="380.383764" y="628.037126"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-16" x="384.252235" y="628.037126"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
 <use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-4-0" x="64.585448" y="639.977603"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-48" x="74.535347" y="639.977603"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-48" x="74.534959" y="639.977603"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-24" x="81.170848" y="639.977603"/>
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-4" x="86.420659" y="639.977603"/>
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-7" x="90.34424" y="639.977603"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-24" x="81.170461" y="639.977603"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-4" x="86.420271" y="639.977603"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-7" x="90.343852" y="639.977603"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-10" x="95.315437" y="639.977603"/>
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-5" x="99.737403" y="639.977603"/>
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-21" x="103.605873" y="639.977603"/>
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-14" x="106.369752" y="639.977603"/>
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-21" x="109.13363" y="639.977603"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-10" x="95.315049" y="639.977603"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-5" x="99.737015" y="639.977603"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-21" x="103.605486" y="639.977603"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-14" x="106.369364" y="639.977603"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-21" x="109.133242" y="639.977603"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-4" x="115.211024" y="639.977603"/>
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-23" x="119.134604" y="639.977603"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-4" x="115.210636" y="639.977603"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-23" x="119.134217" y="639.977603"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-2" x="124.939777" y="639.977603"/>
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-25" x="129.361742" y="639.977603"/>
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-5" x="134.611553" y="639.977603"/>
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-15" x="138.480024" y="639.977603"/>
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-33" x="142.37605" y="639.977603"/>
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-21" x="147.350312" y="639.977603"/>
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-20" x="150.11419" y="639.977603"/>
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-43" x="155.640748" y="639.977603"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-2" x="124.939389" y="639.977603"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-25" x="129.361354" y="639.977603"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-5" x="134.611165" y="639.977603"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-15" x="138.479636" y="639.977603"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-33" x="142.375662" y="639.977603"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-21" x="147.349924" y="639.977603"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-20" x="150.113802" y="639.977603"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-43" x="155.64036" y="639.977603"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-46" x="161.718142" y="639.977603"/>
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-33" x="166.140107" y="639.977603"/>
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-15" x="171.114369" y="639.977603"/>
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-24" x="175.010395" y="639.977603"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-46" x="161.717754" y="639.977603"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-33" x="166.139719" y="639.977603"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-15" x="171.113981" y="639.977603"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-24" x="175.010007" y="639.977603"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-7" x="183.573722" y="639.977603"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-7" x="183.573334" y="639.977603"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-8" x="188.554869" y="639.977603"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-8" x="188.554481" y="639.977603"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-3" x="193.797794" y="639.977603"/>
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-43" x="199.324353" y="639.977603"/>
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-25" x="202.088231" y="639.977603"/>
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-12" x="207.338042" y="639.977603"/>
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-16" x="212.8646" y="639.977603"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-3" x="193.797407" y="639.977603"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-43" x="199.323965" y="639.977603"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-25" x="202.087843" y="639.977603"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-12" x="207.337654" y="639.977603"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-1-16" x="212.864212" y="639.977603"/>
 </g>
 <g fill="rgb(16.471863%, 42.74292%, 67.059326%)" fill-opacity="1">
 <use xlink:href="#mikrosvet--atom-a-jeho-modely-p1-glyph-3-39" x="56.624131" y="665.444629"/>
@@ -3937,17 +3933,17 @@
 <mask id="mikrosvet--atom-a-jeho-modely-p2-mask-10">
 <use xlink:href="#mikrosvet--atom-a-jeho-modely-p2-source-515"/>
 </mask>
-<image id="mikrosvet--atom-a-jeho-modely-p2-source-675" x="0" y="0" width="40" height="59" xlink:href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACgAAAA7CAAAAAAs15eEAAAAAmJLR0QA/4ePzL8AAAC6SURBVEiJ7ZbNEsMgCIR3Hd//lekhbSor+JPJpZ1wUvyyYERGYmAGACAAoI6Q1spI8RLIfMkcMgD9Zu7P8QEfsDO5M+9iDaq09tQxUrYKxs/YhKTjvosGgO237OU0kfbOBJwmWTJO51s/PBYUT4kaUqaYCCq4JrhfPbPIKIuRf+Iq/Bc4PTtRnJ7kRo6LsXd2fXYRNRNwPXQiaR0YkzJNm5Sd3ezwEzFpAJ2o74htACIBA38G6sPE5fMCgmcpbyM8k68AAAAASUVORK5CYII="/>
+<image id="mikrosvet--atom-a-jeho-modely-p2-source-599" x="0" y="0" width="40" height="59" xlink:href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACgAAAA7CAAAAAAs15eEAAAAAmJLR0QA/4ePzL8AAAC6SURBVEiJ7ZbNEsMgCIR3Hd//lekhbSor+JPJpZ1wUvyyYERGYmAGACAAoI6Q1spI8RLIfMkcMgD9Zu7P8QEfsDO5M+9iDaq09tQxUrYKxs/YhKTjvosGgO237OU0kfbOBJwmWTJO51s/PBYUT4kaUqaYCCq4JrhfPbPIKIuRf+Iq/Bc4PTtRnJ7kRo6LsXd2fXYRNRNwPXQiaR0YkzJNm5Sd3ezwEzFpAJ2o74htACIBA38G6sPE5fMCgmcpbyM8k68AAAAASUVORK5CYII="/>
 <mask id="mikrosvet--atom-a-jeho-modely-p2-mask-11">
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p2-source-675"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p2-source-599"/>
 </mask>
-<image id="mikrosvet--atom-a-jeho-modely-p2-source-683" x="0" y="0" width="28" height="37" xlink:href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABwAAAAlCAAAAAB0E9YtAAAAAmJLR0QA/4ePzL8AAABpSURBVDiN7ZM7DsAgDEOfK+5/ZXdAJHzaDpUYKtULhOfECxEABkCQlQCZkDojIAqjXE0GrLIwRbdL3pM1HQDKl55V2AfewmisRxvoEQJWVL5IXMZugXqCmzJ/+Hk47uT0iTTvR+95n3kCO9gSTua+QYoAAAAASUVORK5CYII="/>
+<image id="mikrosvet--atom-a-jeho-modely-p2-source-607" x="0" y="0" width="28" height="37" xlink:href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABwAAAAlCAAAAAB0E9YtAAAAAmJLR0QA/4ePzL8AAABpSURBVDiN7ZM7DsAgDEOfK+5/ZXdAJHzaDpUYKtULhOfECxEABkCQlQCZkDojIAqjXE0GrLIwRbdL3pM1HQDKl55V2AfewmisRxvoEQJWVL5IXMZugXqCmzJ/+Hk47uT0iTTvR+95n3kCO9gSTua+QYoAAAAASUVORK5CYII="/>
 <mask id="mikrosvet--atom-a-jeho-modely-p2-mask-12">
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p2-source-683"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p2-source-607"/>
 </mask>
-<image id="mikrosvet--atom-a-jeho-modely-p2-source-691" x="0" y="0" width="38" height="55" xlink:href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACYAAAA3CAAAAABF3GdMAAAAAmJLR0QA/4ePzL8AAADgSURBVEiJxZVJFgMhCEQLnve/MtmklaFEs0jCqhu+iIAIUDGL/0KhYmGYVZNuqSAVY1Td1KglY8b1Qqmyh1xRUWMbKOpqVqeMLgYuNGN/lHJS0HNIZjgpDvLfCZTH0udZqLo4FNCCZ06ziQu5CyHkHrv0lt3pVLVNpBNoW20cHbWxfRUbRUOLMc5IwuKQMY5t54LHeuiNNXfFYSdXAPRuJujFjnBV6Ktfq0DEoBfx41eNlLL0obe0Oqdcdw9q1KuzeBHXdQbRuWxx+QVH7NQ1ENJokDhIw9qwfEXKOmWO0RcD5jdgipQB6AAAAABJRU5ErkJggg=="/>
+<image id="mikrosvet--atom-a-jeho-modely-p2-source-653" x="0" y="0" width="38" height="55" xlink:href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACYAAAA3CAAAAABF3GdMAAAAAmJLR0QA/4ePzL8AAADgSURBVEiJxZVJFgMhCEQLnve/MtmklaFEs0jCqhu+iIAIUDGL/0KhYmGYVZNuqSAVY1Td1KglY8b1Qqmyh1xRUWMbKOpqVqeMLgYuNGN/lHJS0HNIZjgpDvLfCZTH0udZqLo4FNCCZ06ziQu5CyHkHrv0lt3pVLVNpBNoW20cHbWxfRUbRUOLMc5IwuKQMY5t54LHeuiNNXfFYSdXAPRuJujFjnBV6Ktfq0DEoBfx41eNlLL0obe0Oqdcdw9q1KuzeBHXdQbRuWxx+QVH7NQ1ENJokDhIw9qwfEXKOmWO0RcD5jdgipQB6AAAAABJRU5ErkJggg=="/>
 <mask id="mikrosvet--atom-a-jeho-modely-p2-mask-13">
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p2-source-691"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p2-source-653"/>
 </mask>
 <image id="mikrosvet--atom-a-jeho-modely-p2-source-699" x="0" y="0" width="41" height="58" xlink:href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACkAAAA6CAAAAAAISS8fAAAAAmJLR0QA/4ePzL8AAACDSURBVEiJ7ZbBDsAgCEOL8f9/ubtsCzBkbIk3elJ4kZogUQAAIABAkGgyy2qNKviBFOBy+eLzTBZutMNnk03mmlEw7OyApFpJQvI+i5b1PgmI6NpckNTmLDrWoNOogr66BDuGZCJLZqNhe4f0XGqyyc2knVLuyZmwPP825sPxp3qdPADq2hV45oaIawAAAABJRU5ErkJggg=="/>
 <mask id="mikrosvet--atom-a-jeho-modely-p2-mask-14">
@@ -4274,227 +4270,223 @@
 <use xlink:href="#mikrosvet--atom-a-jeho-modely-p2-glyph-0-0" x="64.585448" y="67.031445"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p2-glyph-1-0" x="74.535347" y="67.031445"/>
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p2-glyph-1-1" x="83.654827" y="67.031445"/>
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p2-glyph-1-2" x="86.418705" y="67.031445"/>
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p2-glyph-1-3" x="90.342286" y="67.031445"/>
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p2-glyph-1-4" x="94.210757" y="67.031445"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p2-glyph-1-0" x="74.534959" y="67.031445"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p2-glyph-1-1" x="83.654439" y="67.031445"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p2-glyph-1-2" x="86.418317" y="67.031445"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p2-glyph-1-3" x="90.341898" y="67.031445"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p2-glyph-1-4" x="94.210369" y="67.031445"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p2-glyph-1-5" x="102.498534" y="67.031445"/>
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p2-glyph-1-6" x="108.025093" y="67.031445"/>
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p2-glyph-1-7" x="111.921118" y="67.031445"/>
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p2-glyph-1-2" x="116.343084" y="67.031445"/>
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p2-glyph-1-8" x="120.266665" y="67.031445"/>
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p2-glyph-1-9" x="125.793223" y="67.031445"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p2-glyph-1-5" x="102.498147" y="67.031445"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p2-glyph-1-6" x="108.024705" y="67.031445"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p2-glyph-1-7" x="111.920731" y="67.031445"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p2-glyph-1-2" x="116.342696" y="67.031445"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p2-glyph-1-8" x="120.266277" y="67.031445"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p2-glyph-1-9" x="125.792835" y="67.031445"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p2-glyph-1-10" x="133.528704" y="67.031445"/>
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p2-glyph-1-11" x="139.055262" y="67.031445"/>
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p2-glyph-1-12" x="142.951288" y="67.031445"/>
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p2-glyph-1-13" x="147.92555" y="67.031445"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p2-glyph-1-10" x="133.528316" y="67.031445"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p2-glyph-1-11" x="139.054874" y="67.031445"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p2-glyph-1-14" x="153.183445" y="67.031445"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p2-glyph-1-12" x="142.960851" y="67.031445"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p2-glyph-1-5" x="161.746771" y="67.031445"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p2-glyph-1-13" x="147.925162" y="67.031445"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p2-glyph-1-4" x="167.551943" y="67.031445"/>
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p2-glyph-1-5" x="172.526205" y="67.031445"/>
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p2-glyph-1-15" x="178.052763" y="67.031445"/>
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p2-glyph-1-2" x="180.816642" y="67.031445"/>
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p2-glyph-1-16" x="184.740222" y="67.031445"/>
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p2-glyph-1-17" x="190.266781" y="67.031445"/>
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p2-glyph-1-7" x="193.306208" y="67.031445"/>
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p2-glyph-1-18" x="197.728173" y="67.031445"/>
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p2-glyph-1-7" x="206.01861" y="67.031445"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p2-glyph-1-14" x="153.183057" y="67.031445"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p2-glyph-2-0" x="213.753024" y="67.031445"/>
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p2-glyph-2-1" x="220.108626" y="67.031445"/>
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p2-glyph-2-2" x="224.820517" y="67.031445"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p2-glyph-1-5" x="161.746383" y="67.031445"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p2-glyph-2-3" x="230.063403" y="67.031445"/>
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p2-glyph-2-4" x="236.101524" y="67.031445"/>
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p2-glyph-2-5" x="242.457126" y="67.031445"/>
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p2-glyph-2-0" x="247.700947" y="67.031445"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p2-glyph-1-4" x="167.551556" y="67.031445"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p2-glyph-1-5" x="172.525817" y="67.031445"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p2-glyph-1-15" x="178.052376" y="67.031445"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p2-glyph-1-2" x="180.816254" y="67.031445"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p2-glyph-1-16" x="184.739835" y="67.031445"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p2-glyph-1-17" x="190.266393" y="67.031445"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p2-glyph-1-7" x="193.30582" y="67.031445"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p2-glyph-1-18" x="197.727785" y="67.031445"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p2-glyph-1-7" x="206.018222" y="67.031445"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p2-glyph-2-6" x="254.374964" y="67.031445"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p2-glyph-2-0" x="213.753703" y="67.031445"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p2-glyph-2-1" x="220.109305" y="67.031445"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p2-glyph-2-2" x="224.821196" y="67.031445"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p2-glyph-2-4" x="260.414021" y="67.031445"/>
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p2-glyph-2-6" x="266.769623" y="67.031445"/>
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p2-glyph-2-7" x="272.490264" y="67.031445"/>
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p2-glyph-2-8" x="278.845865" y="67.031445"/>
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p2-glyph-2-6" x="285.201467" y="67.031445"/>
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p2-glyph-2-9" x="290.922108" y="67.031445"/>
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p2-glyph-2-10" x="295.435124" y="67.031445"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p2-glyph-2-3" x="230.064081" y="67.031445"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p2-glyph-2-4" x="236.102203" y="67.031445"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p2-glyph-2-5" x="242.457804" y="67.031445"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p2-glyph-2-0" x="247.701625" y="67.031445"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p2-glyph-1-19" x="303.198237" y="67.031445"/>
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p2-glyph-1-20" x="308.448048" y="67.031445"/>
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p2-glyph-1-2" x="313.697859" y="67.031445"/>
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p2-glyph-1-21" x="317.62144" y="67.031445"/>
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p2-glyph-1-14" x="322.871251" y="67.031445"/>
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p2-glyph-1-3" x="328.121062" y="67.031445"/>
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p2-glyph-1-16" x="331.989533" y="67.031445"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p2-glyph-2-6" x="254.375643" y="67.031445"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p2-glyph-1-7" x="340.839558" y="67.031445"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p2-glyph-2-4" x="260.4147" y="67.031445"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p2-glyph-2-6" x="266.770301" y="67.031445"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p2-glyph-2-7" x="272.490942" y="67.031445"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p2-glyph-2-8" x="278.846544" y="67.031445"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p2-glyph-2-6" x="285.202146" y="67.031445"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p2-glyph-2-9" x="290.922786" y="67.031445"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p2-glyph-2-10" x="295.435803" y="67.031445"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p2-glyph-1-22" x="345.251572" y="67.031445"/>
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p2-glyph-1-7" x="348.015451" y="67.031445"/>
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p2-glyph-1-21" x="352.437416" y="67.031445"/>
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p2-glyph-1-3" x="357.687227" y="67.031445"/>
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p2-glyph-1-11" x="361.555698" y="67.031445"/>
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p2-glyph-1-4" x="365.451724" y="67.031445"/>
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p2-glyph-1-8" x="370.425986" y="67.031445"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p2-glyph-1-19" x="303.198839" y="67.031445"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p2-glyph-1-20" x="308.44865" y="67.031445"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p2-glyph-1-2" x="313.698461" y="67.031445"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p2-glyph-1-21" x="317.622042" y="67.031445"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p2-glyph-1-14" x="322.871853" y="67.031445"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p2-glyph-1-3" x="328.121664" y="67.031445"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p2-glyph-1-16" x="331.990135" y="67.031445"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p2-glyph-1-16" x="375.68388" y="67.031445"/>
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p2-glyph-1-23" x="381.210439" y="67.031445"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p2-glyph-1-7" x="340.830209" y="67.031445"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p2-glyph-1-22" x="345.252174" y="67.031445"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p2-glyph-1-7" x="348.016052" y="67.031445"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p2-glyph-1-21" x="352.438018" y="67.031445"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p2-glyph-1-3" x="357.687828" y="67.031445"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p2-glyph-1-11" x="361.556299" y="67.031445"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p2-glyph-1-4" x="365.452325" y="67.031445"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p2-glyph-1-8" x="370.426587" y="67.031445"/>
+</g>
+<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p2-glyph-1-16" x="375.684482" y="67.031445"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p2-glyph-1-23" x="381.21104" y="67.031445"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
 <use xlink:href="#mikrosvet--atom-a-jeho-modely-p2-glyph-0-0" x="64.585448" y="78.971922"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p2-glyph-1-24" x="74.535347" y="78.971922"/>
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p2-glyph-1-22" x="81.305471" y="78.971922"/>
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p2-glyph-1-7" x="84.069349" y="78.971922"/>
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p2-glyph-1-21" x="88.491314" y="78.971922"/>
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p2-glyph-1-3" x="93.741125" y="78.971922"/>
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p2-glyph-1-11" x="97.609596" y="78.971922"/>
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p2-glyph-1-4" x="101.505622" y="78.971922"/>
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p2-glyph-1-8" x="106.479884" y="78.971922"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p2-glyph-1-24" x="74.534959" y="78.971922"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p2-glyph-1-22" x="81.305083" y="78.971922"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p2-glyph-1-7" x="84.068961" y="78.971922"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p2-glyph-1-21" x="88.490926" y="78.971922"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p2-glyph-1-3" x="93.740737" y="78.971922"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p2-glyph-1-11" x="97.609208" y="78.971922"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p2-glyph-1-4" x="101.505234" y="78.971922"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p2-glyph-1-8" x="106.479496" y="78.971922"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p2-glyph-1-14" x="111.727828" y="78.971922"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p2-glyph-1-14" x="111.72744" y="78.971922"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p2-glyph-1-3" x="120.301105" y="78.971922"/>
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p2-glyph-1-19" x="124.169576" y="78.971922"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p2-glyph-1-3" x="120.300717" y="78.971922"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p2-glyph-1-19" x="124.169188" y="78.971922"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p2-glyph-1-4" x="129.140773" y="78.971922"/>
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p2-glyph-1-6" x="134.115035" y="78.971922"/>
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p2-glyph-1-1" x="138.011061" y="78.971922"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p2-glyph-1-4" x="129.140385" y="78.971922"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p2-glyph-1-6" x="134.114647" y="78.971922"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p2-glyph-1-1" x="138.010673" y="78.971922"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p2-glyph-3-0" x="144.088753" y="78.971922"/>
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p2-glyph-3-1" x="149.173235" y="78.971922"/>
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p2-glyph-3-2" x="153.367572" y="78.971922"/>
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p2-glyph-3-3" x="157.944085" y="78.971922"/>
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p2-glyph-3-4" x="160.994295" y="78.971922"/>
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p2-glyph-3-5" x="164.299687" y="78.971922"/>
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p2-glyph-3-6" x="169.384168" y="78.971922"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p2-glyph-3-0" x="144.088067" y="78.971922"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p2-glyph-3-1" x="149.172548" y="78.971922"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p2-glyph-3-2" x="153.366886" y="78.971922"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p2-glyph-3-3" x="157.943399" y="78.971922"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p2-glyph-3-4" x="160.993608" y="78.971922"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p2-glyph-3-5" x="164.299001" y="78.971922"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p2-glyph-3-6" x="169.383482" y="78.971922"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p2-glyph-1-25" x="176.270612" y="78.971922"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p2-glyph-1-25" x="176.27409" y="78.971922"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p2-glyph-1-26" x="184.55839" y="78.971922"/>
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p2-glyph-1-27" x="189.532652" y="78.971922"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p2-glyph-1-26" x="184.561868" y="78.971922"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p2-glyph-1-27" x="189.53613" y="78.971922"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p2-glyph-1-18" x="200.455285" y="78.971922"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p2-glyph-1-18" x="200.448813" y="78.971922"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p2-glyph-1-11" x="208.739249" y="78.971922"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p2-glyph-1-28" x="212.635275" y="78.971922"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p2-glyph-1-21" x="217.609537" y="78.971922"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p2-glyph-1-11" x="208.735771" y="78.971922"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p2-glyph-1-4" x="226.172864" y="78.971922"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p2-glyph-1-21" x="231.147125" y="78.971922"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p2-glyph-1-28" x="212.641747" y="78.971922"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p2-glyph-1-4" x="236.128273" y="78.971922"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p2-glyph-1-22" x="241.102535" y="78.971922"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p2-glyph-1-4" x="243.866413" y="78.971922"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p2-glyph-1-21" x="217.606059" y="78.971922"/>
-</g>
-<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p2-glyph-1-4" x="226.179336" y="78.971922"/>
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p2-glyph-1-21" x="231.153598" y="78.971922"/>
-</g>
-<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p2-glyph-1-4" x="236.124795" y="78.971922"/>
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p2-glyph-1-22" x="241.099056" y="78.971922"/>
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p2-glyph-1-4" x="243.862935" y="78.971922"/>
-</g>
-<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p2-glyph-1-17" x="252.150712" y="78.971922"/>
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p2-glyph-1-12" x="255.190139" y="78.971922"/>
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p2-glyph-1-10" x="260.164401" y="78.971922"/>
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p2-glyph-1-11" x="265.69096" y="78.971922"/>
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p2-glyph-1-28" x="269.586985" y="78.971922"/>
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p2-glyph-1-23" x="274.561247" y="78.971922"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p2-glyph-1-17" x="252.15419" y="78.971922"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p2-glyph-1-12" x="255.193618" y="78.971922"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p2-glyph-1-10" x="260.167879" y="78.971922"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p2-glyph-1-11" x="265.694438" y="78.971922"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p2-glyph-1-28" x="269.590464" y="78.971922"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p2-glyph-1-23" x="274.564725" y="78.971922"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
 <use xlink:href="#mikrosvet--atom-a-jeho-modely-p2-glyph-0-0" x="64.585448" y="90.9124"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p2-glyph-1-29" x="74.535347" y="90.9124"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p2-glyph-1-29" x="74.534959" y="90.9124"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p2-glyph-1-7" x="80.894101" y="90.9124"/>
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p2-glyph-1-8" x="85.316066" y="90.9124"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p2-glyph-1-7" x="80.893713" y="90.9124"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p2-glyph-1-8" x="85.315679" y="90.9124"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p2-glyph-1-3" x="90.564011" y="90.9124"/>
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p2-glyph-1-4" x="94.432482" y="90.9124"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p2-glyph-1-3" x="90.563623" y="90.9124"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p2-glyph-1-4" x="94.432094" y="90.9124"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p2-glyph-1-18" x="102.720259" y="90.9124"/>
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p2-glyph-1-4" x="111.010696" y="90.9124"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p2-glyph-1-18" x="102.719871" y="90.9124"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p2-glyph-1-4" x="111.010308" y="90.9124"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p2-glyph-1-10" x="116.263571" y="90.9124"/>
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p2-glyph-1-7" x="121.79013" y="90.9124"/>
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p2-glyph-1-22" x="126.212095" y="90.9124"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p2-glyph-1-10" x="116.263184" y="90.9124"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p2-glyph-1-7" x="121.789742" y="90.9124"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p2-glyph-1-22" x="126.211707" y="90.9124"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p2-glyph-1-5" x="132.289489" y="90.9124"/>
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p2-glyph-1-22" x="137.816047" y="90.9124"/>
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p2-glyph-1-28" x="140.579925" y="90.9124"/>
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p2-glyph-1-3" x="145.554187" y="90.9124"/>
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p2-glyph-1-1" x="149.422658" y="90.9124"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p2-glyph-1-5" x="132.289101" y="90.9124"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p2-glyph-1-22" x="137.815659" y="90.9124"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p2-glyph-1-28" x="140.579537" y="90.9124"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p2-glyph-1-3" x="145.553799" y="90.9124"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p2-glyph-1-1" x="149.42227" y="90.9124"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p2-glyph-1-10" x="155.500052" y="90.9124"/>
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p2-glyph-1-4" x="161.02661" y="90.9124"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p2-glyph-1-10" x="155.499664" y="90.9124"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p2-glyph-1-4" x="161.026222" y="90.9124"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p2-glyph-1-10" x="166.279486" y="90.9124"/>
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p2-glyph-1-8" x="171.806044" y="90.9124"/>
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p2-glyph-1-7" x="177.332602" y="90.9124"/>
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p2-glyph-1-2" x="181.754568" y="90.9124"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p2-glyph-1-10" x="166.279098" y="90.9124"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p2-glyph-1-8" x="171.805656" y="90.9124"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p2-glyph-1-7" x="177.332214" y="90.9124"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p2-glyph-1-2" x="181.75418" y="90.9124"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p2-glyph-1-28" x="188.991664" y="90.9124"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p2-glyph-1-28" x="188.991276" y="90.9124"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p2-glyph-1-17" x="197.279442" y="90.9124"/>
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p2-glyph-1-7" x="200.318869" y="90.9124"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p2-glyph-1-17" x="197.279054" y="90.9124"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p2-glyph-1-7" x="200.318481" y="90.9124"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p2-glyph-1-19" x="208.064301" y="90.9124"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p2-glyph-1-19" x="208.063913" y="90.9124"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p2-glyph-1-7" x="213.035498" y="90.9124"/>
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p2-glyph-1-22" x="217.457463" y="90.9124"/>
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p2-glyph-1-18" x="220.221341" y="90.9124"/>
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p2-glyph-1-15" x="228.511778" y="90.9124"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p2-glyph-1-7" x="213.03511" y="90.9124"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p2-glyph-1-22" x="217.457075" y="90.9124"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p2-glyph-1-18" x="220.220953" y="90.9124"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p2-glyph-1-15" x="228.51139" y="90.9124"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p2-glyph-1-5" x="234.589171" y="90.9124"/>
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p2-glyph-1-6" x="240.11573" y="90.9124"/>
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p2-glyph-1-7" x="244.011755" y="90.9124"/>
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p2-glyph-1-2" x="248.433721" y="90.9124"/>
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p2-glyph-1-8" x="252.357302" y="90.9124"/>
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p2-glyph-1-20" x="257.88386" y="90.9124"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p2-glyph-1-5" x="234.588784" y="90.9124"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p2-glyph-1-6" x="240.115342" y="90.9124"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p2-glyph-1-7" x="244.011368" y="90.9124"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p2-glyph-1-2" x="248.433333" y="90.9124"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p2-glyph-1-8" x="252.356914" y="90.9124"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p2-glyph-1-20" x="257.883472" y="90.9124"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mikrosvet--atom-a-jeho-modely-p2-glyph-1-23" x="262.30778" y="90.9124"/>
+<use xlink:href="#mikrosvet--atom-a-jeho-modely-p2-glyph-1-23" x="262.307392" y="90.9124"/>
 </g>
 <g fill="rgb(16.471863%, 42.74292%, 67.059326%)" fill-opacity="1">
 <use xlink:href="#mikrosvet--atom-a-jeho-modely-p2-glyph-4-0" x="56.624131" y="115.326706"/>

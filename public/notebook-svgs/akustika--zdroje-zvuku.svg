@@ -1264,17 +1264,17 @@
 <mask id="akustika--zdroje-zvuku-p1-mask-172">
 <use xlink:href="#akustika--zdroje-zvuku-p1-source-6421"/>
 </mask>
-<image id="akustika--zdroje-zvuku-p1-source-6543" x="0" y="0" width="37" height="54" xlink:href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACUAAAA2CAAAAABltw/qAAAAAmJLR0QA/4ePzL8AAADiSURBVEiJxVVJEsMwCBNM//9leoiTsAiHznRaLglCxtgsFngxCKpk1FBphgIWyABA8tJEWypjXeCl0DAO+P4jZ1rG47Ps5OR2/55WraxKam4x2xjLx71h0RxsNv2bdHcfDaRyiKkW0wHFCpJMEqeRDOUL9960I4VdXhtPt+iEtFhPafNV2JeBTlxBwXMSkVcxsRWycZXiehQdFe/la9sN0x1HrFFPnb72TfrVuD5hPcyOH8VlNmG5Gu5ZPinanS4MitCPHQnaT2lnoN0Rhw/csyQ9x420hZfR43UjGEPq4+PkDUsgNVK0Hk6HAAAAAElFTkSuQmCC"/>
+<image id="akustika--zdroje-zvuku-p1-source-6581" x="0" y="0" width="37" height="54" xlink:href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACUAAAA2CAAAAABltw/qAAAAAmJLR0QA/4ePzL8AAADiSURBVEiJxVVJEsMwCBNM//9leoiTsAiHznRaLglCxtgsFngxCKpk1FBphgIWyABA8tJEWypjXeCl0DAO+P4jZ1rG47Ps5OR2/55WraxKam4x2xjLx71h0RxsNv2bdHcfDaRyiKkW0wHFCpJMEqeRDOUL9960I4VdXhtPt+iEtFhPafNV2JeBTlxBwXMSkVcxsRWycZXiehQdFe/la9sN0x1HrFFPnb72TfrVuD5hPcyOH8VlNmG5Gu5ZPinanS4MitCPHQnaT2lnoN0Rhw/csyQ9x420hZfR43UjGEPq4+PkDUsgNVK0Hk6HAAAAAElFTkSuQmCC"/>
 <mask id="akustika--zdroje-zvuku-p1-mask-173">
-<use xlink:href="#akustika--zdroje-zvuku-p1-source-6543"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-source-6581"/>
 </mask>
-<image id="akustika--zdroje-zvuku-p1-source-6551" x="0" y="0" width="41" height="38" xlink:href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACkAAAAmCAAAAAB8Xe3/AAAAAmJLR0QA/4ePzL8AAADMSURBVDiNrVRBDgQhCCtk/v9l9qCjRYvrJtuLSSlQMMHQEAAMhGjP5IzpyQcWRX8DMC4bFBhSm4GXZiMk9ZnQq2yOuxV7e7M3W1RGNRNMcIDzmCdhq1nEsoW9e5W2KYuxAY9M1vClTG1ZbUnjOc7NjlyRC9K/Z1Li3udRmRy5IqUjV+TP3XOf7xO9fVylSzwqfc+Oi+4j+27zMZTK5sIZ11TbnNyf/p2MWFPW2yRDLtmt5G13wK6U/cI5KpvphGJeWmUz3/RxruU8fHU/5EEsTSMkp8gAAAAASUVORK5CYII="/>
+<image id="akustika--zdroje-zvuku-p1-source-6589" x="0" y="0" width="41" height="38" xlink:href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACkAAAAmCAAAAAB8Xe3/AAAAAmJLR0QA/4ePzL8AAADMSURBVDiNrVRBDgQhCCtk/v9l9qCjRYvrJtuLSSlQMMHQEAAMhGjP5IzpyQcWRX8DMC4bFBhSm4GXZiMk9ZnQq2yOuxV7e7M3W1RGNRNMcIDzmCdhq1nEsoW9e5W2KYuxAY9M1vClTG1ZbUnjOc7NjlyRC9K/Z1Li3udRmRy5IqUjV+TP3XOf7xO9fVylSzwqfc+Oi+4j+27zMZTK5sIZ11TbnNyf/p2MWFPW2yRDLtmt5G13wK6U/cI5KpvphGJeWmUz3/RxruU8fHU/5EEsTSMkp8gAAAAASUVORK5CYII="/>
 <mask id="akustika--zdroje-zvuku-p1-mask-174">
-<use xlink:href="#akustika--zdroje-zvuku-p1-source-6551"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-source-6589"/>
 </mask>
-<image id="akustika--zdroje-zvuku-p1-source-6559" x="0" y="0" width="32" height="38" xlink:href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACAAAAAmCAAAAACASMY1AAAAAmJLR0QA/4ePzL8AAACeSURBVDiNnZNBDsQwCAMx//8ze6jI2iSQqlwSZGqmQcBqxHPA9FSVJOwy1hWlIPiLTKByzWHe6Rk+65EFBx3swH9XLJySHSAdeoOnoDzuwWEKvxgMDpEFEyE7NB1eQY4I5heE5dAh4DND3ApWZ58RWof/fD5C0oAnB7QO/Lre84MZZCKyJH7aJtIPDGXJYM3aC0noTbpih1SolXXb8QPBnSNEG7ZEgQAAAABJRU5ErkJggg=="/>
+<image id="akustika--zdroje-zvuku-p1-source-6597" x="0" y="0" width="32" height="38" xlink:href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACAAAAAmCAAAAACASMY1AAAAAmJLR0QA/4ePzL8AAACeSURBVDiNnZNBDsQwCAMx//8ze6jI2iSQqlwSZGqmQcBqxHPA9FSVJOwy1hWlIPiLTKByzWHe6Rk+65EFBx3swH9XLJySHSAdeoOnoDzuwWEKvxgMDpEFEyE7NB1eQY4I5heE5dAh4DND3ApWZ58RWof/fD5C0oAnB7QO/Lre84MZZCKyJH7aJtIPDGXJYM3aC0noTbpih1SolXXb8QPBnSNEG7ZEgQAAAABJRU5ErkJggg=="/>
 <mask id="akustika--zdroje-zvuku-p1-mask-175">
-<use xlink:href="#akustika--zdroje-zvuku-p1-source-6559"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-source-6597"/>
 </mask>
 <image id="akustika--zdroje-zvuku-p1-source-6605" x="0" y="0" width="20" height="56" xlink:href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABQAAAA4CAAAAADYjIecAAAAAmJLR0QA/4ePzL8AAACZSURBVDiN5ZNBEsMwCAMlpv//snpoigHL4weES5IdCTA4RA8BBCcCQAe78mEI7MEGOZ61+FsiTypsA1H75J+xiGOxZQmYIbp1INy0i1IFmrWccm5uhLoom982nXZN+YK8V5eDLVkY4e1EpZUw7qakgxmf6Vb/O9Zcpr2uuDcW5f1od/C32oQ8Kp87cM8ps2JtN7lWqzc4G/gCHvYgUfm5vZMAAAAASUVORK5CYII="/>
 <mask id="akustika--zdroje-zvuku-p1-mask-176">
@@ -1303,244 +1303,240 @@
 <use xlink:href="#akustika--zdroje-zvuku-p1-glyph-1-0" x="64.585448" y="102.210658"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-2-0" x="74.535347" y="102.210658"/>
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-2-1" x="81.527108" y="102.210658"/>
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-2-2" x="87.565229" y="102.210658"/>
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-2-3" x="93.920831" y="102.210658"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-2-0" x="74.534959" y="102.210658"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-2-1" x="81.52672" y="102.210658"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-2-2" x="87.564841" y="102.210658"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-2-3" x="93.920443" y="102.210658"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-0" x="103.274393" y="102.210658"/>
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-1" x="108.524204" y="102.210658"/>
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-2" x="112.94617" y="102.210658"/>
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-3" x="118.472728" y="102.210658"/>
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-4" x="121.236606" y="102.210658"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-0" x="103.27208" y="102.210658"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-1" x="108.521891" y="102.210658"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-2" x="112.943857" y="102.210658"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-3" x="118.470415" y="102.210658"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-4" x="121.234293" y="102.210658"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-5" x="125.929189" y="102.210658"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-5" x="125.936827" y="102.210658"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-2-3" x="134.223751" y="102.210658"/>
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-2-4" x="140.261873" y="102.210658"/>
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-2-5" x="149.795874" y="102.210658"/>
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-2-6" x="152.974274" y="102.210658"/>
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-2-7" x="157.423795" y="102.210658"/>
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-2-8" x="162.985096" y="102.210658"/>
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-2-9" x="169.340698" y="102.210658"/>
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-2-4" x="172.519098" y="102.210658"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-2-3" x="134.224604" y="102.210658"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-2-4" x="140.262725" y="102.210658"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-2-5" x="149.796727" y="102.210658"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-2-6" x="152.975127" y="102.210658"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-2-7" x="157.424647" y="102.210658"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-2-8" x="162.985949" y="102.210658"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-2-9" x="169.341551" y="102.210658"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-2-4" x="172.519951" y="102.210658"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-6" x="185.366549" y="102.210658"/>
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-7" x="189.23502" y="102.210658"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-6" x="185.367468" y="102.210658"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-7" x="189.235939" y="102.210658"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-8" x="193.378372" y="102.210658"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-8" x="193.379291" y="102.210658"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-0" x="198.626316" y="102.210658"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-0" x="198.627235" y="102.210658"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-9" x="203.607464" y="102.210658"/>
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-2" x="208.029429" y="102.210658"/>
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-10" x="213.555987" y="102.210658"/>
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-11" x="216.319865" y="102.210658"/>
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-12" x="224.610302" y="102.210658"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-9" x="203.608382" y="102.210658"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-2" x="208.030348" y="102.210658"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-10" x="213.556906" y="102.210658"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-11" x="216.320784" y="102.210658"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-12" x="224.61122" y="102.210658"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-13" x="231.792288" y="102.210658"/>
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-9" x="235.660759" y="102.210658"/>
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-14" x="240.082725" y="102.210658"/>
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-15" x="242.846603" y="102.210658"/>
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-16" x="247.268568" y="102.210658"/>
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-17" x="251.192149" y="102.210658"/>
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-18" x="256.166411" y="102.210658"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-13" x="231.793207" y="102.210658"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-9" x="235.661678" y="102.210658"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-14" x="240.083644" y="102.210658"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-15" x="242.847522" y="102.210658"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-16" x="247.269487" y="102.210658"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-17" x="251.193068" y="102.210658"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-18" x="256.16733" y="102.210658"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
 <use xlink:href="#akustika--zdroje-zvuku-p1-glyph-1-0" x="64.585448" y="114.151136"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-19" x="74.535347" y="114.151136"/>
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-11" x="82.272289" y="114.151136"/>
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-3" x="90.562725" y="114.151136"/>
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-13" x="93.326603" y="114.151136"/>
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-5" x="97.195074" y="114.151136"/>
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-2" x="102.169336" y="114.151136"/>
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-10" x="107.695894" y="114.151136"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-19" x="74.534959" y="114.151136"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-11" x="82.271901" y="114.151136"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-3" x="90.562337" y="114.151136"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-13" x="93.326215" y="114.151136"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-5" x="97.194686" y="114.151136"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-2" x="102.168948" y="114.151136"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-10" x="107.695506" y="114.151136"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-20" x="113.773288" y="114.151136"/>
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-21" x="117.669314" y="114.151136"/>
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-1" x="122.643576" y="114.151136"/>
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-15" x="127.065541" y="114.151136"/>
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-7" x="131.487507" y="114.151136"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-20" x="113.7729" y="114.151136"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-21" x="117.668926" y="114.151136"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-1" x="122.643188" y="114.151136"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-15" x="127.065153" y="114.151136"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-7" x="131.487119" y="114.151136"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-8" x="135.630858" y="114.151136"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-8" x="135.63047" y="114.151136"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-0" x="140.878802" y="114.151136"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-0" x="140.878414" y="114.151136"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-9" x="145.85995" y="114.151136"/>
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-22" x="150.281915" y="114.151136"/>
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-15" x="153.321343" y="114.151136"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-9" x="145.859562" y="114.151136"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-22" x="150.281527" y="114.151136"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-15" x="153.320955" y="114.151136"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-21" x="161.056824" y="114.151136"/>
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-4" x="166.031086" y="114.151136"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-21" x="161.056436" y="114.151136"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-4" x="166.030698" y="114.151136"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-21" x="171.002283" y="114.151136"/>
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-14" x="175.976544" y="114.151136"/>
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-2" x="178.740422" y="114.151136"/>
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-10" x="184.266981" y="114.151136"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-21" x="171.001895" y="114.151136"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-14" x="175.976157" y="114.151136"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-2" x="178.740035" y="114.151136"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-10" x="184.266593" y="114.151136"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-0" x="190.344375" y="114.151136"/>
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-1" x="195.594186" y="114.151136"/>
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-23" x="200.016151" y="114.151136"/>
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-24" x="205.542709" y="114.151136"/>
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-7" x="211.069267" y="114.151136"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-0" x="190.343987" y="114.151136"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-1" x="195.593798" y="114.151136"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-23" x="200.015763" y="114.151136"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-24" x="205.542321" y="114.151136"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-7" x="211.06888" y="114.151136"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-8" x="215.222569" y="114.151136"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-8" x="215.222182" y="114.151136"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-17" x="224.062643" y="114.151136"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-17" x="224.062255" y="114.151136"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-0" x="232.350421" y="114.151136"/>
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-1" x="237.600232" y="114.151136"/>
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-2" x="242.022197" y="114.151136"/>
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-3" x="247.548755" y="114.151136"/>
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-4" x="250.312634" y="114.151136"/>
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-2" x="255.562445" y="114.151136"/>
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-15" x="261.089003" y="114.151136"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-0" x="232.350033" y="114.151136"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-1" x="237.599844" y="114.151136"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-2" x="242.021809" y="114.151136"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-3" x="247.548368" y="114.151136"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-4" x="250.312246" y="114.151136"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-2" x="255.562057" y="114.151136"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-15" x="261.088615" y="114.151136"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-2-10" x="268.827041" y="114.151136"/>
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-2-1" x="273.911523" y="114.151136"/>
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-2-2" x="279.949644" y="114.151136"/>
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-2-3" x="286.305246" y="114.151136"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-2-10" x="268.824096" y="114.151136"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-2-1" x="273.908578" y="114.151136"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-2-2" x="279.946699" y="114.151136"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-2-3" x="286.302301" y="114.151136"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-2-11" x="292.024951" y="114.151136"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-2-11" x="292.022006" y="114.151136"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-2-1" x="297.427176" y="114.151136"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-2-1" x="297.424231" y="114.151136"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-2-7" x="302.828465" y="114.151136"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-2-7" x="302.82552" y="114.151136"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-2-1" x="312.200807" y="114.151136"/>
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-2-12" x="318.238928" y="114.151136"/>
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-2-8" x="321.417328" y="114.151136"/>
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-2-13" x="327.77293" y="114.151136"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-2-1" x="312.207813" y="114.151136"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-2-12" x="318.245934" y="114.151136"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-2-8" x="321.424334" y="114.151136"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-2-13" x="327.779936" y="114.151136"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-18" x="333.337581" y="114.151136"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-18" x="333.341237" y="114.151136"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
 <use xlink:href="#akustika--zdroje-zvuku-p1-glyph-1-0" x="64.585448" y="126.091613"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-25" x="74.535347" y="126.091613"/>
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-0" x="80.614202" y="126.091613"/>
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-24" x="85.864013" y="126.091613"/>
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-4" x="91.390571" y="126.091613"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-25" x="74.534959" y="126.091613"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-0" x="80.613814" y="126.091613"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-24" x="85.863625" y="126.091613"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-4" x="91.390183" y="126.091613"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-16" x="99.953898" y="126.091613"/>
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-15" x="103.877478" y="126.091613"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-16" x="99.95351" y="126.091613"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-15" x="103.87709" y="126.091613"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-26" x="111.62291" y="126.091613"/>
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-10" x="115.546491" y="126.091613"/>
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-27" x="118.310369" y="126.091613"/>
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-10" x="122.206395" y="126.091613"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-26" x="111.622522" y="126.091613"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-10" x="115.546103" y="126.091613"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-27" x="118.309981" y="126.091613"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-10" x="122.206007" y="126.091613"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-22" x="128.283789" y="126.091613"/>
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-15" x="131.323216" y="126.091613"/>
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-2" x="135.745181" y="126.091613"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-22" x="128.283401" y="126.091613"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-15" x="131.322828" y="126.091613"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-2" x="135.744793" y="126.091613"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-2-14" x="144.586148" y="126.091613"/>
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-2-15" x="150.94175" y="126.091613"/>
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-2-11" x="155.653641" y="126.091613"/>
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-2-16" x="161.374282" y="126.091613"/>
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-2-6" x="165.887298" y="126.091613"/>
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-2-17" x="170.336818" y="126.091613"/>
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-2-18" x="175.04871" y="126.091613"/>
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-2-19" x="180.29253" y="126.091613"/>
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-2-9" x="186.648132" y="126.091613"/>
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-2-4" x="189.826532" y="126.091613"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-2-14" x="144.584867" y="126.091613"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-2-15" x="150.940469" y="126.091613"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-2-11" x="155.65236" y="126.091613"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-2-16" x="161.373001" y="126.091613"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-2-6" x="165.886017" y="126.091613"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-2-17" x="170.335538" y="126.091613"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-2-18" x="175.047429" y="126.091613"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-2-19" x="180.29125" y="126.091613"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-2-9" x="186.646851" y="126.091613"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-2-4" x="189.825251" y="126.091613"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-6" x="202.6735" y="126.091613"/>
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-0" x="206.541971" y="126.091613"/>
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-1" x="211.791782" y="126.091613"/>
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-23" x="216.213747" y="126.091613"/>
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-24" x="221.740305" y="126.091613"/>
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-7" x="227.266864" y="126.091613"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-6" x="202.672769" y="126.091613"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-0" x="206.54124" y="126.091613"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-1" x="211.791051" y="126.091613"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-23" x="216.213016" y="126.091613"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-24" x="221.739574" y="126.091613"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-7" x="227.266133" y="126.091613"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-8" x="231.410215" y="126.091613"/>
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-28" x="236.936773" y="126.091613"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-8" x="231.409484" y="126.091613"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-28" x="236.936042" y="126.091613"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-0" x="243.014167" y="126.091613"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-0" x="243.023387" y="126.091613"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-21" x="247.995315" y="126.091613"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-21" x="247.994584" y="126.091613"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-23" x="253.23824" y="126.091613"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-23" x="253.24746" y="126.091613"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-17" x="258.774018" y="126.091613"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-28" x="263.74828" y="126.091613"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-17" x="258.774749" y="126.091613"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-4" x="269.825673" y="126.091613"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-28" x="263.73906" y="126.091613"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-21" x="274.79687" y="126.091613"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-4" x="269.826404" y="126.091613"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-0" x="279.492518" y="126.091613"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-12" x="284.742329" y="126.091613"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-18" x="288.6108" y="126.091613"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-21" x="274.797601" y="126.091613"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-2-20" x="294.698145" y="126.091613"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-0" x="279.493249" y="126.091613"/>
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-12" x="284.74306" y="126.091613"/>
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-18" x="288.611531" y="126.091613"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-2-18" x="302.392745" y="126.091613"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-2-20" x="294.693581" y="126.091613"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-2-1" x="311.447607" y="126.091613"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-2-18" x="302.388182" y="126.091613"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-2-13" x="316.848896" y="126.091613"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-2-3" x="322.410197" y="126.091613"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-2-2" x="328.448319" y="126.091613"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-2-2" x="334.80392" y="126.091613"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-2-1" x="311.443043" y="126.091613"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-2-16" x="344.970563" y="126.091613"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-2-18" x="349.483579" y="126.091613"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-2-13" x="316.844332" y="126.091613"/>
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-2-3" x="322.405634" y="126.091613"/>
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-2-2" x="328.443755" y="126.091613"/>
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-2-2" x="334.799357" y="126.091613"/>
-</g>
-<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-2-16" x="344.97595" y="126.091613"/>
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-2-18" x="349.488966" y="126.091613"/>
-</g>
-<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-2-8" x="358.543828" y="126.091613"/>
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-2-18" x="364.89943" y="126.091613"/>
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-2-21" x="370.14325" y="126.091613"/>
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-2-9" x="374.656267" y="126.091613"/>
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-2-17" x="377.834667" y="126.091613"/>
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-2-9" x="382.546558" y="126.091613"/>
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-2-22" x="385.724958" y="126.091613"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-2-8" x="358.538441" y="126.091613"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-2-18" x="364.894043" y="126.091613"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-2-21" x="370.137863" y="126.091613"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-2-9" x="374.65088" y="126.091613"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-2-17" x="377.82928" y="126.091613"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-2-9" x="382.541171" y="126.091613"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-2-22" x="385.719571" y="126.091613"/>
 </g>
 <g fill="rgb(16.471863%, 42.74292%, 67.059326%)" fill-opacity="1">
 <use xlink:href="#akustika--zdroje-zvuku-p1-glyph-4-0" x="56.624131" y="154.767736"/>
@@ -2094,321 +2090,319 @@
 <use xlink:href="#akustika--zdroje-zvuku-p1-glyph-1-0" x="64.585448" y="439.326643"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-25" x="74.535347" y="439.326643"/>
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-0" x="80.614202" y="439.326643"/>
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-24" x="85.864013" y="439.326643"/>
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-4" x="91.390571" y="439.326643"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-25" x="74.534959" y="439.326643"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-0" x="80.613814" y="439.326643"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-24" x="85.863625" y="439.326643"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-4" x="91.390183" y="439.326643"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-16" x="99.953898" y="439.326643"/>
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-15" x="103.877478" y="439.326643"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-16" x="99.95351" y="439.326643"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-15" x="103.87709" y="439.326643"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-26" x="111.62291" y="439.326643"/>
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-10" x="115.546491" y="439.326643"/>
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-27" x="118.310369" y="439.326643"/>
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-10" x="122.206395" y="439.326643"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-26" x="111.622522" y="439.326643"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-10" x="115.546103" y="439.326643"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-27" x="118.309981" y="439.326643"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-10" x="122.206007" y="439.326643"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-2-15" x="128.44478" y="439.326643"/>
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-2-25" x="133.156671" y="439.326643"/>
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-2-27" x="139.194792" y="439.326643"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-2-15" x="128.442609" y="439.326643"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-2-25" x="133.1545" y="439.326643"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-2-27" x="139.192621" y="439.326643"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-2-28" x="143.960858" y="439.326643"/>
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-2-12" x="150.31646" y="439.326643"/>
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-2-18" x="153.49486" y="439.326643"/>
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-2-23" x="158.73868" y="439.326643"/>
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-2-5" x="162.234561" y="439.326643"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-2-28" x="143.958687" y="439.326643"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-2-12" x="150.314288" y="439.326643"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-2-18" x="153.492688" y="439.326643"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-2-23" x="158.736509" y="439.326643"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-2-5" x="162.23239" y="439.326643"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-2-1" x="169.224002" y="439.326643"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-2-1" x="169.22183" y="439.326643"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-2-28" x="179.073163" y="439.326643"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-2-28" x="179.080943" y="439.326643"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-2-2" x="185.110349" y="439.326643"/>
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-2-16" x="191.465951" y="439.326643"/>
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-2-6" x="195.978968" y="439.326643"/>
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-2-21" x="200.428488" y="439.326643"/>
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-2-9" x="204.941504" y="439.326643"/>
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-2-27" x="208.119904" y="439.326643"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-2-2" x="185.118129" y="439.326643"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-2-16" x="191.47373" y="439.326643"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-2-6" x="195.986747" y="439.326643"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-2-21" x="200.436267" y="439.326643"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-2-28" x="212.88597" y="439.326643"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-2-9" x="204.939333" y="439.326643"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-2-27" x="208.117733" y="439.326643"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-2-12" x="223.062563" y="439.326643"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-2-28" x="212.893749" y="439.326643"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-2-7" x="226.231012" y="439.326643"/>
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-2-6" x="231.792314" y="439.326643"/>
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-2-3" x="236.241834" y="439.326643"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-2-12" x="223.060392" y="439.326643"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-2-7" x="226.238792" y="439.326643"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-2-6" x="231.800093" y="439.326643"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-2-3" x="236.249613" y="439.326643"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-2-7" x="241.653074" y="439.326643"/>
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-2-27" x="247.214375" y="439.326643"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-2-7" x="241.650903" y="439.326643"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-2-27" x="247.212204" y="439.326643"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-2-28" x="251.980441" y="439.326643"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-2-28" x="251.97827" y="439.326643"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-6" x="261.648772" y="439.326643"/>
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-4" x="265.517243" y="439.326643"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-6" x="261.647387" y="439.326643"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-4" x="265.515858" y="439.326643"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-21" x="270.48844" y="439.326643"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-21" x="270.487055" y="439.326643"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-0" x="275.184087" y="439.326643"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-0" x="275.192653" y="439.326643"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-7-0" x="283.754885" y="439.326643"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-7-0" x="283.75598" y="439.326643"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-0" x="294.810439" y="439.326643"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-0" x="294.808993" y="439.326643"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-21" x="299.781636" y="439.326643"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-21" x="299.78019" y="439.326643"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-23" x="305.034512" y="439.326643"/>
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-17" x="310.56107" y="439.326643"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-23" x="305.033066" y="439.326643"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-17" x="310.559624" y="439.326643"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-7-0" x="318.852198" y="439.326643"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-7-0" x="318.847402" y="439.326643"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-0" x="329.907752" y="439.326643"/>
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-1" x="335.157563" y="439.326643"/>
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-23" x="339.579529" y="439.326643"/>
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-24" x="345.106087" y="439.326643"/>
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-7" x="350.632645" y="439.326643"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-0" x="329.910365" y="439.326643"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-1" x="335.160176" y="439.326643"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-23" x="339.582142" y="439.326643"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-24" x="345.1087" y="439.326643"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-7" x="350.635258" y="439.326643"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-8" x="354.775996" y="439.326643"/>
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-12" x="360.302555" y="439.326643"/>
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-18" x="364.171026" y="439.326643"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-8" x="354.778609" y="439.326643"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-12" x="360.305168" y="439.326643"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-18" x="364.173639" y="439.326643"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
 <use xlink:href="#akustika--zdroje-zvuku-p1-glyph-1-0" x="64.585448" y="451.267121"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-38" x="74.535347" y="451.267121"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-38" x="74.534959" y="451.267121"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-15" x="81.170848" y="451.267121"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-15" x="81.170461" y="451.267121"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-0" x="88.906329" y="451.267121"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-0" x="88.905942" y="451.267121"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-15" x="93.877527" y="451.267121"/>
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-16" x="98.299492" y="451.267121"/>
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-11" x="102.223073" y="451.267121"/>
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-10" x="110.513509" y="451.267121"/>
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-20" x="113.277387" y="451.267121"/>
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-24" x="117.173413" y="451.267121"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-15" x="93.877139" y="451.267121"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-16" x="98.299104" y="451.267121"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-11" x="102.222685" y="451.267121"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-10" x="110.513121" y="451.267121"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-20" x="113.276999" y="451.267121"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-24" x="117.173025" y="451.267121"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-22" x="126.013487" y="451.267121"/>
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-15" x="129.052914" y="451.267121"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-22" x="126.013099" y="451.267121"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-15" x="129.052526" y="451.267121"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-0" x="136.798346" y="451.267121"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-0" x="136.797958" y="451.267121"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-17" x="141.490929" y="451.267121"/>
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-4" x="146.465191" y="451.267121"/>
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-24" x="151.715002" y="451.267121"/>
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-24" x="157.24156" y="451.267121"/>
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-11" x="162.768118" y="451.267121"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-17" x="141.490541" y="451.267121"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-4" x="146.464803" y="451.267121"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-24" x="151.714614" y="451.267121"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-24" x="157.241172" y="451.267121"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-11" x="162.76773" y="451.267121"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-39" x="174.37207" y="451.267121"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-39" x="174.371683" y="451.267121"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-15" x="182.669798" y="451.267121"/>
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-36" x="187.091764" y="451.267121"/>
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-31" x="192.341575" y="451.267121"/>
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-14" x="197.868133" y="451.267121"/>
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-21" x="200.632011" y="451.267121"/>
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-1" x="205.606273" y="451.267121"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-15" x="182.669411" y="451.267121"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-36" x="187.091376" y="451.267121"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-31" x="192.341187" y="451.267121"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-14" x="197.867745" y="451.267121"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-21" x="200.631623" y="451.267121"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-1" x="205.605885" y="451.267121"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-10" x="210.018288" y="451.267121"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-10" x="210.0179" y="451.267121"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-0" x="216.105632" y="451.267121"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-0" x="216.105244" y="451.267121"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-8" x="224.668959" y="451.267121"/>
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-21" x="230.195517" y="451.267121"/>
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-14" x="235.169779" y="451.267121"/>
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-14" x="237.933657" y="451.267121"/>
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-29" x="240.697535" y="451.267121"/>
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-40" x="245.947346" y="451.267121"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-8" x="224.668571" y="451.267121"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-21" x="230.195129" y="451.267121"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-14" x="235.169391" y="451.267121"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-14" x="237.933269" y="451.267121"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-29" x="240.697147" y="451.267121"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-40" x="245.946958" y="451.267121"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-21" x="252.853378" y="451.267121"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-21" x="252.85299" y="451.267121"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-21" x="258.106253" y="451.267121"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-21" x="258.105866" y="451.267121"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-23" x="263.359129" y="451.267121"/>
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-16" x="268.885687" y="451.267121"/>
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-4" x="272.809268" y="451.267121"/>
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-41" x="278.059079" y="451.267121"/>
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-7" x="283.30889" y="451.267121"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-23" x="263.358741" y="451.267121"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-16" x="268.8853" y="451.267121"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-4" x="272.80888" y="451.267121"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-41" x="278.058691" y="451.267121"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-7" x="283.308502" y="451.267121"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-8" x="287.452242" y="451.267121"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-8" x="287.451854" y="451.267121"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-42" x="296.292316" y="451.267121"/>
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-14" x="301.818874" y="451.267121"/>
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-11" x="304.582752" y="451.267121"/>
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-15" x="312.873188" y="451.267121"/>
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-7" x="317.295154" y="451.267121"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-42" x="296.291928" y="451.267121"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-14" x="301.818486" y="451.267121"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-11" x="304.582364" y="451.267121"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-15" x="312.8728" y="451.267121"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-7" x="317.294766" y="451.267121"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-8" x="321.438505" y="451.267121"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-8" x="321.438117" y="451.267121"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-8-0" x="330.284294" y="451.267121"/>
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-8-1" x="334.860807" y="451.267121"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-8-0" x="330.288142" y="451.267121"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-8-1" x="334.864654" y="451.267121"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-8-2" x="342.999597" y="451.267121"/>
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-8-3" x="347.066943" y="451.267121"/>
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-8-4" x="351.643456" y="451.267121"/>
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-8-5" x="356.981922" y="451.267121"/>
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-8-1" x="360.287314" y="451.267121"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-8-2" x="342.993495" y="451.267121"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-8-3" x="347.06084" y="451.267121"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-8-4" x="351.637353" y="451.267121"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-8-5" x="356.975819" y="451.267121"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-8-1" x="360.281211" y="451.267121"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-8-6" x="364.3464" y="451.267121"/>
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-8-7" x="368.922913" y="451.267121"/>
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-8-8" x="374.515363" y="451.267121"/>
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-8-2" x="379.599845" y="451.267121"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-8-6" x="364.350248" y="451.267121"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-8-7" x="368.926761" y="451.267121"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-8-8" x="374.519211" y="451.267121"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-8-2" x="379.603692" y="451.267121"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-8-5" x="383.671038" y="451.267121"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-8-9" x="386.97643" y="451.267121"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-8-5" x="383.677141" y="451.267121"/>
-</g>
-<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-8-9" x="386.972583" y="451.267121"/>
-</g>
-<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-2" x="394.357366" y="451.267121"/>
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-15" x="399.883924" y="451.267121"/>
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-16" x="404.305889" y="451.267121"/>
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-14" x="408.22947" y="451.267121"/>
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-29" x="410.993348" y="451.267121"/>
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-26" x="416.243159" y="451.267121"/>
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-10" x="420.16674" y="451.267121"/>
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-11" x="422.930618" y="451.267121"/>
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-15" x="431.221055" y="451.267121"/>
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-18" x="435.64302" y="451.267121"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-2" x="394.355106" y="451.267121"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-15" x="399.881665" y="451.267121"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-16" x="404.30363" y="451.267121"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-14" x="408.227211" y="451.267121"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-29" x="410.991089" y="451.267121"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-26" x="416.2409" y="451.267121"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-10" x="420.164481" y="451.267121"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-11" x="422.928359" y="451.267121"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-15" x="431.218795" y="451.267121"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-18" x="435.64076" y="451.267121"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
 <use xlink:href="#akustika--zdroje-zvuku-p1-glyph-1-0" x="64.585448" y="463.207598"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-43" x="74.535347" y="463.207598"/>
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-29" x="81.857767" y="463.207598"/>
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-7" x="87.107578" y="463.207598"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-43" x="74.534959" y="463.207598"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-29" x="81.857379" y="463.207598"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-7" x="87.10719" y="463.207598"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-8" x="91.250929" y="463.207598"/>
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-14" x="96.777488" y="463.207598"/>
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-21" x="99.541366" y="463.207598"/>
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-16" x="104.515628" y="463.207598"/>
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-13" x="108.439208" y="463.207598"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-8" x="91.250542" y="463.207598"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-14" x="96.7771" y="463.207598"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-21" x="99.540978" y="463.207598"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-16" x="104.51524" y="463.207598"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-13" x="108.438821" y="463.207598"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-1" x="115.631146" y="463.207598"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-1" x="115.630758" y="463.207598"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-0" x="120.04316" y="463.207598"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-0" x="120.042773" y="463.207598"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-24" x="125.302922" y="463.207598"/>
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-4" x="130.82948" y="463.207598"/>
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-24" x="136.079291" y="463.207598"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-24" x="125.302534" y="463.207598"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-4" x="130.829092" y="463.207598"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-24" x="136.078903" y="463.207598"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-0" x="144.919365" y="463.207598"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-0" x="144.918977" y="463.207598"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-15" x="149.890562" y="463.207598"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-15" x="149.890174" y="463.207598"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-0" x="157.626043" y="463.207598"/>
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-1" x="162.875854" y="463.207598"/>
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-23" x="167.29782" y="463.207598"/>
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-24" x="172.824378" y="463.207598"/>
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-7" x="178.350936" y="463.207598"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-0" x="157.625655" y="463.207598"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-1" x="162.875466" y="463.207598"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-23" x="167.297432" y="463.207598"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-24" x="172.82399" y="463.207598"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-7" x="178.350548" y="463.207598"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-8" x="182.504238" y="463.207598"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-8" x="182.50385" y="463.207598"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-24" x="187.752182" y="463.207598"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-24" x="187.751795" y="463.207598"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-1" x="196.592256" y="463.207598"/>
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-5" x="201.014222" y="463.207598"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-1" x="196.591868" y="463.207598"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-5" x="201.013834" y="463.207598"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-0" x="205.70987" y="463.207598"/>
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-3" x="210.959681" y="463.207598"/>
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-16" x="213.723559" y="463.207598"/>
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-10" x="217.647139" y="463.207598"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-0" x="205.709482" y="463.207598"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-3" x="210.959293" y="463.207598"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-16" x="213.723171" y="463.207598"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-10" x="217.646752" y="463.207598"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-2" x="223.724533" y="463.207598"/>
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-17" x="229.251092" y="463.207598"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-2" x="223.724146" y="463.207598"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-13" x="237.54882" y="463.207598"/>
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-15" x="241.417291" y="463.207598"/>
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-31" x="245.839256" y="463.207598"/>
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-14" x="251.365814" y="463.207598"/>
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-21" x="254.129692" y="463.207598"/>
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-13" x="259.103954" y="463.207598"/>
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-9" x="262.972425" y="463.207598"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-17" x="229.260654" y="463.207598"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-6" x="270.707906" y="463.207598"/>
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-31" x="274.576377" y="463.207598"/>
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-27" x="280.102935" y="463.207598"/>
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-3" x="283.998961" y="463.207598"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-13" x="237.548432" y="463.207598"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-15" x="241.416903" y="463.207598"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-31" x="245.838868" y="463.207598"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-14" x="251.365426" y="463.207598"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-21" x="254.129304" y="463.207598"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-13" x="259.103566" y="463.207598"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-9" x="262.972037" y="463.207598"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-44" x="290.076355" y="463.207598"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-6" x="270.707518" y="463.207598"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-31" x="274.575989" y="463.207598"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-27" x="280.102548" y="463.207598"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-3" x="283.998573" y="463.207598"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-1-1" x="296.710129" y="463.207598"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-44" x="290.075967" y="463.207598"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-45" x="300.026095" y="463.207598"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-1-1" x="296.711962" y="463.207598"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-22" x="310.524257" y="463.207598"/>
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-15" x="313.563684" y="463.207598"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-45" x="300.028137" y="463.207598"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-46" x="321.299165" y="463.207598"/>
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-46" x="326.273427" y="463.207598"/>
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-47" x="331.247689" y="463.207598"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-22" x="310.526298" y="463.207598"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-15" x="313.565725" y="463.207598"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-11" x="339.545417" y="463.207598"/>
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-48" x="347.835853" y="463.207598"/>
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-16" x="352.810115" y="463.207598"/>
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-12" x="356.733696" y="463.207598"/>
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-18" x="360.602167" y="463.207598"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-46" x="321.301206" y="463.207598"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-46" x="326.275468" y="463.207598"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-47" x="331.24973" y="463.207598"/>
+</g>
+<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-11" x="339.537508" y="463.207598"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-48" x="347.827944" y="463.207598"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-16" x="352.802206" y="463.207598"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-12" x="356.725787" y="463.207598"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-18" x="360.594257" y="463.207598"/>
 </g>
 <g fill="rgb(16.471863%, 42.74292%, 67.059326%)" fill-opacity="1">
 <use xlink:href="#akustika--zdroje-zvuku-p1-glyph-4-22" x="56.624131" y="491.883721"/>
@@ -2461,116 +2455,114 @@
 <use xlink:href="#akustika--zdroje-zvuku-p1-glyph-2-29" x="157.538261" y="521.273976"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-49" x="164.536883" y="521.273976"/>
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-31" x="170.063441" y="521.273976"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-49" x="164.537652" y="521.273976"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-31" x="170.06421" y="521.273976"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-21" x="175.868614" y="521.273976"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-21" x="175.869382" y="521.273976"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-30" x="181.121489" y="521.273976"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-30" x="181.112308" y="521.273976"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-10" x="185.534273" y="521.273976"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-13" x="188.298151" y="521.273976"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-15" x="192.166622" y="521.273976"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-22" x="196.588587" y="521.273976"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-10" x="185.533504" y="521.273976"/>
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-13" x="188.297382" y="521.273976"/>
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-15" x="192.165853" y="521.273976"/>
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-22" x="196.587819" y="521.273976"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-16" x="203.449006" y="521.273976"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-15" x="207.372587" y="521.273976"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-4" x="211.794552" y="521.273976"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-24" x="217.044363" y="521.273976"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-2" x="222.570921" y="521.273976"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-23" x="228.09748" y="521.273976"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-29" x="233.624038" y="521.273976"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-16" x="203.448237" y="521.273976"/>
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-15" x="207.371818" y="521.273976"/>
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-4" x="211.793783" y="521.273976"/>
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-24" x="217.043594" y="521.273976"/>
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-2" x="222.570153" y="521.273976"/>
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-23" x="228.096711" y="521.273976"/>
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-29" x="233.623269" y="521.273976"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-11" x="242.69484" y="521.273976"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-15" x="250.985276" y="521.273976"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-1" x="255.407242" y="521.273976"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-3" x="259.829207" y="521.273976"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-11" x="242.694071" y="521.273976"/>
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-15" x="250.984507" y="521.273976"/>
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-1" x="255.406473" y="521.273976"/>
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-3" x="259.828438" y="521.273976"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-34" x="266.414076" y="521.273976"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-14" x="271.940634" y="521.273976"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-15" x="274.704513" y="521.273976"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-16" x="279.126478" y="521.273976"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-4" x="283.050059" y="521.273976"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-34" x="266.413307" y="521.273976"/>
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-14" x="271.939866" y="521.273976"/>
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-15" x="274.703744" y="521.273976"/>
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-16" x="279.125709" y="521.273976"/>
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-4" x="283.04929" y="521.273976"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-15" x="288.021256" y="521.273976"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-11" x="292.443221" y="521.273976"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-15" x="288.020487" y="521.273976"/>
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-11" x="292.442452" y="521.273976"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-17" x="304.554649" y="521.273976"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-17" x="304.55388" y="521.273976"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-8" x="313.349902" y="521.273976"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-27" x="318.87646" y="521.273976"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-11" x="322.772486" y="521.273976"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-9" x="331.062922" y="521.273976"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-2" x="335.484887" y="521.273976"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-10" x="341.011446" y="521.273976"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-11" x="343.775324" y="521.273976"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-18" x="352.06576" y="521.273976"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-8" x="313.349133" y="521.273976"/>
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-27" x="318.875691" y="521.273976"/>
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-11" x="322.771717" y="521.273976"/>
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-9" x="331.062153" y="521.273976"/>
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-2" x="335.484119" y="521.273976"/>
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-10" x="341.010677" y="521.273976"/>
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-11" x="343.774555" y="521.273976"/>
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-18" x="352.064991" y="521.273976"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-38" x="358.650629" y="521.273976"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-38" x="358.649861" y="521.273976"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-29" x="365.286131" y="521.273976"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-23" x="370.535942" y="521.273976"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-9" x="376.0625" y="521.273976"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-14" x="380.484465" y="521.273976"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-10" x="383.248343" y="521.273976"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-26" x="386.012222" y="521.273976"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-29" x="365.285362" y="521.273976"/>
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-23" x="370.535173" y="521.273976"/>
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-9" x="376.061731" y="521.273976"/>
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-14" x="380.483697" y="521.273976"/>
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-10" x="383.247575" y="521.273976"/>
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-26" x="386.011453" y="521.273976"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-46" x="393.756794" y="521.273976"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-46" x="393.756025" y="521.273976"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-17" x="402.552046" y="521.273976"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-17" x="402.551278" y="521.273976"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-0" x="411.347299" y="521.273976"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-10" x="416.59711" y="521.273976"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-26" x="419.360989" y="521.273976"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-28" x="423.284569" y="521.273976"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-0" x="411.346531" y="521.273976"/>
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-10" x="416.596342" y="521.273976"/>
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-26" x="419.36022" y="521.273976"/>
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-28" x="423.283801" y="521.273976"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-22" x="429.869439" y="521.273976"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-17" x="432.908866" y="521.273976"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-4" x="437.883128" y="521.273976"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-22" x="429.86867" y="521.273976"/>
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-17" x="432.908097" y="521.273976"/>
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-4" x="437.882359" y="521.273976"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-22" x="446.95393" y="521.273976"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-15" x="449.993357" y="521.273976"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-22" x="446.953161" y="521.273976"/>
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-15" x="449.992588" y="521.273976"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-34" x="458.236314" y="521.273976"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-34" x="458.235545" y="521.273976"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-21" x="464.031535" y="521.273976"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-24" x="469.005797" y="521.273976"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-27" x="474.532355" y="521.273976"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-4" x="478.428381" y="521.273976"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-21" x="464.030767" y="521.273976"/>
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-24" x="469.005028" y="521.273976"/>
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-27" x="474.531587" y="521.273976"/>
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-4" x="478.427612" y="521.273976"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-17" x="483.130915" y="521.273976"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-17" x="483.130146" y="521.273976"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-23" x="491.926168" y="521.273976"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-17" x="497.452726" y="521.273976"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-14" x="502.426988" y="521.273976"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-15" x="505.190866" y="521.273976"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-4" x="509.612831" y="521.273976"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-23" x="491.925399" y="521.273976"/>
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-17" x="497.451957" y="521.273976"/>
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-14" x="502.426219" y="521.273976"/>
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-15" x="505.190097" y="521.273976"/>
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-4" x="509.612063" y="521.273976"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-21" x="514.584028" y="521.273976"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-21" x="514.58326" y="521.273976"/>
-</g>
-<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-0" x="523.378513" y="521.273976"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-0" x="523.379281" y="521.273976"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
 <use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-4" x="65.922822" y="533.215452"/>
@@ -2657,88 +2649,88 @@
 <use xlink:href="#akustika--zdroje-zvuku-p1-glyph-2-29" x="93.468651" y="574.942701"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-51" x="99.960424" y="574.942701"/>
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-15" x="109.079904" y="574.942701"/>
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-1" x="113.501869" y="574.942701"/>
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-3" x="117.923835" y="574.942701"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-51" x="99.960567" y="574.942701"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-15" x="109.080047" y="574.942701"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-1" x="113.502012" y="574.942701"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-3" x="117.923978" y="574.942701"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-34" x="124.001229" y="574.942701"/>
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-14" x="129.527787" y="574.942701"/>
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-15" x="132.291665" y="574.942701"/>
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-16" x="136.71363" y="574.942701"/>
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-4" x="140.637211" y="574.942701"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-34" x="124.001372" y="574.942701"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-14" x="129.52793" y="574.942701"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-15" x="132.291808" y="574.942701"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-16" x="136.713773" y="574.942701"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-4" x="140.637354" y="574.942701"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-15" x="145.608408" y="574.942701"/>
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-11" x="150.030373" y="574.942701"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-15" x="145.608551" y="574.942701"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-11" x="150.030517" y="574.942701"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-17" x="161.634326" y="574.942701"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-17" x="161.634469" y="574.942701"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-8" x="169.932054" y="574.942701"/>
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-27" x="175.458612" y="574.942701"/>
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-11" x="179.354638" y="574.942701"/>
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-9" x="187.645074" y="574.942701"/>
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-2" x="192.067039" y="574.942701"/>
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-10" x="197.593598" y="574.942701"/>
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-11" x="200.357476" y="574.942701"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-8" x="169.932197" y="574.942701"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-27" x="175.458755" y="574.942701"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-11" x="179.354781" y="574.942701"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-9" x="187.645217" y="574.942701"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-2" x="192.067183" y="574.942701"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-10" x="197.593741" y="574.942701"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-11" x="200.357619" y="574.942701"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-24" x="211.961428" y="574.942701"/>
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-31" x="217.487986" y="574.942701"/>
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-14" x="223.014544" y="574.942701"/>
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-29" x="225.778422" y="574.942701"/>
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-2" x="231.028233" y="574.942701"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-24" x="211.961571" y="574.942701"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-31" x="217.488129" y="574.942701"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-14" x="223.014688" y="574.942701"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-29" x="225.778566" y="574.942701"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-2" x="231.028377" y="574.942701"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-24" x="236.276178" y="574.942701"/>
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-14" x="241.802736" y="574.942701"/>
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-21" x="244.566614" y="574.942701"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-24" x="236.276321" y="574.942701"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-14" x="241.802879" y="574.942701"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-21" x="244.566757" y="574.942701"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-52" x="252.854392" y="574.942701"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-52" x="252.854535" y="574.942701"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-16" x="261.15212" y="574.942701"/>
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-18" x="265.0757" y="574.942701"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-16" x="261.152263" y="574.942701"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-18" x="265.075844" y="574.942701"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-53" x="271.153094" y="574.942701"/>
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-17" x="276.265131" y="574.942701"/>
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-4" x="281.239392" y="574.942701"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-53" x="271.153238" y="574.942701"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-17" x="276.265274" y="574.942701"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-4" x="281.239536" y="574.942701"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-23" x="289.802719" y="574.942701"/>
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-17" x="295.329277" y="574.942701"/>
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-14" x="300.303539" y="574.942701"/>
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-15" x="303.067417" y="574.942701"/>
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-4" x="307.489383" y="574.942701"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-23" x="289.802862" y="574.942701"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-17" x="295.329421" y="574.942701"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-14" x="300.303682" y="574.942701"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-15" x="303.067561" y="574.942701"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-4" x="307.489526" y="574.942701"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-21" x="312.46058" y="574.942701"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-21" x="312.460723" y="574.942701"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-34" x="320.748357" y="574.942701"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-34" x="320.748501" y="574.942701"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-29" x="326.006252" y="574.942701"/>
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-14" x="331.256063" y="574.942701"/>
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-17" x="334.019941" y="574.942701"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-29" x="326.006395" y="574.942701"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-14" x="331.256206" y="574.942701"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-17" x="334.020084" y="574.942701"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-34" x="342.307719" y="574.942701"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-34" x="342.307862" y="574.942701"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-21" x="348.112891" y="574.942701"/>
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-24" x="353.087153" y="574.942701"/>
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-27" x="358.613711" y="574.942701"/>
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-4" x="362.509737" y="574.942701"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-21" x="348.113034" y="574.942701"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-24" x="353.087296" y="574.942701"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-27" x="358.613854" y="574.942701"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-4" x="362.50988" y="574.942701"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-17" x="367.20232" y="574.942701"/>
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-54" x="372.176582" y="574.942701"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-17" x="367.202463" y="574.942701"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-54" x="372.176725" y="574.942701"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
 <use xlink:href="#akustika--zdroje-zvuku-p1-glyph-2-0" x="56.624131" y="589.868548"/>
@@ -2752,64 +2744,62 @@
 <use xlink:href="#akustika--zdroje-zvuku-p1-glyph-7-1" x="56.624131" y="601.809025"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-9-0" x="62.981399" y="601.809025"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-9-0" x="62.983494" y="601.809025"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-9-1" x="73.487135" y="601.809025"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-9-1" x="73.48923" y="601.809025"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-16" x="81.775541" y="601.809025"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-16" x="81.777995" y="601.809025"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
 <use xlink:href="#akustika--zdroje-zvuku-p1-glyph-7-2" x="56.624131" y="613.749503"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-9-0" x="64.568469" y="613.749503"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-9-0" x="64.571594" y="613.749503"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-9-2" x="75.074205" y="613.749503"/>
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-9-3" x="80.049454" y="613.749503"/>
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-9-4" x="85.024702" y="613.749503"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-9-2" x="75.067379" y="613.749503"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-9-3" x="80.042628" y="613.749503"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-9-4" x="85.017877" y="613.749503"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-11" x="93.313508" y="613.749503"/>
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-48" x="101.603944" y="613.749503"/>
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-16" x="106.578206" y="613.749503"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-11" x="93.316592" y="613.749503"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-48" x="101.607028" y="613.749503"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-16" x="106.58129" y="613.749503"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-6" x="113.815303" y="613.749503"/>
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-20" x="117.683774" y="613.749503"/>
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-29" x="121.5798" y="613.749503"/>
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-7" x="126.829611" y="613.749503"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-6" x="113.818387" y="613.749503"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-20" x="117.686858" y="613.749503"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-29" x="121.582883" y="613.749503"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-7" x="126.832694" y="613.749503"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-8" x="130.982913" y="613.749503"/>
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-14" x="136.509471" y="613.749503"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-8" x="130.976046" y="613.749503"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-14" x="136.502604" y="613.749503"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-21" x="139.266482" y="613.749503"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-16" x="144.240744" y="613.749503"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-13" x="148.164325" y="613.749503"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-21" x="139.263398" y="613.749503"/>
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-16" x="144.23766" y="613.749503"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-1" x="155.346311" y="613.749503"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-0" x="159.768277" y="613.749503"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-24" x="165.018088" y="613.749503"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-4" x="170.544646" y="613.749503"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-13" x="148.171191" y="613.749503"/>
-</g>
-<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-1" x="155.353178" y="613.749503"/>
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-0" x="159.775144" y="613.749503"/>
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-24" x="165.024955" y="613.749503"/>
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-4" x="170.551513" y="613.749503"/>
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-24" x="175.801324" y="613.749503"/>
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-12" x="181.327882" y="613.749503"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-24" x="175.804408" y="613.749503"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-12" x="181.330966" y="613.749503"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
 <use xlink:href="#akustika--zdroje-zvuku-p1-glyph-7-3" x="56.624131" y="625.690979"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-9-0" x="64.052097" y="625.690979"/>
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-9-5" x="71.791594" y="625.690979"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-9-0" x="64.055163" y="625.690979"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-9-5" x="71.79466" y="625.690979"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-11" x="79.806935" y="625.690979"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-11" x="79.806801" y="625.690979"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
 <use xlink:href="#akustika--zdroje-zvuku-p1-glyph-2-20" x="56.624131" y="640.616826"/>
@@ -2823,19 +2813,19 @@
 <use xlink:href="#akustika--zdroje-zvuku-p1-glyph-2-29" x="90.164047" y="640.616826"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-7-3" x="106.606341" y="640.616826"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-7-3" x="106.606461" y="640.616826"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-9-0" x="114.034307" y="640.616826"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-9-0" x="114.037493" y="640.616826"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-7-2" x="124.537532" y="640.616826"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-7-2" x="124.533278" y="640.616826"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-10-0" x="131.929542" y="640.616826"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-10-0" x="131.933463" y="640.616826"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-7-1" x="136.904491" y="640.616826"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-7-1" x="136.906722" y="640.616826"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
 <use xlink:href="#akustika--zdroje-zvuku-p1-glyph-2-31" x="56.624131" y="655.542672"/>
@@ -2849,53 +2839,53 @@
 <use xlink:href="#akustika--zdroje-zvuku-p1-glyph-2-29" x="101.05464" y="655.542672"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-7-3" x="117.495097" y="655.542672"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-7-3" x="117.497054" y="655.542672"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-9-0" x="124.924062" y="655.542672"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-9-0" x="124.928085" y="655.542672"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-9-2" x="135.429798" y="655.542672"/>
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-9-3" x="140.405046" y="655.542672"/>
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-9-4" x="145.380295" y="655.542672"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-9-2" x="135.423871" y="655.542672"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-9-3" x="140.399119" y="655.542672"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-9-4" x="145.374368" y="655.542672"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-11" x="153.669101" y="655.542672"/>
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-48" x="161.959537" y="655.542672"/>
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-16" x="166.933799" y="655.542672"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-11" x="153.673083" y="655.542672"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-48" x="161.96352" y="655.542672"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-16" x="166.937782" y="655.542672"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-10-0" x="173.068507" y="655.542672"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-10-0" x="173.070373" y="655.542672"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-9-1" x="178.043456" y="655.542672"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-9-1" x="178.043632" y="655.542672"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-16" x="186.334372" y="655.542672"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-16" x="186.332396" y="655.542672"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-9-0" x="193.022238" y="655.542672"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-9-0" x="193.022216" y="655.542672"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-9-6" x="203.527974" y="655.542672"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-9-6" x="203.527951" y="655.542672"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-9-4" x="210.155005" y="655.542672"/>
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-9-3" x="215.130254" y="655.542672"/>
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-9-4" x="220.105503" y="655.542672"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-9-4" x="210.154983" y="655.542672"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-9-3" x="215.130231" y="655.542672"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-9-4" x="220.10548" y="655.542672"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-11" x="228.401209" y="655.542672"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-11" x="228.404196" y="655.542672"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-10-1" x="240.008092" y="655.542672"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-10-1" x="240.008148" y="655.542672"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-9-6" x="250.511317" y="655.542672"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-9-6" x="250.513883" y="655.542672"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-4" x="258.802234" y="655.542672"/>
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-11" x="264.052045" y="655.542672"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-4" x="258.802648" y="655.542672"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-11" x="264.052459" y="655.542672"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
 <use xlink:href="#akustika--zdroje-zvuku-p1-glyph-2-32" x="56.624131" y="670.46752"/>
@@ -2914,48 +2904,52 @@
 <use xlink:href="#akustika--zdroje-zvuku-p1-glyph-2-29" x="102.674653" y="670.46752"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-55" x="109.169224" y="670.46752"/>
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-21" x="116.216095" y="670.46752"/>
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-24" x="121.190356" y="670.46752"/>
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-27" x="126.716915" y="670.46752"/>
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-4" x="130.612941" y="670.46752"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-55" x="109.166569" y="670.46752"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-21" x="116.21344" y="670.46752"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-24" x="121.187701" y="670.46752"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-27" x="126.71426" y="670.46752"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-4" x="130.610285" y="670.46752"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-17" x="135.315474" y="670.46752"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-17" x="135.312819" y="670.46752"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-34" x="143.603252" y="670.46752"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-34" x="143.600597" y="670.46752"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-29" x="148.851196" y="670.46752"/>
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-14" x="154.101007" y="670.46752"/>
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-17" x="156.864885" y="670.46752"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-29" x="148.848541" y="670.46752"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-14" x="154.098352" y="670.46752"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-17" x="156.86223" y="670.46752"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-1" x="165.152663" y="670.46752"/>
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-8" x="169.574628" y="670.46752"/>
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-20" x="175.101186" y="670.46752"/>
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-24" x="178.997212" y="670.46752"/>
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-34" x="184.52377" y="670.46752"/>
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-17" x="190.050329" y="670.46752"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-1" x="165.159958" y="670.46752"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-56" x="198.348057" y="670.46752"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-8" x="169.571973" y="670.46752"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-20" x="175.098531" y="670.46752"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-4" x="206.635834" y="670.46752"/>
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-11" x="211.885645" y="670.46752"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-24" x="179.004507" y="670.46752"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-34" x="184.531066" y="670.46752"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-17" x="190.057624" y="670.46752"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-23" x="223.489597" y="670.46752"/>
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-17" x="229.016155" y="670.46752"/>
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-14" x="233.990417" y="670.46752"/>
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-15" x="236.754295" y="670.46752"/>
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-4" x="241.176261" y="670.46752"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-56" x="198.345401" y="670.46752"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-21" x="246.147458" y="670.46752"/>
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-18" x="251.12172" y="670.46752"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-4" x="206.633179" y="670.46752"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-11" x="211.88299" y="670.46752"/>
+</g>
+<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-23" x="223.486942" y="670.46752"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-17" x="229.0135" y="670.46752"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-14" x="233.987762" y="670.46752"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-15" x="236.75164" y="670.46752"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-4" x="241.173606" y="670.46752"/>
+</g>
+<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-21" x="246.144803" y="670.46752"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-18" x="251.119064" y="670.46752"/>
 </g>
 <g fill="rgb(16.471863%, 42.74292%, 67.059326%)" fill-opacity="1">
 <use xlink:href="#akustika--zdroje-zvuku-p1-glyph-4-27" x="56.624131" y="693.733223"/>
@@ -2982,357 +2976,357 @@
 <use xlink:href="#akustika--zdroje-zvuku-p1-glyph-1-0" x="64.585448" y="715.316972"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-2-32" x="74.535347" y="715.316972"/>
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-2-10" x="83.128887" y="715.316972"/>
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-2-1" x="88.213369" y="715.316972"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-2-32" x="74.534959" y="715.316972"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-2-10" x="83.1285" y="715.316972"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-2-1" x="88.212981" y="715.316972"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-2-33" x="93.933074" y="715.316972"/>
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-2-8" x="99.176895" y="715.316972"/>
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-2-13" x="105.532497" y="715.316972"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-2-33" x="93.932686" y="715.316972"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-2-8" x="99.176507" y="715.316972"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-2-13" x="105.532109" y="715.316972"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-39" x="114.410849" y="715.316972"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-39" x="114.406926" y="715.316972"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-1" x="122.698626" y="715.316972"/>
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-0" x="127.120592" y="715.316972"/>
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-24" x="132.370403" y="715.316972"/>
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-4" x="137.896961" y="715.316972"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-1" x="122.704654" y="715.316972"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-0" x="127.12662" y="715.316972"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-24" x="132.376431" y="715.316972"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-4" x="137.902989" y="715.316972"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-16" x="146.470238" y="715.316972"/>
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-15" x="150.393819" y="715.316972"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-16" x="146.466316" y="715.316972"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-15" x="150.389896" y="715.316972"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-21" x="158.1293" y="715.316972"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-21" x="158.125377" y="715.316972"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-23" x="163.382176" y="715.316972"/>
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-20" x="168.908734" y="715.316972"/>
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-17" x="172.80476" y="715.316972"/>
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-1" x="177.779022" y="715.316972"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-23" x="163.378253" y="715.316972"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-20" x="168.904811" y="715.316972"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-17" x="172.800837" y="715.316972"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-1" x="177.775099" y="715.316972"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-10" x="182.197064" y="715.316972"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-10" x="182.191036" y="715.316972"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-21" x="188.274458" y="715.316972"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-21" x="188.278381" y="715.316972"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-23" x="193.527334" y="715.316972"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-23" x="193.521306" y="715.316972"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-31" x="202.367408" y="715.316972"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-27" x="207.893966" y="715.316972"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-15" x="211.789992" y="715.316972"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-4" x="216.211958" y="715.316972"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-31" x="202.371331" y="715.316972"/>
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-27" x="207.897889" y="715.316972"/>
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-15" x="211.793915" y="715.316972"/>
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-4" x="216.21588" y="715.316972"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-5" x="220.914491" y="715.316972"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-50" x="225.888753" y="715.316972"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-4" x="230.310718" y="715.316972"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-29" x="235.560529" y="715.316972"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-5" x="220.908463" y="715.316972"/>
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-50" x="225.882725" y="715.316972"/>
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-4" x="230.30469" y="715.316972"/>
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-29" x="235.554501" y="715.316972"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-17" x="244.123856" y="715.316972"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-17" x="244.117828" y="715.316972"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-0" x="252.411634" y="715.316972"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-20" x="257.661445" y="715.316972"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-5" x="261.55747" y="715.316972"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-13" x="266.531732" y="715.316972"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-10" x="270.400203" y="715.316972"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-0" x="252.415556" y="715.316972"/>
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-20" x="257.665367" y="715.316972"/>
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-5" x="261.561393" y="715.316972"/>
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-13" x="266.535655" y="715.316972"/>
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-10" x="270.404126" y="715.316972"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-16" x="276.477597" y="715.316972"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-15" x="280.401178" y="715.316972"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-16" x="276.48152" y="715.316972"/>
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-15" x="280.4051" y="715.316972"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-4" x="288.14661" y="715.316972"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-4" x="288.140582" y="715.316972"/>
-</g>
-<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-2" x="296.713859" y="715.316972"/>
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-5" x="302.240417" y="715.316972"/>
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-11" x="307.214679" y="715.316972"/>
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-18" x="315.505115" y="715.316972"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-2" x="296.709936" y="715.316972"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-5" x="302.236494" y="715.316972"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-11" x="307.210756" y="715.316972"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-18" x="315.501193" y="715.316972"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
 <use xlink:href="#akustika--zdroje-zvuku-p1-glyph-1-0" x="64.585448" y="727.25745"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-57" x="74.535347" y="727.25745"/>
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-34" x="81.99674" y="727.25745"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-57" x="74.534959" y="727.25745"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-34" x="81.996352" y="727.25745"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-29" x="87.244684" y="727.25745"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-29" x="87.244296" y="727.25745"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-0" x="95.817961" y="727.25745"/>
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-1" x="101.067772" y="727.25745"/>
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-2" x="105.489738" y="727.25745"/>
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-3" x="111.016296" y="727.25745"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-0" x="95.817573" y="727.25745"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-1" x="101.067384" y="727.25745"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-2" x="105.48935" y="727.25745"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-3" x="111.015908" y="727.25745"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-4" x="113.770223" y="727.25745"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-4" x="113.769836" y="727.25745"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-14" x="119.029985" y="727.25745"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-14" x="119.029597" y="727.25745"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-17" x="121.793475" y="727.25745"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-17" x="121.783912" y="727.25745"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-16" x="130.081253" y="727.25745"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-17" x="134.004834" y="727.25745"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-11" x="138.979095" y="727.25745"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-21" x="147.269532" y="727.25745"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-16" x="152.243793" y="727.25745"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-13" x="156.167374" y="727.25745"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-17" x="160.035845" y="727.25745"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-13" x="165.010107" y="727.25745"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-2" x="168.878578" y="727.25745"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-5" x="174.405136" y="727.25745"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-16" x="130.081641" y="727.25745"/>
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-17" x="134.005221" y="727.25745"/>
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-11" x="138.979483" y="727.25745"/>
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-21" x="147.269919" y="727.25745"/>
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-16" x="152.244181" y="727.25745"/>
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-13" x="156.167762" y="727.25745"/>
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-17" x="160.036233" y="727.25745"/>
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-13" x="165.010495" y="727.25745"/>
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-2" x="168.878966" y="727.25745"/>
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-5" x="174.405524" y="727.25745"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-21" x="182.692914" y="727.25745"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-1" x="187.667175" y="727.25745"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-0" x="192.089141" y="727.25745"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-21" x="182.693302" y="727.25745"/>
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-1" x="187.667563" y="727.25745"/>
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-0" x="192.089529" y="727.25745"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-9" x="197.060338" y="727.25745"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-2" x="201.482303" y="727.25745"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-17" x="207.008862" y="727.25745"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-28" x="211.983123" y="727.25745"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-9" x="197.060726" y="727.25745"/>
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-2" x="201.482691" y="727.25745"/>
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-17" x="207.009249" y="727.25745"/>
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-28" x="211.983511" y="727.25745"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-11" x="218.060517" y="727.25745"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-11" x="218.060905" y="727.25745"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-24" x="226.08229" y="727.25745"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-16" x="231.608848" y="727.25745"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-10" x="235.532429" y="727.25745"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-24" x="226.082678" y="727.25745"/>
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-16" x="231.609236" y="727.25745"/>
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-10" x="235.532817" y="727.25745"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-34" x="241.609823" y="727.25745"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-34" x="241.610211" y="727.25745"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-41" x="246.857767" y="727.25745"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-13" x="252.107578" y="727.25745"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-41" x="246.858155" y="727.25745"/>
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-13" x="252.107966" y="727.25745"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-31" x="259.289565" y="727.25745"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-27" x="264.816123" y="727.25745"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-15" x="268.712149" y="727.25745"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-4" x="273.134114" y="727.25745"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-31" x="259.289953" y="727.25745"/>
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-27" x="264.816511" y="727.25745"/>
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-15" x="268.712537" y="727.25745"/>
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-4" x="273.134502" y="727.25745"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-5" x="277.836648" y="727.25745"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-50" x="282.81091" y="727.25745"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-4" x="287.232875" y="727.25745"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-5" x="277.837036" y="727.25745"/>
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-50" x="282.811298" y="727.25745"/>
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-4" x="287.233263" y="727.25745"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-17" x="291.925458" y="727.25745"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-17" x="291.925846" y="727.25745"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-17" x="300.223186" y="727.25745"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-16" x="305.197448" y="727.25745"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-31" x="309.121029" y="727.25745"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-17" x="300.223574" y="727.25745"/>
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-16" x="305.197836" y="727.25745"/>
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-31" x="309.121417" y="727.25745"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-21" x="314.916251" y="727.25745"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-58" x="319.890512" y="727.25745"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-21" x="314.916638" y="727.25745"/>
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-58" x="319.8909" y="727.25745"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-47" x="328.740537" y="727.25745"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-59" x="333.714799" y="727.25745"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-47" x="328.740925" y="727.25745"/>
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-59" x="333.715187" y="727.25745"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-11" x="342.002576" y="727.25745"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-11" x="342.002964" y="727.25745"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-23" x="353.606528" y="727.25745"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-17" x="359.133087" y="727.25745"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-14" x="364.107348" y="727.25745"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-15" x="366.871226" y="727.25745"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-4" x="371.293192" y="727.25745"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-23" x="353.606916" y="727.25745"/>
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-17" x="359.133474" y="727.25745"/>
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-14" x="364.107736" y="727.25745"/>
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-15" x="366.871614" y="727.25745"/>
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-4" x="371.29358" y="727.25745"/>
-</g>
-<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-21" x="376.264777" y="727.25745"/>
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-18" x="381.239039" y="727.25745"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-21" x="376.264389" y="727.25745"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-18" x="381.238651" y="727.25745"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
 <use xlink:href="#akustika--zdroje-zvuku-p1-glyph-1-0" x="64.585448" y="739.197927"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-2-31" x="74.535347" y="739.197927"/>
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-2-11" x="83.308593" y="739.197927"/>
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-2-10" x="89.029234" y="739.197927"/>
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-2-1" x="94.113716" y="739.197927"/>
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-2-2" x="100.151837" y="739.197927"/>
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-2-3" x="106.507439" y="739.197927"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-2-31" x="74.534959" y="739.197927"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-2-11" x="83.308206" y="739.197927"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-2-10" x="89.028846" y="739.197927"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-2-1" x="94.113328" y="739.197927"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-2-2" x="100.151449" y="739.197927"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-2-3" x="106.507051" y="739.197927"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-39" x="115.861085" y="739.197927"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-39" x="115.858688" y="739.197927"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-0" x="124.148862" y="739.197927"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-0" x="124.146465" y="739.197927"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-16" x="132.72214" y="739.197927"/>
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-5" x="136.64572" y="739.197927"/>
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-14" x="141.619982" y="739.197927"/>
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-24" x="144.38386" y="739.197927"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-16" x="132.719743" y="739.197927"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-5" x="136.643323" y="739.197927"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-14" x="141.617585" y="739.197927"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-24" x="144.381463" y="739.197927"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-16" x="153.223934" y="739.197927"/>
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-15" x="157.147515" y="739.197927"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-16" x="153.221537" y="739.197927"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-15" x="157.145118" y="739.197927"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-1" x="164.882996" y="739.197927"/>
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-0" x="169.304962" y="739.197927"/>
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-24" x="174.554773" y="739.197927"/>
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-4" x="180.081331" y="739.197927"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-1" x="164.880599" y="739.197927"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-0" x="169.302565" y="739.197927"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-24" x="174.552376" y="739.197927"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-4" x="180.078934" y="739.197927"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-11" x="188.644658" y="739.197927"/>
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-2" x="196.935094" y="739.197927"/>
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-21" x="202.461652" y="739.197927"/>
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-8" x="207.435914" y="739.197927"/>
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-21" x="212.962472" y="739.197927"/>
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-2" x="217.936734" y="739.197927"/>
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-5" x="223.463292" y="739.197927"/>
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-16" x="228.437554" y="739.197927"/>
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-21" x="232.361135" y="739.197927"/>
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-34" x="237.335397" y="739.197927"/>
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-2" x="242.861955" y="739.197927"/>
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-9" x="248.388513" y="739.197927"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-11" x="188.652211" y="739.197927"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-2" x="196.942647" y="739.197927"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-21" x="202.469206" y="739.197927"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-8" x="207.443467" y="739.197927"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-21" x="212.970026" y="739.197927"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-2" x="217.944287" y="739.197927"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-5" x="223.470846" y="739.197927"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-16" x="228.445107" y="739.197927"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-21" x="232.368688" y="739.197927"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-34" x="237.34295" y="739.197927"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-2" x="242.869508" y="739.197927"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-9" x="248.396066" y="739.197927"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-21" x="256.133945" y="739.197927"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-21" x="256.131548" y="739.197927"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-23" x="261.37687" y="739.197927"/>
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-20" x="266.903428" y="739.197927"/>
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-5" x="270.799454" y="739.197927"/>
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-50" x="275.773716" y="739.197927"/>
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-10" x="280.195681" y="739.197927"/>
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-18" x="282.959559" y="739.197927"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-23" x="261.384423" y="739.197927"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-20" x="266.910982" y="739.197927"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-5" x="270.807007" y="739.197927"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-50" x="275.781269" y="739.197927"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-10" x="280.203235" y="739.197927"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-49" x="289.036953" y="739.197927"/>
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-14" x="294.563511" y="739.197927"/>
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-29" x="297.327389" y="739.197927"/>
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-26" x="302.5772" y="739.197927"/>
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-10" x="306.500781" y="739.197927"/>
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-11" x="309.264659" y="739.197927"/>
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-15" x="317.555096" y="739.197927"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-18" x="282.957162" y="739.197927"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-60" x="326.295577" y="739.197927"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-49" x="289.044507" y="739.197927"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-14" x="294.571065" y="739.197927"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-29" x="297.334943" y="739.197927"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-26" x="302.584754" y="739.197927"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-10" x="306.508335" y="739.197927"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-11" x="309.272213" y="739.197927"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-15" x="317.562649" y="739.197927"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-23" x="330.278435" y="739.197927"/>
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-21" x="335.804993" y="739.197927"/>
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-1" x="340.779255" y="739.197927"/>
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-2" x="345.20122" y="739.197927"/>
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-10" x="350.727779" y="739.197927"/>
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-0" x="353.491657" y="739.197927"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-60" x="326.29318" y="739.197927"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-5" x="358.19419" y="739.197927"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-23" x="330.276038" y="739.197927"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-21" x="335.802596" y="739.197927"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-1" x="340.776858" y="739.197927"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-2" x="345.198823" y="739.197927"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-10" x="350.725382" y="739.197927"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-0" x="353.48926" y="739.197927"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-2" x="363.158502" y="739.197927"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-5" x="358.191793" y="739.197927"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-2" x="363.166055" y="739.197927"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-10" x="368.692613" y="739.197927"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-10" x="368.69501" y="739.197927"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-61" x="372.053521" y="739.197927"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-61" x="372.045968" y="739.197927"/>
-</g>
-<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-18" x="376.436796" y="739.197927"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-18" x="376.434399" y="739.197927"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
 <use xlink:href="#akustika--zdroje-zvuku-p1-glyph-1-0" x="64.585448" y="751.138405"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-2-35" x="74.535347" y="751.138405"/>
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-2-11" x="80.890949" y="751.138405"/>
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-2-8" x="86.611589" y="751.138405"/>
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-2-13" x="92.967191" y="751.138405"/>
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-2-15" x="98.528493" y="751.138405"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-2-35" x="74.534959" y="751.138405"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-2-11" x="80.890561" y="751.138405"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-2-8" x="86.611202" y="751.138405"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-2-13" x="92.966803" y="751.138405"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-2-15" x="98.528105" y="751.138405"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-17" x="106.555403" y="751.138405"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-17" x="106.553512" y="751.138405"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-2-2" x="114.84532" y="751.138405"/>
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-2-12" x="121.200922" y="751.138405"/>
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-2-6" x="124.379322" y="751.138405"/>
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-2-15" x="128.828842" y="751.138405"/>
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-2-13" x="133.540733" y="751.138405"/>
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-2-10" x="139.102035" y="751.138405"/>
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-2-1" x="144.186516" y="751.138405"/>
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-2-2" x="150.224637" y="751.138405"/>
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-2-3" x="156.580239" y="751.138405"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-2-2" x="114.841289" y="751.138405"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-2-12" x="121.196891" y="751.138405"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-2-6" x="124.375291" y="751.138405"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-2-15" x="128.824811" y="751.138405"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-2-13" x="133.536702" y="751.138405"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-2-10" x="139.098004" y="751.138405"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-2-1" x="144.182485" y="751.138405"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-2-2" x="150.220606" y="751.138405"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-2-3" x="156.576208" y="751.138405"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-0" x="165.933185" y="751.138405"/>
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-29" x="171.182996" y="751.138405"/>
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-24" x="176.432807" y="751.138405"/>
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-50" x="181.959365" y="751.138405"/>
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-10" x="186.381331" y="751.138405"/>
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-0" x="189.145209" y="751.138405"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-0" x="165.937796" y="751.138405"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-29" x="171.187607" y="751.138405"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-24" x="176.437418" y="751.138405"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-50" x="181.963976" y="751.138405"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-10" x="186.385941" y="751.138405"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-0" x="189.14982" y="751.138405"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-17" x="193.847742" y="751.138405"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-17" x="193.842403" y="751.138405"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-22" x="199.369281" y="751.138405"/>
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-10" x="202.408709" y="751.138405"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-22" x="199.373892" y="751.138405"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-10" x="202.41332" y="751.138405"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-21" x="208.486103" y="751.138405"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-21" x="208.490714" y="751.138405"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-23" x="213.738978" y="751.138405"/>
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-20" x="219.265537" y="751.138405"/>
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-17" x="223.161562" y="751.138405"/>
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-1" x="228.135824" y="751.138405"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-23" x="213.743589" y="751.138405"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-20" x="219.270147" y="751.138405"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-17" x="223.166173" y="751.138405"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-1" x="228.140435" y="751.138405"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-1" x="235.871305" y="751.138405"/>
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-0" x="240.293271" y="751.138405"/>
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-24" x="245.543082" y="751.138405"/>
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-4" x="251.06964" y="751.138405"/>
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-24" x="256.319451" y="751.138405"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-1" x="235.875916" y="751.138405"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-0" x="240.297882" y="751.138405"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-24" x="245.547693" y="751.138405"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-4" x="251.074251" y="751.138405"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-24" x="256.324062" y="751.138405"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-4" x="265.169475" y="751.138405"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-4" x="265.164136" y="751.138405"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-11" x="273.732802" y="751.138405"/>
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-9" x="282.023239" y="751.138405"/>
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-27" x="286.445204" y="751.138405"/>
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-15" x="290.34123" y="751.138405"/>
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-2" x="294.763195" y="751.138405"/>
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-10" x="300.289753" y="751.138405"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-11" x="273.727463" y="751.138405"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-9" x="282.017899" y="751.138405"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-27" x="286.439864" y="751.138405"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-15" x="290.33589" y="751.138405"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-2" x="294.757856" y="751.138405"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-10" x="300.284414" y="751.138405"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-0" x="306.367147" y="751.138405"/>
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-1" x="311.616958" y="751.138405"/>
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-23" x="316.038924" y="751.138405"/>
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-5" x="321.565482" y="751.138405"/>
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-14" x="326.539744" y="751.138405"/>
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-15" x="329.303622" y="751.138405"/>
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-2" x="333.725587" y="751.138405"/>
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-21" x="339.252145" y="751.138405"/>
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-16" x="344.226407" y="751.138405"/>
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-13" x="348.149988" y="751.138405"/>
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-3" x="352.018459" y="751.138405"/>
-<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-18" x="354.782337" y="751.138405"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-0" x="306.371758" y="751.138405"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-1" x="311.621569" y="751.138405"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-23" x="316.043535" y="751.138405"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-5" x="321.570093" y="751.138405"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-14" x="326.544355" y="751.138405"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-15" x="329.308233" y="751.138405"/>
+</g>
+<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-2" x="333.720248" y="751.138405"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-21" x="339.246806" y="751.138405"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-16" x="344.221068" y="751.138405"/>
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-13" x="348.144648" y="751.138405"/>
+</g>
+<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-3" x="352.02307" y="751.138405"/>
+</g>
+<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
+<use xlink:href="#akustika--zdroje-zvuku-p1-glyph-3-18" x="354.776997" y="751.138405"/>
 </g>
 <g fill="rgb(16.471863%, 42.74292%, 67.059326%)" fill-opacity="1">
 <use xlink:href="#akustika--zdroje-zvuku-p1-glyph-4-22" x="56.624131" y="775.552711"/>
@@ -3598,9 +3592,9 @@
 <mask id="akustika--zdroje-zvuku-p2-mask-16">
 <use xlink:href="#akustika--zdroje-zvuku-p2-source-791"/>
 </mask>
-<image id="akustika--zdroje-zvuku-p2-source-837" x="0" y="0" width="31" height="39" xlink:href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAB8AAAAnCAAAAADS7MwlAAAAAmJLR0QA/4ePzL8AAACPSURBVDiN5VQxEsAgCEu4/v/LdKEnUIPd61CsIYmnAlGGRyT6JIEZYUOZfphwb9mAA6z5bzPGkoAB2ggDhnnYll5w3wJdv9L5BBN0xudSwmz6B//97gEbd/9d/7e4OtjGV8d80uf4/HzxhYHpqwc8+28FaMo6GKr+EAUs67fW9zvBa39ILaPMZf9hCS1jrd7mpyFFamQDIQAAAABJRU5ErkJggg=="/>
+<image id="akustika--zdroje-zvuku-p2-source-875" x="0" y="0" width="31" height="39" xlink:href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAB8AAAAnCAAAAADS7MwlAAAAAmJLR0QA/4ePzL8AAACPSURBVDiN5VQxEsAgCEu4/v/LdKEnUIPd61CsIYmnAlGGRyT6JIEZYUOZfphwb9mAA6z5bzPGkoAB2ggDhnnYll5w3wJdv9L5BBN0xudSwmz6B//97gEbd/9d/7e4OtjGV8d80uf4/HzxhYHpqwc8+28FaMo6GKr+EAUs67fW9zvBa39ILaPMZf9hCS1jrd7mpyFFamQDIQAAAABJRU5ErkJggg=="/>
 <mask id="akustika--zdroje-zvuku-p2-mask-17">
-<use xlink:href="#akustika--zdroje-zvuku-p2-source-837"/>
+<use xlink:href="#akustika--zdroje-zvuku-p2-source-875"/>
 </mask>
 <image id="akustika--zdroje-zvuku-p2-source-883" x="0" y="0" width="10" height="25" xlink:href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAZCAAAAAAtG+BUAAAAAmJLR0QA/4ePzL8AAABJSURBVBiVdY5BDsAwDMLs/f/P9LCkTTUtJ4TAQSAgIAEAsRT4sO+4DHcGOL3mBtvLT+0idHS4frOZNUtmwiyZew641bvXza3nC4juDyTGbo4+AAAAAElFTkSuQmCC"/>
 <mask id="akustika--zdroje-zvuku-p2-mask-18">
@@ -3755,262 +3749,262 @@
 <use xlink:href="#akustika--zdroje-zvuku-p2-glyph-0-0" x="64.585448" y="67.031445"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#akustika--zdroje-zvuku-p2-glyph-1-0" x="74.535347" y="67.031445"/>
-<use xlink:href="#akustika--zdroje-zvuku-p2-glyph-1-1" x="83.654827" y="67.031445"/>
-<use xlink:href="#akustika--zdroje-zvuku-p2-glyph-1-2" x="88.076792" y="67.031445"/>
-<use xlink:href="#akustika--zdroje-zvuku-p2-glyph-1-2" x="93.326603" y="67.031445"/>
+<use xlink:href="#akustika--zdroje-zvuku-p2-glyph-1-0" x="74.534959" y="67.031445"/>
+<use xlink:href="#akustika--zdroje-zvuku-p2-glyph-1-1" x="83.654439" y="67.031445"/>
+<use xlink:href="#akustika--zdroje-zvuku-p2-glyph-1-2" x="88.076404" y="67.031445"/>
+<use xlink:href="#akustika--zdroje-zvuku-p2-glyph-1-2" x="93.326215" y="67.031445"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#akustika--zdroje-zvuku-p2-glyph-1-3" x="98.2978" y="67.031445"/>
+<use xlink:href="#akustika--zdroje-zvuku-p2-glyph-1-3" x="98.297413" y="67.031445"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#akustika--zdroje-zvuku-p2-glyph-1-4" x="106.033281" y="67.031445"/>
-<use xlink:href="#akustika--zdroje-zvuku-p2-glyph-1-5" x="114.323718" y="67.031445"/>
-<use xlink:href="#akustika--zdroje-zvuku-p2-glyph-1-6" x="119.29798" y="67.031445"/>
-<use xlink:href="#akustika--zdroje-zvuku-p2-glyph-1-7" x="123.166451" y="67.031445"/>
-<use xlink:href="#akustika--zdroje-zvuku-p2-glyph-1-8" x="127.588416" y="67.031445"/>
-<use xlink:href="#akustika--zdroje-zvuku-p2-glyph-1-9" x="131.484442" y="67.031445"/>
-<use xlink:href="#akustika--zdroje-zvuku-p2-glyph-1-10" x="134.24832" y="67.031445"/>
-<use xlink:href="#akustika--zdroje-zvuku-p2-glyph-1-11" x="139.222582" y="67.031445"/>
-<use xlink:href="#akustika--zdroje-zvuku-p2-glyph-1-12" x="141.98646" y="67.031445"/>
+<use xlink:href="#akustika--zdroje-zvuku-p2-glyph-1-4" x="106.032894" y="67.031445"/>
+<use xlink:href="#akustika--zdroje-zvuku-p2-glyph-1-5" x="114.32333" y="67.031445"/>
+<use xlink:href="#akustika--zdroje-zvuku-p2-glyph-1-6" x="119.297592" y="67.031445"/>
+<use xlink:href="#akustika--zdroje-zvuku-p2-glyph-1-7" x="123.166063" y="67.031445"/>
+<use xlink:href="#akustika--zdroje-zvuku-p2-glyph-1-8" x="127.588028" y="67.031445"/>
+<use xlink:href="#akustika--zdroje-zvuku-p2-glyph-1-9" x="131.484054" y="67.031445"/>
+<use xlink:href="#akustika--zdroje-zvuku-p2-glyph-1-10" x="134.247932" y="67.031445"/>
+<use xlink:href="#akustika--zdroje-zvuku-p2-glyph-1-11" x="139.222194" y="67.031445"/>
+<use xlink:href="#akustika--zdroje-zvuku-p2-glyph-1-12" x="141.986072" y="67.031445"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#akustika--zdroje-zvuku-p2-glyph-1-13" x="150.559737" y="67.031445"/>
-<use xlink:href="#akustika--zdroje-zvuku-p2-glyph-1-2" x="154.428208" y="67.031445"/>
+<use xlink:href="#akustika--zdroje-zvuku-p2-glyph-1-13" x="150.559349" y="67.031445"/>
+<use xlink:href="#akustika--zdroje-zvuku-p2-glyph-1-2" x="154.42782" y="67.031445"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#akustika--zdroje-zvuku-p2-glyph-1-14" x="159.399405" y="67.031445"/>
-<use xlink:href="#akustika--zdroje-zvuku-p2-glyph-1-15" x="164.373667" y="67.031445"/>
+<use xlink:href="#akustika--zdroje-zvuku-p2-glyph-1-14" x="159.399017" y="67.031445"/>
+<use xlink:href="#akustika--zdroje-zvuku-p2-glyph-1-15" x="164.373279" y="67.031445"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#akustika--zdroje-zvuku-p2-glyph-1-7" x="170.178839" y="67.031445"/>
-<use xlink:href="#akustika--zdroje-zvuku-p2-glyph-1-8" x="174.600804" y="67.031445"/>
-<use xlink:href="#akustika--zdroje-zvuku-p2-glyph-1-16" x="178.49683" y="67.031445"/>
-<use xlink:href="#akustika--zdroje-zvuku-p2-glyph-1-7" x="182.918796" y="67.031445"/>
+<use xlink:href="#akustika--zdroje-zvuku-p2-glyph-1-7" x="170.178451" y="67.031445"/>
+<use xlink:href="#akustika--zdroje-zvuku-p2-glyph-1-8" x="174.600417" y="67.031445"/>
+<use xlink:href="#akustika--zdroje-zvuku-p2-glyph-1-16" x="178.496442" y="67.031445"/>
+<use xlink:href="#akustika--zdroje-zvuku-p2-glyph-1-7" x="182.918408" y="67.031445"/>
+<use xlink:href="#akustika--zdroje-zvuku-p2-glyph-1-17" x="187.340373" y="67.031445"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#akustika--zdroje-zvuku-p2-glyph-1-17" x="187.330811" y="67.031445"/>
+<use xlink:href="#akustika--zdroje-zvuku-p2-glyph-1-18" x="193.417767" y="67.031445"/>
+<use xlink:href="#akustika--zdroje-zvuku-p2-glyph-1-10" x="197.839733" y="67.031445"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#akustika--zdroje-zvuku-p2-glyph-1-18" x="193.418155" y="67.031445"/>
-<use xlink:href="#akustika--zdroje-zvuku-p2-glyph-1-10" x="197.84012" y="67.031445"/>
+<use xlink:href="#akustika--zdroje-zvuku-p2-glyph-1-19" x="202.53538" y="67.031445"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#akustika--zdroje-zvuku-p2-glyph-1-19" x="202.535768" y="67.031445"/>
+<use xlink:href="#akustika--zdroje-zvuku-p2-glyph-1-1" x="207.506577" y="67.031445"/>
+<use xlink:href="#akustika--zdroje-zvuku-p2-glyph-1-20" x="211.928543" y="67.031445"/>
+<use xlink:href="#akustika--zdroje-zvuku-p2-glyph-1-12" x="215.852124" y="67.031445"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#akustika--zdroje-zvuku-p2-glyph-1-1" x="207.506965" y="67.031445"/>
-<use xlink:href="#akustika--zdroje-zvuku-p2-glyph-1-20" x="211.928931" y="67.031445"/>
-<use xlink:href="#akustika--zdroje-zvuku-p2-glyph-1-12" x="215.852511" y="67.031445"/>
+<use xlink:href="#akustika--zdroje-zvuku-p2-glyph-1-17" x="220.276043" y="67.031445"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#akustika--zdroje-zvuku-p2-glyph-1-17" x="220.276431" y="67.031445"/>
+<use xlink:href="#akustika--zdroje-zvuku-p2-glyph-1-21" x="226.353437" y="67.031445"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#akustika--zdroje-zvuku-p2-glyph-1-21" x="226.353825" y="67.031445"/>
+<use xlink:href="#akustika--zdroje-zvuku-p2-glyph-1-14" x="232.158609" y="67.031445"/>
+<use xlink:href="#akustika--zdroje-zvuku-p2-glyph-1-11" x="237.132871" y="67.031445"/>
+<use xlink:href="#akustika--zdroje-zvuku-p2-glyph-1-12" x="239.896749" y="67.031445"/>
+<use xlink:href="#akustika--zdroje-zvuku-p2-glyph-1-20" x="245.14656" y="67.031445"/>
+<use xlink:href="#akustika--zdroje-zvuku-p2-glyph-1-6" x="249.070141" y="67.031445"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#akustika--zdroje-zvuku-p2-glyph-1-14" x="232.158997" y="67.031445"/>
-<use xlink:href="#akustika--zdroje-zvuku-p2-glyph-1-11" x="237.133259" y="67.031445"/>
-<use xlink:href="#akustika--zdroje-zvuku-p2-glyph-1-12" x="239.897137" y="67.031445"/>
-<use xlink:href="#akustika--zdroje-zvuku-p2-glyph-1-20" x="245.146948" y="67.031445"/>
-<use xlink:href="#akustika--zdroje-zvuku-p2-glyph-1-6" x="249.070529" y="67.031445"/>
+<use xlink:href="#akustika--zdroje-zvuku-p2-glyph-1-12" x="252.659998" y="67.031445"/>
+<use xlink:href="#akustika--zdroje-zvuku-p2-glyph-1-8" x="257.909809" y="67.031445"/>
+<use xlink:href="#akustika--zdroje-zvuku-p2-glyph-1-7" x="261.805835" y="67.031445"/>
+<use xlink:href="#akustika--zdroje-zvuku-p2-glyph-1-22" x="266.2278" y="67.031445"/>
+<use xlink:href="#akustika--zdroje-zvuku-p2-glyph-1-17" x="271.754358" y="67.031445"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#akustika--zdroje-zvuku-p2-glyph-1-12" x="252.660386" y="67.031445"/>
-<use xlink:href="#akustika--zdroje-zvuku-p2-glyph-1-8" x="257.910197" y="67.031445"/>
-<use xlink:href="#akustika--zdroje-zvuku-p2-glyph-1-7" x="261.806223" y="67.031445"/>
-<use xlink:href="#akustika--zdroje-zvuku-p2-glyph-1-22" x="266.228188" y="67.031445"/>
-<use xlink:href="#akustika--zdroje-zvuku-p2-glyph-1-17" x="271.754746" y="67.031445"/>
+<use xlink:href="#akustika--zdroje-zvuku-p2-glyph-1-19" x="277.831752" y="67.031445"/>
+<use xlink:href="#akustika--zdroje-zvuku-p2-glyph-1-11" x="283.081563" y="67.031445"/>
+<use xlink:href="#akustika--zdroje-zvuku-p2-glyph-1-22" x="285.845441" y="67.031445"/>
+<use xlink:href="#akustika--zdroje-zvuku-p2-glyph-1-5" x="291.372" y="67.031445"/>
+<use xlink:href="#akustika--zdroje-zvuku-p2-glyph-1-23" x="296.346262" y="67.031445"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#akustika--zdroje-zvuku-p2-glyph-1-19" x="277.83214" y="67.031445"/>
-<use xlink:href="#akustika--zdroje-zvuku-p2-glyph-1-11" x="283.081951" y="67.031445"/>
-<use xlink:href="#akustika--zdroje-zvuku-p2-glyph-1-22" x="285.845829" y="67.031445"/>
-<use xlink:href="#akustika--zdroje-zvuku-p2-glyph-1-5" x="291.372388" y="67.031445"/>
-<use xlink:href="#akustika--zdroje-zvuku-p2-glyph-1-23" x="296.346649" y="67.031445"/>
+<use xlink:href="#akustika--zdroje-zvuku-p2-glyph-1-18" x="303.538199" y="67.031445"/>
+<use xlink:href="#akustika--zdroje-zvuku-p2-glyph-1-19" x="307.960164" y="67.031445"/>
+<use xlink:href="#akustika--zdroje-zvuku-p2-glyph-1-24" x="313.209975" y="67.031445"/>
+<use xlink:href="#akustika--zdroje-zvuku-p2-glyph-1-2" x="318.736533" y="67.031445"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#akustika--zdroje-zvuku-p2-glyph-1-18" x="303.538587" y="67.031445"/>
-<use xlink:href="#akustika--zdroje-zvuku-p2-glyph-1-19" x="307.960552" y="67.031445"/>
-<use xlink:href="#akustika--zdroje-zvuku-p2-glyph-1-24" x="313.210363" y="67.031445"/>
-<use xlink:href="#akustika--zdroje-zvuku-p2-glyph-1-2" x="318.736921" y="67.031445"/>
+<use xlink:href="#akustika--zdroje-zvuku-p2-glyph-2-0" x="327.29986" y="67.031445"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#akustika--zdroje-zvuku-p2-glyph-2-0" x="327.299924" y="67.031445"/>
+<use xlink:href="#akustika--zdroje-zvuku-p2-glyph-2-1" x="333.973878" y="67.031445"/>
+<use xlink:href="#akustika--zdroje-zvuku-p2-glyph-2-2" x="339.694518" y="67.031445"/>
+<use xlink:href="#akustika--zdroje-zvuku-p2-glyph-2-3" x="346.05012" y="67.031445"/>
+<use xlink:href="#akustika--zdroje-zvuku-p2-glyph-2-4" x="349.22852" y="67.031445"/>
+<use xlink:href="#akustika--zdroje-zvuku-p2-glyph-2-5" x="354.313002" y="67.031445"/>
+<use xlink:href="#akustika--zdroje-zvuku-p2-glyph-2-6" x="360.668604" y="67.031445"/>
+<use xlink:href="#akustika--zdroje-zvuku-p2-glyph-2-7" x="364.164484" y="67.031445"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#akustika--zdroje-zvuku-p2-glyph-2-1" x="333.973942" y="67.031445"/>
-<use xlink:href="#akustika--zdroje-zvuku-p2-glyph-2-2" x="339.694582" y="67.031445"/>
-<use xlink:href="#akustika--zdroje-zvuku-p2-glyph-2-3" x="346.050184" y="67.031445"/>
-<use xlink:href="#akustika--zdroje-zvuku-p2-glyph-2-4" x="349.228584" y="67.031445"/>
-<use xlink:href="#akustika--zdroje-zvuku-p2-glyph-2-5" x="354.313066" y="67.031445"/>
-<use xlink:href="#akustika--zdroje-zvuku-p2-glyph-2-6" x="360.668667" y="67.031445"/>
-<use xlink:href="#akustika--zdroje-zvuku-p2-glyph-2-7" x="364.164548" y="67.031445"/>
-</g>
-<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#akustika--zdroje-zvuku-p2-glyph-1-25" x="367.341224" y="67.031445"/>
+<use xlink:href="#akustika--zdroje-zvuku-p2-glyph-1-25" x="367.342884" y="67.031445"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
 <use xlink:href="#akustika--zdroje-zvuku-p2-glyph-0-0" x="64.585448" y="78.971922"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#akustika--zdroje-zvuku-p2-glyph-1-26" x="74.535347" y="78.971922"/>
+<use xlink:href="#akustika--zdroje-zvuku-p2-glyph-1-26" x="74.534959" y="78.971922"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#akustika--zdroje-zvuku-p2-glyph-1-19" x="80.894101" y="78.971922"/>
-<use xlink:href="#akustika--zdroje-zvuku-p2-glyph-1-8" x="86.143912" y="78.971922"/>
-<use xlink:href="#akustika--zdroje-zvuku-p2-glyph-1-27" x="90.039938" y="78.971922"/>
-<use xlink:href="#akustika--zdroje-zvuku-p2-glyph-1-3" x="95.566496" y="78.971922"/>
+<use xlink:href="#akustika--zdroje-zvuku-p2-glyph-1-19" x="80.893713" y="78.971922"/>
+<use xlink:href="#akustika--zdroje-zvuku-p2-glyph-1-8" x="86.143524" y="78.971922"/>
+<use xlink:href="#akustika--zdroje-zvuku-p2-glyph-1-27" x="90.03955" y="78.971922"/>
+<use xlink:href="#akustika--zdroje-zvuku-p2-glyph-1-3" x="95.566108" y="78.971922"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#akustika--zdroje-zvuku-p2-glyph-1-28" x="103.301977" y="78.971922"/>
-<use xlink:href="#akustika--zdroje-zvuku-p2-glyph-1-11" x="108.828536" y="78.971922"/>
-<use xlink:href="#akustika--zdroje-zvuku-p2-glyph-1-5" x="111.592414" y="78.971922"/>
-<use xlink:href="#akustika--zdroje-zvuku-p2-glyph-1-27" x="116.566675" y="78.971922"/>
-<use xlink:href="#akustika--zdroje-zvuku-p2-glyph-1-2" x="122.093234" y="78.971922"/>
+<use xlink:href="#akustika--zdroje-zvuku-p2-glyph-1-28" x="103.301589" y="78.971922"/>
+<use xlink:href="#akustika--zdroje-zvuku-p2-glyph-1-11" x="108.828148" y="78.971922"/>
+<use xlink:href="#akustika--zdroje-zvuku-p2-glyph-1-5" x="111.592026" y="78.971922"/>
+<use xlink:href="#akustika--zdroje-zvuku-p2-glyph-1-27" x="116.566288" y="78.971922"/>
+<use xlink:href="#akustika--zdroje-zvuku-p2-glyph-1-2" x="122.092846" y="78.971922"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#akustika--zdroje-zvuku-p2-glyph-1-3" x="127.064431" y="78.971922"/>
+<use xlink:href="#akustika--zdroje-zvuku-p2-glyph-1-3" x="127.064043" y="78.971922"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#akustika--zdroje-zvuku-p2-glyph-1-21" x="134.799912" y="78.971922"/>
+<use xlink:href="#akustika--zdroje-zvuku-p2-glyph-1-21" x="134.799524" y="78.971922"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#akustika--zdroje-zvuku-p2-glyph-1-14" x="140.605084" y="78.971922"/>
+<use xlink:href="#akustika--zdroje-zvuku-p2-glyph-1-14" x="140.604696" y="78.971922"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#akustika--zdroje-zvuku-p2-glyph-1-19" x="145.300732" y="78.971922"/>
-<use xlink:href="#akustika--zdroje-zvuku-p2-glyph-1-8" x="150.550543" y="78.971922"/>
-<use xlink:href="#akustika--zdroje-zvuku-p2-glyph-1-16" x="154.446569" y="78.971922"/>
+<use xlink:href="#akustika--zdroje-zvuku-p2-glyph-1-19" x="145.300344" y="78.971922"/>
+<use xlink:href="#akustika--zdroje-zvuku-p2-glyph-1-8" x="150.550155" y="78.971922"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#akustika--zdroje-zvuku-p2-glyph-1-28" x="158.599871" y="78.971922"/>
+<use xlink:href="#akustika--zdroje-zvuku-p2-glyph-1-16" x="154.456131" y="78.971922"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#akustika--zdroje-zvuku-p2-glyph-1-12" x="163.847815" y="78.971922"/>
+<use xlink:href="#akustika--zdroje-zvuku-p2-glyph-1-28" x="158.599483" y="78.971922"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#akustika--zdroje-zvuku-p2-glyph-1-13" x="172.411142" y="78.971922"/>
-<use xlink:href="#akustika--zdroje-zvuku-p2-glyph-1-18" x="176.279613" y="78.971922"/>
-<use xlink:href="#akustika--zdroje-zvuku-p2-glyph-1-27" x="180.701578" y="78.971922"/>
-<use xlink:href="#akustika--zdroje-zvuku-p2-glyph-1-9" x="186.228136" y="78.971922"/>
-<use xlink:href="#akustika--zdroje-zvuku-p2-glyph-1-17" x="188.992014" y="78.971922"/>
+<use xlink:href="#akustika--zdroje-zvuku-p2-glyph-1-12" x="163.847427" y="78.971922"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#akustika--zdroje-zvuku-p2-glyph-1-21" x="195.069408" y="78.971922"/>
+<use xlink:href="#akustika--zdroje-zvuku-p2-glyph-1-13" x="172.410754" y="78.971922"/>
+<use xlink:href="#akustika--zdroje-zvuku-p2-glyph-1-18" x="176.279225" y="78.971922"/>
+<use xlink:href="#akustika--zdroje-zvuku-p2-glyph-1-27" x="180.70119" y="78.971922"/>
+<use xlink:href="#akustika--zdroje-zvuku-p2-glyph-1-9" x="186.227748" y="78.971922"/>
+<use xlink:href="#akustika--zdroje-zvuku-p2-glyph-1-17" x="188.991627" y="78.971922"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#akustika--zdroje-zvuku-p2-glyph-1-14" x="200.87458" y="78.971922"/>
+<use xlink:href="#akustika--zdroje-zvuku-p2-glyph-1-21" x="195.06902" y="78.971922"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#akustika--zdroje-zvuku-p2-glyph-1-27" x="206.127456" y="78.971922"/>
-<use xlink:href="#akustika--zdroje-zvuku-p2-glyph-1-11" x="211.654014" y="78.971922"/>
-<use xlink:href="#akustika--zdroje-zvuku-p2-glyph-1-5" x="214.417892" y="78.971922"/>
-<use xlink:href="#akustika--zdroje-zvuku-p2-glyph-1-28" x="219.392154" y="78.971922"/>
-<use xlink:href="#akustika--zdroje-zvuku-p2-glyph-1-5" x="224.918712" y="78.971922"/>
-<use xlink:href="#akustika--zdroje-zvuku-p2-glyph-1-23" x="229.892974" y="78.971922"/>
+<use xlink:href="#akustika--zdroje-zvuku-p2-glyph-1-14" x="200.874193" y="78.971922"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#akustika--zdroje-zvuku-p2-glyph-1-18" x="237.074961" y="78.971922"/>
-<use xlink:href="#akustika--zdroje-zvuku-p2-glyph-1-19" x="241.496926" y="78.971922"/>
-<use xlink:href="#akustika--zdroje-zvuku-p2-glyph-1-24" x="246.746737" y="78.971922"/>
-<use xlink:href="#akustika--zdroje-zvuku-p2-glyph-1-2" x="252.273296" y="78.971922"/>
+<use xlink:href="#akustika--zdroje-zvuku-p2-glyph-1-27" x="206.127068" y="78.971922"/>
+<use xlink:href="#akustika--zdroje-zvuku-p2-glyph-1-11" x="211.653627" y="78.971922"/>
+<use xlink:href="#akustika--zdroje-zvuku-p2-glyph-1-5" x="214.417505" y="78.971922"/>
+<use xlink:href="#akustika--zdroje-zvuku-p2-glyph-1-28" x="219.391766" y="78.971922"/>
+<use xlink:href="#akustika--zdroje-zvuku-p2-glyph-1-5" x="224.918325" y="78.971922"/>
+<use xlink:href="#akustika--zdroje-zvuku-p2-glyph-1-23" x="229.892586" y="78.971922"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#akustika--zdroje-zvuku-p2-glyph-2-1" x="260.840754" y="78.971922"/>
+<use xlink:href="#akustika--zdroje-zvuku-p2-glyph-1-18" x="237.074573" y="78.971922"/>
+<use xlink:href="#akustika--zdroje-zvuku-p2-glyph-1-19" x="241.496539" y="78.971922"/>
+<use xlink:href="#akustika--zdroje-zvuku-p2-glyph-1-24" x="246.74635" y="78.971922"/>
+<use xlink:href="#akustika--zdroje-zvuku-p2-glyph-1-2" x="252.272908" y="78.971922"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#akustika--zdroje-zvuku-p2-glyph-2-8" x="266.879811" y="78.971922"/>
-<use xlink:href="#akustika--zdroje-zvuku-p2-glyph-2-9" x="273.235413" y="78.971922"/>
-<use xlink:href="#akustika--zdroje-zvuku-p2-glyph-2-10" x="277.947304" y="78.971922"/>
-<use xlink:href="#akustika--zdroje-zvuku-p2-glyph-2-11" x="283.508605" y="78.971922"/>
-<use xlink:href="#akustika--zdroje-zvuku-p2-glyph-2-12" x="288.593087" y="78.971922"/>
-<use xlink:href="#akustika--zdroje-zvuku-p2-glyph-2-6" x="293.836908" y="78.971922"/>
-<use xlink:href="#akustika--zdroje-zvuku-p2-glyph-2-7" x="297.332788" y="78.971922"/>
+<use xlink:href="#akustika--zdroje-zvuku-p2-glyph-2-1" x="260.836235" y="78.971922"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#akustika--zdroje-zvuku-p2-glyph-1-25" x="300.509508" y="78.971922"/>
+<use xlink:href="#akustika--zdroje-zvuku-p2-glyph-2-8" x="266.875291" y="78.971922"/>
+<use xlink:href="#akustika--zdroje-zvuku-p2-glyph-2-9" x="273.230893" y="78.971922"/>
+<use xlink:href="#akustika--zdroje-zvuku-p2-glyph-2-10" x="277.942784" y="78.971922"/>
+<use xlink:href="#akustika--zdroje-zvuku-p2-glyph-2-11" x="283.504085" y="78.971922"/>
+<use xlink:href="#akustika--zdroje-zvuku-p2-glyph-2-12" x="288.588567" y="78.971922"/>
+<use xlink:href="#akustika--zdroje-zvuku-p2-glyph-2-6" x="293.832388" y="78.971922"/>
+<use xlink:href="#akustika--zdroje-zvuku-p2-glyph-2-7" x="297.328268" y="78.971922"/>
+</g>
+<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
+<use xlink:href="#akustika--zdroje-zvuku-p2-glyph-1-25" x="300.506668" y="78.971922"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
 <use xlink:href="#akustika--zdroje-zvuku-p2-glyph-0-0" x="64.585448" y="90.9124"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#akustika--zdroje-zvuku-p2-glyph-1-29" x="74.535347" y="90.9124"/>
-<use xlink:href="#akustika--zdroje-zvuku-p2-glyph-1-6" x="80.061905" y="90.9124"/>
-<use xlink:href="#akustika--zdroje-zvuku-p2-glyph-1-24" x="83.930376" y="90.9124"/>
-<use xlink:href="#akustika--zdroje-zvuku-p2-glyph-1-27" x="89.456934" y="90.9124"/>
-<use xlink:href="#akustika--zdroje-zvuku-p2-glyph-1-9" x="94.983493" y="90.9124"/>
-<use xlink:href="#akustika--zdroje-zvuku-p2-glyph-1-5" x="97.747371" y="90.9124"/>
-<use xlink:href="#akustika--zdroje-zvuku-p2-glyph-1-17" x="102.721632" y="90.9124"/>
+<use xlink:href="#akustika--zdroje-zvuku-p2-glyph-1-29" x="74.534959" y="90.9124"/>
+<use xlink:href="#akustika--zdroje-zvuku-p2-glyph-1-6" x="80.061517" y="90.9124"/>
+<use xlink:href="#akustika--zdroje-zvuku-p2-glyph-1-24" x="83.929988" y="90.9124"/>
+<use xlink:href="#akustika--zdroje-zvuku-p2-glyph-1-27" x="89.456546" y="90.9124"/>
+<use xlink:href="#akustika--zdroje-zvuku-p2-glyph-1-9" x="94.983105" y="90.9124"/>
+<use xlink:href="#akustika--zdroje-zvuku-p2-glyph-1-5" x="97.746983" y="90.9124"/>
+<use xlink:href="#akustika--zdroje-zvuku-p2-glyph-1-17" x="102.721245" y="90.9124"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#akustika--zdroje-zvuku-p2-glyph-1-27" x="108.799026" y="90.9124"/>
-<use xlink:href="#akustika--zdroje-zvuku-p2-glyph-1-9" x="114.325585" y="90.9124"/>
-<use xlink:href="#akustika--zdroje-zvuku-p2-glyph-1-19" x="117.089463" y="90.9124"/>
+<use xlink:href="#akustika--zdroje-zvuku-p2-glyph-1-27" x="108.798639" y="90.9124"/>
+<use xlink:href="#akustika--zdroje-zvuku-p2-glyph-1-9" x="114.325197" y="90.9124"/>
+<use xlink:href="#akustika--zdroje-zvuku-p2-glyph-1-19" x="117.089075" y="90.9124"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#akustika--zdroje-zvuku-p2-glyph-1-5" x="121.791996" y="90.9124"/>
-<use xlink:href="#akustika--zdroje-zvuku-p2-glyph-1-27" x="126.766258" y="90.9124"/>
-<use xlink:href="#akustika--zdroje-zvuku-p2-glyph-1-11" x="132.292816" y="90.9124"/>
-<use xlink:href="#akustika--zdroje-zvuku-p2-glyph-1-5" x="135.056694" y="90.9124"/>
+<use xlink:href="#akustika--zdroje-zvuku-p2-glyph-1-5" x="121.791608" y="90.9124"/>
+<use xlink:href="#akustika--zdroje-zvuku-p2-glyph-1-27" x="126.76587" y="90.9124"/>
+<use xlink:href="#akustika--zdroje-zvuku-p2-glyph-1-11" x="132.292428" y="90.9124"/>
+<use xlink:href="#akustika--zdroje-zvuku-p2-glyph-1-5" x="135.056307" y="90.9124"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#akustika--zdroje-zvuku-p2-glyph-1-5" x="143.344472" y="90.9124"/>
+<use xlink:href="#akustika--zdroje-zvuku-p2-glyph-1-5" x="143.344084" y="90.9124"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#akustika--zdroje-zvuku-p2-glyph-1-2" x="151.63225" y="90.9124"/>
-<use xlink:href="#akustika--zdroje-zvuku-p2-glyph-1-9" x="156.882061" y="90.9124"/>
-<use xlink:href="#akustika--zdroje-zvuku-p2-glyph-1-22" x="159.645939" y="90.9124"/>
-<use xlink:href="#akustika--zdroje-zvuku-p2-glyph-1-5" x="165.172497" y="90.9124"/>
+<use xlink:href="#akustika--zdroje-zvuku-p2-glyph-1-2" x="151.631862" y="90.9124"/>
+<use xlink:href="#akustika--zdroje-zvuku-p2-glyph-1-9" x="156.881673" y="90.9124"/>
+<use xlink:href="#akustika--zdroje-zvuku-p2-glyph-1-22" x="159.645551" y="90.9124"/>
+<use xlink:href="#akustika--zdroje-zvuku-p2-glyph-1-5" x="165.172109" y="90.9124"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#akustika--zdroje-zvuku-p2-glyph-1-4" x="173.460274" y="90.9124"/>
-<use xlink:href="#akustika--zdroje-zvuku-p2-glyph-1-5" x="181.750711" y="90.9124"/>
+<use xlink:href="#akustika--zdroje-zvuku-p2-glyph-1-4" x="173.459887" y="90.9124"/>
+<use xlink:href="#akustika--zdroje-zvuku-p2-glyph-1-5" x="181.750323" y="90.9124"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#akustika--zdroje-zvuku-p2-glyph-1-30" x="187.2822" y="90.9124"/>
-<use xlink:href="#akustika--zdroje-zvuku-p2-glyph-1-31" x="190.321628" y="90.9124"/>
+<use xlink:href="#akustika--zdroje-zvuku-p2-glyph-1-30" x="187.281813" y="90.9124"/>
+<use xlink:href="#akustika--zdroje-zvuku-p2-glyph-1-31" x="190.32124" y="90.9124"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#akustika--zdroje-zvuku-p2-glyph-1-20" x="196.399022" y="90.9124"/>
-<use xlink:href="#akustika--zdroje-zvuku-p2-glyph-1-21" x="200.322602" y="90.9124"/>
+<use xlink:href="#akustika--zdroje-zvuku-p2-glyph-1-20" x="196.398634" y="90.9124"/>
+<use xlink:href="#akustika--zdroje-zvuku-p2-glyph-1-21" x="200.322215" y="90.9124"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#akustika--zdroje-zvuku-p2-glyph-1-7" x="206.127775" y="90.9124"/>
-<use xlink:href="#akustika--zdroje-zvuku-p2-glyph-1-16" x="210.54974" y="90.9124"/>
-<use xlink:href="#akustika--zdroje-zvuku-p2-glyph-1-9" x="214.971705" y="90.9124"/>
-<use xlink:href="#akustika--zdroje-zvuku-p2-glyph-1-10" x="217.735583" y="90.9124"/>
-<use xlink:href="#akustika--zdroje-zvuku-p2-glyph-1-11" x="222.709845" y="90.9124"/>
-<use xlink:href="#akustika--zdroje-zvuku-p2-glyph-1-22" x="225.473723" y="90.9124"/>
-<use xlink:href="#akustika--zdroje-zvuku-p2-glyph-1-31" x="231.000282" y="90.9124"/>
+<use xlink:href="#akustika--zdroje-zvuku-p2-glyph-1-7" x="206.127387" y="90.9124"/>
+<use xlink:href="#akustika--zdroje-zvuku-p2-glyph-1-16" x="210.549352" y="90.9124"/>
+<use xlink:href="#akustika--zdroje-zvuku-p2-glyph-1-9" x="214.971318" y="90.9124"/>
+<use xlink:href="#akustika--zdroje-zvuku-p2-glyph-1-10" x="217.735196" y="90.9124"/>
+<use xlink:href="#akustika--zdroje-zvuku-p2-glyph-1-11" x="222.709457" y="90.9124"/>
+<use xlink:href="#akustika--zdroje-zvuku-p2-glyph-1-22" x="225.473336" y="90.9124"/>
+<use xlink:href="#akustika--zdroje-zvuku-p2-glyph-1-31" x="230.999894" y="90.9124"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#akustika--zdroje-zvuku-p2-glyph-2-13" x="237.23846" y="90.9124"/>
-<use xlink:href="#akustika--zdroje-zvuku-p2-glyph-2-14" x="242.799762" y="90.9124"/>
-<use xlink:href="#akustika--zdroje-zvuku-p2-glyph-2-5" x="248.837883" y="90.9124"/>
-<use xlink:href="#akustika--zdroje-zvuku-p2-glyph-2-15" x="255.193485" y="90.9124"/>
-<use xlink:href="#akustika--zdroje-zvuku-p2-glyph-2-16" x="259.706501" y="90.9124"/>
-<use xlink:href="#akustika--zdroje-zvuku-p2-glyph-2-17" x="264.156022" y="90.9124"/>
-<use xlink:href="#akustika--zdroje-zvuku-p2-glyph-2-4" x="267.334422" y="90.9124"/>
+<use xlink:href="#akustika--zdroje-zvuku-p2-glyph-2-13" x="237.236496" y="90.9124"/>
+<use xlink:href="#akustika--zdroje-zvuku-p2-glyph-2-14" x="242.797797" y="90.9124"/>
+<use xlink:href="#akustika--zdroje-zvuku-p2-glyph-2-5" x="248.835918" y="90.9124"/>
+<use xlink:href="#akustika--zdroje-zvuku-p2-glyph-2-15" x="255.19152" y="90.9124"/>
+<use xlink:href="#akustika--zdroje-zvuku-p2-glyph-2-16" x="259.704537" y="90.9124"/>
+<use xlink:href="#akustika--zdroje-zvuku-p2-glyph-2-17" x="264.154057" y="90.9124"/>
+<use xlink:href="#akustika--zdroje-zvuku-p2-glyph-2-4" x="267.332457" y="90.9124"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#akustika--zdroje-zvuku-p2-glyph-2-14" x="272.100487" y="90.9124"/>
+<use xlink:href="#akustika--zdroje-zvuku-p2-glyph-2-14" x="272.098522" y="90.9124"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#akustika--zdroje-zvuku-p2-glyph-2-18" x="277.820193" y="90.9124"/>
+<use xlink:href="#akustika--zdroje-zvuku-p2-glyph-2-18" x="277.818228" y="90.9124"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#akustika--zdroje-zvuku-p2-glyph-2-19" x="286.875054" y="90.9124"/>
-<use xlink:href="#akustika--zdroje-zvuku-p2-glyph-2-0" x="293.230656" y="90.9124"/>
-<use xlink:href="#akustika--zdroje-zvuku-p2-glyph-2-9" x="299.586258" y="90.9124"/>
-<use xlink:href="#akustika--zdroje-zvuku-p2-glyph-2-13" x="304.298149" y="90.9124"/>
+<use xlink:href="#akustika--zdroje-zvuku-p2-glyph-2-19" x="286.873089" y="90.9124"/>
+<use xlink:href="#akustika--zdroje-zvuku-p2-glyph-2-0" x="293.228691" y="90.9124"/>
+<use xlink:href="#akustika--zdroje-zvuku-p2-glyph-2-9" x="299.584293" y="90.9124"/>
+<use xlink:href="#akustika--zdroje-zvuku-p2-glyph-2-13" x="304.296184" y="90.9124"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#akustika--zdroje-zvuku-p2-glyph-2-20" x="309.541034" y="90.9124"/>
-<use xlink:href="#akustika--zdroje-zvuku-p2-glyph-2-21" x="315.579155" y="90.9124"/>
+<use xlink:href="#akustika--zdroje-zvuku-p2-glyph-2-20" x="309.539069" y="90.9124"/>
+<use xlink:href="#akustika--zdroje-zvuku-p2-glyph-2-21" x="315.577191" y="90.9124"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#akustika--zdroje-zvuku-p2-glyph-1-25" x="321.618833" y="90.9124"/>
+<use xlink:href="#akustika--zdroje-zvuku-p2-glyph-1-25" x="321.615312" y="90.9124"/>
 </g>
 </svg>

@@ -717,13 +717,13 @@
 <mask id="kapaliny-7--tlak-p1-mask-48">
 <use xlink:href="#kapaliny-7--tlak-p1-source-843"/>
 </mask>
-<image id="kapaliny-7--tlak-p1-source-889" x="0" y="0" width="26" height="39" xlink:href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABoAAAAnCAAAAAA0xQdhAAAAAmJLR0QA/4ePzL8AAACdSURBVDiNhZPLFsAwBESN///n6SKCJqPNojg3SD1gcRgSYSG0BEFpG7GuN2+EhXJiIL9I6n6RtNwusm2nTcdHMiAk0kF/A0o3vMv6Tsimj+jgEIlQ4n4E8qOZ6nKwzHpCHA/uHPefckY5HKAo0WKy8piRbSQ6Ul0evb7QMG+zF/REsbxkSBlwbYiaqNgdLNk2KVcUFPOxLrXK84j8ACEZKToBUvMpAAAAAElFTkSuQmCC"/>
+<image id="kapaliny-7--tlak-p1-source-965" x="0" y="0" width="26" height="39" xlink:href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABoAAAAnCAAAAAA0xQdhAAAAAmJLR0QA/4ePzL8AAACdSURBVDiNhZPLFsAwBESN///n6SKCJqPNojg3SD1gcRgSYSG0BEFpG7GuN2+EhXJiIL9I6n6RtNwusm2nTcdHMiAk0kF/A0o3vMv6Tsimj+jgEIlQ4n4E8qOZ6nKwzHpCHA/uHPefckY5HKAo0WKy8piRbSQ6Ul0evb7QMG+zF/REsbxkSBlwbYiaqNgdLNk2KVcUFPOxLrXK84j8ACEZKToBUvMpAAAAAElFTkSuQmCC"/>
 <mask id="kapaliny-7--tlak-p1-mask-49">
-<use xlink:href="#kapaliny-7--tlak-p1-source-889"/>
+<use xlink:href="#kapaliny-7--tlak-p1-source-965"/>
 </mask>
-<image id="kapaliny-7--tlak-p1-source-935" x="0" y="0" width="18" height="56" xlink:href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABIAAAA4CAAAAADVkvfbAAAAAmJLR0QA/4ePzL8AAABNSURBVDiNY2RgYGBgYPjPwMDIAAWMUAE4G0L9R5FnYGLAAGQL4bARzV1DGyA8BOew/MdQRUJ4oQYYE7IlpJg1KjRshVCSCYTHSG6SAwBDEgpV2sIbHQAAAABJRU5ErkJggg=="/>
+<image id="kapaliny-7--tlak-p1-source-973" x="0" y="0" width="18" height="56" xlink:href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABIAAAA4CAAAAADVkvfbAAAAAmJLR0QA/4ePzL8AAABNSURBVDiNY2RgYGBgYPjPwMDIAAWMUAE4G0L9R5FnYGLAAGQL4bARzV1DGyA8BOew/MdQRUJ4oQYYE7IlpJg1KjRshVCSCYTHSG6SAwBDEgpV2sIbHQAAAABJRU5ErkJggg=="/>
 <mask id="kapaliny-7--tlak-p1-mask-50">
-<use xlink:href="#kapaliny-7--tlak-p1-source-935"/>
+<use xlink:href="#kapaliny-7--tlak-p1-source-973"/>
 </mask>
 <image id="kapaliny-7--tlak-p1-source-981" x="0" y="0" width="18" height="58" xlink:href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABIAAAA6CAAAAACYWlbQAAAAAmJLR0QA/4ePzL8AAABASURBVDiN7dShDoAwDEXR88j+/5eZWAgjmyAIVOt6xHVtgBMEtLHMcyyyo9ylq5U1/65VVFT0B42rfJxtvn6ADt5rBnBz/TIhAAAAAElFTkSuQmCC"/>
 <mask id="kapaliny-7--tlak-p1-mask-51">
@@ -1145,64 +1145,60 @@
 <use xlink:href="#kapaliny-7--tlak-p1-glyph-1-0" x="64.585448" y="99.476983"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#kapaliny-7--tlak-p1-glyph-2-0" x="74.535347" y="99.476983"/>
-<use xlink:href="#kapaliny-7--tlak-p1-glyph-2-1" x="82.493926" y="99.476983"/>
-<use xlink:href="#kapaliny-7--tlak-p1-glyph-2-2" x="85.672326" y="99.476983"/>
-<use xlink:href="#kapaliny-7--tlak-p1-glyph-2-3" x="91.233628" y="99.476983"/>
+<use xlink:href="#kapaliny-7--tlak-p1-glyph-2-0" x="74.534959" y="99.476983"/>
+<use xlink:href="#kapaliny-7--tlak-p1-glyph-2-1" x="82.493538" y="99.476983"/>
+<use xlink:href="#kapaliny-7--tlak-p1-glyph-2-2" x="85.671938" y="99.476983"/>
+<use xlink:href="#kapaliny-7--tlak-p1-glyph-2-3" x="91.23324" y="99.476983"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-0" x="100.586662" y="99.476983"/>
-<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-1" x="106.11322" y="99.476983"/>
-<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-2" x="111.639779" y="99.476983"/>
+<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-0" x="100.584877" y="99.476983"/>
+<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-1" x="106.111435" y="99.476983"/>
+<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-2" x="111.637993" y="99.476983"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-3" x="116.335427" y="99.476983"/>
+<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-3" x="116.333641" y="99.476983"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-2" x="121.03796" y="99.476983"/>
-<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-4" x="126.012222" y="99.476983"/>
+<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-2" x="121.036175" y="99.476983"/>
+<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-4" x="126.010436" y="99.476983"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-5" x="132.089616" y="99.476983"/>
-<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-6" x="135.129043" y="99.476983"/>
-<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-7" x="140.103305" y="99.476983"/>
+<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-5" x="132.08783" y="99.476983"/>
+<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-6" x="135.127258" y="99.476983"/>
+<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-7" x="140.101519" y="99.476983"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-8" x="145.074502" y="99.476983"/>
-<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-0" x="150.048764" y="99.476983"/>
+<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-8" x="145.072716" y="99.476983"/>
+<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-0" x="150.046978" y="99.476983"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-9" x="158.888838" y="99.476983"/>
+<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-9" x="158.897003" y="99.476983"/>
+<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-10" x="162.820584" y="99.476983"/>
+<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-11" x="165.584462" y="99.476983"/>
+<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-8" x="168.34834" y="99.476983"/>
+<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-0" x="173.322602" y="99.476983"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-10" x="162.822369" y="99.476983"/>
+<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-9" x="182.162676" y="99.476983"/>
+<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-12" x="186.086256" y="99.476983"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-11" x="165.576297" y="99.476983"/>
-<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-8" x="168.340175" y="99.476983"/>
-<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-0" x="173.314437" y="99.476983"/>
+<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-13" x="193.821737" y="99.476983"/>
+<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-14" x="199.348296" y="99.476983"/>
+<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-9" x="204.874854" y="99.476983"/>
+<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-8" x="208.798435" y="99.476983"/>
+<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-15" x="213.772696" y="99.476983"/>
+<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-16" x="219.299255" y="99.476983"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-9" x="182.164461" y="99.476983"/>
-<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-12" x="186.088042" y="99.476983"/>
+<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-17" x="225.376649" y="99.476983"/>
+<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-6" x="230.903207" y="99.476983"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-13" x="193.823523" y="99.476983"/>
-<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-14" x="199.350081" y="99.476983"/>
-<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-9" x="204.876639" y="99.476983"/>
-<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-8" x="208.80022" y="99.476983"/>
-<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-15" x="213.774482" y="99.476983"/>
-<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-16" x="219.30104" y="99.476983"/>
+<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-18" x="239.200935" y="99.476983"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-17" x="225.378434" y="99.476983"/>
-<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-6" x="230.904992" y="99.476983"/>
-</g>
-<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-18" x="239.19277" y="99.476983"/>
-</g>
-<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-19" x="247.490498" y="99.476983"/>
+<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-19" x="247.488712" y="99.476983"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
 <use xlink:href="#kapaliny-7--tlak-p1-glyph-4-0" x="255.776913" y="95.866374"/>
@@ -1228,166 +1224,164 @@
 <use xlink:href="#kapaliny-7--tlak-p1-glyph-1-0" x="64.585448" y="111.417461"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-24" x="74.535347" y="111.417461"/>
-<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-17" x="80.614202" y="111.417461"/>
-<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-6" x="86.14076" y="111.417461"/>
-<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-25" x="91.115022" y="111.417461"/>
+<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-24" x="74.534959" y="111.417461"/>
+<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-17" x="80.613814" y="111.417461"/>
+<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-6" x="86.140372" y="111.417461"/>
+<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-25" x="91.114634" y="111.417461"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-7" x="95.258373" y="111.417461"/>
+<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-7" x="95.257985" y="111.417461"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-6" x="99.960907" y="111.417461"/>
-<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-26" x="104.935168" y="111.417461"/>
+<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-6" x="99.960519" y="111.417461"/>
+<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-26" x="104.934781" y="111.417461"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#kapaliny-7--tlak-p1-glyph-2-4" x="111.010984" y="111.417461"/>
+<use xlink:href="#kapaliny-7--tlak-p1-glyph-2-4" x="111.012175" y="111.417461"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-23" x="117.367253" y="111.417461"/>
+<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-23" x="117.367776" y="111.417461"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-27" x="123.444647" y="111.417461"/>
-<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-12" x="128.556683" y="111.417461"/>
-<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-1" x="132.978649" y="111.417461"/>
-<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-17" x="138.505207" y="111.417461"/>
-<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-8" x="144.031765" y="111.417461"/>
-<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-28" x="149.006027" y="111.417461"/>
-<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-7" x="152.874498" y="111.417461"/>
+<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-27" x="123.44517" y="111.417461"/>
+<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-12" x="128.557207" y="111.417461"/>
+<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-1" x="132.979172" y="111.417461"/>
+<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-17" x="138.50573" y="111.417461"/>
+<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-8" x="144.032288" y="111.417461"/>
+<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-28" x="149.00655" y="111.417461"/>
+<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-7" x="152.875021" y="111.417461"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-6" x="157.577031" y="111.417461"/>
-<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-26" x="162.551293" y="111.417461"/>
+<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-6" x="157.577555" y="111.417461"/>
+<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-26" x="162.551817" y="111.417461"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#kapaliny-7--tlak-p1-glyph-2-4" x="168.627908" y="111.417461"/>
-<use xlink:href="#kapaliny-7--tlak-p1-glyph-2-2" x="174.983509" y="111.417461"/>
-<use xlink:href="#kapaliny-7--tlak-p1-glyph-2-5" x="180.544811" y="111.417461"/>
-<use xlink:href="#kapaliny-7--tlak-p1-glyph-2-6" x="185.057827" y="111.417461"/>
-<use xlink:href="#kapaliny-7--tlak-p1-glyph-2-2" x="190.142309" y="111.417461"/>
-<use xlink:href="#kapaliny-7--tlak-p1-glyph-2-1" x="195.70361" y="111.417461"/>
+<use xlink:href="#kapaliny-7--tlak-p1-glyph-2-4" x="168.62921" y="111.417461"/>
+<use xlink:href="#kapaliny-7--tlak-p1-glyph-2-2" x="174.984812" y="111.417461"/>
+<use xlink:href="#kapaliny-7--tlak-p1-glyph-2-5" x="180.546114" y="111.417461"/>
+<use xlink:href="#kapaliny-7--tlak-p1-glyph-2-6" x="185.05913" y="111.417461"/>
+<use xlink:href="#kapaliny-7--tlak-p1-glyph-2-2" x="190.143612" y="111.417461"/>
+<use xlink:href="#kapaliny-7--tlak-p1-glyph-2-1" x="195.704913" y="111.417461"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#kapaliny-7--tlak-p1-glyph-2-7" x="202.693051" y="111.417461"/>
-<use xlink:href="#kapaliny-7--tlak-p1-glyph-2-8" x="207.142571" y="111.417461"/>
+<use xlink:href="#kapaliny-7--tlak-p1-glyph-2-7" x="202.694354" y="111.417461"/>
+<use xlink:href="#kapaliny-7--tlak-p1-glyph-2-8" x="207.143874" y="111.417461"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#kapaliny-7--tlak-p1-glyph-2-2" x="214.64496" y="111.417461"/>
-<use xlink:href="#kapaliny-7--tlak-p1-glyph-2-9" x="220.206261" y="111.417461"/>
+<use xlink:href="#kapaliny-7--tlak-p1-glyph-2-2" x="214.646263" y="111.417461"/>
+<use xlink:href="#kapaliny-7--tlak-p1-glyph-2-9" x="220.207564" y="111.417461"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-23" x="224.655764" y="111.417461"/>
+<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-23" x="224.657084" y="111.417461"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
 <use xlink:href="#kapaliny-7--tlak-p1-glyph-1-0" x="64.585448" y="123.358937"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-18" x="74.535347" y="123.358937"/>
+<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-18" x="74.534959" y="123.358937"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-29" x="82.823125" y="123.358937"/>
+<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-29" x="82.822737" y="123.358937"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-6" x="89.314634" y="123.358937"/>
+<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-6" x="89.314246" y="123.358937"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-30" x="97.612362" y="123.358937"/>
+<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-30" x="97.611974" y="123.358937"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-18" x="108.66282" y="123.358937"/>
+<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-18" x="108.662432" y="123.358937"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-31" x="116.950597" y="123.358937"/>
+<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-31" x="116.95021" y="123.358937"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-17" x="127.725506" y="123.358937"/>
-<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-6" x="133.252064" y="123.358937"/>
+<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-17" x="127.725118" y="123.358937"/>
+<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-6" x="133.251676" y="123.358937"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-18" x="141.549792" y="123.358937"/>
+<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-18" x="141.549404" y="123.358937"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-19" x="149.83757" y="123.358937"/>
+<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-19" x="149.837182" y="123.358937"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
 <use xlink:href="#kapaliny-7--tlak-p1-glyph-4-0" x="158.12668" y="119.747329"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-30" x="165.907217" y="123.358937"/>
+<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-30" x="165.906218" y="123.358937"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-3" x="176.957674" y="123.358937"/>
+<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-3" x="176.956675" y="123.358937"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-12" x="181.938822" y="123.358937"/>
+<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-12" x="181.937823" y="123.358937"/>
+<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-11" x="186.359788" y="123.358937"/>
+<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-19" x="189.123667" y="123.358937"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-11" x="186.350837" y="123.358937"/>
-<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-19" x="189.114715" y="123.358937"/>
-<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-10" x="197.405151" y="123.358937"/>
+<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-10" x="197.404152" y="123.358937"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-19" x="203.492496" y="123.358937"/>
-<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-6" x="211.782932" y="123.358937"/>
-<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-11" x="216.757194" y="123.358937"/>
+<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-19" x="203.491497" y="123.358937"/>
+<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-6" x="211.781933" y="123.358937"/>
+<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-11" x="216.756195" y="123.358937"/>
+<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-32" x="219.520073" y="123.358937"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-32" x="219.511121" y="123.358937"/>
+<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-28" x="228.0834" y="123.358937"/>
+<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-11" x="231.951871" y="123.358937"/>
+<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-6" x="234.715749" y="123.358937"/>
+<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-7" x="239.690011" y="123.358937"/>
+<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-23" x="244.939822" y="123.358937"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-28" x="228.084399" y="123.358937"/>
-<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-11" x="231.952869" y="123.358937"/>
-<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-6" x="234.716748" y="123.358937"/>
-<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-7" x="239.691009" y="123.358937"/>
-<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-23" x="244.94082" y="123.358937"/>
+<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-33" x="251.017215" y="123.358937"/>
+<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-6" x="258.201861" y="123.358937"/>
+<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-9" x="263.176123" y="123.358937"/>
+<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-28" x="267.099704" y="123.358937"/>
+<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-8" x="270.968174" y="123.358937"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-33" x="251.018214" y="123.358937"/>
-<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-6" x="258.20286" y="123.358937"/>
-<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-9" x="263.177122" y="123.358937"/>
-<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-28" x="267.100702" y="123.358937"/>
-<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-8" x="270.969173" y="123.358937"/>
+<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-13" x="279.255952" y="123.358937"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-13" x="279.256951" y="123.358937"/>
+<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-8" x="285.061124" y="123.358937"/>
+<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-0" x="290.035386" y="123.358937"/>
+<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-34" x="295.561944" y="123.358937"/>
+<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-16" x="299.98391" y="123.358937"/>
+<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-3" x="302.747788" y="123.358937"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-8" x="285.062123" y="123.358937"/>
-<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-0" x="290.036385" y="123.358937"/>
-<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-34" x="295.562943" y="123.358937"/>
-<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-16" x="299.984908" y="123.358937"/>
-<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-3" x="302.748787" y="123.358937"/>
+<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-2" x="307.450321" y="123.358937"/>
+<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-19" x="312.424583" y="123.358937"/>
+<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-12" x="320.715019" y="123.358937"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-2" x="307.44137" y="123.358937"/>
-<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-19" x="312.415631" y="123.358937"/>
-<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-12" x="320.706068" y="123.358937"/>
+<use xlink:href="#kapaliny-7--tlak-p1-glyph-2-3" x="328.450501" y="123.358937"/>
+<use xlink:href="#kapaliny-7--tlak-p1-glyph-2-8" x="334.488622" y="123.358937"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#kapaliny-7--tlak-p1-glyph-2-3" x="328.447528" y="123.358937"/>
-<use xlink:href="#kapaliny-7--tlak-p1-glyph-2-8" x="334.485649" y="123.358937"/>
+<use xlink:href="#kapaliny-7--tlak-p1-glyph-2-2" x="341.991011" y="123.358937"/>
+<use xlink:href="#kapaliny-7--tlak-p1-glyph-2-10" x="347.552312" y="123.358937"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#kapaliny-7--tlak-p1-glyph-2-2" x="341.988038" y="123.358937"/>
-<use xlink:href="#kapaliny-7--tlak-p1-glyph-2-10" x="347.54934" y="123.358937"/>
+<use xlink:href="#kapaliny-7--tlak-p1-glyph-2-11" x="354.541753" y="123.358937"/>
+<use xlink:href="#kapaliny-7--tlak-p1-glyph-2-8" x="365.401985" y="123.358937"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#kapaliny-7--tlak-p1-glyph-2-11" x="354.53878" y="123.358937"/>
-<use xlink:href="#kapaliny-7--tlak-p1-glyph-2-8" x="365.399012" y="123.358937"/>
+<use xlink:href="#kapaliny-7--tlak-p1-glyph-2-2" x="372.904373" y="123.358937"/>
+<use xlink:href="#kapaliny-7--tlak-p1-glyph-2-10" x="378.465675" y="123.358937"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#kapaliny-7--tlak-p1-glyph-2-2" x="372.901401" y="123.358937"/>
-<use xlink:href="#kapaliny-7--tlak-p1-glyph-2-10" x="378.462702" y="123.358937"/>
+<use xlink:href="#kapaliny-7--tlak-p1-glyph-2-12" x="385.455115" y="123.358937"/>
+<use xlink:href="#kapaliny-7--tlak-p1-glyph-2-8" x="391.810717" y="123.358937"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#kapaliny-7--tlak-p1-glyph-2-12" x="385.452143" y="123.358937"/>
-<use xlink:href="#kapaliny-7--tlak-p1-glyph-2-8" x="391.807745" y="123.358937"/>
+<use xlink:href="#kapaliny-7--tlak-p1-glyph-2-2" x="399.313106" y="123.358937"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#kapaliny-7--tlak-p1-glyph-2-2" x="399.310133" y="123.358937"/>
-</g>
-<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-23" x="404.875573" y="123.358937"/>
+<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-23" x="404.874407" y="123.358937"/>
 </g>
 <g fill="rgb(16.471863%, 42.74292%, 67.059326%)" fill-opacity="1">
 <use xlink:href="#kapaliny-7--tlak-p1-glyph-5-0" x="56.624131" y="150.574836"/>
@@ -1416,7 +1410,7 @@
 <use xlink:href="#kapaliny-7--tlak-p1-glyph-6-0" x="157.283705" y="191.463106"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#kapaliny-7--tlak-p1-glyph-7-0" x="168.3053" y="191.463106"/>
+<use xlink:href="#kapaliny-7--tlak-p1-glyph-7-0" x="168.308263" y="191.463106"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
 <use xlink:href="#kapaliny-7--tlak-p1-glyph-6-1" x="184.391735" y="181.768896"/>
@@ -1429,84 +1423,88 @@
 <use xlink:href="#kapaliny-7--tlak-p1-glyph-1-0" x="64.585448" y="222.928836"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#kapaliny-7--tlak-p1-glyph-2-4" x="74.535347" y="222.928836"/>
+<use xlink:href="#kapaliny-7--tlak-p1-glyph-2-4" x="74.534959" y="222.928836"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-35" x="84.206584" y="222.928836"/>
+<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-35" x="84.204077" y="222.928836"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-28" x="92.494362" y="222.928836"/>
-<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-11" x="96.362833" y="222.928836"/>
-<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-6" x="99.126711" y="222.928836"/>
-<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-7" x="104.100973" y="222.928836"/>
+<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-28" x="92.501805" y="222.928836"/>
+<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-11" x="96.370276" y="222.928836"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-36" x="112.67425" y="222.928836"/>
-<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-29" x="116.542721" y="222.928836"/>
+<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-6" x="99.124203" y="222.928836"/>
+<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-7" x="104.098465" y="222.928836"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-6" x="123.034231" y="222.928836"/>
-<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-37" x="128.008493" y="222.928836"/>
+<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-36" x="112.671742" y="222.928836"/>
+<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-29" x="116.540213" y="222.928836"/>
+</g>
+<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
+<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-6" x="123.031723" y="222.928836"/>
+<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-37" x="128.005985" y="222.928836"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
 <use xlink:href="#kapaliny-7--tlak-p1-glyph-1-0" x="64.585448" y="234.870312"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#kapaliny-7--tlak-p1-glyph-2-13" x="74.535347" y="234.870312"/>
+<use xlink:href="#kapaliny-7--tlak-p1-glyph-2-13" x="74.534959" y="234.870312"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-35" x="85.049559" y="234.870312"/>
+<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-35" x="85.047497" y="234.870312"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-28" x="93.337337" y="234.870312"/>
-<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-11" x="97.205808" y="234.870312"/>
-<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-6" x="99.969686" y="234.870312"/>
-<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-7" x="104.943948" y="234.870312"/>
+<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-28" x="93.335274" y="234.870312"/>
+<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-11" x="97.203745" y="234.870312"/>
+<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-6" x="99.967623" y="234.870312"/>
+<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-7" x="104.941885" y="234.870312"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-8" x="109.915145" y="234.870312"/>
+<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-8" x="109.923033" y="234.870312"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-3" x="114.620743" y="234.870312"/>
+<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-3" x="114.618681" y="234.870312"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-2" x="119.313326" y="234.870312"/>
+<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-2" x="119.311264" y="234.870312"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-9" x="127.601104" y="234.870312"/>
-<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-16" x="131.524684" y="234.870312"/>
-<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-11" x="134.288563" y="234.870312"/>
-<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-6" x="137.052441" y="234.870312"/>
+<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-9" x="127.608992" y="234.870312"/>
+<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-16" x="131.532573" y="234.870312"/>
+<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-11" x="134.296451" y="234.870312"/>
+<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-6" x="137.060329" y="234.870312"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-36" x="145.350169" y="234.870312"/>
-<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-31" x="149.21864" y="234.870312"/>
-<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-37" x="156.680032" y="234.870312"/>
+<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-36" x="145.348106" y="234.870312"/>
+<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-31" x="149.216577" y="234.870312"/>
+<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-37" x="156.67797" y="234.870312"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
 <use xlink:href="#kapaliny-7--tlak-p1-glyph-1-0" x="64.585448" y="246.810789"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#kapaliny-7--tlak-p1-glyph-2-14" x="74.535347" y="246.810789"/>
+<use xlink:href="#kapaliny-7--tlak-p1-glyph-2-14" x="74.534959" y="246.810789"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-35" x="84.206584" y="246.810789"/>
+<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-35" x="84.204077" y="246.810789"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-13" x="92.494362" y="246.810789"/>
-<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-11" x="98.02092" y="246.810789"/>
-<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-8" x="100.784798" y="246.810789"/>
+<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-13" x="92.501805" y="246.810789"/>
+<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-11" x="98.028363" y="246.810789"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-20" x="106.037674" y="246.810789"/>
+<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-8" x="100.782291" y="246.810789"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-21" x="110.181025" y="246.810789"/>
-<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-6" x="115.707584" y="246.810789"/>
+<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-20" x="106.035166" y="246.810789"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-36" x="123.995361" y="246.810789"/>
-<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-19" x="127.863832" y="246.810789"/>
+<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-21" x="110.178518" y="246.810789"/>
+<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-6" x="115.705076" y="246.810789"/>
+</g>
+<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
+<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-36" x="124.002804" y="246.810789"/>
+<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-19" x="127.871275" y="246.810789"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
 <use xlink:href="#kapaliny-7--tlak-p1-glyph-4-0" x="136.158398" y="243.199182"/>
@@ -1569,109 +1567,109 @@
 <use xlink:href="#kapaliny-7--tlak-p1-glyph-1-0" x="64.585448" y="271.423854"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-38" x="74.535347" y="271.423854"/>
-<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-28" x="80.061905" y="271.423854"/>
-<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-12" x="83.930376" y="271.423854"/>
-<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-5" x="88.352341" y="271.423854"/>
-<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-17" x="91.391769" y="271.423854"/>
-<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-2" x="96.918327" y="271.423854"/>
+<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-38" x="74.534959" y="271.423854"/>
+<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-28" x="80.061517" y="271.423854"/>
+<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-12" x="83.929988" y="271.423854"/>
+<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-5" x="88.351954" y="271.423854"/>
+<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-17" x="91.391381" y="271.423854"/>
+<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-2" x="96.917939" y="271.423854"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-9" x="105.206105" y="271.423854"/>
-<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-16" x="109.129685" y="271.423854"/>
-<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-11" x="111.893563" y="271.423854"/>
-<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-6" x="114.657442" y="271.423854"/>
+<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-9" x="105.205717" y="271.423854"/>
+<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-16" x="109.129298" y="271.423854"/>
+<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-11" x="111.893176" y="271.423854"/>
+<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-6" x="114.657054" y="271.423854"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-17" x="122.945219" y="271.423854"/>
-<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-6" x="128.471777" y="271.423854"/>
+<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-17" x="122.944831" y="271.423854"/>
+<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-6" x="128.47139" y="271.423854"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#kapaliny-7--tlak-p1-glyph-2-15" x="136.76566" y="271.423854"/>
-<use xlink:href="#kapaliny-7--tlak-p1-glyph-2-16" x="146.299662" y="271.423854"/>
-<use xlink:href="#kapaliny-7--tlak-p1-glyph-2-17" x="151.543482" y="271.423854"/>
-<use xlink:href="#kapaliny-7--tlak-p1-glyph-2-18" x="157.899084" y="271.423854"/>
-<use xlink:href="#kapaliny-7--tlak-p1-glyph-2-19" x="162.412101" y="271.423854"/>
+<use xlink:href="#kapaliny-7--tlak-p1-glyph-2-15" x="136.769118" y="271.423854"/>
+<use xlink:href="#kapaliny-7--tlak-p1-glyph-2-16" x="146.303119" y="271.423854"/>
+<use xlink:href="#kapaliny-7--tlak-p1-glyph-2-17" x="151.54694" y="271.423854"/>
+<use xlink:href="#kapaliny-7--tlak-p1-glyph-2-18" x="157.902542" y="271.423854"/>
+<use xlink:href="#kapaliny-7--tlak-p1-glyph-2-19" x="162.415558" y="271.423854"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#kapaliny-7--tlak-p1-glyph-2-4" x="169.401541" y="271.423854"/>
-<use xlink:href="#kapaliny-7--tlak-p1-glyph-2-1" x="175.757143" y="271.423854"/>
-<use xlink:href="#kapaliny-7--tlak-p1-glyph-2-20" x="178.935543" y="271.423854"/>
-<use xlink:href="#kapaliny-7--tlak-p1-glyph-2-18" x="184.656184" y="271.423854"/>
-<use xlink:href="#kapaliny-7--tlak-p1-glyph-2-16" x="189.1692" y="271.423854"/>
+<use xlink:href="#kapaliny-7--tlak-p1-glyph-2-4" x="169.404999" y="271.423854"/>
+<use xlink:href="#kapaliny-7--tlak-p1-glyph-2-1" x="175.760601" y="271.423854"/>
+<use xlink:href="#kapaliny-7--tlak-p1-glyph-2-20" x="178.939001" y="271.423854"/>
+<use xlink:href="#kapaliny-7--tlak-p1-glyph-2-18" x="184.659642" y="271.423854"/>
+<use xlink:href="#kapaliny-7--tlak-p1-glyph-2-16" x="189.172658" y="271.423854"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-30" x="197.728514" y="271.423854"/>
+<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-30" x="197.729994" y="271.423854"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#kapaliny-7--tlak-p1-glyph-2-21" x="208.78207" y="271.423854"/>
+<use xlink:href="#kapaliny-7--tlak-p1-glyph-2-21" x="208.780452" y="271.423854"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#kapaliny-7--tlak-p1-glyph-2-22" x="214.501776" y="271.423854"/>
-<use xlink:href="#kapaliny-7--tlak-p1-glyph-2-23" x="219.745596" y="271.423854"/>
-<use xlink:href="#kapaliny-7--tlak-p1-glyph-2-18" x="224.195117" y="271.423854"/>
-<use xlink:href="#kapaliny-7--tlak-p1-glyph-2-19" x="228.708133" y="271.423854"/>
+<use xlink:href="#kapaliny-7--tlak-p1-glyph-2-22" x="214.500157" y="271.423854"/>
+<use xlink:href="#kapaliny-7--tlak-p1-glyph-2-23" x="219.743978" y="271.423854"/>
+<use xlink:href="#kapaliny-7--tlak-p1-glyph-2-18" x="224.193499" y="271.423854"/>
+<use xlink:href="#kapaliny-7--tlak-p1-glyph-2-19" x="228.706515" y="271.423854"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-28" x="235.469612" y="271.423854"/>
-<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-11" x="239.338083" y="271.423854"/>
-<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-6" x="242.101961" y="271.423854"/>
-<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-7" x="247.076223" y="271.423854"/>
-<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-23" x="252.326034" y="271.423854"/>
+<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-28" x="235.467094" y="271.423854"/>
+<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-11" x="239.335565" y="271.423854"/>
+<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-6" x="242.099443" y="271.423854"/>
+<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-7" x="247.073705" y="271.423854"/>
+<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-23" x="252.323516" y="271.423854"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
 <use xlink:href="#kapaliny-7--tlak-p1-glyph-1-0" x="64.585448" y="283.364331"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-38" x="74.535347" y="283.364331"/>
-<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-28" x="80.061905" y="283.364331"/>
-<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-12" x="83.930376" y="283.364331"/>
-<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-5" x="88.352341" y="283.364331"/>
-<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-17" x="91.391769" y="283.364331"/>
-<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-2" x="96.918327" y="283.364331"/>
+<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-38" x="74.534959" y="283.364331"/>
+<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-28" x="80.061517" y="283.364331"/>
+<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-12" x="83.929988" y="283.364331"/>
+<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-5" x="88.351954" y="283.364331"/>
+<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-17" x="91.391381" y="283.364331"/>
+<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-2" x="96.917939" y="283.364331"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-9" x="105.206105" y="283.364331"/>
-<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-16" x="109.129685" y="283.364331"/>
-<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-11" x="111.893563" y="283.364331"/>
-<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-6" x="114.657442" y="283.364331"/>
+<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-9" x="105.205717" y="283.364331"/>
+<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-16" x="109.129298" y="283.364331"/>
+<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-11" x="111.893176" y="283.364331"/>
+<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-6" x="114.657054" y="283.364331"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-17" x="122.945219" y="283.364331"/>
-<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-6" x="128.471777" y="283.364331"/>
+<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-17" x="122.944831" y="283.364331"/>
+<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-6" x="128.47139" y="283.364331"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#kapaliny-7--tlak-p1-glyph-2-21" x="136.76566" y="283.364331"/>
+<use xlink:href="#kapaliny-7--tlak-p1-glyph-2-21" x="136.769118" y="283.364331"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#kapaliny-7--tlak-p1-glyph-2-22" x="142.485365" y="283.364331"/>
-<use xlink:href="#kapaliny-7--tlak-p1-glyph-2-23" x="147.729186" y="283.364331"/>
-<use xlink:href="#kapaliny-7--tlak-p1-glyph-2-18" x="152.178706" y="283.364331"/>
-<use xlink:href="#kapaliny-7--tlak-p1-glyph-2-19" x="156.691723" y="283.364331"/>
+<use xlink:href="#kapaliny-7--tlak-p1-glyph-2-22" x="142.488823" y="283.364331"/>
+<use xlink:href="#kapaliny-7--tlak-p1-glyph-2-23" x="147.732644" y="283.364331"/>
+<use xlink:href="#kapaliny-7--tlak-p1-glyph-2-18" x="152.182164" y="283.364331"/>
+<use xlink:href="#kapaliny-7--tlak-p1-glyph-2-19" x="156.69518" y="283.364331"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#kapaliny-7--tlak-p1-glyph-2-4" x="163.681163" y="283.364331"/>
-<use xlink:href="#kapaliny-7--tlak-p1-glyph-2-1" x="170.036765" y="283.364331"/>
-<use xlink:href="#kapaliny-7--tlak-p1-glyph-2-20" x="173.215165" y="283.364331"/>
-<use xlink:href="#kapaliny-7--tlak-p1-glyph-2-18" x="178.935806" y="283.364331"/>
-<use xlink:href="#kapaliny-7--tlak-p1-glyph-2-16" x="183.448822" y="283.364331"/>
+<use xlink:href="#kapaliny-7--tlak-p1-glyph-2-4" x="163.684621" y="283.364331"/>
+<use xlink:href="#kapaliny-7--tlak-p1-glyph-2-1" x="170.040223" y="283.364331"/>
+<use xlink:href="#kapaliny-7--tlak-p1-glyph-2-20" x="173.218623" y="283.364331"/>
+<use xlink:href="#kapaliny-7--tlak-p1-glyph-2-18" x="178.939264" y="283.364331"/>
+<use xlink:href="#kapaliny-7--tlak-p1-glyph-2-16" x="183.45228" y="283.364331"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-30" x="192.008471" y="283.364331"/>
+<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-30" x="192.009617" y="283.364331"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#kapaliny-7--tlak-p1-glyph-2-15" x="203.062027" y="283.364331"/>
-<use xlink:href="#kapaliny-7--tlak-p1-glyph-2-16" x="212.596029" y="283.364331"/>
-<use xlink:href="#kapaliny-7--tlak-p1-glyph-2-17" x="217.83985" y="283.364331"/>
-<use xlink:href="#kapaliny-7--tlak-p1-glyph-2-18" x="224.195452" y="283.364331"/>
-<use xlink:href="#kapaliny-7--tlak-p1-glyph-2-19" x="228.708468" y="283.364331"/>
+<use xlink:href="#kapaliny-7--tlak-p1-glyph-2-15" x="203.060074" y="283.364331"/>
+<use xlink:href="#kapaliny-7--tlak-p1-glyph-2-16" x="212.594076" y="283.364331"/>
+<use xlink:href="#kapaliny-7--tlak-p1-glyph-2-17" x="217.837897" y="283.364331"/>
+<use xlink:href="#kapaliny-7--tlak-p1-glyph-2-18" x="224.193499" y="283.364331"/>
+<use xlink:href="#kapaliny-7--tlak-p1-glyph-2-19" x="228.706515" y="283.364331"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-28" x="235.469612" y="283.364331"/>
-<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-11" x="239.338083" y="283.364331"/>
-<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-6" x="242.101961" y="283.364331"/>
-<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-7" x="247.076223" y="283.364331"/>
-<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-23" x="252.326034" y="283.364331"/>
+<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-28" x="235.467094" y="283.364331"/>
+<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-11" x="239.335565" y="283.364331"/>
+<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-6" x="242.099443" y="283.364331"/>
+<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-7" x="247.073705" y="283.364331"/>
+<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-23" x="252.323516" y="283.364331"/>
 </g>
 <g fill="rgb(16.471863%, 42.74292%, 67.059326%)" fill-opacity="1">
 <use xlink:href="#kapaliny-7--tlak-p1-glyph-5-0" x="56.624131" y="310.581229"/>
@@ -1786,265 +1784,261 @@
 <use xlink:href="#kapaliny-7--tlak-p1-glyph-1-0" x="64.585448" y="477.1017"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-39" x="74.535347" y="477.1017"/>
-<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-40" x="81.99674" y="477.1017"/>
-<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-12" x="85.892766" y="477.1017"/>
-<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-15" x="90.314731" y="477.1017"/>
-<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-16" x="95.841289" y="477.1017"/>
-<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-7" x="98.605167" y="477.1017"/>
+<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-39" x="74.534959" y="477.1017"/>
+<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-40" x="81.996352" y="477.1017"/>
+<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-12" x="85.892378" y="477.1017"/>
+<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-15" x="90.314343" y="477.1017"/>
+<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-16" x="95.840901" y="477.1017"/>
+<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-7" x="98.604779" y="477.1017"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-35" x="107.168494" y="477.1017"/>
+<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-35" x="107.168106" y="477.1017"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-19" x="115.456272" y="477.1017"/>
-<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-6" x="123.746708" y="477.1017"/>
-<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-11" x="128.72097" y="477.1017"/>
-<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-2" x="131.484848" y="477.1017"/>
+<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-19" x="115.455884" y="477.1017"/>
+<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-6" x="123.74632" y="477.1017"/>
+<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-11" x="128.720582" y="477.1017"/>
+<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-2" x="131.48446" y="477.1017"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-13" x="139.782576" y="477.1017"/>
-<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-11" x="145.309134" y="477.1017"/>
-<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-8" x="148.073012" y="477.1017"/>
+<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-13" x="139.782188" y="477.1017"/>
+<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-11" x="145.308746" y="477.1017"/>
+<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-8" x="148.072624" y="477.1017"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-20" x="153.315937" y="477.1017"/>
+<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-20" x="153.31555" y="477.1017"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-21" x="157.459289" y="477.1017"/>
-<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-6" x="162.985847" y="477.1017"/>
+<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-21" x="157.458901" y="477.1017"/>
+<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-6" x="162.985459" y="477.1017"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-21" x="171.283575" y="477.1017"/>
-<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-41" x="176.810133" y="477.1017"/>
-<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-8" x="180.706159" y="477.1017"/>
-<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-28" x="185.680421" y="477.1017"/>
-<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-0" x="189.548892" y="477.1017"/>
+<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-21" x="171.283187" y="477.1017"/>
+<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-41" x="176.809746" y="477.1017"/>
+<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-8" x="180.705771" y="477.1017"/>
+<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-28" x="185.680033" y="477.1017"/>
+<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-0" x="189.548504" y="477.1017"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#kapaliny-7--tlak-p1-glyph-12-0" x="198.388711" y="477.1017"/>
+<use xlink:href="#kapaliny-7--tlak-p1-glyph-12-0" x="198.388578" y="477.1017"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-3" x="211.655575" y="477.1017"/>
+<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-3" x="211.652592" y="477.1017"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-12" x="216.626773" y="477.1017"/>
-<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-11" x="221.048738" y="477.1017"/>
-<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-7" x="223.812616" y="477.1017"/>
-<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-32" x="229.062427" y="477.1017"/>
+<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-12" x="216.633739" y="477.1017"/>
+<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-11" x="221.055705" y="477.1017"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-28" x="237.635704" y="477.1017"/>
-<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-11" x="241.504175" y="477.1017"/>
-<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-6" x="244.268053" y="477.1017"/>
+<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-7" x="223.809632" y="477.1017"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-7" x="249.232365" y="477.1017"/>
+<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-32" x="229.069394" y="477.1017"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#kapaliny-7--tlak-p1-glyph-12-0" x="257.803448" y="477.1017"/>
+<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-28" x="237.63272" y="477.1017"/>
+<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-11" x="241.501191" y="477.1017"/>
+<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-6" x="244.26507" y="477.1017"/>
+<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-7" x="249.239331" y="477.1017"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-13" x="271.070313" y="477.1017"/>
-<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-41" x="276.596871" y="477.1017"/>
-<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-8" x="280.492897" y="477.1017"/>
-<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-17" x="285.467159" y="477.1017"/>
-<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-10" x="290.993717" y="477.1017"/>
-<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-7" x="293.757595" y="477.1017"/>
-<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-17" x="299.007406" y="477.1017"/>
-<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-12" x="304.533964" y="477.1017"/>
+<use xlink:href="#kapaliny-7--tlak-p1-glyph-12-0" x="257.802658" y="477.1017"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-1" x="312.269445" y="477.1017"/>
-<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-40" x="317.796004" y="477.1017"/>
-<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-12" x="321.692029" y="477.1017"/>
-<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-3" x="326.113995" y="477.1017"/>
+<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-13" x="271.066672" y="477.1017"/>
+<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-41" x="276.59323" y="477.1017"/>
+<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-8" x="280.489256" y="477.1017"/>
+<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-17" x="285.463518" y="477.1017"/>
+<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-10" x="290.990076" y="477.1017"/>
+<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-7" x="293.753954" y="477.1017"/>
+<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-17" x="299.003765" y="477.1017"/>
+<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-12" x="304.530323" y="477.1017"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-12" x="331.095142" y="477.1017"/>
+<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-1" x="312.275755" y="477.1017"/>
+<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-40" x="317.802313" y="477.1017"/>
+<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-12" x="321.698339" y="477.1017"/>
+<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-3" x="326.120304" y="477.1017"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-19" x="335.507157" y="477.1017"/>
-<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-23" x="343.797594" y="477.1017"/>
+<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-12" x="331.091501" y="477.1017"/>
+<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-19" x="335.513467" y="477.1017"/>
+<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-23" x="343.803903" y="477.1017"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
 <use xlink:href="#kapaliny-7--tlak-p1-glyph-1-0" x="64.585448" y="489.042177"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-42" x="74.535347" y="489.042177"/>
-<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-22" x="80.753174" y="489.042177"/>
-<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-34" x="86.002985" y="489.042177"/>
-<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-12" x="90.424951" y="489.042177"/>
-<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-43" x="94.846916" y="489.042177"/>
-<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-9" x="99.821178" y="489.042177"/>
-<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-17" x="103.744759" y="489.042177"/>
-<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-44" x="109.271317" y="489.042177"/>
-<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-34" x="113.693282" y="489.042177"/>
-<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-17" x="118.115248" y="489.042177"/>
-<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-10" x="123.641806" y="489.042177"/>
-<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-20" x="126.405684" y="489.042177"/>
-<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-12" x="130.827649" y="489.042177"/>
+<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-42" x="74.534959" y="489.042177"/>
+<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-22" x="80.752786" y="489.042177"/>
+<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-34" x="86.002597" y="489.042177"/>
+<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-12" x="90.424563" y="489.042177"/>
+<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-43" x="94.846528" y="489.042177"/>
+<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-9" x="99.82079" y="489.042177"/>
+<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-17" x="103.744371" y="489.042177"/>
+<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-44" x="109.270929" y="489.042177"/>
+<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-34" x="113.692894" y="489.042177"/>
+<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-17" x="118.11486" y="489.042177"/>
+<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-10" x="123.641418" y="489.042177"/>
+<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-20" x="126.405296" y="489.042177"/>
+<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-12" x="130.827261" y="489.042177"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-35" x="138.56313" y="489.042177"/>
+<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-35" x="138.562743" y="489.042177"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-3" x="146.850908" y="489.042177"/>
+<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-3" x="146.85052" y="489.042177"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-12" x="151.822105" y="489.042177"/>
-<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-11" x="156.24407" y="489.042177"/>
-<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-7" x="159.007949" y="489.042177"/>
+<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-12" x="151.821717" y="489.042177"/>
+<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-11" x="156.243683" y="489.042177"/>
+<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-7" x="159.007561" y="489.042177"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-2" x="163.710482" y="489.042177"/>
+<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-2" x="163.710094" y="489.042177"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-13" x="171.99826" y="489.042177"/>
-<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-11" x="177.524818" y="489.042177"/>
-<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-8" x="180.288696" y="489.042177"/>
+<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-13" x="171.997872" y="489.042177"/>
+<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-11" x="177.52443" y="489.042177"/>
+<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-8" x="180.288308" y="489.042177"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-20" x="185.541572" y="489.042177"/>
+<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-20" x="185.541184" y="489.042177"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-21" x="189.684923" y="489.042177"/>
-<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-6" x="195.211481" y="489.042177"/>
+<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-21" x="189.684535" y="489.042177"/>
+<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-6" x="195.211094" y="489.042177"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#kapaliny-7--tlak-p1-glyph-12-0" x="203.501493" y="489.042177"/>
+<use xlink:href="#kapaliny-7--tlak-p1-glyph-12-0" x="203.498871" y="489.042177"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-19" x="216.767358" y="489.042177"/>
-<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-6" x="225.057795" y="489.042177"/>
-<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-11" x="230.032056" y="489.042177"/>
-<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-32" x="232.795935" y="489.042177"/>
+<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-19" x="216.762885" y="489.042177"/>
+<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-6" x="225.053321" y="489.042177"/>
+<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-11" x="230.027583" y="489.042177"/>
+<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-32" x="232.791461" y="489.042177"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-28" x="241.359261" y="489.042177"/>
-<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-11" x="245.227732" y="489.042177"/>
-<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-6" x="247.99161" y="489.042177"/>
-<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-7" x="252.965872" y="489.042177"/>
+<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-28" x="241.364738" y="489.042177"/>
+<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-11" x="245.233209" y="489.042177"/>
+<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-6" x="247.997087" y="489.042177"/>
+<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-7" x="252.971349" y="489.042177"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#kapaliny-7--tlak-p1-glyph-12-0" x="261.533911" y="489.042177"/>
+<use xlink:href="#kapaliny-7--tlak-p1-glyph-12-0" x="261.534676" y="489.042177"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-17" x="274.800776" y="489.042177"/>
-<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-12" x="280.327334" y="489.042177"/>
-<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-15" x="284.749299" y="489.042177"/>
+<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-17" x="274.798689" y="489.042177"/>
+<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-12" x="280.325248" y="489.042177"/>
+<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-15" x="284.747213" y="489.042177"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-8" x="290.554471" y="489.042177"/>
-<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-40" x="295.528733" y="489.042177"/>
-<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-16" x="299.424759" y="489.042177"/>
+<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-8" x="290.552385" y="489.042177"/>
+<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-40" x="295.526647" y="489.042177"/>
+<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-16" x="299.422673" y="489.042177"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-9" x="305.502153" y="489.042177"/>
-<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-12" x="309.425734" y="489.042177"/>
+<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-9" x="305.500067" y="489.042177"/>
+<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-12" x="309.423647" y="489.042177"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-1" x="317.161215" y="489.042177"/>
-<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-8" x="322.687773" y="489.042177"/>
+<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-1" x="317.159129" y="489.042177"/>
+<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-8" x="322.685687" y="489.042177"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-9" x="330.975551" y="489.042177"/>
-<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-17" x="334.899131" y="489.042177"/>
+<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-9" x="330.983415" y="489.042177"/>
+<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-17" x="334.906996" y="489.042177"/>
+<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-44" x="340.433554" y="489.042177"/>
+<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-21" x="344.855519" y="489.042177"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-44" x="340.43564" y="489.042177"/>
-</g>
-<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-21" x="344.847655" y="489.042177"/>
-</g>
-<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-0" x="350.10555" y="489.042177"/>
-<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-23" x="355.632108" y="489.042177"/>
+<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-0" x="350.103464" y="489.042177"/>
+<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-23" x="355.630022" y="489.042177"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
 <use xlink:href="#kapaliny-7--tlak-p1-glyph-1-0" x="64.585448" y="500.982655"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-45" x="74.535347" y="500.982655"/>
-<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-40" x="81.582218" y="500.982655"/>
-<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-10" x="85.478244" y="500.982655"/>
-<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-28" x="88.242122" y="500.982655"/>
-<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-3" x="92.110593" y="500.982655"/>
+<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-45" x="74.534959" y="500.982655"/>
+<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-40" x="81.58183" y="500.982655"/>
+<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-10" x="85.477856" y="500.982655"/>
+<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-28" x="88.241734" y="500.982655"/>
+<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-3" x="92.110205" y="500.982655"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-6" x="96.803176" y="500.982655"/>
-<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-4" x="101.777438" y="500.982655"/>
+<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-6" x="96.802788" y="500.982655"/>
+<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-4" x="101.77705" y="500.982655"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-17" x="107.864782" y="500.982655"/>
-<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-8" x="113.39134" y="500.982655"/>
-<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-34" x="118.365602" y="500.982655"/>
-<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-12" x="122.787567" y="500.982655"/>
-<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-4" x="127.209533" y="500.982655"/>
+<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-17" x="107.864394" y="500.982655"/>
+<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-8" x="113.390952" y="500.982655"/>
+<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-34" x="118.365214" y="500.982655"/>
+<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-12" x="122.78718" y="500.982655"/>
+<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-4" x="127.209145" y="500.982655"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-5" x="133.286927" y="500.982655"/>
-<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-12" x="136.326354" y="500.982655"/>
-<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-21" x="140.748319" y="500.982655"/>
-<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-11" x="146.274878" y="500.982655"/>
-<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-22" x="149.038756" y="500.982655"/>
+<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-5" x="133.286539" y="500.982655"/>
+<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-12" x="136.325966" y="500.982655"/>
+<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-21" x="140.747932" y="500.982655"/>
+<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-11" x="146.27449" y="500.982655"/>
+<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-22" x="149.038368" y="500.982655"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-35" x="157.602083" y="500.982655"/>
+<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-35" x="157.601695" y="500.982655"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-8" x="165.88986" y="500.982655"/>
-<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-9" x="170.864122" y="500.982655"/>
-<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-28" x="174.787703" y="500.982655"/>
-<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-41" x="178.656174" y="500.982655"/>
-<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-2" x="182.552199" y="500.982655"/>
+<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-8" x="165.889472" y="500.982655"/>
+<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-9" x="170.863734" y="500.982655"/>
+<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-28" x="174.787315" y="500.982655"/>
+<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-41" x="178.655786" y="500.982655"/>
+<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-2" x="182.551812" y="500.982655"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-21" x="190.849928" y="500.982655"/>
-<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-41" x="196.376486" y="500.982655"/>
-<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-6" x="200.272512" y="500.982655"/>
-<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-17" x="205.246773" y="500.982655"/>
-<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-6" x="210.773332" y="500.982655"/>
+<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-21" x="190.84954" y="500.982655"/>
+<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-41" x="196.376098" y="500.982655"/>
+<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-6" x="200.272124" y="500.982655"/>
+<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-17" x="205.246386" y="500.982655"/>
+<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-6" x="210.772944" y="500.982655"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-30" x="219.061109" y="500.982655"/>
+<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-30" x="219.060721" y="500.982655"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-19" x="230.111567" y="500.982655"/>
-<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-6" x="238.402003" y="500.982655"/>
-<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-11" x="243.376265" y="500.982655"/>
-<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-2" x="246.140143" y="500.982655"/>
+<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-19" x="230.111179" y="500.982655"/>
+<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-6" x="238.401615" y="500.982655"/>
+<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-11" x="243.375877" y="500.982655"/>
+<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-2" x="246.139755" y="500.982655"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-13" x="254.427921" y="500.982655"/>
-<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-11" x="259.954479" y="500.982655"/>
-<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-8" x="262.718357" y="500.982655"/>
+<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-13" x="254.427533" y="500.982655"/>
+<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-11" x="259.954091" y="500.982655"/>
+<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-8" x="262.717969" y="500.982655"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-20" x="267.971233" y="500.982655"/>
+<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-20" x="267.970845" y="500.982655"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-21" x="272.114584" y="500.982655"/>
-<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-6" x="277.641142" y="500.982655"/>
+<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-21" x="272.114196" y="500.982655"/>
+<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-6" x="277.640755" y="500.982655"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-30" x="285.92892" y="500.982655"/>
+<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-30" x="285.928532" y="500.982655"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-3" x="296.989328" y="500.982655"/>
+<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-3" x="296.98894" y="500.982655"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-12" x="301.960525" y="500.982655"/>
-<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-11" x="306.382491" y="500.982655"/>
-<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-7" x="309.146369" y="500.982655"/>
-<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-32" x="314.39618" y="500.982655"/>
+<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-12" x="301.960137" y="500.982655"/>
+<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-11" x="306.382103" y="500.982655"/>
+<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-7" x="309.145981" y="500.982655"/>
+<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-32" x="314.395792" y="500.982655"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-28" x="322.959506" y="500.982655"/>
-<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-11" x="326.827977" y="500.982655"/>
-<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-6" x="329.591855" y="500.982655"/>
-<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-7" x="334.566117" y="500.982655"/>
-<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-23" x="339.815928" y="500.982655"/>
+<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-28" x="322.959119" y="500.982655"/>
+<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-11" x="326.82759" y="500.982655"/>
+<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-6" x="329.591468" y="500.982655"/>
+<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-7" x="334.565729" y="500.982655"/>
+<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-23" x="339.81554" y="500.982655"/>
 </g>
 <g fill="rgb(16.471863%, 42.74292%, 67.059326%)" fill-opacity="1">
 <use xlink:href="#kapaliny-7--tlak-p1-glyph-5-13" x="56.624131" y="528.199552"/>
@@ -2352,106 +2346,106 @@
 <use xlink:href="#kapaliny-7--tlak-p1-glyph-2-27" x="93.468651" y="673.039392"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-51" x="99.960424" y="673.039392"/>
-<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-2" x="106.039278" y="673.039392"/>
-<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-7" x="111.01354" y="673.039392"/>
+<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-51" x="99.960567" y="673.039392"/>
+<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-2" x="106.039422" y="673.039392"/>
+<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-7" x="111.013684" y="673.039392"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-8" x="119.576867" y="673.039392"/>
+<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-8" x="119.57701" y="673.039392"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-21" x="127.874595" y="673.039392"/>
-<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-19" x="133.401153" y="673.039392"/>
-<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-8" x="141.69159" y="673.039392"/>
-<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-28" x="146.665851" y="673.039392"/>
-<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-17" x="150.534322" y="673.039392"/>
-<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-8" x="156.060881" y="673.039392"/>
-<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-9" x="161.035142" y="673.039392"/>
-<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-28" x="164.958723" y="673.039392"/>
-<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-10" x="168.827194" y="673.039392"/>
+<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-21" x="127.874738" y="673.039392"/>
+<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-19" x="133.401297" y="673.039392"/>
+<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-8" x="141.691733" y="673.039392"/>
+<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-28" x="146.665995" y="673.039392"/>
+<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-17" x="150.534466" y="673.039392"/>
+<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-8" x="156.061024" y="673.039392"/>
+<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-9" x="161.035286" y="673.039392"/>
+<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-28" x="164.958866" y="673.039392"/>
+<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-10" x="168.827337" y="673.039392"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-52" x="174.904588" y="673.039392"/>
-<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-48" x="179.87885" y="673.039392"/>
+<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-52" x="174.904731" y="673.039392"/>
+<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-48" x="179.878993" y="673.039392"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-7" x="188.166627" y="673.039392"/>
-<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-53" x="193.416438" y="673.039392"/>
+<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-7" x="188.166771" y="673.039392"/>
+<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-53" x="193.416582" y="673.039392"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-9" x="201.704216" y="673.039392"/>
-<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-28" x="205.627797" y="673.039392"/>
-<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-8" x="209.496268" y="673.039392"/>
+<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-9" x="201.704359" y="673.039392"/>
+<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-28" x="205.62794" y="673.039392"/>
+<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-8" x="209.496411" y="673.039392"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-5" x="215.027757" y="673.039392"/>
-<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-16" x="218.067185" y="673.039392"/>
+<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-5" x="215.027901" y="673.039392"/>
+<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-16" x="218.067328" y="673.039392"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-17" x="224.144579" y="673.039392"/>
-<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-6" x="229.671137" y="673.039392"/>
+<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-17" x="224.144722" y="673.039392"/>
+<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-6" x="229.67128" y="673.039392"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-8" x="237.958914" y="673.039392"/>
-<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-15" x="242.933176" y="673.039392"/>
+<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-8" x="237.959058" y="673.039392"/>
+<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-15" x="242.933319" y="673.039392"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-8" x="248.738348" y="673.039392"/>
-<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-0" x="253.71261" y="673.039392"/>
+<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-8" x="248.738491" y="673.039392"/>
+<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-0" x="253.712753" y="673.039392"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-17" x="262.552684" y="673.039392"/>
-<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-8" x="268.079242" y="673.039392"/>
-<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-21" x="273.053504" y="673.039392"/>
-<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-2" x="278.580062" y="673.039392"/>
-<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-20" x="283.554324" y="673.039392"/>
+<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-17" x="262.552827" y="673.039392"/>
+<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-8" x="268.079385" y="673.039392"/>
+<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-21" x="273.053647" y="673.039392"/>
+<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-2" x="278.580205" y="673.039392"/>
+<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-20" x="283.554467" y="673.039392"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-21" x="287.707626" y="673.039392"/>
-<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-23" x="293.234184" y="673.039392"/>
+<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-21" x="287.707769" y="673.039392"/>
+<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-23" x="293.234327" y="673.039392"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-29" x="299.311578" y="673.039392"/>
-<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-11" x="306.081702" y="673.039392"/>
-<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-8" x="308.84558" y="673.039392"/>
+<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-29" x="299.311721" y="673.039392"/>
+<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-11" x="306.081845" y="673.039392"/>
+<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-8" x="308.845723" y="673.039392"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-20" x="314.098456" y="673.039392"/>
+<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-20" x="314.088648" y="673.039392"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-21" x="318.241807" y="673.039392"/>
-<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-6" x="323.768365" y="673.039392"/>
+<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-21" x="318.24195" y="673.039392"/>
+<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-6" x="323.768509" y="673.039392"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-13" x="332.056143" y="673.039392"/>
+<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-13" x="332.056286" y="673.039392"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-8" x="337.861315" y="673.039392"/>
+<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-8" x="337.861458" y="673.039392"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-1" x="343.10424" y="673.039392"/>
-<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-41" x="348.630798" y="673.039392"/>
+<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-1" x="343.104383" y="673.039392"/>
+<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-41" x="348.630942" y="673.039392"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-2" x="352.536775" y="673.039392"/>
+<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-2" x="352.536918" y="673.039392"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-34" x="357.501086" y="673.039392"/>
-<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-12" x="361.923051" y="673.039392"/>
-<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-7" x="366.345017" y="673.039392"/>
+<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-34" x="357.501229" y="673.039392"/>
+<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-12" x="361.923195" y="673.039392"/>
+<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-7" x="366.34516" y="673.039392"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-5" x="374.918294" y="673.039392"/>
-<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-12" x="377.957721" y="673.039392"/>
+<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-5" x="374.918437" y="673.039392"/>
+<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-12" x="377.957865" y="673.039392"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-48" x="385.693203" y="673.039392"/>
-<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-4" x="390.667464" y="673.039392"/>
-<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-48" x="393.431343" y="673.039392"/>
-<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-49" x="398.405604" y="673.039392"/>
+<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-48" x="385.693346" y="673.039392"/>
+<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-4" x="390.667608" y="673.039392"/>
+<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-48" x="393.431486" y="673.039392"/>
+<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-49" x="398.405748" y="673.039392"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-19" x="406.693382" y="673.039392"/>
+<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-19" x="406.693525" y="673.039392"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
 <use xlink:href="#kapaliny-7--tlak-p1-glyph-4-0" x="414.984278" y="669.428783"/>
@@ -2513,34 +2507,34 @@
 <use xlink:href="#kapaliny-7--tlak-p1-glyph-9-1" x="56.624131" y="711.817229"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#kapaliny-7--tlak-p1-glyph-13-0" x="68.125143" y="711.817229"/>
+<use xlink:href="#kapaliny-7--tlak-p1-glyph-13-0" x="68.126907" y="711.817229"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#kapaliny-7--tlak-p1-glyph-13-1" x="78.630879" y="711.817229"/>
-<use xlink:href="#kapaliny-7--tlak-p1-glyph-13-2" x="83.606128" y="711.817229"/>
+<use xlink:href="#kapaliny-7--tlak-p1-glyph-13-1" x="78.632642" y="711.817229"/>
+<use xlink:href="#kapaliny-7--tlak-p1-glyph-13-2" x="83.607891" y="711.817229"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-7" x="91.894234" y="711.817229"/>
-<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-53" x="97.144045" y="711.817229"/>
+<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-7" x="91.896656" y="711.817229"/>
+<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-53" x="97.146467" y="711.817229"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
 <use xlink:href="#kapaliny-7--tlak-p1-glyph-9-2" x="56.624131" y="723.757706"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#kapaliny-7--tlak-p1-glyph-13-0" x="66.063651" y="723.757706"/>
+<use xlink:href="#kapaliny-7--tlak-p1-glyph-13-0" x="66.059193" y="723.757706"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#kapaliny-7--tlak-p1-glyph-13-2" x="76.569386" y="723.757706"/>
+<use xlink:href="#kapaliny-7--tlak-p1-glyph-13-2" x="76.564929" y="723.757706"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#kapaliny-7--tlak-p1-glyph-9-3" x="81.541825" y="723.757706"/>
+<use xlink:href="#kapaliny-7--tlak-p1-glyph-9-3" x="81.540178" y="723.757706"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#kapaliny-7--tlak-p1-glyph-13-2" x="84.305464" y="723.757706"/>
-<use xlink:href="#kapaliny-7--tlak-p1-glyph-13-3" x="89.280713" y="723.757706"/>
+<use xlink:href="#kapaliny-7--tlak-p1-glyph-13-2" x="84.304426" y="723.757706"/>
+<use xlink:href="#kapaliny-7--tlak-p1-glyph-13-3" x="89.279675" y="723.757706"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-19" x="97.572328" y="723.757706"/>
+<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-19" x="97.56844" y="723.757706"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
 <use xlink:href="#kapaliny-7--tlak-p1-glyph-4-0" x="105.862246" y="720.147098"/>
@@ -2549,30 +2543,30 @@
 <use xlink:href="#kapaliny-7--tlak-p1-glyph-9-4" x="56.624131" y="735.698184"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#kapaliny-7--tlak-p1-glyph-13-0" x="64.491563" y="735.698184"/>
+<use xlink:href="#kapaliny-7--tlak-p1-glyph-13-0" x="64.494975" y="735.698184"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#kapaliny-7--tlak-p1-glyph-13-4" x="74.997298" y="735.698184"/>
-<use xlink:href="#kapaliny-7--tlak-p1-glyph-13-2" x="79.972547" y="735.698184"/>
+<use xlink:href="#kapaliny-7--tlak-p1-glyph-13-4" x="74.99076" y="735.698184"/>
+<use xlink:href="#kapaliny-7--tlak-p1-glyph-13-2" x="79.966009" y="735.698184"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-31" x="88.260654" y="735.698184"/>
-<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-43" x="95.722046" y="735.698184"/>
-<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-7" x="100.696308" y="735.698184"/>
-<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-53" x="105.946119" y="735.698184"/>
+<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-31" x="88.264724" y="735.698184"/>
+<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-43" x="95.726117" y="735.698184"/>
+<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-7" x="100.700379" y="735.698184"/>
+<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-53" x="105.95019" y="735.698184"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
 <use xlink:href="#kapaliny-7--tlak-p1-glyph-9-5" x="56.624131" y="747.63966"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#kapaliny-7--tlak-p1-glyph-13-0" x="64.39468" y="747.63966"/>
-<use xlink:href="#kapaliny-7--tlak-p1-glyph-13-5" x="72.134178" y="747.63966"/>
+<use xlink:href="#kapaliny-7--tlak-p1-glyph-13-0" x="64.396465" y="747.63966"/>
+<use xlink:href="#kapaliny-7--tlak-p1-glyph-13-5" x="72.135962" y="747.63966"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-29" x="80.14852" y="747.63966"/>
+<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-29" x="80.148103" y="747.63966"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-6" x="86.64003" y="747.63966"/>
+<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-6" x="86.639613" y="747.63966"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
 <use xlink:href="#kapaliny-7--tlak-p1-glyph-2-31" x="56.624131" y="767.056045"/>
@@ -2586,7 +2580,7 @@
 <use xlink:href="#kapaliny-7--tlak-p1-glyph-2-27" x="90.164047" y="767.056045"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#kapaliny-7--tlak-p1-glyph-9-0" x="106.606341" y="767.056045"/>
+<use xlink:href="#kapaliny-7--tlak-p1-glyph-9-0" x="106.606461" y="767.056045"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
 <use xlink:href="#kapaliny-7--tlak-p1-glyph-14-0" x="113.005558" y="768.549229"/>
@@ -2595,22 +2589,22 @@
 <use xlink:href="#kapaliny-7--tlak-p1-glyph-13-0" x="120.398566" y="767.056045"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#kapaliny-7--tlak-p1-glyph-9-1" x="130.901792" y="767.056045"/>
+<use xlink:href="#kapaliny-7--tlak-p1-glyph-9-1" x="130.904302" y="767.056045"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#kapaliny-7--tlak-p1-glyph-12-1" x="141.849477" y="767.056045"/>
+<use xlink:href="#kapaliny-7--tlak-p1-glyph-12-1" x="141.849849" y="767.056045"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#kapaliny-7--tlak-p1-glyph-9-4" x="146.825425" y="767.056045"/>
+<use xlink:href="#kapaliny-7--tlak-p1-glyph-9-4" x="146.823108" y="767.056045"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-4" x="151.928218" y="767.056045"/>
+<use xlink:href="#kapaliny-7--tlak-p1-glyph-3-4" x="151.927713" y="767.056045"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#kapaliny-7--tlak-p1-glyph-9-5" x="167.955725" y="767.056045"/>
+<use xlink:href="#kapaliny-7--tlak-p1-glyph-9-5" x="167.955605" y="767.056045"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#kapaliny-7--tlak-p1-glyph-13-0" x="175.726274" y="767.056045"/>
+<use xlink:href="#kapaliny-7--tlak-p1-glyph-13-0" x="175.727939" y="767.056045"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
 <use xlink:href="#kapaliny-7--tlak-p1-glyph-9-0" x="187.423048" y="760.324233"/>
@@ -2826,9 +2820,9 @@
 <mask id="kapaliny-7--tlak-p2-mask-15">
 <use xlink:href="#kapaliny-7--tlak-p2-source-1113"/>
 </mask>
-<image id="kapaliny-7--tlak-p2-source-1197" x="0" y="0" width="40" height="59" xlink:href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACgAAAA7CAAAAAAs15eEAAAAAmJLR0QA/4ePzL8AAAC6SURBVEiJ7ZbNEsMgCIR3Hd//lekhbSor+JPJpZ1wUvyyYERGYmAGACAAoI6Q1spI8RLIfMkcMgD9Zu7P8QEfsDO5M+9iDaq09tQxUrYKxs/YhKTjvosGgO237OU0kfbOBJwmWTJO51s/PBYUT4kaUqaYCCq4JrhfPbPIKIuRf+Iq/Bc4PTtRnJ7kRo6LsXd2fXYRNRNwPXQiaR0YkzJNm5Sd3ezwEzFpAJ2o74htACIBA38G6sPE5fMCgmcpbyM8k68AAAAASUVORK5CYII="/>
+<image id="kapaliny-7--tlak-p2-source-1159" x="0" y="0" width="40" height="59" xlink:href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACgAAAA7CAAAAAAs15eEAAAAAmJLR0QA/4ePzL8AAAC6SURBVEiJ7ZbNEsMgCIR3Hd//lekhbSor+JPJpZ1wUvyyYERGYmAGACAAoI6Q1spI8RLIfMkcMgD9Zu7P8QEfsDO5M+9iDaq09tQxUrYKxs/YhKTjvosGgO237OU0kfbOBJwmWTJO51s/PBYUT4kaUqaYCCq4JrhfPbPIKIuRf+Iq/Bc4PTtRnJ7kRo6LsXd2fXYRNRNwPXQiaR0YkzJNm5Sd3ezwEzFpAJ2o74htACIBA38G6sPE5fMCgmcpbyM8k68AAAAASUVORK5CYII="/>
 <mask id="kapaliny-7--tlak-p2-mask-16">
-<use xlink:href="#kapaliny-7--tlak-p2-source-1197"/>
+<use xlink:href="#kapaliny-7--tlak-p2-source-1159"/>
 </mask>
 <image id="kapaliny-7--tlak-p2-source-1205" x="0" y="0" width="41" height="58" xlink:href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACkAAAA6CAAAAAAISS8fAAAAAmJLR0QA/4ePzL8AAACDSURBVEiJ7ZbBDsAgCEOL8f9/ubtsCzBkbIk3elJ4kZogUQAAIABAkGgyy2qNKviBFOBy+eLzTBZutMNnk03mmlEw7OyApFpJQvI+i5b1PgmI6NpckNTmLDrWoNOogr66BDuGZCJLZqNhe4f0XGqyyc2knVLuyZmwPP825sPxp3qdPADq2hV45oaIawAAAABJRU5ErkJggg=="/>
 <mask id="kapaliny-7--tlak-p2-mask-17">
@@ -2901,38 +2895,38 @@
 <use xlink:href="#kapaliny-7--tlak-p2-glyph-2-2" x="85.897341" y="67.031445"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#kapaliny-7--tlak-p2-glyph-3-0" x="94.186446" y="67.031445"/>
-<use xlink:href="#kapaliny-7--tlak-p2-glyph-3-1" x="99.436257" y="67.031445"/>
+<use xlink:href="#kapaliny-7--tlak-p2-glyph-3-0" x="94.186106" y="67.031445"/>
+<use xlink:href="#kapaliny-7--tlak-p2-glyph-3-1" x="99.435917" y="67.031445"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#kapaliny-7--tlak-p2-glyph-4-0" x="106.621323" y="67.031445"/>
+<use xlink:href="#kapaliny-7--tlak-p2-glyph-4-0" x="106.619189" y="67.031445"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#kapaliny-7--tlak-p2-glyph-2-3" x="111.597271" y="67.031445"/>
-<use xlink:href="#kapaliny-7--tlak-p2-glyph-2-2" x="116.57252" y="67.031445"/>
+<use xlink:href="#kapaliny-7--tlak-p2-glyph-2-3" x="111.592448" y="67.031445"/>
+<use xlink:href="#kapaliny-7--tlak-p2-glyph-2-2" x="116.567697" y="67.031445"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#kapaliny-7--tlak-p2-glyph-3-2" x="124.863136" y="67.031445"/>
-<use xlink:href="#kapaliny-7--tlak-p2-glyph-3-3" x="132.324529" y="67.031445"/>
-<use xlink:href="#kapaliny-7--tlak-p2-glyph-3-0" x="137.298791" y="67.031445"/>
-<use xlink:href="#kapaliny-7--tlak-p2-glyph-3-1" x="142.548602" y="67.031445"/>
+<use xlink:href="#kapaliny-7--tlak-p2-glyph-3-2" x="124.866412" y="67.031445"/>
+<use xlink:href="#kapaliny-7--tlak-p2-glyph-3-3" x="132.327805" y="67.031445"/>
+<use xlink:href="#kapaliny-7--tlak-p2-glyph-3-0" x="137.302066" y="67.031445"/>
+<use xlink:href="#kapaliny-7--tlak-p2-glyph-3-1" x="142.551877" y="67.031445"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#kapaliny-7--tlak-p2-glyph-2-0" x="150.287214" y="67.031445"/>
+<use xlink:href="#kapaliny-7--tlak-p2-glyph-2-0" x="150.282427" y="67.031445"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#kapaliny-7--tlak-p2-glyph-2-1" x="160.79295" y="67.031445"/>
-<use xlink:href="#kapaliny-7--tlak-p2-glyph-2-2" x="165.768199" y="67.031445"/>
-<use xlink:href="#kapaliny-7--tlak-p2-glyph-2-2" x="170.743448" y="67.031445"/>
+<use xlink:href="#kapaliny-7--tlak-p2-glyph-2-1" x="160.788163" y="67.031445"/>
+<use xlink:href="#kapaliny-7--tlak-p2-glyph-2-2" x="165.763411" y="67.031445"/>
+<use xlink:href="#kapaliny-7--tlak-p2-glyph-2-2" x="170.73866" y="67.031445"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#kapaliny-7--tlak-p2-glyph-3-2" x="179.032253" y="67.031445"/>
+<use xlink:href="#kapaliny-7--tlak-p2-glyph-3-2" x="179.027425" y="67.031445"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
 <use xlink:href="#kapaliny-7--tlak-p2-glyph-0-1" x="56.624131" y="84.45825"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#kapaliny-7--tlak-p2-glyph-2-0" x="64.39468" y="84.45825"/>
+<use xlink:href="#kapaliny-7--tlak-p2-glyph-2-0" x="64.396465" y="84.45825"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
 <use xlink:href="#kapaliny-7--tlak-p2-glyph-2-1" x="80.120554" y="77.726437"/>
@@ -2940,21 +2934,21 @@
 <use xlink:href="#kapaliny-7--tlak-p2-glyph-2-2" x="90.071052" y="77.726437"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#kapaliny-7--tlak-p2-glyph-3-2" x="98.362368" y="77.726437"/>
+<use xlink:href="#kapaliny-7--tlak-p2-glyph-3-2" x="98.359816" y="77.726437"/>
 </g>
 <path fill="none" stroke-width="0.398" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M -0.00161254 0.00152734 L 33.801169 0.00152734 " transform="matrix(0.998785, 0, 0, -0.998785, 76.091454, 81.970275)"/>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
 <use xlink:href="#kapaliny-7--tlak-p2-glyph-2-2" x="76.091454" y="91.283948"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#kapaliny-7--tlak-p2-glyph-0-2" x="81.067402" y="91.283948"/>
+<use xlink:href="#kapaliny-7--tlak-p2-glyph-0-2" x="81.066703" y="91.283948"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#kapaliny-7--tlak-p2-glyph-2-2" x="83.831041" y="91.283948"/>
-<use xlink:href="#kapaliny-7--tlak-p2-glyph-2-4" x="88.80629" y="91.283948"/>
+<use xlink:href="#kapaliny-7--tlak-p2-glyph-2-2" x="83.830952" y="91.283948"/>
+<use xlink:href="#kapaliny-7--tlak-p2-glyph-2-4" x="88.8062" y="91.283948"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#kapaliny-7--tlak-p2-glyph-3-4" x="97.097905" y="91.283948"/>
+<use xlink:href="#kapaliny-7--tlak-p2-glyph-3-4" x="97.094965" y="91.283948"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
 <use xlink:href="#kapaliny-7--tlak-p2-glyph-5-0" x="105.387823" y="88.409444"/>
@@ -2972,24 +2966,24 @@
 <use xlink:href="#kapaliny-7--tlak-p2-glyph-2-2" x="145.868094" y="84.45825"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#kapaliny-7--tlak-p2-glyph-3-5" x="154.1635" y="84.45825"/>
+<use xlink:href="#kapaliny-7--tlak-p2-glyph-3-5" x="154.166809" y="84.45825"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#kapaliny-7--tlak-p2-glyph-3-6" x="160.65501" y="84.45825"/>
+<use xlink:href="#kapaliny-7--tlak-p2-glyph-3-6" x="160.658319" y="84.45825"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#kapaliny-7--tlak-p2-glyph-2-0" x="168.947519" y="84.45825"/>
+<use xlink:href="#kapaliny-7--tlak-p2-glyph-2-0" x="168.946096" y="84.45825"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#kapaliny-7--tlak-p2-glyph-2-4" x="179.453254" y="84.45825"/>
-<use xlink:href="#kapaliny-7--tlak-p2-glyph-2-1" x="184.428503" y="84.45825"/>
+<use xlink:href="#kapaliny-7--tlak-p2-glyph-2-4" x="179.451832" y="84.45825"/>
+<use xlink:href="#kapaliny-7--tlak-p2-glyph-2-1" x="184.427081" y="84.45825"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#kapaliny-7--tlak-p2-glyph-3-0" x="192.717609" y="84.45825"/>
-<use xlink:href="#kapaliny-7--tlak-p2-glyph-3-5" x="197.96742" y="84.45825"/>
+<use xlink:href="#kapaliny-7--tlak-p2-glyph-3-0" x="192.715845" y="84.45825"/>
+<use xlink:href="#kapaliny-7--tlak-p2-glyph-3-5" x="197.965656" y="84.45825"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#kapaliny-7--tlak-p2-glyph-3-6" x="204.458929" y="84.45825"/>
+<use xlink:href="#kapaliny-7--tlak-p2-glyph-3-6" x="204.457166" y="84.45825"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
 <use xlink:href="#kapaliny-7--tlak-p2-glyph-6-0" x="56.624131" y="106.068966"/>
@@ -3008,56 +3002,58 @@
 <use xlink:href="#kapaliny-7--tlak-p2-glyph-6-7" x="102.674653" y="106.068966"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#kapaliny-7--tlak-p2-glyph-3-7" x="109.169224" y="106.068966"/>
-<use xlink:href="#kapaliny-7--tlak-p2-glyph-3-8" x="115.248078" y="106.068966"/>
-<use xlink:href="#kapaliny-7--tlak-p2-glyph-3-0" x="120.22234" y="106.068966"/>
+<use xlink:href="#kapaliny-7--tlak-p2-glyph-3-7" x="109.166569" y="106.068966"/>
+<use xlink:href="#kapaliny-7--tlak-p2-glyph-3-8" x="115.245423" y="106.068966"/>
+<use xlink:href="#kapaliny-7--tlak-p2-glyph-3-0" x="120.219685" y="106.068966"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#kapaliny-7--tlak-p2-glyph-3-9" x="128.785667" y="106.068966"/>
-<use xlink:href="#kapaliny-7--tlak-p2-glyph-3-10" x="132.654138" y="106.068966"/>
-<use xlink:href="#kapaliny-7--tlak-p2-glyph-3-6" x="135.418016" y="106.068966"/>
-<use xlink:href="#kapaliny-7--tlak-p2-glyph-3-11" x="140.392278" y="106.068966"/>
-<use xlink:href="#kapaliny-7--tlak-p2-glyph-3-12" x="144.814243" y="106.068966"/>
+<use xlink:href="#kapaliny-7--tlak-p2-glyph-3-9" x="128.792962" y="106.068966"/>
+<use xlink:href="#kapaliny-7--tlak-p2-glyph-3-10" x="132.661433" y="106.068966"/>
+<use xlink:href="#kapaliny-7--tlak-p2-glyph-3-6" x="135.425311" y="106.068966"/>
+<use xlink:href="#kapaliny-7--tlak-p2-glyph-3-11" x="140.399573" y="106.068966"/>
+<use xlink:href="#kapaliny-7--tlak-p2-glyph-3-12" x="144.821539" y="106.068966"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#kapaliny-7--tlak-p2-glyph-3-13" x="150.891637" y="106.068966"/>
-<use xlink:href="#kapaliny-7--tlak-p2-glyph-3-6" x="156.418195" y="106.068966"/>
+<use xlink:href="#kapaliny-7--tlak-p2-glyph-3-13" x="150.898932" y="106.068966"/>
+<use xlink:href="#kapaliny-7--tlak-p2-glyph-3-6" x="156.425491" y="106.068966"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#kapaliny-7--tlak-p2-glyph-3-14" x="164.715923" y="106.068966"/>
+<use xlink:href="#kapaliny-7--tlak-p2-glyph-3-14" x="164.713268" y="106.068966"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#kapaliny-7--tlak-p2-glyph-3-15" x="170.511145" y="106.068966"/>
+<use xlink:href="#kapaliny-7--tlak-p2-glyph-3-15" x="170.51844" y="106.068966"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#kapaliny-7--tlak-p2-glyph-3-16" x="175.764021" y="106.068966"/>
-<use xlink:href="#kapaliny-7--tlak-p2-glyph-3-10" x="181.290579" y="106.068966"/>
-<use xlink:href="#kapaliny-7--tlak-p2-glyph-3-6" x="184.054457" y="106.068966"/>
-<use xlink:href="#kapaliny-7--tlak-p2-glyph-3-17" x="189.028719" y="106.068966"/>
+<use xlink:href="#kapaliny-7--tlak-p2-glyph-3-16" x="175.771316" y="106.068966"/>
+<use xlink:href="#kapaliny-7--tlak-p2-glyph-3-10" x="181.297874" y="106.068966"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#kapaliny-7--tlak-p2-glyph-3-18" x="194.276663" y="106.068966"/>
+<use xlink:href="#kapaliny-7--tlak-p2-glyph-3-6" x="184.051802" y="106.068966"/>
+<use xlink:href="#kapaliny-7--tlak-p2-glyph-3-17" x="189.026064" y="106.068966"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#kapaliny-7--tlak-p2-glyph-3-9" x="203.126688" y="106.068966"/>
-<use xlink:href="#kapaliny-7--tlak-p2-glyph-3-10" x="206.995159" y="106.068966"/>
-<use xlink:href="#kapaliny-7--tlak-p2-glyph-3-6" x="209.759037" y="106.068966"/>
-<use xlink:href="#kapaliny-7--tlak-p2-glyph-3-0" x="214.733298" y="106.068966"/>
+<use xlink:href="#kapaliny-7--tlak-p2-glyph-3-18" x="194.283959" y="106.068966"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#kapaliny-7--tlak-p2-glyph-3-19" x="219.704496" y="106.068966"/>
-<use xlink:href="#kapaliny-7--tlak-p2-glyph-3-4" x="224.126461" y="106.068966"/>
+<use xlink:href="#kapaliny-7--tlak-p2-glyph-3-9" x="203.124033" y="106.068966"/>
+<use xlink:href="#kapaliny-7--tlak-p2-glyph-3-10" x="206.992503" y="106.068966"/>
+<use xlink:href="#kapaliny-7--tlak-p2-glyph-3-6" x="209.756382" y="106.068966"/>
+<use xlink:href="#kapaliny-7--tlak-p2-glyph-3-0" x="214.730643" y="106.068966"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#kapaliny-7--tlak-p2-glyph-3-20" x="235.730413" y="106.068966"/>
-<use xlink:href="#kapaliny-7--tlak-p2-glyph-3-21" x="240.704675" y="106.068966"/>
+<use xlink:href="#kapaliny-7--tlak-p2-glyph-3-19" x="219.70184" y="106.068966"/>
+<use xlink:href="#kapaliny-7--tlak-p2-glyph-3-4" x="224.123806" y="106.068966"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#kapaliny-7--tlak-p2-glyph-3-0" x="248.992452" y="106.068966"/>
-<use xlink:href="#kapaliny-7--tlak-p2-glyph-3-5" x="254.242263" y="106.068966"/>
+<use xlink:href="#kapaliny-7--tlak-p2-glyph-3-20" x="235.727758" y="106.068966"/>
+<use xlink:href="#kapaliny-7--tlak-p2-glyph-3-21" x="240.70202" y="106.068966"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#kapaliny-7--tlak-p2-glyph-3-6" x="260.743724" y="106.068966"/>
-<use xlink:href="#kapaliny-7--tlak-p2-glyph-3-22" x="265.717985" y="106.068966"/>
+<use xlink:href="#kapaliny-7--tlak-p2-glyph-3-0" x="248.999748" y="106.068966"/>
+<use xlink:href="#kapaliny-7--tlak-p2-glyph-3-5" x="254.249559" y="106.068966"/>
+</g>
+<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
+<use xlink:href="#kapaliny-7--tlak-p2-glyph-3-6" x="260.741068" y="106.068966"/>
+<use xlink:href="#kapaliny-7--tlak-p2-glyph-3-22" x="265.71533" y="106.068966"/>
 </g>
 </svg>

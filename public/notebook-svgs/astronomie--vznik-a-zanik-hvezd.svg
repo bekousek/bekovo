@@ -1458,7 +1458,7 @@
 <stop offset="0.613281" stop-color="rgb(15.390015%, 15.390015%, 38.476562%)" stop-opacity="1"/>
 <stop offset="0.617188" stop-color="rgb(15.232849%, 15.232849%, 38.085938%)" stop-opacity="1"/>
 <stop offset="0.621094" stop-color="rgb(15.077209%, 15.077209%, 37.695312%)" stop-opacity="1"/>
-<stop offset="0.625" stop-color="rgb(14.92157%, 14.92157%, 37.303162%)" stop-opacity="1"/>
+<stop offset="0.625" stop-color="rgb(14.920044%, 14.920044%, 37.303162%)" stop-opacity="1"/>
 <stop offset="0.628906" stop-color="rgb(14.764404%, 14.764404%, 36.912537%)" stop-opacity="1"/>
 <stop offset="0.632812" stop-color="rgb(14.608765%, 14.608765%, 36.523438%)" stop-opacity="1"/>
 <stop offset="0.636719" stop-color="rgb(14.451599%, 14.451599%, 36.132812%)" stop-opacity="1"/>
@@ -1468,7 +1468,7 @@
 <stop offset="0.652344" stop-color="rgb(13.827515%, 13.827515%, 34.570312%)" stop-opacity="1"/>
 <stop offset="0.65625" stop-color="rgb(13.670349%, 13.670349%, 34.179688%)" stop-opacity="1"/>
 <stop offset="0.660156" stop-color="rgb(13.514709%, 13.514709%, 33.787537%)" stop-opacity="1"/>
-<stop offset="0.664062" stop-color="rgb(13.35907%, 13.35907%, 33.396912%)" stop-opacity="1"/>
+<stop offset="0.664062" stop-color="rgb(13.357544%, 13.357544%, 33.396912%)" stop-opacity="1"/>
 <stop offset="0.667969" stop-color="rgb(13.201904%, 13.201904%, 33.006287%)" stop-opacity="1"/>
 <stop offset="0.671875" stop-color="rgb(13.046265%, 13.046265%, 32.615662%)" stop-opacity="1"/>
 <stop offset="0.675781" stop-color="rgb(12.889099%, 12.889099%, 32.226562%)" stop-opacity="1"/>
@@ -2359,9 +2359,9 @@
 <mask id="astronomie--vznik-a-zanik-hvezd-p1-mask-66">
 <use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-source-1625"/>
 </mask>
-<image id="astronomie--vznik-a-zanik-hvezd-p1-source-1747" x="0" y="0" width="19" height="82" xlink:href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABMAAABSCAAAAACTP7DZAAAAAmJLR0QA/4ePzL8AAACYSURBVDiN5ZXBDoAgDENb/v+f50FRthWQxOhBbr68MoymEHEZmFFiBpDCYkaeHXsVjwA4z+ojM3LZupi1kzVolG016RV32ujRM69dHgULngkWor1sjA7ewy/uUc68pxnz2Ffm/o199n2RBy/sl6polLXAYng41wJjx2vEnc3/3cUekh12u/9kd16wiMy0s2W3yztA3hWAYQOytCGIK++bawAAAABJRU5ErkJggg=="/>
+<image id="astronomie--vznik-a-zanik-hvezd-p1-source-1671" x="0" y="0" width="19" height="82" xlink:href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABMAAABSCAAAAACTP7DZAAAAAmJLR0QA/4ePzL8AAACYSURBVDiN5ZXBDoAgDENb/v+f50FRthWQxOhBbr68MoymEHEZmFFiBpDCYkaeHXsVjwA4z+ojM3LZupi1kzVolG016RV32ujRM69dHgULngkWor1sjA7ewy/uUc68pxnz2Ffm/o199n2RBy/sl6polLXAYng41wJjx2vEnc3/3cUekh12u/9kd16wiMy0s2W3yztA3hWAYQOytCGIK++bawAAAABJRU5ErkJggg=="/>
 <mask id="astronomie--vznik-a-zanik-hvezd-p1-mask-67">
-<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-source-1747"/>
+<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-source-1671"/>
 </mask>
 <image id="astronomie--vznik-a-zanik-hvezd-p1-source-1755" x="0" y="0" width="31" height="36" xlink:href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAB8AAAAkCAAAAABUeL6LAAAAAmJLR0QA/4ePzL8AAACNSURBVDiNlZNBEsAgCAMj4/+/TA/WCppo9aSsCeBIARx6FdtAAKjjagz7zBMNGqPYv6jtcePcHABgpL0gB+kvYthin/3k+xTBk/vKJ6z9cxol57WH4JX/Kk97guOB4Yv8TO5DT93P/p0LeecKv1yMkE/5yT+1rXubP4Udv/rbycd8cIzKW1vmWz3Bqb4H1zIgSHK7Y9gAAAAASUVORK5CYII="/>
 <mask id="astronomie--vznik-a-zanik-hvezd-p1-mask-68">
@@ -2831,261 +2831,263 @@
 <use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-1-0" x="64.585448" y="98.867724"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-2-0" x="74.535347" y="98.867724"/>
-<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-2-1" x="83.488299" y="98.867724"/>
+<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-2-0" x="74.534959" y="98.867724"/>
+<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-2-1" x="83.487912" y="98.867724"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-2-2" x="89.208005" y="98.867724"/>
-<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-2-3" x="94.451825" y="98.867724"/>
-<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-2-4" x="99.536307" y="98.867724"/>
-<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-2-5" x="105.891909" y="98.867724"/>
+<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-2-2" x="89.207617" y="98.867724"/>
+<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-2-3" x="94.451438" y="98.867724"/>
+<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-2-4" x="99.535919" y="98.867724"/>
+<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-2-5" x="105.891521" y="98.867724"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-0" x="114.769413" y="98.867724"/>
+<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-0" x="114.766338" y="98.867724"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-1" x="125.81987" y="98.867724"/>
-<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-2" x="130.794132" y="98.867724"/>
-<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-3" x="136.32069" y="98.867724"/>
-<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-4" x="140.216716" y="98.867724"/>
+<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-1" x="125.826746" y="98.867724"/>
+<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-2" x="130.801008" y="98.867724"/>
+<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-3" x="136.327566" y="98.867724"/>
+<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-4" x="140.223592" y="98.867724"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-5" x="146.30406" y="98.867724"/>
+<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-5" x="146.300986" y="98.867724"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-1" x="151.275258" y="98.867724"/>
-<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-6" x="156.249519" y="98.867724"/>
-<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-7" x="161.776078" y="98.867724"/>
-<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-8" x="164.539956" y="98.867724"/>
+<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-1" x="151.272183" y="98.867724"/>
+<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-6" x="156.246445" y="98.867724"/>
+<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-7" x="161.773003" y="98.867724"/>
+<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-8" x="164.536881" y="98.867724"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-9" x="172.275437" y="98.867724"/>
-<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-10" x="176.697402" y="98.867724"/>
-<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-11" x="182.22396" y="98.867724"/>
+<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-9" x="172.272362" y="98.867724"/>
+<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-10" x="176.694328" y="98.867724"/>
+<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-11" x="182.220886" y="98.867724"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-12" x="186.919608" y="98.867724"/>
+<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-12" x="186.916534" y="98.867724"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-13" x="191.890805" y="98.867724"/>
-<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-10" x="196.312771" y="98.867724"/>
-<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-1" x="201.839329" y="98.867724"/>
+<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-13" x="191.897681" y="98.867724"/>
+<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-10" x="196.319647" y="98.867724"/>
+<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-1" x="201.846205" y="98.867724"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-14" x="210.137057" y="98.867724"/>
-<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-7" x="215.663615" y="98.867724"/>
-<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-15" x="218.427493" y="98.867724"/>
-<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-16" x="223.677304" y="98.867724"/>
+<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-14" x="210.133983" y="98.867724"/>
+<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-7" x="215.660541" y="98.867724"/>
+<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-15" x="218.424419" y="98.867724"/>
+<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-16" x="223.67423" y="98.867724"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-6" x="228.925249" y="98.867724"/>
+<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-6" x="228.922174" y="98.867724"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-17" x="237.765323" y="98.867724"/>
-<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-14" x="241.633793" y="98.867724"/>
-<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-7" x="247.160352" y="98.867724"/>
-<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-11" x="249.92423" y="98.867724"/>
-<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-18" x="254.898492" y="98.867724"/>
-<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-19" x="259.320457" y="98.867724"/>
+<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-17" x="237.762248" y="98.867724"/>
+<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-14" x="241.630719" y="98.867724"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-15" x="267.332279" y="98.867724"/>
-<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-20" x="272.58209" y="98.867724"/>
-<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-21" x="276.450561" y="98.867724"/>
+<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-7" x="247.167228" y="98.867724"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-12" x="282.537906" y="98.867724"/>
+<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-11" x="249.921155" y="98.867724"/>
+<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-18" x="254.895417" y="98.867724"/>
+<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-19" x="259.317383" y="98.867724"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-22" x="291.101232" y="98.867724"/>
-<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-8" x="294.14066" y="98.867724"/>
-<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-22" x="298.562625" y="98.867724"/>
-<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-4" x="301.602052" y="98.867724"/>
-<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-9" x="304.365931" y="98.867724"/>
+<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-15" x="267.339155" y="98.867724"/>
+<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-20" x="272.588966" y="98.867724"/>
+<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-21" x="276.457437" y="98.867724"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-23" x="312.101412" y="98.867724"/>
-<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-8" x="316.523377" y="98.867724"/>
-<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-16" x="320.945343" y="98.867724"/>
+<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-12" x="282.534831" y="98.867724"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-24" x="326.193287" y="98.867724"/>
-<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-25" x="330.061758" y="98.867724"/>
-<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-6" x="333.957784" y="98.867724"/>
+<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-22" x="291.098158" y="98.867724"/>
+<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-8" x="294.137585" y="98.867724"/>
+<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-22" x="298.559551" y="98.867724"/>
+<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-4" x="301.598978" y="98.867724"/>
+<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-9" x="304.362856" y="98.867724"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-14" x="342.797858" y="98.867724"/>
-<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-25" x="348.324416" y="98.867724"/>
+<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-23" x="312.098337" y="98.867724"/>
+<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-8" x="316.520303" y="98.867724"/>
+<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-16" x="320.942268" y="98.867724"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-1" x="352.230392" y="98.867724"/>
+<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-24" x="326.190212" y="98.867724"/>
+<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-25" x="330.058683" y="98.867724"/>
+<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-6" x="333.954709" y="98.867724"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-2" x="357.194703" y="98.867724"/>
+<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-14" x="342.804734" y="98.867724"/>
+<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-25" x="348.331292" y="98.867724"/>
+<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-1" x="352.227318" y="98.867724"/>
+<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-2" x="357.20158" y="98.867724"/>
+<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-4" x="362.728138" y="98.867724"/>
+<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-10" x="365.492016" y="98.867724"/>
+<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-26" x="371.018574" y="98.867724"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-4" x="362.731212" y="98.867724"/>
+<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-22" x="379.306352" y="98.867724"/>
+<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-11" x="382.345779" y="98.867724"/>
+<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-27" x="387.320041" y="98.867724"/>
+<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-8" x="392.846599" y="98.867724"/>
+<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-25" x="397.268564" y="98.867724"/>
+<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-16" x="401.16459" y="98.867724"/>
+<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-26" x="406.691148" y="98.867724"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-10" x="365.48514" y="98.867724"/>
-<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-26" x="371.011698" y="98.867724"/>
+<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-2-6" x="414.978926" y="98.867724"/>
+<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-2-7" x="418.474806" y="98.867724"/>
+<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-2-3" x="424.830408" y="98.867724"/>
+<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-2-8" x="429.91489" y="98.867724"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-22" x="379.309426" y="98.867724"/>
-<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-11" x="382.348853" y="98.867724"/>
-<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-27" x="387.323115" y="98.867724"/>
-<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-8" x="392.849673" y="98.867724"/>
-<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-25" x="397.271639" y="98.867724"/>
-<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-16" x="401.167665" y="98.867724"/>
-<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-26" x="406.694223" y="98.867724"/>
-</g>
-<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-2-6" x="414.981282" y="98.867724"/>
-<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-2-7" x="418.477163" y="98.867724"/>
-<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-2-3" x="424.832764" y="98.867724"/>
-<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-2-8" x="429.917246" y="98.867724"/>
-</g>
-<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-28" x="435.160739" y="98.867724"/>
+<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-28" x="435.158711" y="98.867724"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
 <use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-1-0" x="64.585448" y="110.808202"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-29" x="74.535347" y="110.808202"/>
-<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-12" x="81.99674" y="110.808202"/>
+<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-29" x="74.534959" y="110.808202"/>
+<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-12" x="81.996352" y="110.808202"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-30" x="86.967937" y="110.808202"/>
-<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-18" x="91.389902" y="110.808202"/>
-<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-27" x="95.811867" y="110.808202"/>
-<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-15" x="101.338426" y="110.808202"/>
+<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-30" x="86.967549" y="110.808202"/>
+<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-18" x="91.389514" y="110.808202"/>
+<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-27" x="95.81148" y="110.808202"/>
+<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-15" x="101.338038" y="110.808202"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-19" x="109.901752" y="110.808202"/>
-<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-11" x="118.192189" y="110.808202"/>
+<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-19" x="109.901365" y="110.808202"/>
+<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-11" x="118.191801" y="110.808202"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-22" x="123.723678" y="110.808202"/>
-<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-4" x="126.763106" y="110.808202"/>
+<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-22" x="123.723291" y="110.808202"/>
+<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-4" x="126.762718" y="110.808202"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-25" x="132.8405" y="110.808202"/>
-<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-31" x="136.736526" y="110.808202"/>
-<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-18" x="142.263084" y="110.808202"/>
-<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-16" x="146.685049" y="110.808202"/>
-<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-30" x="152.211607" y="110.808202"/>
+<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-25" x="132.840112" y="110.808202"/>
+<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-31" x="136.736138" y="110.808202"/>
+<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-18" x="142.262696" y="110.808202"/>
+<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-16" x="146.684661" y="110.808202"/>
+<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-30" x="152.211219" y="110.808202"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-27" x="159.947088" y="110.808202"/>
-<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-7" x="165.473647" y="110.808202"/>
-<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-1" x="168.237525" y="110.808202"/>
-<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-6" x="173.211787" y="110.808202"/>
-<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-10" x="178.738345" y="110.808202"/>
-<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-32" x="184.264903" y="110.808202"/>
+<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-27" x="159.946701" y="110.808202"/>
+<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-7" x="165.473259" y="110.808202"/>
+<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-1" x="168.237137" y="110.808202"/>
+<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-6" x="173.211399" y="110.808202"/>
+<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-10" x="178.737957" y="110.808202"/>
+<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-32" x="184.264515" y="110.808202"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-9" x="192.83818" y="110.808202"/>
-<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-33" x="197.260146" y="110.808202"/>
-<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-12" x="200.024024" y="110.808202"/>
+<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-9" x="192.837792" y="110.808202"/>
+<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-33" x="197.259758" y="110.808202"/>
+<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-12" x="200.023636" y="110.808202"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-1" x="204.995221" y="110.808202"/>
-<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-24" x="209.969483" y="110.808202"/>
+<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-1" x="204.994833" y="110.808202"/>
+<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-24" x="209.969095" y="110.808202"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-34" x="217.151469" y="110.808202"/>
+<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-34" x="217.151082" y="110.808202"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-2-9" x="225.441808" y="110.808202"/>
-<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-2-10" x="234.97581" y="110.808202"/>
-<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-2-11" x="238.15421" y="110.808202"/>
-<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-2-10" x="241.33261" y="110.808202"/>
-<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-2-12" x="244.51101" y="110.808202"/>
-<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-2-13" x="250.23165" y="110.808202"/>
+<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-2-9" x="225.438859" y="110.808202"/>
+<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-2-10" x="234.972861" y="110.808202"/>
+<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-2-11" x="238.151261" y="110.808202"/>
+<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-2-10" x="241.329661" y="110.808202"/>
+<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-2-12" x="244.508061" y="110.808202"/>
+<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-2-13" x="250.228701" y="110.808202"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-2-14" x="256.268836" y="110.808202"/>
+<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-2-14" x="256.265887" y="110.808202"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-2-5" x="266.117998" y="110.808202"/>
-<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-2-15" x="271.6793" y="110.808202"/>
+<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-2-5" x="266.115049" y="110.808202"/>
+<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-2-15" x="271.676351" y="110.808202"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-2-16" x="280.574822" y="110.808202"/>
-<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-2-10" x="286.930424" y="110.808202"/>
-<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-2-11" x="290.108823" y="110.808202"/>
-<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-2-10" x="293.287223" y="110.808202"/>
-<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-2-12" x="296.465623" y="110.808202"/>
-<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-2-13" x="302.186264" y="110.808202"/>
+<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-2-16" x="280.581823" y="110.808202"/>
+<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-2-10" x="286.937425" y="110.808202"/>
+<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-2-11" x="290.115825" y="110.808202"/>
+<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-2-10" x="293.294225" y="110.808202"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-2-14" x="308.22345" y="110.808202"/>
+<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-2-12" x="296.462674" y="110.808202"/>
+<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-2-13" x="302.183315" y="110.808202"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-2-11" x="318.072612" y="110.808202"/>
-<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-2-8" x="321.251012" y="110.808202"/>
-<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-2-17" x="326.494833" y="110.808202"/>
+<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-2-14" x="308.230451" y="110.808202"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-28" x="330.947488" y="110.808202"/>
+<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-2-11" x="318.079613" y="110.808202"/>
+<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-2-8" x="321.258013" y="110.808202"/>
+<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-2-17" x="326.501834" y="110.808202"/>
+</g>
+<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
+<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-28" x="330.951354" y="110.808202"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
 <use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-1-0" x="64.585448" y="122.748679"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-35" x="74.535347" y="122.748679"/>
-<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-1" x="82.134514" y="122.748679"/>
-<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-2" x="87.108776" y="122.748679"/>
-<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-11" x="92.635334" y="122.748679"/>
+<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-35" x="74.534959" y="122.748679"/>
+<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-1" x="82.134126" y="122.748679"/>
+<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-2" x="87.108388" y="122.748679"/>
+<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-11" x="92.634946" y="122.748679"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-9" x="100.923112" y="122.748679"/>
-<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-33" x="105.345077" y="122.748679"/>
-<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-12" x="108.108955" y="122.748679"/>
+<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-9" x="100.922724" y="122.748679"/>
+<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-33" x="105.344689" y="122.748679"/>
+<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-12" x="108.108568" y="122.748679"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-1" x="113.080152" y="122.748679"/>
-<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-24" x="118.054414" y="122.748679"/>
-<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-11" x="121.922885" y="122.748679"/>
+<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-1" x="113.079765" y="122.748679"/>
+<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-24" x="118.054026" y="122.748679"/>
+<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-11" x="121.922497" y="122.748679"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-18" x="130.220613" y="122.748679"/>
-<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-26" x="134.642579" y="122.748679"/>
+<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-18" x="130.220225" y="122.748679"/>
+<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-26" x="134.642191" y="122.748679"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-12" x="139.338226" y="122.748679"/>
-<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-33" x="144.588037" y="122.748679"/>
-<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-36" x="147.351916" y="122.748679"/>
-<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-4" x="151.275496" y="122.748679"/>
+<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-12" x="139.337839" y="122.748679"/>
+<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-33" x="144.58765" y="122.748679"/>
+<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-36" x="147.351528" y="122.748679"/>
+<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-4" x="151.275109" y="122.748679"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-10" x="157.35289" y="122.748679"/>
-<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-7" x="162.879448" y="122.748679"/>
-<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-11" x="165.643327" y="122.748679"/>
+<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-10" x="157.352502" y="122.748679"/>
+<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-7" x="162.879061" y="122.748679"/>
+<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-11" x="165.642939" y="122.748679"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-12" x="170.338974" y="122.748679"/>
-<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-16" x="175.588785" y="122.748679"/>
-<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-30" x="181.115344" y="122.748679"/>
+<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-12" x="170.338587" y="122.748679"/>
+<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-16" x="175.588398" y="122.748679"/>
+<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-30" x="181.114956" y="122.748679"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-16" x="188.850825" y="122.748679"/>
-<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-11" x="194.377383" y="122.748679"/>
+<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-16" x="188.850437" y="122.748679"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-2-18" x="202.672501" y="122.748679"/>
-<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-2-9" x="209.028103" y="122.748679"/>
-<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-2-12" x="218.562105" y="122.748679"/>
-<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-2-17" x="224.282745" y="122.748679"/>
-<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-2-13" x="228.732266" y="122.748679"/>
-<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-2-12" x="235.087868" y="122.748679"/>
-<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-2-19" x="240.808508" y="122.748679"/>
-<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-2-17" x="245.321525" y="122.748679"/>
-<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-2-10" x="249.771045" y="122.748679"/>
+<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-11" x="194.386946" y="122.748679"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-28" x="252.946356" y="122.748679"/>
+<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-2-18" x="202.674723" y="122.748679"/>
+<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-2-9" x="209.030325" y="122.748679"/>
+<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-2-12" x="218.564327" y="122.748679"/>
+<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-2-17" x="224.284968" y="122.748679"/>
+<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-2-13" x="228.734488" y="122.748679"/>
+<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-2-12" x="235.09009" y="122.748679"/>
+<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-2-19" x="240.81073" y="122.748679"/>
+<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-2-17" x="245.323747" y="122.748679"/>
+</g>
+<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
+<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-2-10" x="249.763317" y="122.748679"/>
+</g>
+<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
+<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-28" x="252.941717" y="122.748679"/>
 </g>
 <g fill="rgb(16.471863%, 42.74292%, 67.059326%)" fill-opacity="1">
 <use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-4-0" x="56.624131" y="151.86227"/>
@@ -3489,365 +3491,379 @@
 <use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-1-0" x="64.585448" y="395.459996"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-29" x="74.535347" y="395.459996"/>
-<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-19" x="81.99674" y="395.459996"/>
-<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-1" x="90.287176" y="395.459996"/>
-<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-24" x="95.261438" y="395.459996"/>
-<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-16" x="99.129909" y="395.459996"/>
-<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-30" x="104.656467" y="395.459996"/>
-<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-22" x="109.078432" y="395.459996"/>
-<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-37" x="112.11786" y="395.459996"/>
-<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-4" x="116.04144" y="395.459996"/>
+<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-29" x="74.534959" y="395.459996"/>
+<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-19" x="81.996352" y="395.459996"/>
+<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-1" x="90.286788" y="395.459996"/>
+<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-24" x="95.26105" y="395.459996"/>
+<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-16" x="99.129521" y="395.459996"/>
+<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-30" x="104.656079" y="395.459996"/>
+<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-22" x="109.078045" y="395.459996"/>
+<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-37" x="112.117472" y="395.459996"/>
+<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-4" x="116.041053" y="395.459996"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-10" x="122.118834" y="395.459996"/>
+<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-10" x="122.118446" y="395.459996"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-12" x="127.366779" y="395.459996"/>
+<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-12" x="127.366391" y="395.459996"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-30" x="132.347926" y="395.459996"/>
-<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-18" x="136.769892" y="395.459996"/>
-<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-27" x="141.191857" y="395.459996"/>
-<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-15" x="146.718415" y="395.459996"/>
+<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-30" x="132.347538" y="395.459996"/>
+<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-18" x="136.769504" y="395.459996"/>
+<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-27" x="141.191469" y="395.459996"/>
+<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-15" x="146.718027" y="395.459996"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-5" x="155.281742" y="395.459996"/>
+<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-5" x="155.281354" y="395.459996"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-1" x="160.252939" y="395.459996"/>
-<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-16" x="165.227201" y="395.459996"/>
-<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-38" x="170.753759" y="395.459996"/>
-<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-4" x="175.175724" y="395.459996"/>
+<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-1" x="160.252551" y="395.459996"/>
+<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-16" x="165.226813" y="395.459996"/>
+<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-38" x="170.753371" y="395.459996"/>
+<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-4" x="175.175336" y="395.459996"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-2-19" x="181.418351" y="395.459996"/>
-<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-2-20" x="185.931368" y="395.459996"/>
-<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-2-21" x="192.28697" y="395.459996"/>
+<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-2-19" x="181.421889" y="395.459996"/>
+<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-2-20" x="185.934905" y="395.459996"/>
+<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-2-21" x="192.290507" y="395.459996"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-2-8" x="198.960987" y="395.459996"/>
-<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-2-22" x="204.204808" y="395.459996"/>
-<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-2-13" x="208.916699" y="395.459996"/>
-<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-2-12" x="215.272301" y="395.459996"/>
+<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-2-8" x="198.964525" y="395.459996"/>
+<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-2-22" x="204.208346" y="395.459996"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-2-1" x="220.674526" y="395.459996"/>
+<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-2-13" x="208.910286" y="395.459996"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-2-12" x="226.394231" y="395.459996"/>
-<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-2-20" x="232.114872" y="395.459996"/>
+<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-2-12" x="215.275839" y="395.459996"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-34" x="241.784931" y="395.459996"/>
+<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-2-1" x="220.678063" y="395.459996"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-12" x="250.072708" y="395.459996"/>
-<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-32" x="255.322519" y="395.459996"/>
-<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-2" x="260.57233" y="395.459996"/>
-<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-6" x="266.098889" y="395.459996"/>
-<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-23" x="271.625447" y="395.459996"/>
+<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-2-12" x="226.397769" y="395.459996"/>
+<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-2-20" x="232.118409" y="395.459996"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-10" x="275.778749" y="395.459996"/>
-<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-8" x="281.305307" y="395.459996"/>
-<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-19" x="285.727272" y="395.459996"/>
-<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-21" x="294.017709" y="395.459996"/>
+<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-34" x="241.787527" y="395.459996"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-5" x="300.095103" y="395.459996"/>
-<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-24" x="305.344914" y="395.459996"/>
-<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-8" x="309.213385" y="395.459996"/>
-<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-25" x="313.63535" y="395.459996"/>
-<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-32" x="317.531376" y="395.459996"/>
+<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-12" x="250.075305" y="395.459996"/>
+<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-32" x="255.325115" y="395.459996"/>
+<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-2" x="260.574926" y="395.459996"/>
+<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-6" x="266.101485" y="395.459996"/>
+<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-23" x="271.628043" y="395.459996"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-14" x="326.094703" y="395.459996"/>
-<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-3" x="331.621261" y="395.459996"/>
-<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-8" x="335.517287" y="395.459996"/>
-<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-23" x="339.939252" y="395.459996"/>
+<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-10" x="275.771394" y="395.459996"/>
+<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-8" x="281.297953" y="395.459996"/>
+<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-19" x="285.719918" y="395.459996"/>
+<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-21" x="294.010354" y="395.459996"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-10" x="344.082603" y="395.459996"/>
-<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-1" x="349.609162" y="395.459996"/>
+<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-5" x="300.087748" y="395.459996"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-27" x="354.862037" y="395.459996"/>
-<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-16" x="360.388596" y="395.459996"/>
-<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-30" x="365.915154" y="395.459996"/>
+<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-24" x="305.34751" y="395.459996"/>
+<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-8" x="309.215981" y="395.459996"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-14" x="373.650635" y="395.459996"/>
-<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-3" x="379.177193" y="395.459996"/>
-<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-8" x="383.073219" y="395.459996"/>
-<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-18" x="387.495184" y="395.459996"/>
-<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-26" x="391.91715" y="395.459996"/>
-<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-3" x="396.891412" y="395.459996"/>
-<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-4" x="400.787438" y="395.459996"/>
+<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-25" x="313.627995" y="395.459996"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-23" x="406.864831" y="395.459996"/>
-<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-8" x="411.286797" y="395.459996"/>
-<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-7" x="415.708762" y="395.459996"/>
-<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-1" x="418.47264" y="395.459996"/>
-<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-6" x="423.446902" y="395.459996"/>
+<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-32" x="317.533972" y="395.459996"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-39" x="432.286976" y="395.459996"/>
-<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-11" x="437.261238" y="395.459996"/>
-<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-7" x="442.2355" y="395.459996"/>
-<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-11" x="444.999378" y="395.459996"/>
-<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-40" x="449.97364" y="395.459996"/>
-<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-33" x="455.223451" y="395.459996"/>
-<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-33" x="457.987329" y="395.459996"/>
-<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-28" x="460.751207" y="395.459996"/>
+<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-14" x="326.097299" y="395.459996"/>
+<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-3" x="331.623857" y="395.459996"/>
+<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-8" x="335.519883" y="395.459996"/>
+<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-23" x="339.941848" y="395.459996"/>
+</g>
+<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
+<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-10" x="344.0852" y="395.459996"/>
+<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-1" x="349.611758" y="395.459996"/>
+</g>
+<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
+<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-27" x="354.864633" y="395.459996"/>
+<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-16" x="360.391192" y="395.459996"/>
+<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-30" x="365.91775" y="395.459996"/>
+</g>
+<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
+<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-14" x="373.653231" y="395.459996"/>
+<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-3" x="379.179789" y="395.459996"/>
+<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-8" x="383.075815" y="395.459996"/>
+<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-18" x="387.497781" y="395.459996"/>
+<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-26" x="391.919746" y="395.459996"/>
+<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-3" x="396.894008" y="395.459996"/>
+<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-4" x="400.790034" y="395.459996"/>
+</g>
+<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
+<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-23" x="406.867427" y="395.459996"/>
+<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-8" x="411.289393" y="395.459996"/>
+<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-7" x="415.711358" y="395.459996"/>
+<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-1" x="418.475236" y="395.459996"/>
+<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-6" x="423.449498" y="395.459996"/>
+</g>
+<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
+<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-39" x="432.289572" y="395.459996"/>
+<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-11" x="437.263834" y="395.459996"/>
+<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-7" x="442.238096" y="395.459996"/>
+<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-11" x="445.001974" y="395.459996"/>
+<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-40" x="449.976236" y="395.459996"/>
+<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-33" x="455.226047" y="395.459996"/>
+<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-33" x="457.989925" y="395.459996"/>
+<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-28" x="460.753803" y="395.459996"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
 <use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-1-0" x="64.585448" y="407.400473"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-41" x="74.535347" y="407.400473"/>
+<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-41" x="74.534959" y="407.400473"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-1" x="81.026857" y="407.400473"/>
+<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-1" x="81.026469" y="407.400473"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-36" x="89.314634" y="407.400473"/>
-<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-6" x="93.238215" y="407.400473"/>
-<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-14" x="98.764773" y="407.400473"/>
+<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-36" x="89.314246" y="407.400473"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-8" x="104.569945" y="407.400473"/>
-<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-25" x="108.991911" y="407.400473"/>
-<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-16" x="112.887937" y="407.400473"/>
-<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-1" x="118.414495" y="407.400473"/>
+<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-6" x="93.247778" y="407.400473"/>
+<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-14" x="98.774336" y="407.400473"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-12" x="123.110143" y="407.400473"/>
+<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-8" x="104.569558" y="407.400473"/>
+<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-25" x="108.991523" y="407.400473"/>
+<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-16" x="112.887549" y="407.400473"/>
+<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-1" x="118.414107" y="407.400473"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-30" x="128.09129" y="407.400473"/>
+<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-12" x="123.119705" y="407.400473"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-18" x="135.826771" y="407.400473"/>
-<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-31" x="140.248737" y="407.400473"/>
-<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-36" x="145.775295" y="407.400473"/>
-<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-24" x="149.698876" y="407.400473"/>
-<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-11" x="153.567347" y="407.400473"/>
-<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-16" x="158.541609" y="407.400473"/>
-<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-8" x="164.068167" y="407.400473"/>
+<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-30" x="128.090902" y="407.400473"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-2-13" x="171.805043" y="407.400473"/>
-<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-2-8" x="178.160645" y="407.400473"/>
-<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-2-20" x="183.404466" y="407.400473"/>
-<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-2-17" x="189.760068" y="407.400473"/>
-<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-2-22" x="194.209588" y="407.400473"/>
-<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-2-12" x="198.921479" y="407.400473"/>
-<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-2-13" x="204.64212" y="407.400473"/>
-<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-2-12" x="210.997722" y="407.400473"/>
+<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-18" x="135.826384" y="407.400473"/>
+<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-31" x="140.248349" y="407.400473"/>
+<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-36" x="145.774907" y="407.400473"/>
+<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-24" x="149.698488" y="407.400473"/>
+<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-11" x="153.566959" y="407.400473"/>
+<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-16" x="158.541221" y="407.400473"/>
+<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-8" x="164.067779" y="407.400473"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-2-1" x="216.399947" y="407.400473"/>
+<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-2-13" x="171.80326" y="407.400473"/>
+<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-2-8" x="178.158862" y="407.400473"/>
+<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-2-20" x="183.402683" y="407.400473"/>
+<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-2-17" x="189.758285" y="407.400473"/>
+<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-2-22" x="194.207805" y="407.400473"/>
+<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-2-12" x="198.919696" y="407.400473"/>
+<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-2-13" x="204.640337" y="407.400473"/>
+<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-2-12" x="210.995938" y="407.400473"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-2-23" x="221.801236" y="407.400473"/>
+<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-2-1" x="216.398163" y="407.400473"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-2-18" x="231.173578" y="407.400473"/>
+<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-2-23" x="221.799453" y="407.400473"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-2-1" x="237.210764" y="407.400473"/>
+<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-2-18" x="231.171795" y="407.400473"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-2-2" x="242.930469" y="407.400473"/>
-<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-2-3" x="248.17429" y="407.400473"/>
-<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-2-4" x="253.258771" y="407.400473"/>
-<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-2-5" x="259.614373" y="407.400473"/>
+<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-2-1" x="237.218931" y="407.400473"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-17" x="268.495444" y="407.400473"/>
-<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-16" x="272.363915" y="407.400473"/>
-<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-8" x="277.890474" y="407.400473"/>
-<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-2" x="282.312439" y="407.400473"/>
+<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-2-2" x="242.938636" y="407.400473"/>
+<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-2-3" x="248.182457" y="407.400473"/>
+<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-2-4" x="253.266939" y="407.400473"/>
+<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-2-5" x="259.62254" y="407.400473"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-1" x="288.117611" y="407.400473"/>
+<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-17" x="268.497358" y="407.400473"/>
+<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-16" x="272.365829" y="407.400473"/>
+<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-8" x="277.892387" y="407.400473"/>
+<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-2" x="282.314352" y="407.400473"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-2-24" x="296.405499" y="407.400473"/>
-<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-2-8" x="301.48998" y="407.400473"/>
-<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-2-22" x="306.733801" y="407.400473"/>
-<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-2-13" x="311.445692" y="407.400473"/>
-<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-2-23" x="317.801294" y="407.400473"/>
+<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-1" x="288.119524" y="407.400473"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-2-4" x="327.173636" y="407.400473"/>
-<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-2-25" x="333.529238" y="407.400473"/>
-<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-2-22" x="336.707638" y="407.400473"/>
-<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-2-5" x="341.419529" y="407.400473"/>
+<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-2-24" x="296.407302" y="407.400473"/>
+<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-2-8" x="301.491783" y="407.400473"/>
+<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-2-22" x="306.735604" y="407.400473"/>
+<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-2-13" x="311.447495" y="407.400473"/>
+<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-2-23" x="317.803097" y="407.400473"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-21" x="346.981986" y="407.400473"/>
+<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-2-4" x="327.175439" y="407.400473"/>
+<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-2-25" x="333.531041" y="407.400473"/>
+<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-2-22" x="336.709441" y="407.400473"/>
+<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-2-5" x="341.421332" y="407.400473"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-14" x="353.05938" y="407.400473"/>
+<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-21" x="346.982633" y="407.400473"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-1" x="358.864552" y="407.400473"/>
-<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-5" x="363.838814" y="407.400473"/>
-<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-6" x="369.088625" y="407.400473"/>
-<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-27" x="374.615183" y="407.400473"/>
+<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-14" x="353.060027" y="407.400473"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-22" x="383.455257" y="407.400473"/>
-<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-8" x="386.494684" y="407.400473"/>
+<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-1" x="358.865199" y="407.400473"/>
+<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-5" x="363.839461" y="407.400473"/>
+<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-6" x="369.089272" y="407.400473"/>
+<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-27" x="374.61583" y="407.400473"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-10" x="394.240116" y="407.400473"/>
+<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-22" x="383.455904" y="407.400473"/>
+<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-8" x="386.495332" y="407.400473"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-12" x="399.48806" y="407.400473"/>
+<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-10" x="394.230813" y="407.400473"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-30" x="404.459257" y="407.400473"/>
-<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-18" x="408.881222" y="407.400473"/>
-<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-27" x="413.303188" y="407.400473"/>
-<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-11" x="418.829746" y="407.400473"/>
+<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-12" x="399.488707" y="407.400473"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-12" x="427.117524" y="407.400473"/>
+<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-30" x="404.459905" y="407.400473"/>
+<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-18" x="408.88187" y="407.400473"/>
+<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-27" x="413.303835" y="407.400473"/>
+<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-11" x="418.830394" y="407.400473"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-8" x="432.088721" y="407.400473"/>
-<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-7" x="436.510686" y="407.400473"/>
-<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-19" x="439.274564" y="407.400473"/>
-<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-33" x="447.565" y="407.400473"/>
+<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-12" x="427.118171" y="407.400473"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-10" x="453.652345" y="407.400473"/>
-<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-19" x="459.178903" y="407.400473"/>
-<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-1" x="467.469339" y="407.400473"/>
-<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-24" x="472.443601" y="407.400473"/>
-<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-16" x="476.312072" y="407.400473"/>
-<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-26" x="481.83863" y="407.400473"/>
-<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-20" x="486.812892" y="407.400473"/>
-<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-28" x="490.681363" y="407.400473"/>
+<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-8" x="432.089368" y="407.400473"/>
+<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-7" x="436.511334" y="407.400473"/>
+<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-19" x="439.275212" y="407.400473"/>
+<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-33" x="447.565648" y="407.400473"/>
+</g>
+<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
+<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-10" x="453.643042" y="407.400473"/>
+<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-19" x="459.1696" y="407.400473"/>
+<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-1" x="467.460036" y="407.400473"/>
+<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-24" x="472.434298" y="407.400473"/>
+<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-16" x="476.302769" y="407.400473"/>
+<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-26" x="481.829327" y="407.400473"/>
+<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-20" x="486.803589" y="407.400473"/>
+<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-28" x="490.67206" y="407.400473"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
 <use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-1-0" x="64.585448" y="419.34195"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-41" x="74.535347" y="419.34195"/>
-<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-3" x="81.305471" y="419.34195"/>
-<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-33" x="85.201496" y="419.34195"/>
+<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-41" x="74.534959" y="419.34195"/>
+<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-3" x="81.305083" y="419.34195"/>
+<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-33" x="85.201109" y="419.34195"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-36" x="91.27889" y="419.34195"/>
-<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-6" x="95.202471" y="419.34195"/>
-<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-14" x="100.729029" y="419.34195"/>
+<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-36" x="91.278503" y="419.34195"/>
+<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-6" x="95.202083" y="419.34195"/>
+<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-14" x="100.728642" y="419.34195"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-8" x="106.534201" y="419.34195"/>
-<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-25" x="110.956167" y="419.34195"/>
-<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-16" x="114.852193" y="419.34195"/>
-<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-1" x="120.378751" y="419.34195"/>
+<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-8" x="106.533814" y="419.34195"/>
+<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-25" x="110.955779" y="419.34195"/>
+<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-16" x="114.851805" y="419.34195"/>
+<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-1" x="120.378363" y="419.34195"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-12" x="125.074399" y="419.34195"/>
+<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-12" x="125.074011" y="419.34195"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-30" x="130.055546" y="419.34195"/>
+<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-30" x="130.055159" y="419.34195"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-12" x="137.791028" y="419.34195"/>
-<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-18" x="143.040838" y="419.34195"/>
-<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-16" x="147.462804" y="419.34195"/>
-<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-33" x="152.989362" y="419.34195"/>
-<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-5" x="155.75324" y="419.34195"/>
+<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-12" x="137.79064" y="419.34195"/>
+<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-18" x="143.040451" y="419.34195"/>
+<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-16" x="147.462416" y="419.34195"/>
+<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-33" x="152.988974" y="419.34195"/>
+<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-5" x="155.752852" y="419.34195"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-11" x="160.445823" y="419.34195"/>
+<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-11" x="160.445436" y="419.34195"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-22" x="165.977313" y="419.34195"/>
-<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-4" x="169.01674" y="419.34195"/>
+<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-22" x="165.976925" y="419.34195"/>
+<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-4" x="169.016353" y="419.34195"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-24" x="175.094134" y="419.34195"/>
-<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-30" x="178.962605" y="419.34195"/>
-<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-9" x="183.384571" y="419.34195"/>
-<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-5" x="187.806536" y="419.34195"/>
+<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-24" x="175.093746" y="419.34195"/>
+<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-30" x="178.962217" y="419.34195"/>
+<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-9" x="183.384183" y="419.34195"/>
+<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-5" x="187.806148" y="419.34195"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-13" x="192.777733" y="419.34195"/>
+<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-13" x="192.777345" y="419.34195"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-14" x="200.513214" y="419.34195"/>
-<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-25" x="206.039772" y="419.34195"/>
-<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-12" x="209.935798" y="419.34195"/>
-<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-5" x="215.185609" y="419.34195"/>
+<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-14" x="200.512826" y="419.34195"/>
+<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-25" x="206.039385" y="419.34195"/>
+<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-12" x="209.93541" y="419.34195"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-15" x="220.445371" y="419.34195"/>
+<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-5" x="215.195172" y="419.34195"/>
+<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-15" x="220.444983" y="419.34195"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-17" x="229.008697" y="419.34195"/>
-<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-18" x="232.877168" y="419.34195"/>
-<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-7" x="237.299134" y="419.34195"/>
-<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-11" x="240.063012" y="419.34195"/>
-<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-24" x="245.037274" y="419.34195"/>
-<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-1" x="248.905745" y="419.34195"/>
-<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-21" x="253.880006" y="419.34195"/>
+<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-17" x="229.00831" y="419.34195"/>
+<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-18" x="232.876781" y="419.34195"/>
+<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-7" x="237.298746" y="419.34195"/>
+<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-11" x="240.062624" y="419.34195"/>
+<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-24" x="245.036886" y="419.34195"/>
+<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-1" x="248.905357" y="419.34195"/>
+<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-21" x="253.879619" y="419.34195"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-6" x="259.9574" y="419.34195"/>
-<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-25" x="265.483959" y="419.34195"/>
-<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-11" x="269.379984" y="419.34195"/>
-<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-16" x="274.354246" y="419.34195"/>
-<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-20" x="279.880804" y="419.34195"/>
+<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-6" x="259.957013" y="419.34195"/>
+<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-25" x="265.483571" y="419.34195"/>
+<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-11" x="269.379597" y="419.34195"/>
+<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-16" x="274.353858" y="419.34195"/>
+<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-20" x="279.880417" y="419.34195"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-11" x="287.062791" y="419.34195"/>
+<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-11" x="287.062403" y="419.34195"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-25" x="295.350569" y="419.34195"/>
+<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-25" x="295.360131" y="419.34195"/>
+<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-1" x="299.256157" y="419.34195"/>
+<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-18" x="304.230419" y="419.34195"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-1" x="299.256545" y="419.34195"/>
-<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-18" x="304.230807" y="419.34195"/>
+<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-37" x="308.642434" y="419.34195"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-37" x="308.642822" y="419.34195"/>
-<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-33" x="312.566403" y="419.34195"/>
-<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-3" x="315.330281" y="419.34195"/>
-<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-6" x="319.226306" y="419.34195"/>
-<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-22" x="324.752865" y="419.34195"/>
+<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-33" x="312.575965" y="419.34195"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-4" x="327.802243" y="419.34195"/>
+<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-3" x="315.329893" y="419.34195"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-36" x="333.879636" y="419.34195"/>
-<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-8" x="337.803217" y="419.34195"/>
+<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-6" x="319.235869" y="419.34195"/>
+<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-22" x="324.762427" y="419.34195"/>
+<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-4" x="327.801855" y="419.34195"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-14" x="345.538698" y="419.34195"/>
+<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-36" x="333.879249" y="419.34195"/>
+<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-8" x="337.802829" y="419.34195"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-1" x="351.34387" y="419.34195"/>
+<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-14" x="345.538311" y="419.34195"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-12" x="359.631648" y="419.34195"/>
+<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-1" x="351.343483" y="419.34195"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-8" x="364.602845" y="419.34195"/>
-<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-36" x="369.02481" y="419.34195"/>
-<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-19" x="372.948391" y="419.34195"/>
-<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-4" x="381.238828" y="419.34195"/>
-<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-25" x="384.002706" y="419.34195"/>
-<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-6" x="387.898732" y="419.34195"/>
-<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-28" x="393.42529" y="419.34195"/>
+<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-12" x="359.63126" y="419.34195"/>
+</g>
+<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
+<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-8" x="364.602457" y="419.34195"/>
+<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-36" x="369.024423" y="419.34195"/>
+<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-19" x="372.948003" y="419.34195"/>
+<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-4" x="381.23844" y="419.34195"/>
+<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-25" x="384.002318" y="419.34195"/>
+<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-6" x="387.898344" y="419.34195"/>
+<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-28" x="393.424902" y="419.34195"/>
 </g>
 <g fill="rgb(16.471863%, 42.74292%, 67.059326%)" fill-opacity="1">
 <use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-4-22" x="56.624131" y="448.017074"/>
@@ -3977,10 +3993,10 @@
 <use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-43" x="294.848394" y="494.595423"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-1-1" x="303.134315" y="494.595423"/>
+<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-1-1" x="303.136171" y="494.595423"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-44" x="306.450282" y="494.595423"/>
+<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-44" x="306.452346" y="494.595423"/>
 </g>
 <path fill="none" stroke-width="0.398" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M -0.00136398 0.00176213 L -0.00136398 15.540169 " transform="matrix(0.998785, 0, 0, -0.998785, 342.278706, 499.25176)"/>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
@@ -4009,10 +4025,10 @@
 <use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-43" x="294.848394" y="510.118543"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-1-1" x="303.134315" y="510.118543"/>
+<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-1-1" x="303.136171" y="510.118543"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-44" x="306.450282" y="510.118543"/>
+<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-44" x="306.452346" y="510.118543"/>
 </g>
 <path fill="none" stroke-width="0.398" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M -0.00136398 0.00144436 L -0.00136398 15.543762 " transform="matrix(0.998785, 0, 0, -0.998785, 342.278706, 514.77488)"/>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
@@ -4042,10 +4058,10 @@
 <use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-2-33" x="292.196233" y="525.640665"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-7-0" x="301.725029" y="525.640665"/>
+<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-7-0" x="301.727914" y="525.640665"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-2-34" x="305.538391" y="525.640665"/>
+<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-2-34" x="305.541275" y="525.640665"/>
 </g>
 <path fill="none" stroke-width="0.398" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M -0.00136398 0.0011266 L -0.00136398 15.543444 " transform="matrix(0.998785, 0, 0, -0.998785, 342.278706, 530.298)"/>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
@@ -4082,10 +4098,10 @@
 <use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-43" x="292.362106" y="541.163785"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-1-1" x="300.64734" y="541.163785"/>
+<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-1-1" x="300.649884" y="541.163785"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-44" x="303.963307" y="541.163785"/>
+<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-44" x="303.966058" y="541.163785"/>
 </g>
 <path fill="none" stroke-width="0.398" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M -0.00136398 0.000808832 L -0.00136398 15.543127 " transform="matrix(0.998785, 0, 0, -0.998785, 342.278706, 545.82112)"/>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
@@ -4122,10 +4138,10 @@
 <use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-43" x="292.362106" y="556.686905"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-1-1" x="300.64734" y="556.686905"/>
+<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-1-1" x="300.649884" y="556.686905"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-44" x="303.963307" y="556.686905"/>
+<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-44" x="303.966058" y="556.686905"/>
 </g>
 <path fill="none" stroke-width="0.398" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M -0.00136398 -0.000508934 L -0.00136398 15.541809 " transform="matrix(0.998785, 0, 0, -0.998785, 342.278706, 561.343242)"/>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
@@ -4146,130 +4162,132 @@
 <use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-1-0" x="64.585448" y="581.557656"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-51" x="74.535347" y="581.557656"/>
-<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-10" x="80.614202" y="581.557656"/>
-<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-11" x="86.14076" y="581.557656"/>
+<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-51" x="74.534959" y="581.557656"/>
+<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-10" x="80.613814" y="581.557656"/>
+<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-11" x="86.140372" y="581.557656"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-12" x="90.836408" y="581.557656"/>
+<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-12" x="90.83602" y="581.557656"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-30" x="95.817555" y="581.557656"/>
+<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-30" x="95.817167" y="581.557656"/>
+<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-22" x="100.239133" y="581.557656"/>
+<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-37" x="103.27856" y="581.557656"/>
+<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-4" x="107.202141" y="581.557656"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-22" x="100.22957" y="581.557656"/>
+<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-10" x="113.279535" y="581.557656"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-37" x="103.278948" y="581.557656"/>
-<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-4" x="107.202529" y="581.557656"/>
+<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-12" x="118.527479" y="581.557656"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-10" x="113.279923" y="581.557656"/>
+<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-30" x="123.498676" y="581.557656"/>
+<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-18" x="127.920641" y="581.557656"/>
+<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-27" x="132.342607" y="581.557656"/>
+<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-11" x="137.869165" y="581.557656"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-12" x="118.527867" y="581.557656"/>
+<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-0" x="146.156943" y="581.557656"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-30" x="123.499064" y="581.557656"/>
-<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-18" x="127.921029" y="581.557656"/>
-<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-27" x="132.342995" y="581.557656"/>
-<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-11" x="137.869553" y="581.557656"/>
+<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-19" x="157.217351" y="581.557656"/>
+<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-1" x="165.507787" y="581.557656"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-0" x="146.15733" y="581.557656"/>
+<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-27" x="170.750712" y="581.557656"/>
+<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-3" x="176.277271" y="581.557656"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-19" x="157.217739" y="581.557656"/>
-<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-1" x="165.508175" y="581.557656"/>
+<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-8" x="180.183247" y="581.557656"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-27" x="170.7511" y="581.557656"/>
-<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-3" x="176.277658" y="581.557656"/>
-<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-8" x="180.173684" y="581.557656"/>
-<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-22" x="184.59565" y="581.557656"/>
-<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-37" x="187.635077" y="581.557656"/>
-<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-4" x="191.558658" y="581.557656"/>
+<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-22" x="184.595262" y="581.557656"/>
+<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-37" x="187.634689" y="581.557656"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-11" x="197.646002" y="581.557656"/>
+<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-4" x="191.56822" y="581.557656"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-5" x="205.93378" y="581.557656"/>
-<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-25" x="211.183591" y="581.557656"/>
-<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-11" x="215.079616" y="581.557656"/>
-<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-24" x="220.053878" y="581.557656"/>
-<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-37" x="223.922349" y="581.557656"/>
-<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-4" x="227.84593" y="581.557656"/>
+<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-11" x="197.645614" y="581.557656"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-9" x="233.923324" y="581.557656"/>
-<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-33" x="238.345289" y="581.557656"/>
-<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-12" x="241.109167" y="581.557656"/>
+<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-5" x="205.933392" y="581.557656"/>
+<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-25" x="211.183203" y="581.557656"/>
+<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-11" x="215.079229" y="581.557656"/>
+<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-24" x="220.05349" y="581.557656"/>
+<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-37" x="223.921961" y="581.557656"/>
+<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-4" x="227.845542" y="581.557656"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-1" x="246.080364" y="581.557656"/>
-<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-24" x="251.054626" y="581.557656"/>
-<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-28" x="254.923097" y="581.557656"/>
+<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-9" x="233.922936" y="581.557656"/>
+<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-33" x="238.344901" y="581.557656"/>
+<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-12" x="241.10878" y="581.557656"/>
+</g>
+<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
+<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-1" x="246.079977" y="581.557656"/>
+<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-24" x="251.054238" y="581.557656"/>
+<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-28" x="254.922709" y="581.557656"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
 <use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-1-0" x="64.585448" y="593.498134"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-44" x="74.535347" y="593.498134"/>
-<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-10" x="81.719992" y="593.498134"/>
-<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-7" x="87.246551" y="593.498134"/>
-<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-11" x="90.010429" y="593.498134"/>
-<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-27" x="94.984691" y="593.498134"/>
-<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-16" x="100.511249" y="593.498134"/>
-<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-30" x="106.037807" y="593.498134"/>
-<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-22" x="110.459772" y="593.498134"/>
-<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-37" x="113.4992" y="593.498134"/>
-<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-4" x="117.42278" y="593.498134"/>
+<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-44" x="74.534959" y="593.498134"/>
+<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-10" x="81.719605" y="593.498134"/>
+<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-7" x="87.246163" y="593.498134"/>
+<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-11" x="90.010041" y="593.498134"/>
+<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-27" x="94.984303" y="593.498134"/>
+<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-16" x="100.510861" y="593.498134"/>
+<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-30" x="106.037419" y="593.498134"/>
+<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-22" x="110.459385" y="593.498134"/>
+<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-37" x="113.498812" y="593.498134"/>
+<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-4" x="117.422393" y="593.498134"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-10" x="123.500174" y="593.498134"/>
+<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-10" x="123.499787" y="593.498134"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-12" x="128.748119" y="593.498134"/>
+<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-12" x="128.747731" y="593.498134"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-30" x="133.729266" y="593.498134"/>
-<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-18" x="138.151232" y="593.498134"/>
-<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-27" x="142.573197" y="593.498134"/>
-<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-11" x="148.099755" y="593.498134"/>
+<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-30" x="133.728878" y="593.498134"/>
+<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-18" x="138.150844" y="593.498134"/>
+<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-27" x="142.572809" y="593.498134"/>
+<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-11" x="148.099367" y="593.498134"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-0" x="156.387533" y="593.498134"/>
+<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-0" x="156.387145" y="593.498134"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-38" x="167.43799" y="593.498134"/>
-<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-8" x="171.859956" y="593.498134"/>
-<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-25" x="176.281921" y="593.498134"/>
-<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-12" x="180.177947" y="593.498134"/>
+<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-38" x="167.437603" y="593.498134"/>
+<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-8" x="171.859568" y="593.498134"/>
+<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-25" x="176.281533" y="593.498134"/>
+<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-12" x="180.177559" y="593.498134"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-8" x="185.149144" y="593.498134"/>
-<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-16" x="189.571109" y="593.498134"/>
-<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-30" x="195.097668" y="593.498134"/>
-<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-22" x="199.519633" y="593.498134"/>
-<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-37" x="202.55906" y="593.498134"/>
-<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-4" x="206.482641" y="593.498134"/>
-<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-21" x="209.246519" y="593.498134"/>
+<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-8" x="185.148756" y="593.498134"/>
+<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-16" x="189.570722" y="593.498134"/>
+<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-30" x="195.09728" y="593.498134"/>
+<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-22" x="199.519245" y="593.498134"/>
+<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-37" x="202.558673" y="593.498134"/>
+<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-4" x="206.482253" y="593.498134"/>
+<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-21" x="209.246131" y="593.498134"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-9" x="215.323913" y="593.498134"/>
-<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-33" x="219.745879" y="593.498134"/>
-<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-22" x="222.509757" y="593.498134"/>
-<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-8" x="225.549184" y="593.498134"/>
+<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-9" x="215.323525" y="593.498134"/>
+<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-33" x="219.745491" y="593.498134"/>
+<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-22" x="222.509369" y="593.498134"/>
+<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-8" x="225.548796" y="593.498134"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-27" x="233.294616" y="593.498134"/>
-<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-13" x="238.821174" y="593.498134"/>
-<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-7" x="243.243139" y="593.498134"/>
+<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-27" x="233.294228" y="593.498134"/>
+<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-13" x="238.820786" y="593.498134"/>
+<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-7" x="243.242751" y="593.498134"/>
+<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-8" x="246.00663" y="593.498134"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-8" x="245.997067" y="593.498134"/>
-<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-28" x="250.419032" y="593.498134"/>
+<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-28" x="250.418644" y="593.498134"/>
 </g>
 <g fill="rgb(16.471863%, 42.74292%, 67.059326%)" fill-opacity="1">
 <use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-4-27" x="56.624131" y="617.91244"/>
@@ -4399,24 +4417,24 @@
 <use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-5" x="336.161012" y="664.490789"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-8-0" x="344.729725" y="664.490789"/>
+<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-8-0" x="344.734289" y="664.490789"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-38" x="357.996589" y="664.490789"/>
-<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-8" x="362.418555" y="664.490789"/>
-<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-25" x="366.84052" y="664.490789"/>
-<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-16" x="370.736546" y="664.490789"/>
-<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-32" x="376.263104" y="664.490789"/>
+<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-38" x="357.998302" y="664.490789"/>
+<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-8" x="362.420268" y="664.490789"/>
+<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-25" x="366.842233" y="664.490789"/>
+<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-16" x="370.738259" y="664.490789"/>
+<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-32" x="376.264817" y="664.490789"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-24" x="384.826431" y="664.490789"/>
-<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-25" x="388.694902" y="664.490789"/>
-<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-14" x="392.590928" y="664.490789"/>
-<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-11" x="398.117486" y="664.490789"/>
-<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-36" x="403.091748" y="664.490789"/>
-<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-7" x="407.015329" y="664.490789"/>
-<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-4" x="409.779207" y="664.490789"/>
-<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-5" x="412.543085" y="664.490789"/>
+<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-24" x="384.828144" y="664.490789"/>
+<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-25" x="388.696615" y="664.490789"/>
+<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-14" x="392.592641" y="664.490789"/>
+<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-11" x="398.119199" y="664.490789"/>
+<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-36" x="403.093461" y="664.490789"/>
+<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-7" x="407.017042" y="664.490789"/>
+<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-4" x="409.78092" y="664.490789"/>
+<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-5" x="412.544798" y="664.490789"/>
 </g>
 <path fill="none" stroke-width="0.398" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M 0.00100224 -0.000313082 L 0.00100224 15.542005 " transform="matrix(0.998785, 0, 0, -0.998785, 438.030249, 669.148125)"/>
 <path fill="none" stroke-width="0.398" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M 0.00180796 -0.000630847 L 0.00180796 15.541687 " transform="matrix(0.998785, 0, 0, -0.998785, 156.521632, 684.671245)"/>
@@ -4464,37 +4482,37 @@
 <use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-11" x="327.324759" y="680.013909"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-8-0" x="335.610816" y="680.013909"/>
+<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-8-0" x="335.612536" y="680.013909"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-16" x="348.876681" y="680.013909"/>
-<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-8" x="354.40324" y="680.013909"/>
-<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-6" x="358.825205" y="680.013909"/>
-<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-24" x="364.351763" y="680.013909"/>
-<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-25" x="368.220234" y="680.013909"/>
-<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-1" x="372.11626" y="680.013909"/>
-<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-16" x="377.090522" y="680.013909"/>
-<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-1" x="382.61708" y="680.013909"/>
+<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-16" x="348.87655" y="680.013909"/>
+<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-8" x="354.403108" y="680.013909"/>
+<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-6" x="358.825073" y="680.013909"/>
+<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-24" x="364.351632" y="680.013909"/>
+<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-25" x="368.220103" y="680.013909"/>
+<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-1" x="372.116128" y="680.013909"/>
+<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-16" x="377.09039" y="680.013909"/>
+<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-1" x="382.616948" y="680.013909"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-12" x="387.312728" y="680.013909"/>
+<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-12" x="387.312596" y="680.013909"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-26" x="392.015261" y="680.013909"/>
+<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-26" x="392.01513" y="680.013909"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-10" x="400.303039" y="680.013909"/>
+<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-10" x="400.302907" y="680.013909"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-12" x="405.550983" y="680.013909"/>
+<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-12" x="405.550852" y="680.013909"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-30" x="410.532131" y="680.013909"/>
+<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-30" x="410.531999" y="680.013909"/>
+<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-18" x="414.953965" y="680.013909"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-18" x="414.944146" y="680.013909"/>
-<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-27" x="419.366111" y="680.013909"/>
-<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-11" x="424.892669" y="680.013909"/>
+<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-27" x="419.36598" y="680.013909"/>
+<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-11" x="424.892538" y="680.013909"/>
 </g>
 <path fill="none" stroke-width="0.398" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M 0.00100224 -0.000630847 L 0.00100224 15.541687 " transform="matrix(0.998785, 0, 0, -0.998785, 438.030249, 684.671245)"/>
 <path fill="none" stroke-width="0.398" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M 0.00180796 -0.00194861 L 0.00180796 15.540369 " transform="matrix(0.998785, 0, 0, -0.998785, 156.521632, 700.193366)"/>
@@ -4545,20 +4563,20 @@
 <use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-11" x="327.324759" y="695.537029"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-8-0" x="335.610816" y="695.537029"/>
+<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-8-0" x="335.612536" y="695.537029"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-38" x="348.876681" y="695.537029"/>
-<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-8" x="353.298647" y="695.537029"/>
-<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-25" x="357.720612" y="695.537029"/>
-<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-16" x="361.616638" y="695.537029"/>
-<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-26" x="367.143196" y="695.537029"/>
+<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-38" x="348.87655" y="695.537029"/>
+<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-8" x="353.298515" y="695.537029"/>
+<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-25" x="357.720481" y="695.537029"/>
+<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-16" x="361.616506" y="695.537029"/>
+<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-26" x="367.143065" y="695.537029"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-27" x="375.430974" y="695.537029"/>
-<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-4" x="380.957532" y="695.537029"/>
-<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-25" x="383.72141" y="695.537029"/>
-<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-11" x="387.617436" y="695.537029"/>
+<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-27" x="375.430842" y="695.537029"/>
+<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-4" x="380.9574" y="695.537029"/>
+<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-25" x="383.721279" y="695.537029"/>
+<use xlink:href="#astronomie--vznik-a-zanik-hvezd-p1-glyph-3-11" x="387.617304" y="695.537029"/>
 </g>
 <path fill="none" stroke-width="0.398" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M 0.00100224 -0.00194861 L 0.00100224 15.540369 " transform="matrix(0.998785, 0, 0, -0.998785, 438.030249, 700.193366)"/>
 <path fill="none" stroke-width="0.398" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M 0.00134692 0.00150134 L 282.250463 0.00150134 " transform="matrix(0.998785, 0, 0, -0.998785, 156.322873, 700.392125)"/>

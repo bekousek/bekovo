@@ -689,13 +689,13 @@
 <mask id="elektricke-obvody--multimetr-p1-mask-53">
 <use xlink:href="#elektricke-obvody--multimetr-p1-source-1303"/>
 </mask>
-<image id="elektricke-obvody--multimetr-p1-source-1387" x="0" y="0" width="64" height="37" xlink:href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAEAAAAAlCAAAAADXO7DrAAAAAmJLR0QA/4ePzL8AAACGSURBVEiJ7ZY7DsAwCEMfvf+d6VIphpT0K7VDstmQJ8OSGAA4AIaqpke2uYrQl3oLuwN4Alm7vmP3AJeatBa2lDfhO6kTNhEWAJPtpcWN7AY4aBzd1x2JjGEL2/oEd04EFEnrAV5P8BRwY4K/jTABEzABE/ApIH4JrjxMmx2ed/FP29/vYAU6AyJI6PDDpQAAAABJRU5ErkJggg=="/>
+<image id="elektricke-obvody--multimetr-p1-source-1463" x="0" y="0" width="64" height="37" xlink:href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAEAAAAAlCAAAAADXO7DrAAAAAmJLR0QA/4ePzL8AAACGSURBVEiJ7ZY7DsAwCEMfvf+d6VIphpT0K7VDstmQJ8OSGAA4AIaqpke2uYrQl3oLuwN4Alm7vmP3AJeatBa2lDfhO6kTNhEWAJPtpcWN7AY4aBzd1x2JjGEL2/oEd04EFEnrAV5P8BRwY4K/jTABEzABE/ApIH4JrjxMmx2ed/FP29/vYAU6AyJI6PDDpQAAAABJRU5ErkJggg=="/>
 <mask id="elektricke-obvody--multimetr-p1-mask-54">
-<use xlink:href="#elektricke-obvody--multimetr-p1-source-1387"/>
+<use xlink:href="#elektricke-obvody--multimetr-p1-source-1463"/>
 </mask>
-<image id="elektricke-obvody--multimetr-p1-source-1395" x="0" y="0" width="32" height="55" xlink:href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACAAAAA3CAAAAABIwhcLAAAAAmJLR0QA/4ePzL8AAADTSURBVDiNvVXREsMgCAvc/v+X2UNrBUxqd7uNJyQREBQBAAhQCQAOzQgAeF0LYzCGOaaKarHMtwIfS1tNddE2wYpWAw97wUtm+ay2KJVhRGuJCAIpSJcQffmhrB1qVlUoUsnUoFyN0j/WW6N4YjjHJ8sFXrrJ959BvLvt4jKB0432YMPDpr27HGIQ5C3y3QV6csx7sa9DjAGiT7Hz8A/C/Uv9IISs177Uj6+ciuG3EyeOHPKLXVJwHb/8F9RFAKam/YWLaT9xOu1BBghJYv0OMmea3wUXOkiDDdlBAAAAAElFTkSuQmCC"/>
+<image id="elektricke-obvody--multimetr-p1-source-1471" x="0" y="0" width="32" height="55" xlink:href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACAAAAA3CAAAAABIwhcLAAAAAmJLR0QA/4ePzL8AAADTSURBVDiNvVXREsMgCAvc/v+X2UNrBUxqd7uNJyQREBQBAAhQCQAOzQgAeF0LYzCGOaaKarHMtwIfS1tNddE2wYpWAw97wUtm+ay2KJVhRGuJCAIpSJcQffmhrB1qVlUoUsnUoFyN0j/WW6N4YjjHJ8sFXrrJ959BvLvt4jKB0432YMPDpr27HGIQ5C3y3QV6csx7sa9DjAGiT7Hz8A/C/Uv9IISs177Uj6+ciuG3EyeOHPKLXVJwHb/8F9RFAKam/YWLaT9xOu1BBghJYv0OMmea3wUXOkiDDdlBAAAAAElFTkSuQmCC"/>
 <mask id="elektricke-obvody--multimetr-p1-mask-55">
-<use xlink:href="#elektricke-obvody--multimetr-p1-source-1395"/>
+<use xlink:href="#elektricke-obvody--multimetr-p1-source-1471"/>
 </mask>
 <image id="elektricke-obvody--multimetr-p1-source-1479" x="0" y="0" width="28" height="54" xlink:href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABwAAAA2CAAAAADxUaYYAAAAAmJLR0QA/4ePzL8AAACYSURBVDiN7ZTLDkMhCAXnGP//l+miGB7qpklv0qSskCGcCCiAcTRjcKMG0x3tiHfQllOYPBZ55aheJR9KABUvaq1YYl3ITTSYqNhgkdvh4cKFXvr8nKXGH3pr50RAPuwwv6kBprmxmIzN8IMtGwC6tHN0wStsg1TeoVLV2oJt42plvwL7hjyh+Yc/D+ubbEuk09+ycj7XfAF1wyhW/i/h1wAAAABJRU5ErkJggg=="/>
 <mask id="elektricke-obvody--multimetr-p1-mask-56">
@@ -1070,246 +1070,248 @@
 <use xlink:href="#elektricke-obvody--multimetr-p1-glyph-1-0" x="64.585448" y="98.273447"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-2-0" x="74.535347" y="98.273447"/>
-<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-2-1" x="85.395579" y="98.273447"/>
-<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-2-2" x="91.751181" y="98.273447"/>
-<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-2-3" x="94.929581" y="98.273447"/>
-<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-2-4" x="99.379101" y="98.273447"/>
-<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-2-5" x="102.557501" y="98.273447"/>
-<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-2-6" x="112.091503" y="98.273447"/>
-<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-2-3" x="117.335324" y="98.273447"/>
-<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-2-7" x="121.784844" y="98.273447"/>
+<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-2-0" x="74.534959" y="98.273447"/>
+<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-2-1" x="85.395191" y="98.273447"/>
+<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-2-2" x="91.750793" y="98.273447"/>
+<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-2-3" x="94.929193" y="98.273447"/>
+<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-2-4" x="99.378713" y="98.273447"/>
+<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-2-5" x="102.557113" y="98.273447"/>
+<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-2-6" x="112.091115" y="98.273447"/>
+<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-2-3" x="117.334936" y="98.273447"/>
+<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-2-7" x="121.784456" y="98.273447"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-0" x="129.809121" y="98.273447"/>
-<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-1" x="132.848548" y="98.273447"/>
+<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-0" x="129.809863" y="98.273447"/>
+<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-1" x="132.84929" y="98.273447"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-2" x="140.584029" y="98.273447"/>
-<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-3" x="146.110587" y="98.273447"/>
-<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-4" x="151.637146" y="98.273447"/>
-<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-5" x="154.401024" y="98.273447"/>
+<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-2" x="140.584771" y="98.273447"/>
+<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-3" x="146.11133" y="98.273447"/>
+<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-4" x="151.637888" y="98.273447"/>
+<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-5" x="154.401766" y="98.273447"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-1" x="159.372221" y="98.273447"/>
-<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-6" x="163.794186" y="98.273447"/>
-<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-7" x="167.690212" y="98.273447"/>
-<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-8" x="172.112177" y="98.273447"/>
-<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-9" x="177.086439" y="98.273447"/>
-<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-3" x="179.850317" y="98.273447"/>
-<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-10" x="185.376875" y="98.273447"/>
+<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-1" x="159.372963" y="98.273447"/>
+<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-6" x="163.794928" y="98.273447"/>
+<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-7" x="167.690954" y="98.273447"/>
+<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-8" x="172.11292" y="98.273447"/>
+<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-9" x="177.087181" y="98.273447"/>
+<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-3" x="179.851059" y="98.273447"/>
+<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-10" x="185.377618" y="98.273447"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-11" x="191.46422" y="98.273447"/>
-<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-12" x="199.754656" y="98.273447"/>
+<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-11" x="191.455012" y="98.273447"/>
+<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-12" x="199.745448" y="98.273447"/>
+<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-13" x="204.167413" y="98.273447"/>
+<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-4" x="208.063439" y="98.273447"/>
+<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-14" x="210.827317" y="98.273447"/>
+<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-10" x="215.249283" y="98.273447"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-13" x="204.166671" y="98.273447"/>
-<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-4" x="208.062697" y="98.273447"/>
-<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-14" x="210.826575" y="98.273447"/>
-<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-10" x="215.24854" y="98.273447"/>
+<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-15" x="221.336627" y="98.273447"/>
+<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-13" x="226.863185" y="98.273447"/>
+<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-10" x="230.759211" y="98.273447"/>
+<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-16" x="233.523089" y="98.273447"/>
+<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-17" x="237.44667" y="98.273447"/>
+<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-6" x="241.315141" y="98.273447"/>
+<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-18" x="245.211167" y="98.273447"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-15" x="221.335885" y="98.273447"/>
-<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-13" x="226.862443" y="98.273447"/>
-<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-10" x="230.758469" y="98.273447"/>
-<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-16" x="233.522347" y="98.273447"/>
-<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-17" x="237.445928" y="98.273447"/>
-<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-6" x="241.314399" y="98.273447"/>
-<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-18" x="245.210425" y="98.273447"/>
+<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-0" x="250.732706" y="98.273447"/>
+<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-19" x="253.772133" y="98.273447"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-0" x="250.731964" y="98.273447"/>
-<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-19" x="253.771391" y="98.273447"/>
+<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-20" x="259.849527" y="98.273447"/>
+<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-21" x="267.31092" y="98.273447"/>
+<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-22" x="272.285182" y="98.273447"/>
+<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-6" x="277.81174" y="98.273447"/>
+<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-21" x="281.707766" y="98.273447"/>
+<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-7" x="286.682028" y="98.273447"/>
+<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-2" x="291.103993" y="98.273447"/>
+<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-0" x="296.630551" y="98.273447"/>
+<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-1" x="299.669979" y="98.273447"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-20" x="259.848785" y="98.273447"/>
-<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-21" x="267.310178" y="98.273447"/>
-<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-22" x="272.28444" y="98.273447"/>
-<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-6" x="277.810998" y="98.273447"/>
-<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-21" x="281.707024" y="98.273447"/>
-<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-7" x="286.681285" y="98.273447"/>
-<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-2" x="291.103251" y="98.273447"/>
-<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-0" x="296.629809" y="98.273447"/>
-<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-1" x="299.669236" y="98.273447"/>
+<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-21" x="307.41541" y="98.273447"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-21" x="307.414668" y="98.273447"/>
-<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-11" x="312.38893" y="98.273447"/>
-<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-15" x="320.679366" y="98.273447"/>
+<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-11" x="312.379721" y="98.273447"/>
+<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-15" x="320.670158" y="98.273447"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-23" x="326.474588" y="98.273447"/>
-<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-6" x="330.896553" y="98.273447"/>
-<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-11" x="334.792579" y="98.273447"/>
-<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-1" x="343.083015" y="98.273447"/>
-<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-17" x="347.504981" y="98.273447"/>
-<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-6" x="351.373452" y="98.273447"/>
-<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-24" x="355.269478" y="98.273447"/>
+<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-23" x="326.47533" y="98.273447"/>
+<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-6" x="330.897295" y="98.273447"/>
+<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-11" x="334.793321" y="98.273447"/>
+<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-1" x="343.083758" y="98.273447"/>
+<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-17" x="347.505723" y="98.273447"/>
+<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-6" x="351.374194" y="98.273447"/>
+<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-24" x="355.27022" y="98.273447"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-5" x="361.346871" y="98.273447"/>
+<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-5" x="361.347614" y="98.273447"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-18" x="366.328019" y="98.273447"/>
-<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-9" x="371.302281" y="98.273447"/>
-<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-17" x="374.066159" y="98.273447"/>
-<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-11" x="377.93463" y="98.273447"/>
-<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-1" x="386.225066" y="98.273447"/>
-<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-17" x="390.647032" y="98.273447"/>
-<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-6" x="394.515502" y="98.273447"/>
+<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-18" x="366.328761" y="98.273447"/>
+<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-9" x="371.303023" y="98.273447"/>
+<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-17" x="374.066901" y="98.273447"/>
+<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-11" x="377.935372" y="98.273447"/>
+<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-1" x="386.225808" y="98.273447"/>
+<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-17" x="390.647774" y="98.273447"/>
+<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-6" x="394.516245" y="98.273447"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-4" x="401.725044" y="98.273447"/>
+<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-4" x="401.725786" y="98.273447"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-18" x="407.802438" y="98.273447"/>
-<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-22" x="412.7767" y="98.273447"/>
-<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-11" x="418.303258" y="98.273447"/>
-<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-11" x="426.593694" y="98.273447"/>
-<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-1" x="434.884131" y="98.273447"/>
-<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-17" x="439.306096" y="98.273447"/>
-<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-6" x="443.174567" y="98.273447"/>
-<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-19" x="447.070593" y="98.273447"/>
+<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-18" x="407.80318" y="98.273447"/>
+<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-22" x="412.777442" y="98.273447"/>
+<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-11" x="418.304" y="98.273447"/>
+<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-11" x="426.594437" y="98.273447"/>
+<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-1" x="434.884873" y="98.273447"/>
+<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-17" x="439.306838" y="98.273447"/>
+<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-6" x="443.175309" y="98.273447"/>
+<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-19" x="447.071335" y="98.273447"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
 <use xlink:href="#elektricke-obvody--multimetr-p1-glyph-1-0" x="64.585448" y="110.213924"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-25" x="74.535347" y="110.213924"/>
-<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-11" x="81.99674" y="110.213924"/>
-<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-10" x="90.287176" y="110.213924"/>
+<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-25" x="74.534959" y="110.213924"/>
+<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-11" x="81.996352" y="110.213924"/>
+<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-10" x="90.286788" y="110.213924"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-11" x="96.36457" y="110.213924"/>
-<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-12" x="104.655006" y="110.213924"/>
-<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-13" x="109.076972" y="110.213924"/>
-<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-4" x="112.972997" y="110.213924"/>
-<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-17" x="115.736876" y="110.213924"/>
+<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-11" x="96.364182" y="110.213924"/>
+<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-12" x="104.654618" y="110.213924"/>
+<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-13" x="109.076584" y="110.213924"/>
+<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-4" x="112.97261" y="110.213924"/>
+<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-17" x="115.736488" y="110.213924"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-2-8" x="122.921498" y="110.213924"/>
-<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-2-7" x="129.277099" y="110.213924"/>
-<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-2-9" x="133.988991" y="110.213924"/>
-<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-2-1" x="139.709631" y="110.213924"/>
-<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-2-10" x="146.065233" y="110.213924"/>
+<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-2-8" x="122.918474" y="110.213924"/>
+<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-2-7" x="129.274076" y="110.213924"/>
+<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-2-9" x="133.985967" y="110.213924"/>
+<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-2-1" x="139.706608" y="110.213924"/>
+<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-2-10" x="146.06221" y="110.213924"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-26" x="155.736587" y="110.213924"/>
-<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-27" x="159.605057" y="110.213924"/>
-<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-28" x="167.06645" y="110.213924"/>
-<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-24" x="170.934921" y="110.213924"/>
+<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-26" x="155.741278" y="110.213924"/>
+<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-27" x="159.609749" y="110.213924"/>
+<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-28" x="167.071142" y="110.213924"/>
+<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-24" x="170.939613" y="110.213924"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-2-11" x="177.014707" y="110.213924"/>
-<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-2-12" x="183.370309" y="110.213924"/>
-<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-2-8" x="188.93161" y="110.213924"/>
+<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-2-11" x="177.017006" y="110.213924"/>
+<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-2-12" x="183.372608" y="110.213924"/>
+<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-2-8" x="188.93391" y="110.213924"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-2-13" x="195.605628" y="110.213924"/>
-<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-2-3" x="200.849449" y="110.213924"/>
-<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-2-14" x="205.298969" y="110.213924"/>
+<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-2-13" x="195.607927" y="110.213924"/>
+<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-2-3" x="200.851748" y="110.213924"/>
+<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-2-14" x="205.301269" y="110.213924"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-26" x="212.060084" y="110.213924"/>
-<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-29" x="215.928554" y="110.213924"/>
-<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-28" x="223.389947" y="110.213924"/>
+<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-26" x="212.061848" y="110.213924"/>
+<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-29" x="215.930319" y="110.213924"/>
+<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-28" x="223.391711" y="110.213924"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-4" x="230.571934" y="110.213924"/>
+<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-4" x="230.573698" y="110.213924"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-2-6" x="236.653172" y="110.213924"/>
-<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-2-2" x="241.896993" y="110.213924"/>
-<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-2-6" x="245.075393" y="110.213924"/>
-<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-2-15" x="250.319214" y="110.213924"/>
-<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-2-3" x="256.357335" y="110.213924"/>
-<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-2-7" x="260.806855" y="110.213924"/>
-<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-2-4" x="265.518746" y="110.213924"/>
-<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-2-16" x="268.697146" y="110.213924"/>
+<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-2-6" x="236.651092" y="110.213924"/>
+<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-2-2" x="241.894913" y="110.213924"/>
+<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-2-6" x="245.073313" y="110.213924"/>
+<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-2-15" x="250.317133" y="110.213924"/>
+<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-2-3" x="256.355255" y="110.213924"/>
+<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-2-7" x="260.804775" y="110.213924"/>
+<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-2-4" x="265.516666" y="110.213924"/>
+<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-2-16" x="268.695066" y="110.213924"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-2-15" x="273.463212" y="110.213924"/>
-<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-2-17" x="279.501333" y="110.213924"/>
+<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-2-15" x="273.461132" y="110.213924"/>
+<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-2-17" x="279.499253" y="110.213924"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-2-9" x="289.350495" y="110.213924"/>
+<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-2-9" x="289.348415" y="110.213924"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-2-10" x="295.389552" y="110.213924"/>
-<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-2-8" x="301.745154" y="110.213924"/>
+<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-2-10" x="295.387471" y="110.213924"/>
+<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-2-8" x="301.743073" y="110.213924"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-2-9" x="308.419171" y="110.213924"/>
-<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-2-7" x="314.139812" y="110.213924"/>
+<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-2-9" x="308.417091" y="110.213924"/>
+<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-2-7" x="314.137732" y="110.213924"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-26" x="322.166168" y="110.213924"/>
+<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-26" x="322.163138" y="110.213924"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-4-0" x="326.034463" y="110.213924"/>
+<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-4-0" x="326.031609" y="110.213924"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-28" x="333.220723" y="110.213924"/>
-<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-19" x="337.089194" y="110.213924"/>
+<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-28" x="333.217859" y="110.213924"/>
+<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-19" x="337.08633" y="110.213924"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
 <use xlink:href="#elektricke-obvody--multimetr-p1-glyph-1-0" x="64.585448" y="122.155401"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-30" x="74.535347" y="122.155401"/>
+<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-30" x="74.534959" y="122.155401"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-18" x="81.026857" y="122.155401"/>
-<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-11" x="86.001118" y="122.155401"/>
-<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-18" x="94.291555" y="122.155401"/>
+<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-18" x="81.026469" y="122.155401"/>
+<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-11" x="86.000731" y="122.155401"/>
+<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-18" x="94.291167" y="122.155401"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-14" x="99.544431" y="122.155401"/>
-<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-10" x="103.966396" y="122.155401"/>
+<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-14" x="99.544043" y="122.155401"/>
+<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-10" x="103.966008" y="122.155401"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-15" x="110.04379" y="122.155401"/>
-<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-13" x="115.570348" y="122.155401"/>
-<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-1" x="119.466374" y="122.155401"/>
-<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-15" x="123.888339" y="122.155401"/>
-<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-10" x="129.414897" y="122.155401"/>
-<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-3" x="132.178776" y="122.155401"/>
-<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-21" x="137.705334" y="122.155401"/>
-<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-31" x="142.679596" y="122.155401"/>
-<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-1" x="147.101561" y="122.155401"/>
+<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-15" x="110.043402" y="122.155401"/>
+<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-13" x="115.56996" y="122.155401"/>
+<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-1" x="119.465986" y="122.155401"/>
+<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-15" x="123.887951" y="122.155401"/>
+<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-10" x="129.41451" y="122.155401"/>
+<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-3" x="132.178388" y="122.155401"/>
+<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-21" x="137.704946" y="122.155401"/>
+<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-31" x="142.679208" y="122.155401"/>
+<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-1" x="147.101173" y="122.155401"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-7" x="154.837042" y="122.155401"/>
-<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-5" x="159.259008" y="122.155401"/>
+<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-7" x="154.836654" y="122.155401"/>
+<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-5" x="159.25862" y="122.155401"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-18" x="164.230205" y="122.155401"/>
-<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-9" x="169.204466" y="122.155401"/>
-<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-10" x="171.968345" y="122.155401"/>
-<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-32" x="174.732223" y="122.155401"/>
-<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-24" x="178.655803" y="122.155401"/>
+<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-18" x="164.229817" y="122.155401"/>
+<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-9" x="169.204079" y="122.155401"/>
+<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-10" x="171.967957" y="122.155401"/>
+<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-32" x="174.731835" y="122.155401"/>
+<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-24" x="178.655416" y="122.155401"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-14" x="184.733197" y="122.155401"/>
-<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-18" x="189.155163" y="122.155401"/>
+<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-14" x="184.74276" y="122.155401"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-14" x="197.452891" y="122.155401"/>
+<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-18" x="189.154775" y="122.155401"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-22" x="201.596242" y="122.155401"/>
-<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-14" x="207.1228" y="122.155401"/>
-<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-1" x="211.544766" y="122.155401"/>
-<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-32" x="215.966731" y="122.155401"/>
+<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-14" x="197.452503" y="122.155401"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-11" x="223.203828" y="122.155401"/>
-<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-12" x="231.494264" y="122.155401"/>
-<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-13" x="235.91623" y="122.155401"/>
-<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-4" x="239.812255" y="122.155401"/>
-<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-17" x="242.576133" y="122.155401"/>
-<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-19" x="246.444604" y="122.155401"/>
+<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-22" x="201.595854" y="122.155401"/>
+<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-14" x="207.122413" y="122.155401"/>
+<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-1" x="211.544378" y="122.155401"/>
+<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-32" x="215.966343" y="122.155401"/>
+</g>
+<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
+<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-11" x="223.20344" y="122.155401"/>
+<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-12" x="231.493876" y="122.155401"/>
+<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-13" x="235.915842" y="122.155401"/>
+<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-4" x="239.811868" y="122.155401"/>
+<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-17" x="242.575746" y="122.155401"/>
+<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-19" x="246.444217" y="122.155401"/>
 </g>
 <g fill="rgb(16.471863%, 42.74292%, 67.059326%)" fill-opacity="1">
 <use xlink:href="#elektricke-obvody--multimetr-p1-glyph-5-0" x="56.624131" y="149.400264"/>
@@ -1347,7 +1349,7 @@
 <use xlink:href="#elektricke-obvody--multimetr-p1-glyph-6-0" x="328.036029" y="233.877519"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-7-0" x="333.908886" y="233.877519"/>
+<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-7-0" x="333.908622" y="233.877519"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
 <use xlink:href="#elektricke-obvody--multimetr-p1-glyph-6-0" x="339.417186" y="265.020642"/>
@@ -1367,7 +1369,7 @@
 <use xlink:href="#elektricke-obvody--multimetr-p1-glyph-9-0" x="243.790492" y="264.343465"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-6-4" x="248.628607" y="264.343465"/>
+<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-6-4" x="248.628609" y="264.343465"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
 <use xlink:href="#elektricke-obvody--multimetr-p1-glyph-6-6" x="255.765927" y="233.877519"/>
@@ -1385,7 +1387,7 @@
 <use xlink:href="#elektricke-obvody--multimetr-p1-glyph-10-3" x="292.453306" y="339.362224"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-11-0" x="297.330374" y="339.362224"/>
+<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-11-0" x="297.330155" y="339.362224"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
 <use xlink:href="#elektricke-obvody--multimetr-p1-glyph-10-4" x="330.227363" y="339.362224"/>
@@ -1476,7 +1478,7 @@
 <use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-29" x="137.841351" y="416.854974"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-4-1" x="145.302277" y="416.854974"/>
+<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-4-1" x="145.302744" y="416.854974"/>
 </g>
 <path fill="none" stroke-width="0.398" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M -0.000167235 0.000591983 L -0.000167235 15.54291 " transform="matrix(0.998785, 0, 0, -0.998785, 172.191573, 421.51231)"/>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
@@ -1525,7 +1527,7 @@
 <use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-29" x="137.841351" y="432.378095"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-12-0" x="145.302277" y="432.378095"/>
+<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-12-0" x="145.302744" y="432.378095"/>
 </g>
 <path fill="none" stroke-width="0.398" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M -0.000167235 0.000274217 L -0.000167235 15.542592 " transform="matrix(0.998785, 0, 0, -0.998785, 172.191573, 437.03543)"/>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
@@ -1671,10 +1673,10 @@
 <use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-26" x="328.341314" y="463.423336"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-4-0" x="332.212948" y="463.423336"/>
+<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-4-0" x="332.209785" y="463.423336"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-28" x="339.399208" y="463.423336"/>
+<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-28" x="339.396035" y="463.423336"/>
 </g>
 <path fill="none" stroke-width="0.398" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M 0.000553172 -0.00136131 L 0.000553172 15.540956 " transform="matrix(0.998785, 0, 0, -0.998785, 359.397885, 468.080672)"/>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
@@ -1802,37 +1804,37 @@
 <use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-21" x="244.500907" y="527.791049"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-2-25" x="252.785551" y="527.791049"/>
+<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-2-25" x="252.788684" y="527.791049"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-4-1" x="261.435032" y="527.791049"/>
+<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-4-1" x="261.438533" y="527.791049"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-26" x="272.490585" y="527.791049"/>
-<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-16" x="276.359056" y="527.791049"/>
-<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-17" x="280.282637" y="527.791049"/>
-<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-1" x="284.151108" y="527.791049"/>
-<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-0" x="288.573073" y="527.791049"/>
-<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-3" x="291.612501" y="527.791049"/>
-<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-18" x="297.139059" y="527.791049"/>
-<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-16" x="302.113321" y="527.791049"/>
-<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-11" x="306.036902" y="527.791049"/>
-<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-12" x="314.327338" y="527.791049"/>
-<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-6" x="318.749303" y="527.791049"/>
-<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-3" x="322.645329" y="527.791049"/>
-<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-23" x="328.171887" y="527.791049"/>
+<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-26" x="272.491546" y="527.791049"/>
+<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-16" x="276.360016" y="527.791049"/>
+<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-17" x="280.283597" y="527.791049"/>
+<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-1" x="284.152068" y="527.791049"/>
+<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-0" x="288.574034" y="527.791049"/>
+<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-3" x="291.613461" y="527.791049"/>
+<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-18" x="297.140019" y="527.791049"/>
+<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-16" x="302.114281" y="527.791049"/>
+<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-11" x="306.037862" y="527.791049"/>
+<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-12" x="314.328298" y="527.791049"/>
+<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-6" x="318.750263" y="527.791049"/>
+<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-3" x="322.646289" y="527.791049"/>
+<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-23" x="328.172847" y="527.791049"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-3" x="335.907368" y="527.791049"/>
-<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-21" x="341.433927" y="527.791049"/>
-<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-15" x="346.408188" y="527.791049"/>
+<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-3" x="335.908329" y="527.791049"/>
+<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-21" x="341.434887" y="527.791049"/>
+<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-15" x="346.409149" y="527.791049"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-12" x="352.213361" y="527.791049"/>
-<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-17" x="356.635326" y="527.791049"/>
-<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-10" x="360.503797" y="527.791049"/>
-<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-28" x="363.267675" y="527.791049"/>
-<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-19" x="367.136146" y="527.791049"/>
+<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-12" x="352.214321" y="527.791049"/>
+<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-17" x="356.636286" y="527.791049"/>
+<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-10" x="360.504757" y="527.791049"/>
+<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-28" x="363.268635" y="527.791049"/>
+<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-19" x="367.137106" y="527.791049"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
 <use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-39" x="71.121499" y="539.731527"/>
@@ -1874,36 +1876,40 @@
 <use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-18" x="172.011176" y="539.731527"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-2-26" x="180.302708" y="539.731527"/>
-<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-2-27" x="188.56559" y="539.731527"/>
-<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-2-0" x="197.15913" y="539.731527"/>
+<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-2-26" x="180.298954" y="539.731527"/>
+<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-2-27" x="188.561835" y="539.731527"/>
+<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-2-0" x="197.155376" y="539.731527"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-24" x="208.019997" y="539.731527"/>
+<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-24" x="208.015608" y="539.731527"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-31" x="214.097391" y="539.731527"/>
-<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-1" x="218.519357" y="539.731527"/>
-<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-6" x="222.941322" y="539.731527"/>
-<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-5" x="226.837348" y="539.731527"/>
+<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-31" x="214.102952" y="539.731527"/>
+<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-1" x="218.524917" y="539.731527"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-1" x="231.808545" y="539.731527"/>
-<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-3" x="236.23051" y="539.731527"/>
-<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-35" x="241.757068" y="539.731527"/>
+<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-6" x="222.936932" y="539.731527"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-33" x="250.330346" y="539.731527"/>
-<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-18" x="255.856904" y="539.731527"/>
+<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-5" x="226.842909" y="539.731527"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-2-25" x="264.143737" y="539.731527"/>
+<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-1" x="231.814106" y="539.731527"/>
+<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-3" x="236.236071" y="539.731527"/>
+<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-35" x="241.762629" y="539.731527"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-4-0" x="272.793217" y="539.731527"/>
+<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-33" x="250.325956" y="539.731527"/>
+<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-18" x="255.852514" y="539.731527"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-19" x="279.979477" y="539.731527"/>
+<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-2-25" x="264.140292" y="539.731527"/>
+</g>
+<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
+<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-4-0" x="272.79014" y="539.731527"/>
+</g>
+<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
+<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-19" x="279.97639" y="539.731527"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
 <use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-41" x="71.121499" y="551.673003"/>
@@ -1969,32 +1975,32 @@
 <use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-26" x="258.039307" y="551.673003"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-12-1" x="261.905459" y="551.673003"/>
+<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-12-1" x="261.907778" y="551.673003"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-28" x="269.644047" y="551.673003"/>
-<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-24" x="273.512518" y="551.673003"/>
+<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-28" x="269.647275" y="551.673003"/>
+<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-24" x="273.515746" y="551.673003"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-31" x="279.589912" y="551.673003"/>
-<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-1" x="284.011878" y="551.673003"/>
-<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-6" x="288.433843" y="551.673003"/>
-<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-5" x="292.329869" y="551.673003"/>
+<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-31" x="279.59314" y="551.673003"/>
+<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-1" x="284.015106" y="551.673003"/>
+<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-6" x="288.437071" y="551.673003"/>
+<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-5" x="292.333097" y="551.673003"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-1" x="297.301066" y="551.673003"/>
-<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-3" x="301.723031" y="551.673003"/>
-<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-35" x="307.24959" y="551.673003"/>
+<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-1" x="297.304294" y="551.673003"/>
+<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-3" x="301.726259" y="551.673003"/>
+<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-35" x="307.252817" y="551.673003"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-3" x="315.822867" y="551.673003"/>
-<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-21" x="321.349425" y="551.673003"/>
+<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-3" x="315.816144" y="551.673003"/>
+<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-21" x="321.342702" y="551.673003"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-26" x="329.637203" y="551.673003"/>
-<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-47" x="333.505674" y="551.673003"/>
-<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-28" x="341.242615" y="551.673003"/>
-<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-19" x="345.111086" y="551.673003"/>
+<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-26" x="329.64043" y="551.673003"/>
+<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-47" x="333.508901" y="551.673003"/>
+<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-28" x="341.245843" y="551.673003"/>
+<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-19" x="345.114314" y="551.673003"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
 <use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-48" x="71.121499" y="563.613481"/>
@@ -2071,372 +2077,370 @@
 <use xlink:href="#elektricke-obvody--multimetr-p1-glyph-1-0" x="64.585448" y="619.78716"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-29" x="74.535347" y="619.78716"/>
-<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-44" x="81.99674" y="619.78716"/>
-<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-33" x="86.418705" y="619.78716"/>
-<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-43" x="91.945263" y="619.78716"/>
+<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-29" x="74.534959" y="619.78716"/>
+<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-44" x="81.996352" y="619.78716"/>
+<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-33" x="86.418317" y="619.78716"/>
+<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-43" x="91.944875" y="619.78716"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-7" x="100.50859" y="619.78716"/>
-<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-21" x="104.930555" y="619.78716"/>
-<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-31" x="109.904817" y="619.78716"/>
-<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-3" x="114.326783" y="619.78716"/>
-<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-4" x="119.853341" y="619.78716"/>
+<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-7" x="100.508202" y="619.78716"/>
+<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-21" x="104.930168" y="619.78716"/>
+<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-31" x="109.904429" y="619.78716"/>
+<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-3" x="114.326395" y="619.78716"/>
+<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-4" x="119.852953" y="619.78716"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-11" x="125.930735" y="619.78716"/>
-<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-12" x="134.221171" y="619.78716"/>
-<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-13" x="138.643136" y="619.78716"/>
-<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-4" x="142.539162" y="619.78716"/>
-<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-17" x="145.30304" y="619.78716"/>
+<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-11" x="125.930347" y="619.78716"/>
+<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-12" x="134.220783" y="619.78716"/>
+<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-13" x="138.642749" y="619.78716"/>
+<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-4" x="142.538774" y="619.78716"/>
+<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-17" x="145.302653" y="619.78716"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-18" x="152.485027" y="619.78716"/>
+<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-18" x="152.484639" y="619.78716"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-33" x="157.737903" y="619.78716"/>
+<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-33" x="157.737515" y="619.78716"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-2-11" x="166.582395" y="619.78716"/>
-<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-2-6" x="172.937997" y="619.78716"/>
-<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-2-24" x="178.181818" y="619.78716"/>
-<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-2-28" x="181.677699" y="619.78716"/>
-<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-2-19" x="187.71582" y="619.78716"/>
-<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-2-29" x="193.753941" y="619.78716"/>
-<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-2-29" x="198.266958" y="619.78716"/>
-<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-2-14" x="202.779974" y="619.78716"/>
-<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-2-30" x="205.958374" y="619.78716"/>
-<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-2-9" x="212.313976" y="619.78716"/>
+<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-2-11" x="166.587539" y="619.78716"/>
+<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-2-6" x="172.943141" y="619.78716"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-2-7" x="221.845657" y="619.78716"/>
-<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-2-9" x="226.557548" y="619.78716"/>
-<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-2-31" x="232.278189" y="619.78716"/>
-<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-2-32" x="237.36267" y="619.78716"/>
-<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-2-12" x="241.875687" y="619.78716"/>
-<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-2-30" x="247.436988" y="619.78716"/>
+<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-2-24" x="178.177012" y="619.78716"/>
+<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-2-28" x="181.672892" y="619.78716"/>
+<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-2-19" x="187.711013" y="619.78716"/>
+<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-2-29" x="193.749135" y="619.78716"/>
+<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-2-29" x="198.262151" y="619.78716"/>
+<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-2-14" x="202.775168" y="619.78716"/>
+<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-2-30" x="205.953567" y="619.78716"/>
+<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-2-9" x="212.309169" y="619.78716"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-2-1" x="253.474174" y="619.78716"/>
+<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-2-7" x="221.840851" y="619.78716"/>
+<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-2-9" x="226.552742" y="619.78716"/>
+<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-2-31" x="232.273382" y="619.78716"/>
+<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-2-32" x="237.357864" y="619.78716"/>
+<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-2-12" x="241.87088" y="619.78716"/>
+<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-2-30" x="247.432182" y="619.78716"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-21" x="263.145951" y="619.78716"/>
+<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-2-1" x="253.469368" y="619.78716"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-15" x="271.433728" y="619.78716"/>
+<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-21" x="263.148436" y="619.78716"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-18" x="277.2389" y="619.78716"/>
-<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-16" x="282.213162" y="619.78716"/>
-<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-17" x="286.136743" y="619.78716"/>
-<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-2" x="290.005214" y="619.78716"/>
-<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-15" x="295.531772" y="619.78716"/>
-<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-3" x="301.05833" y="619.78716"/>
-<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-12" x="306.584889" y="619.78716"/>
+<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-15" x="271.436213" y="619.78716"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-15" x="314.32037" y="619.78716"/>
-<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-13" x="319.846928" y="619.78716"/>
-<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-1" x="323.742954" y="619.78716"/>
-<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-15" x="328.164919" y="619.78716"/>
-<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-10" x="333.691477" y="619.78716"/>
-<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-3" x="336.455356" y="619.78716"/>
-<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-1" x="341.981914" y="619.78716"/>
-<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-0" x="346.403879" y="619.78716"/>
+<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-18" x="277.241385" y="619.78716"/>
+<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-16" x="282.215647" y="619.78716"/>
+<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-17" x="286.139228" y="619.78716"/>
+<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-2" x="290.007699" y="619.78716"/>
+<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-15" x="295.534257" y="619.78716"/>
+<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-3" x="301.060815" y="619.78716"/>
+<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-12" x="306.587374" y="619.78716"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-33" x="352.756822" y="619.78716"/>
-<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-18" x="358.28338" y="619.78716"/>
-<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-9" x="363.257642" y="619.78716"/>
-<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-50" x="366.02152" y="619.78716"/>
-<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-19" x="371.548079" y="619.78716"/>
+<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-15" x="314.322855" y="619.78716"/>
+<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-13" x="319.849413" y="619.78716"/>
+<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-1" x="323.745439" y="619.78716"/>
+<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-15" x="328.167404" y="619.78716"/>
+<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-10" x="333.693962" y="619.78716"/>
+<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-3" x="336.45784" y="619.78716"/>
+<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-1" x="341.984399" y="619.78716"/>
+<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-0" x="346.406364" y="619.78716"/>
+</g>
+<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
+<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-33" x="352.759307" y="619.78716"/>
+<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-18" x="358.285865" y="619.78716"/>
+<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-9" x="363.260127" y="619.78716"/>
+<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-50" x="366.024005" y="619.78716"/>
+<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-19" x="371.550563" y="619.78716"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
 <use xlink:href="#elektricke-obvody--multimetr-p1-glyph-1-0" x="64.585448" y="631.727637"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-20" x="74.535347" y="631.727637"/>
-<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-4" x="81.99674" y="631.727637"/>
-<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-34" x="84.760618" y="631.727637"/>
-<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-33" x="90.010429" y="631.727637"/>
-<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-43" x="95.536987" y="631.727637"/>
+<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-20" x="74.534959" y="631.727637"/>
+<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-4" x="81.996352" y="631.727637"/>
+<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-34" x="84.76023" y="631.727637"/>
+<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-33" x="90.010041" y="631.727637"/>
+<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-43" x="95.536599" y="631.727637"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-3" x="104.100314" y="631.727637"/>
-<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-1" x="109.626872" y="631.727637"/>
-<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-11" x="114.048837" y="631.727637"/>
-<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-12" x="122.339274" y="631.727637"/>
-<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-13" x="126.761239" y="631.727637"/>
+<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-3" x="104.099926" y="631.727637"/>
+<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-1" x="109.626484" y="631.727637"/>
+<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-11" x="114.048449" y="631.727637"/>
+<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-12" x="122.338886" y="631.727637"/>
+<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-13" x="126.760851" y="631.727637"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-2-9" x="133.975054" y="631.727637"/>
+<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-2-9" x="133.970393" y="631.727637"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-2-10" x="140.01411" y="631.727637"/>
-<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-2-8" x="146.369712" y="631.727637"/>
+<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-2-10" x="140.009449" y="631.727637"/>
+<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-2-8" x="146.365051" y="631.727637"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-2-9" x="153.04373" y="631.727637"/>
-<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-2-7" x="158.764371" y="631.727637"/>
+<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-2-9" x="153.039069" y="631.727637"/>
+<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-2-7" x="158.75971" y="631.727637"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-5" x="166.790143" y="631.727637"/>
+<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-5" x="166.785117" y="631.727637"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-1" x="171.76134" y="631.727637"/>
+<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-1" x="171.766264" y="631.727637"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-7" x="179.496821" y="631.727637"/>
-<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-21" x="183.918786" y="631.727637"/>
-<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-15" x="188.893048" y="631.727637"/>
+<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-7" x="179.501745" y="631.727637"/>
+<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-21" x="183.923711" y="631.727637"/>
+<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-15" x="188.897972" y="631.727637"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-18" x="194.69822" y="631.727637"/>
+<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-18" x="194.703145" y="631.727637"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-0" x="200.22971" y="631.727637"/>
-<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-1" x="203.269137" y="631.727637"/>
-<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-3" x="207.691103" y="631.727637"/>
-<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-23" x="213.217661" y="631.727637"/>
-<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-11" x="217.639626" y="631.727637"/>
+<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-0" x="200.224684" y="631.727637"/>
+<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-1" x="203.264111" y="631.727637"/>
+<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-3" x="207.686076" y="631.727637"/>
+<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-23" x="213.212635" y="631.727637"/>
+<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-11" x="217.6346" y="631.727637"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-18" x="229.243578" y="631.727637"/>
-<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-36" x="234.21784" y="631.727637"/>
+<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-18" x="229.238552" y="631.727637"/>
+<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-36" x="234.212814" y="631.727637"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-5" x="239.465784" y="631.727637"/>
+<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-5" x="239.470709" y="631.727637"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-18" x="244.436981" y="631.727637"/>
+<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-18" x="244.441906" y="631.727637"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-33" x="249.689857" y="631.727637"/>
-<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-2" x="255.216415" y="631.727637"/>
+<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-33" x="249.694782" y="631.727637"/>
+<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-2" x="255.22134" y="631.727637"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-26" x="264.056489" y="631.727637"/>
-<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-11" x="267.92496" y="631.727637"/>
+<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-26" x="264.061414" y="631.727637"/>
+<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-11" x="267.929885" y="631.727637"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-2" x="275.946733" y="631.727637"/>
-<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-16" x="281.473291" y="631.727637"/>
-<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-10" x="285.396872" y="631.727637"/>
+<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-2" x="275.941707" y="631.727637"/>
+<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-16" x="281.468265" y="631.727637"/>
+<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-10" x="285.391846" y="631.727637"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-36" x="291.474266" y="631.727637"/>
+<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-36" x="291.46924" y="631.727637"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-35" x="296.72221" y="631.727637"/>
-<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-17" x="301.972021" y="631.727637"/>
+<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-35" x="296.727135" y="631.727637"/>
+<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-17" x="301.976946" y="631.727637"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-36" x="309.154008" y="631.727637"/>
+<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-36" x="309.158932" y="631.727637"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-1" x="314.95918" y="631.727637"/>
-<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-7" x="319.381146" y="631.727637"/>
+<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-1" x="314.964105" y="631.727637"/>
+<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-7" x="319.38607" y="631.727637"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-3" x="327.116627" y="631.727637"/>
-<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-21" x="332.643185" y="631.727637"/>
-<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-15" x="337.617447" y="631.727637"/>
+<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-3" x="327.121551" y="631.727637"/>
+<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-21" x="332.648109" y="631.727637"/>
+<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-15" x="337.622371" y="631.727637"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-12" x="343.422619" y="631.727637"/>
-<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-17" x="347.844584" y="631.727637"/>
-<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-10" x="351.713055" y="631.727637"/>
-<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-28" x="354.476933" y="631.727637"/>
-<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-19" x="358.345404" y="631.727637"/>
+<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-12" x="343.427543" y="631.727637"/>
+<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-17" x="347.849509" y="631.727637"/>
+<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-10" x="351.71798" y="631.727637"/>
+<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-28" x="354.481858" y="631.727637"/>
+<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-19" x="358.350329" y="631.727637"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
 <use xlink:href="#elektricke-obvody--multimetr-p1-glyph-1-0" x="64.585448" y="643.668115"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-30" x="74.535347" y="643.668115"/>
-<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-6" x="81.305471" y="643.668115"/>
-<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-18" x="85.201496" y="643.668115"/>
+<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-30" x="74.534959" y="643.668115"/>
+<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-6" x="81.305083" y="643.668115"/>
+<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-18" x="85.201109" y="643.668115"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-11" x="93.489274" y="643.668115"/>
-<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-12" x="101.77971" y="643.668115"/>
-<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-13" x="106.201676" y="643.668115"/>
-<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-1" x="110.097702" y="643.668115"/>
-<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-3" x="114.519667" y="643.668115"/>
-<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-10" x="120.046225" y="643.668115"/>
+<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-11" x="93.488886" y="643.668115"/>
+<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-12" x="101.779323" y="643.668115"/>
+<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-13" x="106.201288" y="643.668115"/>
+<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-1" x="110.097314" y="643.668115"/>
+<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-3" x="114.519279" y="643.668115"/>
+<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-10" x="120.045837" y="643.668115"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-2-8" x="126.289401" y="643.668115"/>
-<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-2-7" x="132.645003" y="643.668115"/>
-<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-2-9" x="137.356894" y="643.668115"/>
-<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-2-1" x="143.077535" y="643.668115"/>
-<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-2-10" x="149.433137" y="643.668115"/>
-<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-2-1" x="155.788739" y="643.668115"/>
+<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-2-8" x="126.29239" y="643.668115"/>
+<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-2-7" x="132.647992" y="643.668115"/>
+<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-2-9" x="137.359883" y="643.668115"/>
+<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-2-1" x="143.080523" y="643.668115"/>
+<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-2-10" x="149.436125" y="643.668115"/>
+<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-2-1" x="155.791727" y="643.668115"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-11" x="165.459761" y="643.668115"/>
+<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-11" x="165.460845" y="643.668115"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-2" x="173.471583" y="643.668115"/>
-<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-16" x="178.998141" y="643.668115"/>
-<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-10" x="182.921722" y="643.668115"/>
-<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-32" x="185.6856" y="643.668115"/>
+<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-2" x="173.472667" y="643.668115"/>
+<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-16" x="178.999225" y="643.668115"/>
+<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-10" x="182.922806" y="643.668115"/>
+<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-32" x="185.686684" y="643.668115"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-18" x="192.932647" y="643.668115"/>
+<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-18" x="192.923781" y="643.668115"/>
+<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-36" x="197.898042" y="643.668115"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-36" x="197.896959" y="643.668115"/>
+<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-5" x="203.155937" y="643.668115"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-5" x="203.154853" y="643.668115"/>
+<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-18" x="208.127134" y="643.668115"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-18" x="208.12605" y="643.668115"/>
+<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-33" x="213.38001" y="643.668115"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-33" x="213.378926" y="643.668115"/>
+<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-2-8" x="222.220084" y="643.668115"/>
+<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-2-21" x="228.575686" y="643.668115"/>
+<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-2-6" x="233.287577" y="643.668115"/>
+<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-2-7" x="238.531398" y="643.668115"/>
+<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-2-1" x="243.243289" y="643.668115"/>
+<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-2-29" x="249.598891" y="643.668115"/>
+<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-2-4" x="254.111907" y="643.668115"/>
+<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-2-3" x="257.290307" y="643.668115"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-2-8" x="222.219727" y="643.668115"/>
-<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-2-21" x="228.575329" y="643.668115"/>
-<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-2-6" x="233.28722" y="643.668115"/>
-<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-2-7" x="238.531041" y="643.668115"/>
-<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-2-1" x="243.242932" y="643.668115"/>
-<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-2-29" x="249.598533" y="643.668115"/>
-<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-2-4" x="254.11155" y="643.668115"/>
-<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-2-3" x="257.28995" y="643.668115"/>
+<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-21" x="265.053343" y="643.668115"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-21" x="265.052632" y="643.668115"/>
+<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-11" x="273.341121" y="643.668115"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-11" x="273.340409" y="643.668115"/>
+<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-2" x="281.352943" y="643.668115"/>
+<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-9" x="286.879501" y="643.668115"/>
+<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-17" x="289.643379" y="643.668115"/>
+<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-4" x="293.51185" y="643.668115"/>
+<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-11" x="296.275728" y="643.668115"/>
+<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-1" x="304.566165" y="643.668115"/>
+<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-17" x="308.98813" y="643.668115"/>
+<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-6" x="312.856601" y="643.668115"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-2" x="281.352232" y="643.668115"/>
-<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-9" x="286.87879" y="643.668115"/>
-<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-17" x="289.642668" y="643.668115"/>
-<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-4" x="293.511139" y="643.668115"/>
-<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-11" x="296.275017" y="643.668115"/>
-<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-1" x="304.565453" y="643.668115"/>
-<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-17" x="308.987419" y="643.668115"/>
-<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-6" x="312.85589" y="643.668115"/>
+<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-7" x="320.076093" y="643.668115"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-7" x="320.075382" y="643.668115"/>
-<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-21" x="324.497347" y="643.668115"/>
-<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-15" x="329.471609" y="643.668115"/>
+<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-21" x="324.488108" y="643.668115"/>
+<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-15" x="329.46237" y="643.668115"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-18" x="335.266831" y="643.668115"/>
+<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-18" x="335.267542" y="643.668115"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-0" x="340.79832" y="643.668115"/>
-<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-4" x="343.837748" y="643.668115"/>
-<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-17" x="346.601626" y="643.668115"/>
+<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-0" x="340.799032" y="643.668115"/>
+<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-4" x="343.838459" y="643.668115"/>
+<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-17" x="346.602337" y="643.668115"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-33" x="353.783613" y="643.668115"/>
-<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-18" x="359.310171" y="643.668115"/>
+<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-33" x="353.784324" y="643.668115"/>
+<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-18" x="359.310882" y="643.668115"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-3" x="367.597948" y="643.668115"/>
-<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-12" x="373.124507" y="643.668115"/>
-<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-0" x="377.546472" y="643.668115"/>
-<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-19" x="380.585899" y="643.668115"/>
+<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-3" x="367.59866" y="643.668115"/>
+<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-12" x="373.125218" y="643.668115"/>
+<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-0" x="377.547183" y="643.668115"/>
+<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-19" x="380.586611" y="643.668115"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
 <use xlink:href="#elektricke-obvody--multimetr-p1-glyph-1-0" x="64.585448" y="655.608592"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-25" x="74.535347" y="655.608592"/>
+<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-25" x="74.534959" y="655.608592"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-3" x="85.310255" y="655.608592"/>
-<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-21" x="90.836814" y="655.608592"/>
-<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-15" x="95.811075" y="655.608592"/>
+<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-3" x="85.309868" y="655.608592"/>
+<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-21" x="90.836426" y="655.608592"/>
+<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-15" x="95.810688" y="655.608592"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-12" x="101.616248" y="655.608592"/>
-<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-17" x="106.038213" y="655.608592"/>
-<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-10" x="109.906684" y="655.608592"/>
+<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-12" x="101.61586" y="655.608592"/>
+<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-17" x="106.037825" y="655.608592"/>
+<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-10" x="109.906296" y="655.608592"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-39" x="115.984078" y="655.608592"/>
-<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-41" x="120.95834" y="655.608592"/>
-<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-51" x="125.932601" y="655.608592"/>
+<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-39" x="115.98369" y="655.608592"/>
+<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-41" x="120.957952" y="655.608592"/>
+<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-51" x="125.932214" y="655.608592"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-29" x="134.220379" y="655.608592"/>
+<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-29" x="134.219991" y="655.608592"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-26" x="145.005238" y="655.608592"/>
-<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-7" x="148.873709" y="655.608592"/>
-<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-8" x="153.295674" y="655.608592"/>
+<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-26" x="145.00485" y="655.608592"/>
+<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-7" x="148.873321" y="655.608592"/>
+<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-8" x="153.295286" y="655.608592"/>
+<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-16" x="158.269548" y="655.608592"/>
+<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-2" x="162.193129" y="655.608592"/>
+<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-5" x="167.719687" y="655.608592"/>
+<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-34" x="172.969498" y="655.608592"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-16" x="158.259986" y="655.608592"/>
+<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-21" x="177.662081" y="655.608592"/>
+<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-28" x="182.636343" y="655.608592"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-2" x="162.193517" y="655.608592"/>
-<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-5" x="167.720075" y="655.608592"/>
-<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-34" x="172.969886" y="655.608592"/>
+<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-46" x="189.81833" y="655.608592"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-21" x="177.662469" y="655.608592"/>
-<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-28" x="182.636731" y="655.608592"/>
+<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-15" x="198.116058" y="655.608592"/>
+<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-6" x="203.642616" y="655.608592"/>
+<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-21" x="207.538642" y="655.608592"/>
+<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-14" x="212.512904" y="655.608592"/>
+<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-2" x="216.934869" y="655.608592"/>
+<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-0" x="222.461427" y="655.608592"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-46" x="189.818718" y="655.608592"/>
+<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-0" x="228.81437" y="655.608592"/>
+<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-1" x="231.853798" y="655.608592"/>
+<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-3" x="236.275763" y="655.608592"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-15" x="198.116446" y="655.608592"/>
-<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-6" x="203.643004" y="655.608592"/>
-<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-21" x="207.53903" y="655.608592"/>
-<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-14" x="212.513292" y="655.608592"/>
-<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-2" x="216.935257" y="655.608592"/>
-<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-0" x="222.461815" y="655.608592"/>
+<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-2-8" x="245.115837" y="655.608592"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-0" x="228.814758" y="655.608592"/>
-<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-1" x="231.854186" y="655.608592"/>
-<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-3" x="236.276151" y="655.608592"/>
+<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-2-9" x="251.789855" y="655.608592"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-2-8" x="245.117877" y="655.608592"/>
+<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-2-10" x="257.828911" y="655.608592"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-2-9" x="251.791895" y="655.608592"/>
+<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-2-10" x="267.995554" y="655.608592"/>
+<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-2-9" x="274.351156" y="655.608592"/>
+<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-2-30" x="280.071796" y="655.608592"/>
+<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-2-2" x="286.427398" y="655.608592"/>
+<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-2-6" x="289.605798" y="655.608592"/>
+<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-2-10" x="294.849619" y="655.608592"/>
+<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-2-6" x="301.205221" y="655.608592"/>
+<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-2-5" x="306.449042" y="655.608592"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-2-10" x="257.830952" y="655.608592"/>
+<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-2-10" x="319.794084" y="655.608592"/>
+<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-2-9" x="326.149686" y="655.608592"/>
+<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-2-32" x="331.870327" y="655.608592"/>
+<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-2-8" x="336.383343" y="655.608592"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-2-10" x="267.997594" y="655.608592"/>
-<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-2-9" x="274.353196" y="655.608592"/>
-<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-2-30" x="280.073837" y="655.608592"/>
-<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-2-2" x="286.429438" y="655.608592"/>
-<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-2-6" x="289.607838" y="655.608592"/>
-<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-2-10" x="294.851659" y="655.608592"/>
-<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-2-6" x="301.207261" y="655.608592"/>
-<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-2-5" x="306.451082" y="655.608592"/>
+<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-2-13" x="343.057361" y="655.608592"/>
+<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-2-2" x="348.301182" y="655.608592"/>
+<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-2-33" x="351.479582" y="655.608592"/>
+<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-2-30" x="356.723402" y="655.608592"/>
+<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-2-9" x="363.079004" y="655.608592"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-2-10" x="319.796124" y="655.608592"/>
-<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-2-9" x="326.151726" y="655.608592"/>
-<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-2-32" x="331.872367" y="655.608592"/>
-<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-2-8" x="336.385383" y="655.608592"/>
-</g>
-<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-2-13" x="343.059401" y="655.608592"/>
-<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-2-2" x="348.303222" y="655.608592"/>
-<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-2-33" x="351.481622" y="655.608592"/>
-<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-2-30" x="356.725442" y="655.608592"/>
-<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-2-9" x="363.081044" y="655.608592"/>
-</g>
-<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-19" x="368.800449" y="655.608592"/>
+<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-19" x="368.799645" y="655.608592"/>
 </g>
 <g fill="rgb(16.471863%, 42.74292%, 67.059326%)" fill-opacity="1">
 <use xlink:href="#elektricke-obvody--multimetr-p1-glyph-5-33" x="56.624131" y="681.453159"/>
@@ -2466,259 +2470,257 @@
 <use xlink:href="#elektricke-obvody--multimetr-p1-glyph-1-0" x="64.585448" y="703.036908"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-20" x="74.535347" y="703.036908"/>
-<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-21" x="81.99674" y="703.036908"/>
-<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-15" x="86.971001" y="703.036908"/>
+<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-20" x="74.534959" y="703.036908"/>
+<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-21" x="81.996352" y="703.036908"/>
+<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-15" x="86.970614" y="703.036908"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-12" x="92.776174" y="703.036908"/>
-<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-17" x="97.198139" y="703.036908"/>
-<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-10" x="101.06661" y="703.036908"/>
+<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-12" x="92.775786" y="703.036908"/>
+<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-17" x="97.197751" y="703.036908"/>
+<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-10" x="101.066222" y="703.036908"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-36" x="107.144004" y="703.036908"/>
-<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-21" x="112.670562" y="703.036908"/>
-<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-17" x="117.644824" y="703.036908"/>
-<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-1" x="121.513295" y="703.036908"/>
-<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-6" x="125.93526" y="703.036908"/>
-<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-4" x="129.831286" y="703.036908"/>
-<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-1" x="132.595164" y="703.036908"/>
+<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-36" x="107.143616" y="703.036908"/>
+<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-21" x="112.670174" y="703.036908"/>
+<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-17" x="117.644436" y="703.036908"/>
+<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-1" x="121.512907" y="703.036908"/>
+<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-6" x="125.934872" y="703.036908"/>
+<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-4" x="129.830898" y="703.036908"/>
+<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-1" x="132.594776" y="703.036908"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-46" x="140.330645" y="703.036908"/>
+<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-46" x="140.330257" y="703.036908"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-21" x="148.618423" y="703.036908"/>
-<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-36" x="153.592685" y="703.036908"/>
+<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-21" x="148.618035" y="703.036908"/>
+<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-36" x="153.592297" y="703.036908"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-43" x="158.840629" y="703.036908"/>
+<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-43" x="158.850192" y="703.036908"/>
+<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-14" x="164.100003" y="703.036908"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-14" x="164.10039" y="703.036908"/>
+<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-22" x="168.243354" y="703.036908"/>
+<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-18" x="173.769912" y="703.036908"/>
+<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-11" x="178.744174" y="703.036908"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-22" x="168.243742" y="703.036908"/>
-<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-18" x="173.7703" y="703.036908"/>
-<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-11" x="178.744562" y="703.036908"/>
+<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-15" x="190.348126" y="703.036908"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-15" x="190.348514" y="703.036908"/>
+<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-18" x="196.153298" y="703.036908"/>
+<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-7" x="201.12756" y="703.036908"/>
+<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-3" x="205.549526" y="703.036908"/>
+<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-21" x="211.076084" y="703.036908"/>
+<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-9" x="216.050346" y="703.036908"/>
+<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-4" x="218.814224" y="703.036908"/>
+<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-24" x="221.578102" y="703.036908"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-18" x="196.153686" y="703.036908"/>
-<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-7" x="201.127948" y="703.036908"/>
-<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-3" x="205.549913" y="703.036908"/>
-<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-21" x="211.076472" y="703.036908"/>
-<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-9" x="216.050733" y="703.036908"/>
-<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-4" x="218.814611" y="703.036908"/>
-<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-24" x="221.57849" y="703.036908"/>
+<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-44" x="227.655496" y="703.036908"/>
+<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-1" x="232.077461" y="703.036908"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-44" x="227.655883" y="703.036908"/>
-<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-1" x="232.077849" y="703.036908"/>
+<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-0" x="239.812942" y="703.036908"/>
+<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-1" x="242.85237" y="703.036908"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-0" x="239.81333" y="703.036908"/>
-<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-1" x="242.852757" y="703.036908"/>
+<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-5" x="250.587851" y="703.036908"/>
+<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-43" x="255.837662" y="703.036908"/>
+<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-36" x="261.087473" y="703.036908"/>
+<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-4" x="266.614031" y="703.036908"/>
+<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-17" x="269.377909" y="703.036908"/>
+<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-8" x="273.24638" y="703.036908"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-5" x="250.588238" y="703.036908"/>
-<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-43" x="255.838049" y="703.036908"/>
-<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-36" x="261.08786" y="703.036908"/>
-<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-4" x="266.614419" y="703.036908"/>
-<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-17" x="269.378297" y="703.036908"/>
-<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-8" x="273.246768" y="703.036908"/>
+<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-26" x="281.534157" y="703.036908"/>
+<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-3" x="285.402628" y="703.036908"/>
+<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-21" x="290.929187" y="703.036908"/>
+<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-15" x="295.903448" y="703.036908"/>
+<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-13" x="301.430007" y="703.036908"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-26" x="281.534545" y="703.036908"/>
-<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-3" x="285.403016" y="703.036908"/>
-<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-21" x="290.929574" y="703.036908"/>
-<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-15" x="295.903836" y="703.036908"/>
-<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-13" x="301.430394" y="703.036908"/>
-<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-19" x="305.32642" y="703.036908"/>
+<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-19" x="305.335983" y="703.036908"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-17" x="311.413765" y="703.036908"/>
-<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-2" x="315.282236" y="703.036908"/>
-<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-44" x="320.808794" y="703.036908"/>
-<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-34" x="325.230759" y="703.036908"/>
+<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-17" x="311.413377" y="703.036908"/>
+<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-2" x="315.281848" y="703.036908"/>
+<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-44" x="320.808406" y="703.036908"/>
+<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-34" x="325.230371" y="703.036908"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-18" x="330.201956" y="703.036908"/>
+<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-18" x="330.201568" y="703.036908"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-5" x="334.897604" y="703.036908"/>
+<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-5" x="334.897216" y="703.036908"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-8" x="339.600138" y="703.036908"/>
+<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-8" x="339.59975" y="703.036908"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-13-0" x="347.886885" y="703.036908"/>
+<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-13-0" x="347.887528" y="703.036908"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-4-2" x="358.390111" y="703.036908"/>
+<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-4-2" x="358.393263" y="703.036908"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-13-1" x="363.36506" y="703.036908"/>
+<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-13-1" x="363.368512" y="703.036908"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-4-3" x="366.129697" y="703.036908"/>
+<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-4-3" x="366.13276" y="703.036908"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-29" x="374.420614" y="703.036908"/>
+<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-29" x="374.421525" y="703.036908"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-52" x="385.195522" y="703.036908"/>
+<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-52" x="385.196433" y="703.036908"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-5" x="396.25593" y="703.036908"/>
-<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-43" x="401.505741" y="703.036908"/>
-<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-36" x="406.755552" y="703.036908"/>
-<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-4" x="412.282111" y="703.036908"/>
-<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-17" x="415.045989" y="703.036908"/>
-<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-8" x="418.91446" y="703.036908"/>
-<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-28" x="423.888721" y="703.036908"/>
-<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-19" x="427.757192" y="703.036908"/>
+<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-5" x="396.246891" y="703.036908"/>
+</g>
+<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
+<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-43" x="401.506652" y="703.036908"/>
+<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-36" x="406.756463" y="703.036908"/>
+<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-4" x="412.283022" y="703.036908"/>
+<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-17" x="415.0469" y="703.036908"/>
+<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-8" x="418.915371" y="703.036908"/>
+<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-28" x="423.889633" y="703.036908"/>
+<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-19" x="427.758103" y="703.036908"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
 <use xlink:href="#elektricke-obvody--multimetr-p1-glyph-1-0" x="64.585448" y="714.977385"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-53" x="74.535347" y="714.977385"/>
-<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-15" x="80.061905" y="714.977385"/>
+<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-53" x="74.534959" y="714.977385"/>
+<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-15" x="80.061517" y="714.977385"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-18" x="85.867077" y="714.977385"/>
+<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-18" x="85.866689" y="714.977385"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-0" x="91.388616" y="714.977385"/>
-<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-4" x="94.428044" y="714.977385"/>
-<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-17" x="97.191922" y="714.977385"/>
-<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-18" x="101.060393" y="714.977385"/>
-<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-16" x="106.034655" y="714.977385"/>
-<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-17" x="109.958235" y="714.977385"/>
+<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-0" x="91.388229" y="714.977385"/>
+<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-4" x="94.427656" y="714.977385"/>
+<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-17" x="97.191534" y="714.977385"/>
+<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-18" x="101.060005" y="714.977385"/>
+<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-16" x="106.034267" y="714.977385"/>
+<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-17" x="109.957848" y="714.977385"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-5" x="117.150173" y="714.977385"/>
+<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-5" x="117.149785" y="714.977385"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-18" x="122.12137" y="714.977385"/>
+<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-18" x="122.120982" y="714.977385"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-33" x="127.374245" y="714.977385"/>
-<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-4" x="132.900804" y="714.977385"/>
-<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-31" x="135.664682" y="714.977385"/>
-<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-1" x="140.086647" y="714.977385"/>
+<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-33" x="127.373858" y="714.977385"/>
+<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-4" x="132.900416" y="714.977385"/>
+<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-31" x="135.664294" y="714.977385"/>
+<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-1" x="140.086259" y="714.977385"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-46" x="147.822128" y="714.977385"/>
+<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-46" x="147.82174" y="714.977385"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-18" x="156.109906" y="714.977385"/>
+<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-18" x="156.109518" y="714.977385"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-5" x="160.805554" y="714.977385"/>
+<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-5" x="160.805166" y="714.977385"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-12" x="165.776751" y="714.977385"/>
-<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-13" x="170.198716" y="714.977385"/>
-<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-1" x="174.094742" y="714.977385"/>
-<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-3" x="178.516707" y="714.977385"/>
-<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-10" x="184.043266" y="714.977385"/>
-<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-24" x="186.807144" y="714.977385"/>
+<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-12" x="165.776363" y="714.977385"/>
+<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-13" x="170.198328" y="714.977385"/>
+<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-1" x="174.094354" y="714.977385"/>
+<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-3" x="178.51632" y="714.977385"/>
+<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-10" x="184.042878" y="714.977385"/>
+<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-24" x="186.806756" y="714.977385"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-44" x="192.894488" y="714.977385"/>
+<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-44" x="192.8941" y="714.977385"/>
+<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-1" x="197.316066" y="714.977385"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-1" x="197.306503" y="714.977385"/>
+<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-33" x="205.051547" y="714.977385"/>
+<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-6" x="210.578105" y="714.977385"/>
+<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-8" x="214.474131" y="714.977385"/>
+<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-17" x="219.448393" y="714.977385"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-33" x="205.051935" y="714.977385"/>
-<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-6" x="210.578493" y="714.977385"/>
-<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-8" x="214.474519" y="714.977385"/>
-<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-17" x="219.448781" y="714.977385"/>
+<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-3" x="226.630379" y="714.977385"/>
+<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-1" x="232.156938" y="714.977385"/>
+<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-3" x="236.578903" y="714.977385"/>
+<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-10" x="242.105461" y="714.977385"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-3" x="226.630767" y="714.977385"/>
-<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-1" x="232.157325" y="714.977385"/>
-<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-3" x="236.579291" y="714.977385"/>
-<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-10" x="242.105849" y="714.977385"/>
+<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-15" x="248.182855" y="714.977385"/>
+<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-13" x="253.709413" y="714.977385"/>
+<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-1" x="257.605439" y="714.977385"/>
+<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-6" x="262.027405" y="714.977385"/>
+<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-2" x="265.92343" y="714.977385"/>
+<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-32" x="271.449989" y="714.977385"/>
+<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-1" x="275.373569" y="714.977385"/>
+<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-3" x="279.795535" y="714.977385"/>
+<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-35" x="285.322093" y="714.977385"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-15" x="248.183243" y="714.977385"/>
-<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-13" x="253.709801" y="714.977385"/>
-<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-1" x="257.605827" y="714.977385"/>
-<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-6" x="262.027792" y="714.977385"/>
-<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-2" x="265.923818" y="714.977385"/>
-<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-32" x="271.450377" y="714.977385"/>
-<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-1" x="275.373957" y="714.977385"/>
-<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-3" x="279.795923" y="714.977385"/>
-<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-35" x="285.322481" y="714.977385"/>
-</g>
-<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-19" x="289.746401" y="714.977385"/>
+<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-19" x="289.746013" y="714.977385"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
 <use xlink:href="#elektricke-obvody--multimetr-p1-glyph-1-0" x="64.585448" y="726.917863"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-49" x="74.535347" y="726.917863"/>
-<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-33" x="82.272289" y="726.917863"/>
-<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-15" x="87.798847" y="726.917863"/>
+<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-49" x="74.534959" y="726.917863"/>
+<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-33" x="82.271901" y="726.917863"/>
+<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-15" x="87.798459" y="726.917863"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-18" x="93.604019" y="726.917863"/>
-<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-6" x="98.578281" y="726.917863"/>
+<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-18" x="93.603631" y="726.917863"/>
+<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-6" x="98.577893" y="726.917863"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-6" x="105.787823" y="726.917863"/>
-<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-1" x="109.683848" y="726.917863"/>
-<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-7" x="114.105814" y="726.917863"/>
-<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-4" x="118.527779" y="726.917863"/>
-<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-16" x="121.291657" y="726.917863"/>
-<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-17" x="125.215238" y="726.917863"/>
-<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-18" x="129.083709" y="726.917863"/>
-<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-6" x="134.057971" y="726.917863"/>
-<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-2" x="137.953997" y="726.917863"/>
-<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-24" x="143.480555" y="726.917863"/>
+<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-6" x="105.787435" y="726.917863"/>
+<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-1" x="109.683461" y="726.917863"/>
+<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-7" x="114.105426" y="726.917863"/>
+<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-4" x="118.527391" y="726.917863"/>
+<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-16" x="121.29127" y="726.917863"/>
+<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-17" x="125.21485" y="726.917863"/>
+<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-18" x="129.083321" y="726.917863"/>
+<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-6" x="134.057583" y="726.917863"/>
+<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-2" x="137.953609" y="726.917863"/>
+<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-24" x="143.480167" y="726.917863"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-44" x="149.557949" y="726.917863"/>
-<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-8" x="153.979914" y="726.917863"/>
-<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-6" x="158.954176" y="726.917863"/>
-<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-18" x="162.850202" y="726.917863"/>
+<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-44" x="149.557561" y="726.917863"/>
+<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-8" x="153.979526" y="726.917863"/>
+<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-6" x="158.953788" y="726.917863"/>
+<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-18" x="162.849814" y="726.917863"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-5" x="167.54585" y="726.917863"/>
-<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-34" x="172.795661" y="726.917863"/>
+<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-5" x="167.545462" y="726.917863"/>
+<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-34" x="172.795273" y="726.917863"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-43" x="178.055422" y="726.917863"/>
+<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-43" x="178.055034" y="726.917863"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-24" x="182.469391" y="726.917863"/>
+<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-24" x="182.469004" y="726.917863"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-17" x="188.546785" y="726.917863"/>
-<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-18" x="192.415256" y="726.917863"/>
-<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-15" x="197.389518" y="726.917863"/>
-<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-3" x="202.916076" y="726.917863"/>
+<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-17" x="188.556348" y="726.917863"/>
+<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-18" x="192.424819" y="726.917863"/>
+<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-15" x="197.399081" y="726.917863"/>
+<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-3" x="202.925639" y="726.917863"/>
+<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-23" x="208.452197" y="726.917863"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-23" x="208.452585" y="726.917863"/>
+<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-16" x="216.187678" y="726.917863"/>
+<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-15" x="220.111259" y="726.917863"/>
+<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-4" x="225.637817" y="726.917863"/>
+<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-6" x="228.401695" y="726.917863"/>
+<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-8" x="232.297721" y="726.917863"/>
+<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-9" x="237.271983" y="726.917863"/>
+<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-43" x="240.035861" y="726.917863"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-16" x="216.188066" y="726.917863"/>
-<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-15" x="220.111647" y="726.917863"/>
-<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-4" x="225.638205" y="726.917863"/>
-<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-6" x="228.402083" y="726.917863"/>
-<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-8" x="232.298109" y="726.917863"/>
-<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-9" x="237.272371" y="726.917863"/>
-<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-43" x="240.036249" y="726.917863"/>
-</g>
-<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-19" x="244.450218" y="726.917863"/>
+<use xlink:href="#elektricke-obvody--multimetr-p1-glyph-3-19" x="244.44983" y="726.917863"/>
 </g>
 </svg>

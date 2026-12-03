@@ -769,9 +769,9 @@
 <mask id="elektrina--elektrarny-p1-mask-64">
 <use xlink:href="#elektrina--elektrarny-p1-source-1441"/>
 </mask>
-<image id="elektrina--elektrarny-p1-source-1525" x="0" y="0" width="64" height="37" xlink:href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAEAAAAAlCAAAAADXO7DrAAAAAmJLR0QA/4ePzL8AAACGSURBVEiJ7ZY7DsAwCEMfvf+d6VIphpT0K7VDstmQJ8OSGAA4AIaqpke2uYrQl3oLuwN4Alm7vmP3AJeatBa2lDfhO6kTNhEWAJPtpcWN7AY4aBzd1x2JjGEL2/oEd04EFEnrAV5P8BRwY4K/jTABEzABE/ApIH4JrjxMmx2ed/FP29/vYAU6AyJI6PDDpQAAAABJRU5ErkJggg=="/>
+<image id="elektrina--elektrarny-p1-source-1487" x="0" y="0" width="64" height="37" xlink:href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAEAAAAAlCAAAAADXO7DrAAAAAmJLR0QA/4ePzL8AAACGSURBVEiJ7ZY7DsAwCEMfvf+d6VIphpT0K7VDstmQJ8OSGAA4AIaqpke2uYrQl3oLuwN4Alm7vmP3AJeatBa2lDfhO6kTNhEWAJPtpcWN7AY4aBzd1x2JjGEL2/oEd04EFEnrAV5P8BRwY4K/jTABEzABE/ApIH4JrjxMmx2ed/FP29/vYAU6AyJI6PDDpQAAAABJRU5ErkJggg=="/>
 <mask id="elektrina--elektrarny-p1-mask-65">
-<use xlink:href="#elektrina--elektrarny-p1-source-1525"/>
+<use xlink:href="#elektrina--elektrarny-p1-source-1487"/>
 </mask>
 <image id="elektrina--elektrarny-p1-source-1533" x="0" y="0" width="32" height="55" xlink:href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACAAAAA3CAAAAABIwhcLAAAAAmJLR0QA/4ePzL8AAADTSURBVDiNvVXREsMgCAvc/v+X2UNrBUxqd7uNJyQREBQBAAhQCQAOzQgAeF0LYzCGOaaKarHMtwIfS1tNddE2wYpWAw97wUtm+ay2KJVhRGuJCAIpSJcQffmhrB1qVlUoUsnUoFyN0j/WW6N4YjjHJ8sFXrrJ959BvLvt4jKB0432YMPDpr27HGIQ5C3y3QV6csx7sa9DjAGiT7Hz8A/C/Uv9IISs177Uj6+ciuG3EyeOHPKLXVJwHb/8F9RFAKam/YWLaT9xOu1BBghJYv0OMmea3wUXOkiDDdlBAAAAAElFTkSuQmCC"/>
 <mask id="elektrina--elektrarny-p1-mask-66">
@@ -1201,226 +1201,228 @@
 <use xlink:href="#elektrina--elektrarny-p1-glyph-1-0" x="64.585448" y="101.616381"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#elektrina--elektrarny-p1-glyph-2-0" x="74.535347" y="101.616381"/>
-<use xlink:href="#elektrina--elektrarny-p1-glyph-2-1" x="82.051849" y="101.616381"/>
-<use xlink:href="#elektrina--elektrarny-p1-glyph-2-2" x="85.230249" y="101.616381"/>
-<use xlink:href="#elektrina--elektrarny-p1-glyph-2-3" x="90.47407" y="101.616381"/>
-<use xlink:href="#elektrina--elektrarny-p1-glyph-2-4" x="96.512191" y="101.616381"/>
-<use xlink:href="#elektrina--elektrarny-p1-glyph-2-5" x="100.961712" y="101.616381"/>
-<use xlink:href="#elektrina--elektrarny-p1-glyph-2-6" x="105.673603" y="101.616381"/>
-<use xlink:href="#elektrina--elektrarny-p1-glyph-2-5" x="111.234904" y="101.616381"/>
-<use xlink:href="#elektrina--elektrarny-p1-glyph-2-7" x="115.946795" y="101.616381"/>
-<use xlink:href="#elektrina--elektrarny-p1-glyph-2-8" x="122.302397" y="101.616381"/>
+<use xlink:href="#elektrina--elektrarny-p1-glyph-2-0" x="74.534959" y="101.616381"/>
+<use xlink:href="#elektrina--elektrarny-p1-glyph-2-1" x="82.051462" y="101.616381"/>
+<use xlink:href="#elektrina--elektrarny-p1-glyph-2-2" x="85.229862" y="101.616381"/>
+<use xlink:href="#elektrina--elektrarny-p1-glyph-2-3" x="90.473682" y="101.616381"/>
+<use xlink:href="#elektrina--elektrarny-p1-glyph-2-4" x="96.511804" y="101.616381"/>
+<use xlink:href="#elektrina--elektrarny-p1-glyph-2-5" x="100.961324" y="101.616381"/>
+<use xlink:href="#elektrina--elektrarny-p1-glyph-2-6" x="105.673215" y="101.616381"/>
+<use xlink:href="#elektrina--elektrarny-p1-glyph-2-5" x="111.234516" y="101.616381"/>
+<use xlink:href="#elektrina--elektrarny-p1-glyph-2-7" x="115.946407" y="101.616381"/>
+<use xlink:href="#elektrina--elektrarny-p1-glyph-2-8" x="122.302009" y="101.616381"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#elektrina--elektrarny-p1-glyph-3-0" x="131.177456" y="101.616381"/>
+<use xlink:href="#elektrina--elektrarny-p1-glyph-3-0" x="131.176826" y="101.616381"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#elektrina--elektrarny-p1-glyph-3-1" x="142.227914" y="101.616381"/>
-<use xlink:href="#elektrina--elektrarny-p1-glyph-3-2" x="146.649879" y="101.616381"/>
-<use xlink:href="#elektrina--elektrarny-p1-glyph-3-3" x="151.624141" y="101.616381"/>
-<use xlink:href="#elektrina--elektrarny-p1-glyph-3-4" x="155.520167" y="101.616381"/>
-<use xlink:href="#elektrina--elektrarny-p1-glyph-3-1" x="158.284045" y="101.616381"/>
-<use xlink:href="#elektrina--elektrarny-p1-glyph-3-5" x="162.706011" y="101.616381"/>
-<use xlink:href="#elektrina--elektrarny-p1-glyph-3-6" x="167.127976" y="101.616381"/>
-<use xlink:href="#elektrina--elektrarny-p1-glyph-3-4" x="172.654534" y="101.616381"/>
-<use xlink:href="#elektrina--elektrarny-p1-glyph-3-7" x="175.418412" y="101.616381"/>
+<use xlink:href="#elektrina--elektrarny-p1-glyph-3-1" x="142.227284" y="101.616381"/>
+<use xlink:href="#elektrina--elektrarny-p1-glyph-3-2" x="146.649249" y="101.616381"/>
+<use xlink:href="#elektrina--elektrarny-p1-glyph-3-3" x="151.623511" y="101.616381"/>
+<use xlink:href="#elektrina--elektrarny-p1-glyph-3-4" x="155.519537" y="101.616381"/>
+<use xlink:href="#elektrina--elektrarny-p1-glyph-3-1" x="158.283415" y="101.616381"/>
+<use xlink:href="#elektrina--elektrarny-p1-glyph-3-5" x="162.705381" y="101.616381"/>
+<use xlink:href="#elektrina--elektrarny-p1-glyph-3-6" x="167.127346" y="101.616381"/>
+<use xlink:href="#elektrina--elektrarny-p1-glyph-3-4" x="172.653904" y="101.616381"/>
+<use xlink:href="#elektrina--elektrarny-p1-glyph-3-7" x="175.417782" y="101.616381"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#elektrina--elektrarny-p1-glyph-3-8" x="181.495806" y="101.616381"/>
-<use xlink:href="#elektrina--elektrarny-p1-glyph-3-9" x="186.745617" y="101.616381"/>
-<use xlink:href="#elektrina--elektrarny-p1-glyph-3-5" x="190.614088" y="101.616381"/>
-<use xlink:href="#elektrina--elektrarny-p1-glyph-3-10" x="195.036054" y="101.616381"/>
-<use xlink:href="#elektrina--elektrarny-p1-glyph-3-11" x="198.932079" y="101.616381"/>
+<use xlink:href="#elektrina--elektrarny-p1-glyph-3-8" x="181.495176" y="101.616381"/>
+<use xlink:href="#elektrina--elektrarny-p1-glyph-3-9" x="186.744987" y="101.616381"/>
+<use xlink:href="#elektrina--elektrarny-p1-glyph-3-5" x="190.613458" y="101.616381"/>
+<use xlink:href="#elektrina--elektrarny-p1-glyph-3-10" x="195.035424" y="101.616381"/>
+<use xlink:href="#elektrina--elektrarny-p1-glyph-3-11" x="198.931449" y="101.616381"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#elektrina--elektrarny-p1-glyph-3-12" x="206.667561" y="101.616381"/>
-<use xlink:href="#elektrina--elektrarny-p1-glyph-3-13" x="214.957997" y="101.616381"/>
-<use xlink:href="#elektrina--elektrarny-p1-glyph-3-6" x="219.379962" y="101.616381"/>
-<use xlink:href="#elektrina--elektrarny-p1-glyph-3-4" x="224.906521" y="101.616381"/>
+<use xlink:href="#elektrina--elektrarny-p1-glyph-3-12" x="206.676881" y="101.616381"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#elektrina--elektrarny-p1-glyph-3-10" x="230.993865" y="101.616381"/>
-<use xlink:href="#elektrina--elektrarny-p1-glyph-3-14" x="234.889891" y="101.616381"/>
-<use xlink:href="#elektrina--elektrarny-p1-glyph-3-1" x="240.416449" y="101.616381"/>
-<use xlink:href="#elektrina--elektrarny-p1-glyph-3-6" x="244.838414" y="101.616381"/>
-<use xlink:href="#elektrina--elektrarny-p1-glyph-3-11" x="250.364973" y="101.616381"/>
+<use xlink:href="#elektrina--elektrarny-p1-glyph-3-13" x="214.957367" y="101.616381"/>
+<use xlink:href="#elektrina--elektrarny-p1-glyph-3-6" x="219.379332" y="101.616381"/>
+<use xlink:href="#elektrina--elektrarny-p1-glyph-3-4" x="224.905891" y="101.616381"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#elektrina--elektrarny-p1-glyph-3-15" x="258.100454" y="101.616381"/>
-<use xlink:href="#elektrina--elektrarny-p1-glyph-3-10" x="263.627012" y="101.616381"/>
-<use xlink:href="#elektrina--elektrarny-p1-glyph-3-16" x="267.523038" y="101.616381"/>
-<use xlink:href="#elektrina--elektrarny-p1-glyph-3-17" x="273.049596" y="101.616381"/>
+<use xlink:href="#elektrina--elektrarny-p1-glyph-3-10" x="230.993235" y="101.616381"/>
+<use xlink:href="#elektrina--elektrarny-p1-glyph-3-14" x="234.889261" y="101.616381"/>
+<use xlink:href="#elektrina--elektrarny-p1-glyph-3-1" x="240.415819" y="101.616381"/>
+<use xlink:href="#elektrina--elektrarny-p1-glyph-3-6" x="244.837784" y="101.616381"/>
+<use xlink:href="#elektrina--elektrarny-p1-glyph-3-11" x="250.364343" y="101.616381"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#elektrina--elektrarny-p1-glyph-3-18" x="278.29754" y="101.616381"/>
+<use xlink:href="#elektrina--elektrarny-p1-glyph-3-15" x="258.099824" y="101.616381"/>
+<use xlink:href="#elektrina--elektrarny-p1-glyph-3-10" x="263.626382" y="101.616381"/>
+<use xlink:href="#elektrina--elektrarny-p1-glyph-3-16" x="267.522408" y="101.616381"/>
+<use xlink:href="#elektrina--elektrarny-p1-glyph-3-17" x="273.048966" y="101.616381"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#elektrina--elektrarny-p1-glyph-3-5" x="286.860867" y="101.616381"/>
-<use xlink:href="#elektrina--elektrarny-p1-glyph-3-6" x="291.282832" y="101.616381"/>
-<use xlink:href="#elektrina--elektrarny-p1-glyph-3-5" x="296.809391" y="101.616381"/>
-<use xlink:href="#elektrina--elektrarny-p1-glyph-3-10" x="301.231356" y="101.616381"/>
-<use xlink:href="#elektrina--elektrarny-p1-glyph-3-19" x="305.127382" y="101.616381"/>
-<use xlink:href="#elektrina--elektrarny-p1-glyph-3-20" x="310.101644" y="101.616381"/>
-<use xlink:href="#elektrina--elektrarny-p1-glyph-3-5" x="312.865522" y="101.616381"/>
+<use xlink:href="#elektrina--elektrarny-p1-glyph-3-18" x="278.29691" y="101.616381"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#elektrina--elektrarny-p1-glyph-3-6" x="320.601003" y="101.616381"/>
-<use xlink:href="#elektrina--elektrarny-p1-glyph-3-2" x="326.127561" y="101.616381"/>
+<use xlink:href="#elektrina--elektrarny-p1-glyph-3-5" x="286.860237" y="101.616381"/>
+<use xlink:href="#elektrina--elektrarny-p1-glyph-3-6" x="291.282202" y="101.616381"/>
+<use xlink:href="#elektrina--elektrarny-p1-glyph-3-5" x="296.808761" y="101.616381"/>
+<use xlink:href="#elektrina--elektrarny-p1-glyph-3-10" x="301.230726" y="101.616381"/>
+<use xlink:href="#elektrina--elektrarny-p1-glyph-3-19" x="305.126752" y="101.616381"/>
+<use xlink:href="#elektrina--elektrarny-p1-glyph-3-20" x="310.101014" y="101.616381"/>
+<use xlink:href="#elektrina--elektrarny-p1-glyph-3-5" x="312.864892" y="101.616381"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#elektrina--elektrarny-p1-glyph-2-2" x="334.422261" y="101.616381"/>
-<use xlink:href="#elektrina--elektrarny-p1-glyph-2-1" x="339.666082" y="101.616381"/>
-<use xlink:href="#elektrina--elektrarny-p1-glyph-2-2" x="342.844482" y="101.616381"/>
-<use xlink:href="#elektrina--elektrarny-p1-glyph-2-3" x="348.088303" y="101.616381"/>
-<use xlink:href="#elektrina--elektrarny-p1-glyph-2-4" x="354.126424" y="101.616381"/>
-<use xlink:href="#elektrina--elektrarny-p1-glyph-2-5" x="358.575945" y="101.616381"/>
-<use xlink:href="#elektrina--elektrarny-p1-glyph-2-9" x="363.287836" y="101.616381"/>
-<use xlink:href="#elektrina--elektrarny-p1-glyph-2-10" x="366.466236" y="101.616381"/>
+<use xlink:href="#elektrina--elektrarny-p1-glyph-3-6" x="320.610323" y="101.616381"/>
+<use xlink:href="#elektrina--elektrarny-p1-glyph-3-2" x="326.136882" y="101.616381"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#elektrina--elektrarny-p1-glyph-2-3" x="371.232301" y="101.616381"/>
+<use xlink:href="#elektrina--elektrarny-p1-glyph-2-2" x="334.424659" y="101.616381"/>
+<use xlink:href="#elektrina--elektrarny-p1-glyph-2-1" x="339.66848" y="101.616381"/>
+<use xlink:href="#elektrina--elektrarny-p1-glyph-2-2" x="342.84688" y="101.616381"/>
+<use xlink:href="#elektrina--elektrarny-p1-glyph-2-3" x="348.090701" y="101.616381"/>
+<use xlink:href="#elektrina--elektrarny-p1-glyph-2-4" x="354.128822" y="101.616381"/>
+<use xlink:href="#elektrina--elektrarny-p1-glyph-2-5" x="358.578342" y="101.616381"/>
+<use xlink:href="#elektrina--elektrarny-p1-glyph-2-9" x="363.290233" y="101.616381"/>
+<use xlink:href="#elektrina--elektrarny-p1-glyph-2-10" x="366.468633" y="101.616381"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#elektrina--elektrarny-p1-glyph-2-11" x="376.952006" y="101.616381"/>
-<use xlink:href="#elektrina--elektrarny-p1-glyph-2-12" x="382.672647" y="101.616381"/>
+<use xlink:href="#elektrina--elektrarny-p1-glyph-2-3" x="371.234699" y="101.616381"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#elektrina--elektrarny-p1-glyph-3-21" x="389.026849" y="101.616381"/>
+<use xlink:href="#elektrina--elektrarny-p1-glyph-2-11" x="376.954404" y="101.616381"/>
+<use xlink:href="#elektrina--elektrarny-p1-glyph-2-12" x="382.675045" y="101.616381"/>
+</g>
+<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
+<use xlink:href="#elektrina--elektrarny-p1-glyph-3-21" x="389.030647" y="101.616381"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
 <use xlink:href="#elektrina--elektrarny-p1-glyph-1-0" x="64.585448" y="113.556859"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#elektrina--elektrarny-p1-glyph-3-22" x="74.535347" y="113.556859"/>
-<use xlink:href="#elektrina--elektrarny-p1-glyph-3-13" x="81.99674" y="113.556859"/>
-<use xlink:href="#elektrina--elektrarny-p1-glyph-3-9" x="86.418705" y="113.556859"/>
-<use xlink:href="#elektrina--elektrarny-p1-glyph-3-23" x="90.287176" y="113.556859"/>
-<use xlink:href="#elektrina--elektrarny-p1-glyph-3-20" x="94.210757" y="113.556859"/>
-<use xlink:href="#elektrina--elektrarny-p1-glyph-3-6" x="96.974635" y="113.556859"/>
-<use xlink:href="#elektrina--elektrarny-p1-glyph-3-2" x="102.501193" y="113.556859"/>
+<use xlink:href="#elektrina--elektrarny-p1-glyph-3-22" x="74.534959" y="113.556859"/>
+<use xlink:href="#elektrina--elektrarny-p1-glyph-3-13" x="81.996352" y="113.556859"/>
+<use xlink:href="#elektrina--elektrarny-p1-glyph-3-9" x="86.418317" y="113.556859"/>
+<use xlink:href="#elektrina--elektrarny-p1-glyph-3-23" x="90.286788" y="113.556859"/>
+<use xlink:href="#elektrina--elektrarny-p1-glyph-3-20" x="94.210369" y="113.556859"/>
+<use xlink:href="#elektrina--elektrarny-p1-glyph-3-6" x="96.974247" y="113.556859"/>
+<use xlink:href="#elektrina--elektrarny-p1-glyph-3-2" x="102.500805" y="113.556859"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#elektrina--elektrarny-p1-glyph-3-24" x="110.788971" y="113.556859"/>
-<use xlink:href="#elektrina--elektrarny-p1-glyph-3-18" x="116.038782" y="113.556859"/>
-<use xlink:href="#elektrina--elektrarny-p1-glyph-3-16" x="121.288593" y="113.556859"/>
-<use xlink:href="#elektrina--elektrarny-p1-glyph-3-25" x="126.815151" y="113.556859"/>
-<use xlink:href="#elektrina--elektrarny-p1-glyph-3-4" x="131.237116" y="113.556859"/>
-<use xlink:href="#elektrina--elektrarny-p1-glyph-3-24" x="134.000994" y="113.556859"/>
+<use xlink:href="#elektrina--elektrarny-p1-glyph-3-24" x="110.788583" y="113.556859"/>
+<use xlink:href="#elektrina--elektrarny-p1-glyph-3-18" x="116.038394" y="113.556859"/>
+<use xlink:href="#elektrina--elektrarny-p1-glyph-3-16" x="121.288205" y="113.556859"/>
+<use xlink:href="#elektrina--elektrarny-p1-glyph-3-25" x="126.814763" y="113.556859"/>
+<use xlink:href="#elektrina--elektrarny-p1-glyph-3-4" x="131.236728" y="113.556859"/>
+<use xlink:href="#elektrina--elektrarny-p1-glyph-3-24" x="134.000607" y="113.556859"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#elektrina--elektrarny-p1-glyph-3-26" x="138.703528" y="113.556859"/>
+<use xlink:href="#elektrina--elektrarny-p1-glyph-3-26" x="138.70314" y="113.556859"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#elektrina--elektrarny-p1-glyph-2-13" x="146.990224" y="113.556859"/>
-<use xlink:href="#elektrina--elektrarny-p1-glyph-2-2" x="152.710865" y="113.556859"/>
-<use xlink:href="#elektrina--elektrarny-p1-glyph-2-7" x="157.954686" y="113.556859"/>
-<use xlink:href="#elektrina--elektrarny-p1-glyph-2-2" x="164.310288" y="113.556859"/>
-<use xlink:href="#elektrina--elektrarny-p1-glyph-2-5" x="169.554108" y="113.556859"/>
-<use xlink:href="#elektrina--elektrarny-p1-glyph-2-6" x="174.265999" y="113.556859"/>
-<use xlink:href="#elektrina--elektrarny-p1-glyph-2-4" x="179.827301" y="113.556859"/>
-<use xlink:href="#elektrina--elektrarny-p1-glyph-2-11" x="184.276821" y="113.556859"/>
-<use xlink:href="#elektrina--elektrarny-p1-glyph-2-5" x="189.997462" y="113.556859"/>
+<use xlink:href="#elektrina--elektrarny-p1-glyph-2-13" x="146.990918" y="113.556859"/>
+<use xlink:href="#elektrina--elektrarny-p1-glyph-2-2" x="152.711558" y="113.556859"/>
+<use xlink:href="#elektrina--elektrarny-p1-glyph-2-7" x="157.955379" y="113.556859"/>
+<use xlink:href="#elektrina--elektrarny-p1-glyph-2-2" x="164.310981" y="113.556859"/>
+<use xlink:href="#elektrina--elektrarny-p1-glyph-2-5" x="169.554802" y="113.556859"/>
+<use xlink:href="#elektrina--elektrarny-p1-glyph-2-6" x="174.266693" y="113.556859"/>
+<use xlink:href="#elektrina--elektrarny-p1-glyph-2-4" x="179.827994" y="113.556859"/>
+<use xlink:href="#elektrina--elektrarny-p1-glyph-2-11" x="184.277515" y="113.556859"/>
+<use xlink:href="#elektrina--elektrarny-p1-glyph-2-5" x="189.998155" y="113.556859"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#elektrina--elektrarny-p1-glyph-3-27" x="198.023156" y="113.556859"/>
+<use xlink:href="#elektrina--elektrarny-p1-glyph-3-27" x="198.023562" y="113.556859"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#elektrina--elektrarny-p1-glyph-3-9" x="206.310933" y="113.556859"/>
-<use xlink:href="#elektrina--elektrarny-p1-glyph-3-28" x="210.179404" y="113.556859"/>
+<use xlink:href="#elektrina--elektrarny-p1-glyph-3-9" x="206.31134" y="113.556859"/>
+<use xlink:href="#elektrina--elektrarny-p1-glyph-3-28" x="210.179811" y="113.556859"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#elektrina--elektrarny-p1-glyph-3-29" x="215.43228" y="113.556859"/>
-<use xlink:href="#elektrina--elektrarny-p1-glyph-3-4" x="219.854245" y="113.556859"/>
-<use xlink:href="#elektrina--elektrarny-p1-glyph-3-30" x="222.618124" y="113.556859"/>
-<use xlink:href="#elektrina--elektrarny-p1-glyph-3-4" x="227.040089" y="113.556859"/>
+<use xlink:href="#elektrina--elektrarny-p1-glyph-3-29" x="215.432686" y="113.556859"/>
+<use xlink:href="#elektrina--elektrarny-p1-glyph-3-4" x="219.854652" y="113.556859"/>
+<use xlink:href="#elektrina--elektrarny-p1-glyph-3-30" x="222.61853" y="113.556859"/>
+<use xlink:href="#elektrina--elektrarny-p1-glyph-3-4" x="227.040495" y="113.556859"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#elektrina--elektrarny-p1-glyph-3-31" x="233.117483" y="113.556859"/>
-<use xlink:href="#elektrina--elektrarny-p1-glyph-3-5" x="237.041064" y="113.556859"/>
+<use xlink:href="#elektrina--elektrarny-p1-glyph-3-31" x="233.117889" y="113.556859"/>
+<use xlink:href="#elektrina--elektrarny-p1-glyph-3-5" x="237.04147" y="113.556859"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#elektrina--elektrarny-p1-glyph-3-30" x="244.776545" y="113.556859"/>
-<use xlink:href="#elektrina--elektrarny-p1-glyph-3-4" x="249.19851" y="113.556859"/>
-<use xlink:href="#elektrina--elektrarny-p1-glyph-3-24" x="251.962388" y="113.556859"/>
-<use xlink:href="#elektrina--elektrarny-p1-glyph-3-8" x="257.212199" y="113.556859"/>
-<use xlink:href="#elektrina--elektrarny-p1-glyph-3-16" x="262.46201" y="113.556859"/>
+<use xlink:href="#elektrina--elektrarny-p1-glyph-3-30" x="244.776951" y="113.556859"/>
+<use xlink:href="#elektrina--elektrarny-p1-glyph-3-4" x="249.198916" y="113.556859"/>
+<use xlink:href="#elektrina--elektrarny-p1-glyph-3-24" x="251.962795" y="113.556859"/>
+<use xlink:href="#elektrina--elektrarny-p1-glyph-3-8" x="257.212606" y="113.556859"/>
+<use xlink:href="#elektrina--elektrarny-p1-glyph-3-16" x="262.462416" y="113.556859"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#elektrina--elektrarny-p1-glyph-3-24" x="271.312035" y="113.556859"/>
+<use xlink:href="#elektrina--elektrarny-p1-glyph-3-24" x="271.30249" y="113.556859"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#elektrina--elektrarny-p1-glyph-3-12" x="279.875361" y="113.556859"/>
-<use xlink:href="#elektrina--elektrarny-p1-glyph-3-2" x="288.165798" y="113.556859"/>
-<use xlink:href="#elektrina--elektrarny-p1-glyph-3-19" x="293.14006" y="113.556859"/>
-<use xlink:href="#elektrina--elektrarny-p1-glyph-3-6" x="298.114321" y="113.556859"/>
-<use xlink:href="#elektrina--elektrarny-p1-glyph-3-5" x="303.64088" y="113.556859"/>
-<use xlink:href="#elektrina--elektrarny-p1-glyph-3-9" x="308.062845" y="113.556859"/>
-<use xlink:href="#elektrina--elektrarny-p1-glyph-3-20" x="311.931316" y="113.556859"/>
-<use xlink:href="#elektrina--elektrarny-p1-glyph-3-30" x="314.695194" y="113.556859"/>
+<use xlink:href="#elektrina--elektrarny-p1-glyph-3-12" x="279.875768" y="113.556859"/>
+<use xlink:href="#elektrina--elektrarny-p1-glyph-3-2" x="288.166204" y="113.556859"/>
+<use xlink:href="#elektrina--elektrarny-p1-glyph-3-19" x="293.140466" y="113.556859"/>
+<use xlink:href="#elektrina--elektrarny-p1-glyph-3-6" x="298.114728" y="113.556859"/>
+<use xlink:href="#elektrina--elektrarny-p1-glyph-3-5" x="303.641286" y="113.556859"/>
+<use xlink:href="#elektrina--elektrarny-p1-glyph-3-9" x="308.063251" y="113.556859"/>
+<use xlink:href="#elektrina--elektrarny-p1-glyph-3-20" x="311.931722" y="113.556859"/>
+<use xlink:href="#elektrina--elektrarny-p1-glyph-3-30" x="314.6956" y="113.556859"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#elektrina--elektrarny-p1-glyph-3-8" x="318.838546" y="113.556859"/>
+<use xlink:href="#elektrina--elektrarny-p1-glyph-3-8" x="318.838952" y="113.556859"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#elektrina--elektrarny-p1-glyph-3-11" x="323.809743" y="113.556859"/>
-<use xlink:href="#elektrina--elektrarny-p1-glyph-3-12" x="328.231708" y="113.556859"/>
+<use xlink:href="#elektrina--elektrarny-p1-glyph-3-11" x="323.810149" y="113.556859"/>
+<use xlink:href="#elektrina--elektrarny-p1-glyph-3-12" x="328.232114" y="113.556859"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#elektrina--elektrarny-p1-glyph-3-32" x="339.83566" y="113.556859"/>
+<use xlink:href="#elektrina--elektrarny-p1-glyph-3-32" x="339.836066" y="113.556859"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#elektrina--elektrarny-p1-glyph-3-28" x="345.640832" y="113.556859"/>
-<use xlink:href="#elektrina--elektrarny-p1-glyph-3-33" x="350.615094" y="113.556859"/>
-<use xlink:href="#elektrina--elektrarny-p1-glyph-3-20" x="353.378972" y="113.556859"/>
-<use xlink:href="#elektrina--elektrarny-p1-glyph-3-21" x="356.14285" y="113.556859"/>
+<use xlink:href="#elektrina--elektrarny-p1-glyph-3-28" x="345.641238" y="113.556859"/>
+<use xlink:href="#elektrina--elektrarny-p1-glyph-3-33" x="350.6155" y="113.556859"/>
+<use xlink:href="#elektrina--elektrarny-p1-glyph-3-20" x="353.379378" y="113.556859"/>
+<use xlink:href="#elektrina--elektrarny-p1-glyph-3-21" x="356.143257" y="113.556859"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
 <use xlink:href="#elektrina--elektrarny-p1-glyph-1-0" x="64.585448" y="125.497336"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#elektrina--elektrarny-p1-glyph-3-34" x="74.535347" y="125.497336"/>
-<use xlink:href="#elektrina--elektrarny-p1-glyph-3-20" x="80.753174" y="125.497336"/>
-<use xlink:href="#elektrina--elektrarny-p1-glyph-3-23" x="83.517052" y="125.497336"/>
-<use xlink:href="#elektrina--elektrarny-p1-glyph-3-4" x="87.440633" y="125.497336"/>
+<use xlink:href="#elektrina--elektrarny-p1-glyph-3-34" x="74.534959" y="125.497336"/>
+<use xlink:href="#elektrina--elektrarny-p1-glyph-3-20" x="80.752786" y="125.497336"/>
+<use xlink:href="#elektrina--elektrarny-p1-glyph-3-23" x="83.516664" y="125.497336"/>
+<use xlink:href="#elektrina--elektrarny-p1-glyph-3-4" x="87.440245" y="125.497336"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#elektrina--elektrarny-p1-glyph-3-31" x="93.518027" y="125.497336"/>
-<use xlink:href="#elektrina--elektrarny-p1-glyph-3-5" x="97.441608" y="125.497336"/>
+<use xlink:href="#elektrina--elektrarny-p1-glyph-3-31" x="93.517639" y="125.497336"/>
+<use xlink:href="#elektrina--elektrarny-p1-glyph-3-5" x="97.44122" y="125.497336"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#elektrina--elektrarny-p1-glyph-3-24" x="105.177089" y="125.497336"/>
+<use xlink:href="#elektrina--elektrarny-p1-glyph-3-24" x="105.176701" y="125.497336"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#elektrina--elektrarny-p1-glyph-3-9" x="113.750366" y="125.497336"/>
-<use xlink:href="#elektrina--elektrarny-p1-glyph-3-28" x="117.618837" y="125.497336"/>
-<use xlink:href="#elektrina--elektrarny-p1-glyph-3-12" x="122.593099" y="125.497336"/>
-<use xlink:href="#elektrina--elektrarny-p1-glyph-3-7" x="130.883535" y="125.497336"/>
+<use xlink:href="#elektrina--elektrarny-p1-glyph-3-9" x="113.749978" y="125.497336"/>
+<use xlink:href="#elektrina--elektrarny-p1-glyph-3-28" x="117.618449" y="125.497336"/>
+<use xlink:href="#elektrina--elektrarny-p1-glyph-3-12" x="122.592711" y="125.497336"/>
+<use xlink:href="#elektrina--elektrarny-p1-glyph-3-7" x="130.883147" y="125.497336"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#elektrina--elektrarny-p1-glyph-4-0" x="136.959424" y="125.497336"/>
+<use xlink:href="#elektrina--elektrarny-p1-glyph-4-0" x="136.960541" y="125.497336"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#elektrina--elektrarny-p1-glyph-4-1" x="141.028461" y="125.497336"/>
+<use xlink:href="#elektrina--elektrarny-p1-glyph-4-1" x="141.029578" y="125.497336"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#elektrina--elektrarny-p1-glyph-3-9" x="150.055496" y="125.497336"/>
-<use xlink:href="#elektrina--elektrarny-p1-glyph-3-28" x="153.923967" y="125.497336"/>
+<use xlink:href="#elektrina--elektrarny-p1-glyph-3-9" x="150.054457" y="125.497336"/>
+<use xlink:href="#elektrina--elektrarny-p1-glyph-3-28" x="153.922928" y="125.497336"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#elektrina--elektrarny-p1-glyph-3-29" x="159.176843" y="125.497336"/>
-<use xlink:href="#elektrina--elektrarny-p1-glyph-3-4" x="163.598808" y="125.497336"/>
+<use xlink:href="#elektrina--elektrarny-p1-glyph-3-29" x="159.175804" y="125.497336"/>
+<use xlink:href="#elektrina--elektrarny-p1-glyph-3-4" x="163.597769" y="125.497336"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#elektrina--elektrarny-p1-glyph-3-9" x="169.676202" y="125.497336"/>
-<use xlink:href="#elektrina--elektrarny-p1-glyph-3-16" x="173.544673" y="125.497336"/>
-<use xlink:href="#elektrina--elektrarny-p1-glyph-3-10" x="179.071231" y="125.497336"/>
-<use xlink:href="#elektrina--elektrarny-p1-glyph-3-35" x="182.967257" y="125.497336"/>
-<use xlink:href="#elektrina--elektrarny-p1-glyph-3-4" x="188.493815" y="125.497336"/>
-<use xlink:href="#elektrina--elektrarny-p1-glyph-3-6" x="191.257693" y="125.497336"/>
-<use xlink:href="#elektrina--elektrarny-p1-glyph-3-28" x="196.784252" y="125.497336"/>
-<use xlink:href="#elektrina--elektrarny-p1-glyph-3-16" x="201.758513" y="125.497336"/>
-<use xlink:href="#elektrina--elektrarny-p1-glyph-3-21" x="207.285072" y="125.497336"/>
+<use xlink:href="#elektrina--elektrarny-p1-glyph-3-9" x="169.675163" y="125.497336"/>
+<use xlink:href="#elektrina--elektrarny-p1-glyph-3-16" x="173.543634" y="125.497336"/>
+<use xlink:href="#elektrina--elektrarny-p1-glyph-3-10" x="179.070192" y="125.497336"/>
+<use xlink:href="#elektrina--elektrarny-p1-glyph-3-35" x="182.966218" y="125.497336"/>
+<use xlink:href="#elektrina--elektrarny-p1-glyph-3-4" x="188.492776" y="125.497336"/>
+<use xlink:href="#elektrina--elektrarny-p1-glyph-3-6" x="191.256654" y="125.497336"/>
+<use xlink:href="#elektrina--elektrarny-p1-glyph-3-28" x="196.783213" y="125.497336"/>
+<use xlink:href="#elektrina--elektrarny-p1-glyph-3-16" x="201.757474" y="125.497336"/>
+<use xlink:href="#elektrina--elektrarny-p1-glyph-3-21" x="207.284033" y="125.497336"/>
 </g>
 <g fill="rgb(16.471863%, 42.74292%, 67.059326%)" fill-opacity="1">
 <use xlink:href="#elektrina--elektrarny-p1-glyph-5-0" x="56.624131" y="152.743198"/>
@@ -2483,243 +2485,257 @@
 <use xlink:href="#elektrina--elektrarny-p1-glyph-1-0" x="64.585448" y="583.681073"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#elektrina--elektrarny-p1-glyph-3-52" x="74.535347" y="583.681073"/>
-<use xlink:href="#elektrina--elektrarny-p1-glyph-3-31" x="81.99674" y="583.681073"/>
-<use xlink:href="#elektrina--elektrarny-p1-glyph-3-20" x="85.92032" y="583.681073"/>
+<use xlink:href="#elektrina--elektrarny-p1-glyph-3-52" x="74.534959" y="583.681073"/>
+<use xlink:href="#elektrina--elektrarny-p1-glyph-3-31" x="81.996352" y="583.681073"/>
+<use xlink:href="#elektrina--elektrarny-p1-glyph-3-20" x="85.919933" y="583.681073"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#elektrina--elektrarny-p1-glyph-2-36" x="91.999107" y="583.681073"/>
-<use xlink:href="#elektrina--elektrarny-p1-glyph-2-37" x="97.719747" y="583.681073"/>
+<use xlink:href="#elektrina--elektrarny-p1-glyph-2-36" x="91.997326" y="583.681073"/>
+<use xlink:href="#elektrina--elektrarny-p1-glyph-2-37" x="97.717967" y="583.681073"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#elektrina--elektrarny-p1-glyph-2-38" x="107.251429" y="583.681073"/>
+<use xlink:href="#elektrina--elektrarny-p1-glyph-2-38" x="107.249648" y="583.681073"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#elektrina--elektrarny-p1-glyph-3-39" x="120.102926" y="583.681073"/>
-<use xlink:href="#elektrina--elektrarny-p1-glyph-3-2" x="123.142353" y="583.681073"/>
-<use xlink:href="#elektrina--elektrarny-p1-glyph-3-15" x="128.116615" y="583.681073"/>
-<use xlink:href="#elektrina--elektrarny-p1-glyph-3-5" x="133.643173" y="583.681073"/>
-<use xlink:href="#elektrina--elektrarny-p1-glyph-3-10" x="138.065138" y="583.681073"/>
-<use xlink:href="#elektrina--elektrarny-p1-glyph-3-6" x="141.961164" y="583.681073"/>
-<use xlink:href="#elektrina--elektrarny-p1-glyph-3-26" x="147.487722" y="583.681073"/>
+<use xlink:href="#elektrina--elektrarny-p1-glyph-3-39" x="120.107117" y="583.681073"/>
+<use xlink:href="#elektrina--elektrarny-p1-glyph-3-2" x="123.146544" y="583.681073"/>
+<use xlink:href="#elektrina--elektrarny-p1-glyph-3-15" x="128.120806" y="583.681073"/>
+<use xlink:href="#elektrina--elektrarny-p1-glyph-3-5" x="133.647364" y="583.681073"/>
+<use xlink:href="#elektrina--elektrarny-p1-glyph-3-10" x="138.069329" y="583.681073"/>
+<use xlink:href="#elektrina--elektrarny-p1-glyph-3-6" x="141.965355" y="583.681073"/>
+<use xlink:href="#elektrina--elektrarny-p1-glyph-3-26" x="147.491913" y="583.681073"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#elektrina--elektrarny-p1-glyph-3-5" x="155.7755" y="583.681073"/>
-<use xlink:href="#elektrina--elektrarny-p1-glyph-3-6" x="160.197465" y="583.681073"/>
-<use xlink:href="#elektrina--elektrarny-p1-glyph-3-5" x="165.724024" y="583.681073"/>
-<use xlink:href="#elektrina--elektrarny-p1-glyph-3-10" x="170.145989" y="583.681073"/>
-<use xlink:href="#elektrina--elektrarny-p1-glyph-3-19" x="174.042015" y="583.681073"/>
-<use xlink:href="#elektrina--elektrarny-p1-glyph-3-20" x="179.016277" y="583.681073"/>
-<use xlink:href="#elektrina--elektrarny-p1-glyph-3-5" x="181.780155" y="583.681073"/>
+<use xlink:href="#elektrina--elektrarny-p1-glyph-3-5" x="155.779691" y="583.681073"/>
+<use xlink:href="#elektrina--elektrarny-p1-glyph-3-6" x="160.201656" y="583.681073"/>
+<use xlink:href="#elektrina--elektrarny-p1-glyph-3-5" x="165.728214" y="583.681073"/>
+<use xlink:href="#elektrina--elektrarny-p1-glyph-3-10" x="170.15018" y="583.681073"/>
+<use xlink:href="#elektrina--elektrarny-p1-glyph-3-19" x="174.046206" y="583.681073"/>
+<use xlink:href="#elektrina--elektrarny-p1-glyph-3-20" x="179.020468" y="583.681073"/>
+<use xlink:href="#elektrina--elektrarny-p1-glyph-3-5" x="181.784346" y="583.681073"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#elektrina--elektrarny-p1-glyph-3-50" x="189.515636" y="583.681073"/>
-<use xlink:href="#elektrina--elektrarny-p1-glyph-3-40" x="193.384107" y="583.681073"/>
+<use xlink:href="#elektrina--elektrarny-p1-glyph-3-50" x="189.519827" y="583.681073"/>
+<use xlink:href="#elektrina--elektrarny-p1-glyph-3-40" x="193.388298" y="583.681073"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#elektrina--elektrarny-p1-glyph-3-5" x="199.742861" y="583.681073"/>
-<use xlink:href="#elektrina--elektrarny-p1-glyph-3-12" x="204.164826" y="583.681073"/>
-<use xlink:href="#elektrina--elektrarny-p1-glyph-3-5" x="212.455263" y="583.681073"/>
-<use xlink:href="#elektrina--elektrarny-p1-glyph-3-33" x="216.877228" y="583.681073"/>
-<use xlink:href="#elektrina--elektrarny-p1-glyph-3-4" x="219.641106" y="583.681073"/>
-<use xlink:href="#elektrina--elektrarny-p1-glyph-3-6" x="222.404984" y="583.681073"/>
-<use xlink:href="#elektrina--elektrarny-p1-glyph-3-7" x="227.931543" y="583.681073"/>
+<use xlink:href="#elektrina--elektrarny-p1-glyph-3-5" x="199.747052" y="583.681073"/>
+<use xlink:href="#elektrina--elektrarny-p1-glyph-3-12" x="204.169017" y="583.681073"/>
+<use xlink:href="#elektrina--elektrarny-p1-glyph-3-5" x="212.459454" y="583.681073"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#elektrina--elektrarny-p1-glyph-3-41" x="234.008937" y="583.681073"/>
-<use xlink:href="#elektrina--elektrarny-p1-glyph-3-16" x="241.608104" y="583.681073"/>
-<use xlink:href="#elektrina--elektrarny-p1-glyph-3-8" x="247.134662" y="583.681073"/>
+<use xlink:href="#elektrina--elektrarny-p1-glyph-3-33" x="216.871469" y="583.681073"/>
+<use xlink:href="#elektrina--elektrarny-p1-glyph-3-4" x="219.635347" y="583.681073"/>
+<use xlink:href="#elektrina--elektrarny-p1-glyph-3-6" x="222.399225" y="583.681073"/>
+<use xlink:href="#elektrina--elektrarny-p1-glyph-3-7" x="227.925783" y="583.681073"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#elektrina--elektrarny-p1-glyph-3-28" x="252.105859" y="583.681073"/>
+<use xlink:href="#elektrina--elektrarny-p1-glyph-3-41" x="234.013127" y="583.681073"/>
+<use xlink:href="#elektrina--elektrarny-p1-glyph-3-16" x="241.612295" y="583.681073"/>
+<use xlink:href="#elektrina--elektrarny-p1-glyph-3-8" x="247.138853" y="583.681073"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#elektrina--elektrarny-p1-glyph-3-24" x="256.801507" y="583.681073"/>
+<use xlink:href="#elektrina--elektrarny-p1-glyph-3-28" x="252.11005" y="583.681073"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#elektrina--elektrarny-p1-glyph-3-2" x="261.504041" y="583.681073"/>
-<use xlink:href="#elektrina--elektrarny-p1-glyph-3-6" x="266.478302" y="583.681073"/>
+<use xlink:href="#elektrina--elektrarny-p1-glyph-3-24" x="256.805698" y="583.681073"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#elektrina--elektrarny-p1-glyph-3-18" x="271.726247" y="583.681073"/>
-<use xlink:href="#elektrina--elektrarny-p1-glyph-3-51" x="276.976058" y="583.681073"/>
-<use xlink:href="#elektrina--elektrarny-p1-glyph-3-21" x="280.844529" y="583.681073"/>
+<use xlink:href="#elektrina--elektrarny-p1-glyph-3-2" x="261.508231" y="583.681073"/>
+<use xlink:href="#elektrina--elektrarny-p1-glyph-3-6" x="266.482493" y="583.681073"/>
+</g>
+<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
+<use xlink:href="#elektrina--elektrarny-p1-glyph-3-18" x="271.730437" y="583.681073"/>
+<use xlink:href="#elektrina--elektrarny-p1-glyph-3-51" x="276.980248" y="583.681073"/>
+<use xlink:href="#elektrina--elektrarny-p1-glyph-3-21" x="280.848719" y="583.681073"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
 <use xlink:href="#elektrina--elektrarny-p1-glyph-1-0" x="64.585448" y="595.621551"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#elektrina--elektrarny-p1-glyph-3-52" x="74.535347" y="595.621551"/>
-<use xlink:href="#elektrina--elektrarny-p1-glyph-3-31" x="81.99674" y="595.621551"/>
-<use xlink:href="#elektrina--elektrarny-p1-glyph-3-20" x="85.92032" y="595.621551"/>
+<use xlink:href="#elektrina--elektrarny-p1-glyph-3-52" x="74.534959" y="595.621551"/>
+<use xlink:href="#elektrina--elektrarny-p1-glyph-3-31" x="81.996352" y="595.621551"/>
+<use xlink:href="#elektrina--elektrarny-p1-glyph-3-20" x="85.919933" y="595.621551"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#elektrina--elektrarny-p1-glyph-2-36" x="91.999107" y="595.621551"/>
-<use xlink:href="#elektrina--elektrarny-p1-glyph-2-37" x="97.719747" y="595.621551"/>
+<use xlink:href="#elektrina--elektrarny-p1-glyph-2-36" x="91.997326" y="595.621551"/>
+<use xlink:href="#elektrina--elektrarny-p1-glyph-2-37" x="97.717967" y="595.621551"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#elektrina--elektrarny-p1-glyph-2-38" x="107.251429" y="595.621551"/>
+<use xlink:href="#elektrina--elektrarny-p1-glyph-2-38" x="107.249648" y="595.621551"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#elektrina--elektrarny-p1-glyph-3-16" x="120.102926" y="595.621551"/>
-<use xlink:href="#elektrina--elektrarny-p1-glyph-3-17" x="125.629484" y="595.621551"/>
-<use xlink:href="#elektrina--elektrarny-p1-glyph-3-5" x="131.156042" y="595.621551"/>
-<use xlink:href="#elektrina--elektrarny-p1-glyph-3-33" x="135.578008" y="595.621551"/>
-<use xlink:href="#elektrina--elektrarny-p1-glyph-3-6" x="138.341886" y="595.621551"/>
-<use xlink:href="#elektrina--elektrarny-p1-glyph-3-11" x="143.868444" y="595.621551"/>
+<use xlink:href="#elektrina--elektrarny-p1-glyph-3-16" x="120.107117" y="595.621551"/>
+<use xlink:href="#elektrina--elektrarny-p1-glyph-3-17" x="125.633675" y="595.621551"/>
+<use xlink:href="#elektrina--elektrarny-p1-glyph-3-5" x="131.160233" y="595.621551"/>
+<use xlink:href="#elektrina--elektrarny-p1-glyph-3-33" x="135.582198" y="595.621551"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#elektrina--elektrarny-p1-glyph-3-5" x="151.603925" y="595.621551"/>
-<use xlink:href="#elektrina--elektrarny-p1-glyph-3-33" x="156.02589" y="595.621551"/>
-<use xlink:href="#elektrina--elektrarny-p1-glyph-3-5" x="158.789769" y="595.621551"/>
-<use xlink:href="#elektrina--elektrarny-p1-glyph-3-8" x="163.211734" y="595.621551"/>
-<use xlink:href="#elektrina--elektrarny-p1-glyph-3-9" x="168.461545" y="595.621551"/>
-<use xlink:href="#elektrina--elektrarny-p1-glyph-3-10" x="172.330016" y="595.621551"/>
-<use xlink:href="#elektrina--elektrarny-p1-glyph-3-26" x="176.226042" y="595.621551"/>
-<use xlink:href="#elektrina--elektrarny-p1-glyph-3-10" x="181.200304" y="595.621551"/>
-<use xlink:href="#elektrina--elektrarny-p1-glyph-3-6" x="185.096329" y="595.621551"/>
+<use xlink:href="#elektrina--elektrarny-p1-glyph-3-6" x="138.336126" y="595.621551"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#elektrina--elektrarny-p1-glyph-3-18" x="190.344274" y="595.621551"/>
+<use xlink:href="#elektrina--elektrarny-p1-glyph-3-11" x="143.872635" y="595.621551"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#elektrina--elektrarny-p1-glyph-3-50" x="198.917551" y="595.621551"/>
-<use xlink:href="#elektrina--elektrarny-p1-glyph-3-32" x="202.786022" y="595.621551"/>
+<use xlink:href="#elektrina--elektrarny-p1-glyph-3-5" x="151.608116" y="595.621551"/>
+<use xlink:href="#elektrina--elektrarny-p1-glyph-3-33" x="156.030081" y="595.621551"/>
+<use xlink:href="#elektrina--elektrarny-p1-glyph-3-5" x="158.793959" y="595.621551"/>
+<use xlink:href="#elektrina--elektrarny-p1-glyph-3-8" x="163.215925" y="595.621551"/>
+<use xlink:href="#elektrina--elektrarny-p1-glyph-3-9" x="168.465736" y="595.621551"/>
+<use xlink:href="#elektrina--elektrarny-p1-glyph-3-10" x="172.334207" y="595.621551"/>
+<use xlink:href="#elektrina--elektrarny-p1-glyph-3-26" x="176.230233" y="595.621551"/>
+<use xlink:href="#elektrina--elektrarny-p1-glyph-3-10" x="181.204494" y="595.621551"/>
+<use xlink:href="#elektrina--elektrarny-p1-glyph-3-6" x="185.10052" y="595.621551"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#elektrina--elektrarny-p1-glyph-3-28" x="208.581243" y="595.621551"/>
-<use xlink:href="#elektrina--elektrarny-p1-glyph-3-31" x="213.555505" y="595.621551"/>
-<use xlink:href="#elektrina--elektrarny-p1-glyph-3-9" x="217.479086" y="595.621551"/>
-<use xlink:href="#elektrina--elektrarny-p1-glyph-3-16" x="221.347557" y="595.621551"/>
+<use xlink:href="#elektrina--elektrarny-p1-glyph-3-18" x="190.348464" y="595.621551"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#elektrina--elektrarny-p1-glyph-3-32" x="226.884066" y="595.621551"/>
-<use xlink:href="#elektrina--elektrarny-p1-glyph-3-6" x="232.410624" y="595.621551"/>
-<use xlink:href="#elektrina--elektrarny-p1-glyph-3-13" x="237.937182" y="595.621551"/>
+<use xlink:href="#elektrina--elektrarny-p1-glyph-3-50" x="198.911791" y="595.621551"/>
+<use xlink:href="#elektrina--elektrarny-p1-glyph-3-32" x="202.780262" y="595.621551"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#elektrina--elektrarny-p1-glyph-3-31" x="245.672663" y="595.621551"/>
-<use xlink:href="#elektrina--elektrarny-p1-glyph-3-5" x="249.596244" y="595.621551"/>
+<use xlink:href="#elektrina--elektrarny-p1-glyph-3-28" x="208.585434" y="595.621551"/>
+<use xlink:href="#elektrina--elektrarny-p1-glyph-3-31" x="213.559696" y="595.621551"/>
+<use xlink:href="#elektrina--elektrarny-p1-glyph-3-9" x="217.483277" y="595.621551"/>
+<use xlink:href="#elektrina--elektrarny-p1-glyph-3-16" x="221.351748" y="595.621551"/>
+<use xlink:href="#elektrina--elektrarny-p1-glyph-3-32" x="226.878306" y="595.621551"/>
+<use xlink:href="#elektrina--elektrarny-p1-glyph-3-6" x="232.404864" y="595.621551"/>
+<use xlink:href="#elektrina--elektrarny-p1-glyph-3-13" x="237.931422" y="595.621551"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#elektrina--elektrarny-p1-glyph-3-31" x="257.331725" y="595.621551"/>
-<use xlink:href="#elektrina--elektrarny-p1-glyph-3-6" x="261.255306" y="595.621551"/>
-<use xlink:href="#elektrina--elektrarny-p1-glyph-3-20" x="266.781864" y="595.621551"/>
-<use xlink:href="#elektrina--elektrarny-p1-glyph-3-25" x="269.545742" y="595.621551"/>
-<use xlink:href="#elektrina--elektrarny-p1-glyph-3-16" x="273.967708" y="595.621551"/>
-<use xlink:href="#elektrina--elektrarny-p1-glyph-3-39" x="279.494266" y="595.621551"/>
-<use xlink:href="#elektrina--elektrarny-p1-glyph-3-5" x="282.533693" y="595.621551"/>
-<use xlink:href="#elektrina--elektrarny-p1-glyph-3-51" x="286.955659" y="595.621551"/>
-<use xlink:href="#elektrina--elektrarny-p1-glyph-3-21" x="290.82413" y="595.621551"/>
+<use xlink:href="#elektrina--elektrarny-p1-glyph-3-31" x="245.666904" y="595.621551"/>
+<use xlink:href="#elektrina--elektrarny-p1-glyph-3-5" x="249.590484" y="595.621551"/>
+</g>
+<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
+<use xlink:href="#elektrina--elektrarny-p1-glyph-3-31" x="257.335916" y="595.621551"/>
+<use xlink:href="#elektrina--elektrarny-p1-glyph-3-6" x="261.259497" y="595.621551"/>
+<use xlink:href="#elektrina--elektrarny-p1-glyph-3-20" x="266.786055" y="595.621551"/>
+<use xlink:href="#elektrina--elektrarny-p1-glyph-3-25" x="269.549933" y="595.621551"/>
+</g>
+<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
+<use xlink:href="#elektrina--elektrarny-p1-glyph-3-16" x="273.961948" y="595.621551"/>
+</g>
+<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
+<use xlink:href="#elektrina--elektrarny-p1-glyph-3-39" x="279.498457" y="595.621551"/>
+<use xlink:href="#elektrina--elektrarny-p1-glyph-3-5" x="282.537884" y="595.621551"/>
+</g>
+<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
+<use xlink:href="#elektrina--elektrarny-p1-glyph-3-51" x="286.949899" y="595.621551"/>
+</g>
+<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
+<use xlink:href="#elektrina--elektrarny-p1-glyph-3-21" x="290.82832" y="595.621551"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
 <use xlink:href="#elektrina--elektrarny-p1-glyph-1-0" x="64.585448" y="607.562028"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#elektrina--elektrarny-p1-glyph-2-39" x="74.535347" y="607.562028"/>
-<use xlink:href="#elektrina--elektrarny-p1-glyph-2-40" x="80.255988" y="607.562028"/>
-<use xlink:href="#elektrina--elektrarny-p1-glyph-2-41" x="85.976628" y="607.562028"/>
-<use xlink:href="#elektrina--elektrarny-p1-glyph-2-42" x="91.697269" y="607.562028"/>
-<use xlink:href="#elektrina--elektrarny-p1-glyph-2-37" x="97.41791" y="607.562028"/>
+<use xlink:href="#elektrina--elektrarny-p1-glyph-2-39" x="74.534959" y="607.562028"/>
+<use xlink:href="#elektrina--elektrarny-p1-glyph-2-40" x="80.2556" y="607.562028"/>
+<use xlink:href="#elektrina--elektrarny-p1-glyph-2-41" x="85.97624" y="607.562028"/>
+<use xlink:href="#elektrina--elektrarny-p1-glyph-2-42" x="91.696881" y="607.562028"/>
+<use xlink:href="#elektrina--elektrarny-p1-glyph-2-37" x="97.417522" y="607.562028"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#elektrina--elektrarny-p1-glyph-2-38" x="106.949591" y="607.562028"/>
+<use xlink:href="#elektrina--elektrarny-p1-glyph-2-38" x="106.949203" y="607.562028"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#elektrina--elektrarny-p1-glyph-3-28" x="119.799295" y="607.562028"/>
-<use xlink:href="#elektrina--elektrarny-p1-glyph-3-35" x="124.773557" y="607.562028"/>
-<use xlink:href="#elektrina--elektrarny-p1-glyph-3-6" x="130.300115" y="607.562028"/>
-<use xlink:href="#elektrina--elektrarny-p1-glyph-3-28" x="135.826673" y="607.562028"/>
+<use xlink:href="#elektrina--elektrarny-p1-glyph-3-28" x="119.796721" y="607.562028"/>
+<use xlink:href="#elektrina--elektrarny-p1-glyph-3-35" x="124.770983" y="607.562028"/>
+<use xlink:href="#elektrina--elektrarny-p1-glyph-3-6" x="130.297541" y="607.562028"/>
+<use xlink:href="#elektrina--elektrarny-p1-glyph-3-28" x="135.824099" y="607.562028"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#elektrina--elektrarny-p1-glyph-3-24" x="140.522321" y="607.562028"/>
-<use xlink:href="#elektrina--elektrarny-p1-glyph-3-20" x="145.772132" y="607.562028"/>
-<use xlink:href="#elektrina--elektrarny-p1-glyph-3-9" x="148.53601" y="607.562028"/>
-<use xlink:href="#elektrina--elektrarny-p1-glyph-3-5" x="152.404481" y="607.562028"/>
-<use xlink:href="#elektrina--elektrarny-p1-glyph-3-33" x="156.826447" y="607.562028"/>
-<use xlink:href="#elektrina--elektrarny-p1-glyph-3-6" x="159.590325" y="607.562028"/>
-<use xlink:href="#elektrina--elektrarny-p1-glyph-3-11" x="165.116883" y="607.562028"/>
+<use xlink:href="#elektrina--elektrarny-p1-glyph-3-24" x="140.519747" y="607.562028"/>
+<use xlink:href="#elektrina--elektrarny-p1-glyph-3-20" x="145.769558" y="607.562028"/>
+<use xlink:href="#elektrina--elektrarny-p1-glyph-3-9" x="148.533436" y="607.562028"/>
+<use xlink:href="#elektrina--elektrarny-p1-glyph-3-5" x="152.401907" y="607.562028"/>
+<use xlink:href="#elektrina--elektrarny-p1-glyph-3-33" x="156.823872" y="607.562028"/>
+<use xlink:href="#elektrina--elektrarny-p1-glyph-3-6" x="159.58775" y="607.562028"/>
+<use xlink:href="#elektrina--elektrarny-p1-glyph-3-11" x="165.114309" y="607.562028"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#elektrina--elektrarny-p1-glyph-3-50" x="172.852364" y="607.562028"/>
-<use xlink:href="#elektrina--elektrarny-p1-glyph-3-31" x="176.720835" y="607.562028"/>
-<use xlink:href="#elektrina--elektrarny-p1-glyph-3-33" x="180.644416" y="607.562028"/>
-<use xlink:href="#elektrina--elektrarny-p1-glyph-3-16" x="183.408294" y="607.562028"/>
-<use xlink:href="#elektrina--elektrarny-p1-glyph-3-6" x="188.934852" y="607.562028"/>
-<use xlink:href="#elektrina--elektrarny-p1-glyph-3-30" x="194.46141" y="607.562028"/>
-<use xlink:href="#elektrina--elektrarny-p1-glyph-3-5" x="198.883376" y="607.562028"/>
-<use xlink:href="#elektrina--elektrarny-p1-glyph-3-7" x="203.305341" y="607.562028"/>
+<use xlink:href="#elektrina--elektrarny-p1-glyph-3-50" x="172.85974" y="607.562028"/>
+<use xlink:href="#elektrina--elektrarny-p1-glyph-3-31" x="176.728211" y="607.562028"/>
+<use xlink:href="#elektrina--elektrarny-p1-glyph-3-33" x="180.651792" y="607.562028"/>
+<use xlink:href="#elektrina--elektrarny-p1-glyph-3-16" x="183.41567" y="607.562028"/>
+<use xlink:href="#elektrina--elektrarny-p1-glyph-3-6" x="188.942228" y="607.562028"/>
+<use xlink:href="#elektrina--elektrarny-p1-glyph-3-30" x="194.468787" y="607.562028"/>
+<use xlink:href="#elektrina--elektrarny-p1-glyph-3-5" x="198.890752" y="607.562028"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#elektrina--elektrarny-p1-glyph-3-24" x="209.382735" y="607.562028"/>
+<use xlink:href="#elektrina--elektrarny-p1-glyph-3-7" x="203.302767" y="607.562028"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#elektrina--elektrarny-p1-glyph-3-28" x="214.363883" y="607.562028"/>
+<use xlink:href="#elektrina--elektrarny-p1-glyph-3-24" x="209.390111" y="607.562028"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#elektrina--elektrarny-p1-glyph-3-15" x="219.606808" y="607.562028"/>
-<use xlink:href="#elektrina--elektrarny-p1-glyph-3-2" x="225.133366" y="607.562028"/>
-<use xlink:href="#elektrina--elektrarny-p1-glyph-3-7" x="230.107628" y="607.562028"/>
+<use xlink:href="#elektrina--elektrarny-p1-glyph-3-28" x="214.361308" y="607.562028"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#elektrina--elektrarny-p1-glyph-3-35" x="236.194972" y="607.562028"/>
-<use xlink:href="#elektrina--elektrarny-p1-glyph-3-20" x="241.72153" y="607.562028"/>
-<use xlink:href="#elektrina--elektrarny-p1-glyph-3-28" x="244.485408" y="607.562028"/>
-<use xlink:href="#elektrina--elektrarny-p1-glyph-3-12" x="249.45967" y="607.562028"/>
-<use xlink:href="#elektrina--elektrarny-p1-glyph-3-2" x="257.750107" y="607.562028"/>
-<use xlink:href="#elektrina--elektrarny-p1-glyph-3-31" x="262.724368" y="607.562028"/>
-<use xlink:href="#elektrina--elektrarny-p1-glyph-3-2" x="266.647949" y="607.562028"/>
-<use xlink:href="#elektrina--elektrarny-p1-glyph-3-7" x="271.622211" y="607.562028"/>
+<use xlink:href="#elektrina--elektrarny-p1-glyph-3-15" x="219.614184" y="607.562028"/>
+<use xlink:href="#elektrina--elektrarny-p1-glyph-3-2" x="225.140742" y="607.562028"/>
+<use xlink:href="#elektrina--elektrarny-p1-glyph-3-7" x="230.115004" y="607.562028"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#elektrina--elektrarny-p1-glyph-3-24" x="277.699605" y="607.562028"/>
-<use xlink:href="#elektrina--elektrarny-p1-glyph-3-4" x="282.949416" y="607.562028"/>
-<use xlink:href="#elektrina--elektrarny-p1-glyph-3-9" x="285.713294" y="607.562028"/>
-<use xlink:href="#elektrina--elektrarny-p1-glyph-3-10" x="289.581765" y="607.562028"/>
-<use xlink:href="#elektrina--elektrarny-p1-glyph-3-51" x="293.477791" y="607.562028"/>
-<use xlink:href="#elektrina--elektrarny-p1-glyph-3-21" x="297.346262" y="607.562028"/>
+<use xlink:href="#elektrina--elektrarny-p1-glyph-3-35" x="236.192398" y="607.562028"/>
+<use xlink:href="#elektrina--elektrarny-p1-glyph-3-20" x="241.718956" y="607.562028"/>
+<use xlink:href="#elektrina--elektrarny-p1-glyph-3-28" x="244.482834" y="607.562028"/>
+<use xlink:href="#elektrina--elektrarny-p1-glyph-3-12" x="249.457096" y="607.562028"/>
+<use xlink:href="#elektrina--elektrarny-p1-glyph-3-2" x="257.747532" y="607.562028"/>
+<use xlink:href="#elektrina--elektrarny-p1-glyph-3-31" x="262.721794" y="607.562028"/>
+<use xlink:href="#elektrina--elektrarny-p1-glyph-3-2" x="266.645375" y="607.562028"/>
+<use xlink:href="#elektrina--elektrarny-p1-glyph-3-7" x="271.619637" y="607.562028"/>
+</g>
+<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
+<use xlink:href="#elektrina--elektrarny-p1-glyph-3-24" x="277.697031" y="607.562028"/>
+<use xlink:href="#elektrina--elektrarny-p1-glyph-3-4" x="282.946842" y="607.562028"/>
+<use xlink:href="#elektrina--elektrarny-p1-glyph-3-9" x="285.71072" y="607.562028"/>
+<use xlink:href="#elektrina--elektrarny-p1-glyph-3-10" x="289.579191" y="607.562028"/>
+<use xlink:href="#elektrina--elektrarny-p1-glyph-3-51" x="293.475217" y="607.562028"/>
+<use xlink:href="#elektrina--elektrarny-p1-glyph-3-21" x="297.343687" y="607.562028"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
 <use xlink:href="#elektrina--elektrarny-p1-glyph-1-0" x="64.585448" y="619.502506"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#elektrina--elektrarny-p1-glyph-3-53" x="74.535347" y="619.502506"/>
-<use xlink:href="#elektrina--elektrarny-p1-glyph-3-35" x="80.614202" y="619.502506"/>
+<use xlink:href="#elektrina--elektrarny-p1-glyph-3-53" x="74.534959" y="619.502506"/>
+<use xlink:href="#elektrina--elektrarny-p1-glyph-3-35" x="80.613814" y="619.502506"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#elektrina--elektrarny-p1-glyph-3-18" x="85.862146" y="619.502506"/>
-<use xlink:href="#elektrina--elektrarny-p1-glyph-3-9" x="91.111957" y="619.502506"/>
-<use xlink:href="#elektrina--elektrarny-p1-glyph-3-5" x="94.980428" y="619.502506"/>
-<use xlink:href="#elektrina--elektrarny-p1-glyph-3-8" x="99.402393" y="619.502506"/>
-<use xlink:href="#elektrina--elektrarny-p1-glyph-3-47" x="104.652204" y="619.502506"/>
+<use xlink:href="#elektrina--elektrarny-p1-glyph-3-18" x="85.861758" y="619.502506"/>
+<use xlink:href="#elektrina--elektrarny-p1-glyph-3-9" x="91.111569" y="619.502506"/>
+<use xlink:href="#elektrina--elektrarny-p1-glyph-3-5" x="94.98004" y="619.502506"/>
+<use xlink:href="#elektrina--elektrarny-p1-glyph-3-8" x="99.402005" y="619.502506"/>
+<use xlink:href="#elektrina--elektrarny-p1-glyph-3-47" x="104.651816" y="619.502506"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#elektrina--elektrarny-p1-glyph-3-1" x="110.739549" y="619.502506"/>
+<use xlink:href="#elektrina--elektrarny-p1-glyph-3-1" x="110.739161" y="619.502506"/>
+<use xlink:href="#elektrina--elektrarny-p1-glyph-3-5" x="115.161126" y="619.502506"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#elektrina--elektrarny-p1-glyph-3-5" x="115.151563" y="619.502506"/>
-<use xlink:href="#elektrina--elektrarny-p1-glyph-3-12" x="119.573529" y="619.502506"/>
-<use xlink:href="#elektrina--elektrarny-p1-glyph-3-6" x="127.863965" y="619.502506"/>
-<use xlink:href="#elektrina--elektrarny-p1-glyph-3-4" x="133.390523" y="619.502506"/>
+<use xlink:href="#elektrina--elektrarny-p1-glyph-3-12" x="119.573141" y="619.502506"/>
+<use xlink:href="#elektrina--elektrarny-p1-glyph-3-6" x="127.863577" y="619.502506"/>
+<use xlink:href="#elektrina--elektrarny-p1-glyph-3-4" x="133.390136" y="619.502506"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#elektrina--elektrarny-p1-glyph-3-32" x="139.477868" y="619.502506"/>
-<use xlink:href="#elektrina--elektrarny-p1-glyph-3-33" x="145.004426" y="619.502506"/>
-<use xlink:href="#elektrina--elektrarny-p1-glyph-3-18" x="147.768304" y="619.502506"/>
-<use xlink:href="#elektrina--elektrarny-p1-glyph-3-6" x="153.018115" y="619.502506"/>
-<use xlink:href="#elektrina--elektrarny-p1-glyph-3-7" x="158.544673" y="619.502506"/>
+<use xlink:href="#elektrina--elektrarny-p1-glyph-3-32" x="139.47748" y="619.502506"/>
+<use xlink:href="#elektrina--elektrarny-p1-glyph-3-33" x="145.004038" y="619.502506"/>
+<use xlink:href="#elektrina--elektrarny-p1-glyph-3-18" x="147.767916" y="619.502506"/>
+<use xlink:href="#elektrina--elektrarny-p1-glyph-3-6" x="153.017727" y="619.502506"/>
+<use xlink:href="#elektrina--elektrarny-p1-glyph-3-7" x="158.544285" y="619.502506"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#elektrina--elektrarny-p1-glyph-3-15" x="164.622067" y="619.502506"/>
-<use xlink:href="#elektrina--elektrarny-p1-glyph-3-28" x="170.148625" y="619.502506"/>
+<use xlink:href="#elektrina--elektrarny-p1-glyph-3-15" x="164.621679" y="619.502506"/>
+<use xlink:href="#elektrina--elektrarny-p1-glyph-3-28" x="170.148238" y="619.502506"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#elektrina--elektrarny-p1-glyph-3-24" x="174.844273" y="619.502506"/>
+<use xlink:href="#elektrina--elektrarny-p1-glyph-3-24" x="174.843885" y="619.502506"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#elektrina--elektrarny-p1-glyph-3-28" x="179.81547" y="619.502506"/>
-<use xlink:href="#elektrina--elektrarny-p1-glyph-3-1" x="184.789732" y="619.502506"/>
-<use xlink:href="#elektrina--elektrarny-p1-glyph-3-21" x="189.211697" y="619.502506"/>
+<use xlink:href="#elektrina--elektrarny-p1-glyph-3-28" x="179.815082" y="619.502506"/>
+<use xlink:href="#elektrina--elektrarny-p1-glyph-3-1" x="184.789344" y="619.502506"/>
+<use xlink:href="#elektrina--elektrarny-p1-glyph-3-21" x="189.21131" y="619.502506"/>
 </g>
 <g fill="rgb(16.471863%, 42.74292%, 67.059326%)" fill-opacity="1">
 <use xlink:href="#elektrina--elektrarny-p1-glyph-5-31" x="56.624131" y="647.441525"/>
@@ -2750,110 +2766,114 @@
 <use xlink:href="#elektrina--elektrarny-p1-glyph-1-0" x="64.585448" y="669.025274"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#elektrina--elektrarny-p1-glyph-3-40" x="74.535347" y="669.025274"/>
+<use xlink:href="#elektrina--elektrarny-p1-glyph-3-40" x="74.534959" y="669.025274"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#elektrina--elektrarny-p1-glyph-3-5" x="80.894101" y="669.025274"/>
-<use xlink:href="#elektrina--elektrarny-p1-glyph-3-32" x="85.316066" y="669.025274"/>
+<use xlink:href="#elektrina--elektrarny-p1-glyph-3-5" x="80.893713" y="669.025274"/>
+<use xlink:href="#elektrina--elektrarny-p1-glyph-3-32" x="85.315679" y="669.025274"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#elektrina--elektrarny-p1-glyph-3-5" x="91.111288" y="669.025274"/>
-<use xlink:href="#elektrina--elektrarny-p1-glyph-3-33" x="95.533254" y="669.025274"/>
-<use xlink:href="#elektrina--elektrarny-p1-glyph-3-6" x="98.297132" y="669.025274"/>
-<use xlink:href="#elektrina--elektrarny-p1-glyph-3-26" x="103.82369" y="669.025274"/>
+<use xlink:href="#elektrina--elektrarny-p1-glyph-3-5" x="91.1109" y="669.025274"/>
+<use xlink:href="#elektrina--elektrarny-p1-glyph-3-33" x="95.532866" y="669.025274"/>
+<use xlink:href="#elektrina--elektrarny-p1-glyph-3-6" x="98.296744" y="669.025274"/>
+<use xlink:href="#elektrina--elektrarny-p1-glyph-3-26" x="103.823302" y="669.025274"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#elektrina--elektrarny-p1-glyph-3-5" x="112.121418" y="669.025274"/>
+<use xlink:href="#elektrina--elektrarny-p1-glyph-3-5" x="112.12103" y="669.025274"/>
+<use xlink:href="#elektrina--elektrarny-p1-glyph-3-33" x="116.542996" y="669.025274"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#elektrina--elektrarny-p1-glyph-3-33" x="116.533433" y="669.025274"/>
-<use xlink:href="#elektrina--elektrarny-p1-glyph-3-5" x="119.297311" y="669.025274"/>
-<use xlink:href="#elektrina--elektrarny-p1-glyph-3-8" x="123.719276" y="669.025274"/>
-<use xlink:href="#elektrina--elektrarny-p1-glyph-3-9" x="128.969087" y="669.025274"/>
-<use xlink:href="#elektrina--elektrarny-p1-glyph-3-10" x="132.837558" y="669.025274"/>
-<use xlink:href="#elektrina--elektrarny-p1-glyph-3-26" x="136.733584" y="669.025274"/>
-<use xlink:href="#elektrina--elektrarny-p1-glyph-3-10" x="141.707846" y="669.025274"/>
-<use xlink:href="#elektrina--elektrarny-p1-glyph-3-6" x="145.603872" y="669.025274"/>
+<use xlink:href="#elektrina--elektrarny-p1-glyph-3-5" x="119.296923" y="669.025274"/>
+<use xlink:href="#elektrina--elektrarny-p1-glyph-3-8" x="123.718889" y="669.025274"/>
+<use xlink:href="#elektrina--elektrarny-p1-glyph-3-9" x="128.9687" y="669.025274"/>
+<use xlink:href="#elektrina--elektrarny-p1-glyph-3-10" x="132.83717" y="669.025274"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#elektrina--elektrarny-p1-glyph-3-2" x="151.140381" y="669.025274"/>
+<use xlink:href="#elektrina--elektrarny-p1-glyph-3-26" x="136.743147" y="669.025274"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#elektrina--elektrarny-p1-glyph-3-47" x="156.104692" y="669.025274"/>
+<use xlink:href="#elektrina--elektrarny-p1-glyph-3-10" x="141.707458" y="669.025274"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#elektrina--elektrarny-p1-glyph-3-54" x="162.192036" y="669.025274"/>
-<use xlink:href="#elektrina--elektrarny-p1-glyph-3-55" x="167.166298" y="669.025274"/>
-<use xlink:href="#elektrina--elektrarny-p1-glyph-3-27" x="172.14056" y="669.025274"/>
-<use xlink:href="#elektrina--elektrarny-p1-glyph-3-56" x="177.114822" y="669.025274"/>
-<use xlink:href="#elektrina--elektrarny-p1-glyph-3-57" x="182.089083" y="669.025274"/>
+<use xlink:href="#elektrina--elektrarny-p1-glyph-3-6" x="145.613434" y="669.025274"/>
+<use xlink:href="#elektrina--elektrarny-p1-glyph-3-2" x="151.139993" y="669.025274"/>
+<use xlink:href="#elektrina--elektrarny-p1-glyph-3-47" x="156.114254" y="669.025274"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#elektrina--elektrarny-p1-glyph-3-58" x="190.376861" y="669.025274"/>
+<use xlink:href="#elektrina--elektrarny-p1-glyph-3-54" x="162.191648" y="669.025274"/>
+<use xlink:href="#elektrina--elektrarny-p1-glyph-3-55" x="167.16591" y="669.025274"/>
+<use xlink:href="#elektrina--elektrarny-p1-glyph-3-27" x="172.140172" y="669.025274"/>
+<use xlink:href="#elektrina--elektrarny-p1-glyph-3-56" x="177.114434" y="669.025274"/>
+<use xlink:href="#elektrina--elektrarny-p1-glyph-3-57" x="182.088696" y="669.025274"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#elektrina--elektrarny-p1-glyph-3-59" x="201.980813" y="669.025274"/>
-<use xlink:href="#elektrina--elektrarny-p1-glyph-3-29" x="207.507371" y="669.025274"/>
-<use xlink:href="#elektrina--elektrarny-p1-glyph-3-20" x="211.929337" y="669.025274"/>
-<use xlink:href="#elektrina--elektrarny-p1-glyph-3-6" x="214.693215" y="669.025274"/>
-<use xlink:href="#elektrina--elektrarny-p1-glyph-3-6" x="220.219773" y="669.025274"/>
-<use xlink:href="#elektrina--elektrarny-p1-glyph-3-28" x="225.746331" y="669.025274"/>
-<use xlink:href="#elektrina--elektrarny-p1-glyph-3-31" x="230.720593" y="669.025274"/>
-<use xlink:href="#elektrina--elektrarny-p1-glyph-3-9" x="234.644174" y="669.025274"/>
-<use xlink:href="#elektrina--elektrarny-p1-glyph-3-7" x="238.512645" y="669.025274"/>
+<use xlink:href="#elektrina--elektrarny-p1-glyph-3-58" x="190.376473" y="669.025274"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#elektrina--elektrarny-p1-glyph-3-24" x="244.590039" y="669.025274"/>
-<use xlink:href="#elektrina--elektrarny-p1-glyph-3-18" x="249.83985" y="669.025274"/>
-<use xlink:href="#elektrina--elektrarny-p1-glyph-3-31" x="255.089661" y="669.025274"/>
-<use xlink:href="#elektrina--elektrarny-p1-glyph-3-28" x="259.013241" y="669.025274"/>
-<use xlink:href="#elektrina--elektrarny-p1-glyph-3-8" x="263.987503" y="669.025274"/>
+<use xlink:href="#elektrina--elektrarny-p1-glyph-3-59" x="201.980425" y="669.025274"/>
+<use xlink:href="#elektrina--elektrarny-p1-glyph-3-29" x="207.506983" y="669.025274"/>
+<use xlink:href="#elektrina--elektrarny-p1-glyph-3-20" x="211.928949" y="669.025274"/>
+<use xlink:href="#elektrina--elektrarny-p1-glyph-3-6" x="214.692827" y="669.025274"/>
+<use xlink:href="#elektrina--elektrarny-p1-glyph-3-6" x="220.219385" y="669.025274"/>
+<use xlink:href="#elektrina--elektrarny-p1-glyph-3-28" x="225.745943" y="669.025274"/>
+<use xlink:href="#elektrina--elektrarny-p1-glyph-3-31" x="230.720205" y="669.025274"/>
+<use xlink:href="#elektrina--elektrarny-p1-glyph-3-9" x="234.643786" y="669.025274"/>
+<use xlink:href="#elektrina--elektrarny-p1-glyph-3-7" x="238.512257" y="669.025274"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#elektrina--elektrarny-p1-glyph-3-11" x="268.968651" y="669.025274"/>
+<use xlink:href="#elektrina--elektrarny-p1-glyph-3-24" x="244.589651" y="669.025274"/>
+<use xlink:href="#elektrina--elektrarny-p1-glyph-3-18" x="249.839462" y="669.025274"/>
+<use xlink:href="#elektrina--elektrarny-p1-glyph-3-31" x="255.089273" y="669.025274"/>
+<use xlink:href="#elektrina--elektrarny-p1-glyph-3-28" x="259.012854" y="669.025274"/>
+<use xlink:href="#elektrina--elektrarny-p1-glyph-3-8" x="263.987115" y="669.025274"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#elektrina--elektrarny-p1-glyph-3-5" x="276.704132" y="669.025274"/>
-<use xlink:href="#elektrina--elektrarny-p1-glyph-3-12" x="281.126097" y="669.025274"/>
-<use xlink:href="#elektrina--elektrarny-p1-glyph-3-20" x="289.416534" y="669.025274"/>
-<use xlink:href="#elektrina--elektrarny-p1-glyph-3-31" x="292.180412" y="669.025274"/>
-<use xlink:href="#elektrina--elektrarny-p1-glyph-3-5" x="296.103992" y="669.025274"/>
-<use xlink:href="#elektrina--elektrarny-p1-glyph-3-21" x="300.525958" y="669.025274"/>
+<use xlink:href="#elektrina--elektrarny-p1-glyph-3-11" x="268.968263" y="669.025274"/>
+</g>
+<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
+<use xlink:href="#elektrina--elektrarny-p1-glyph-3-5" x="276.703744" y="669.025274"/>
+<use xlink:href="#elektrina--elektrarny-p1-glyph-3-12" x="281.125709" y="669.025274"/>
+<use xlink:href="#elektrina--elektrarny-p1-glyph-3-20" x="289.416146" y="669.025274"/>
+<use xlink:href="#elektrina--elektrarny-p1-glyph-3-31" x="292.180024" y="669.025274"/>
+<use xlink:href="#elektrina--elektrarny-p1-glyph-3-5" x="296.103605" y="669.025274"/>
+<use xlink:href="#elektrina--elektrarny-p1-glyph-3-21" x="300.52557" y="669.025274"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
 <use xlink:href="#elektrina--elektrarny-p1-glyph-1-0" x="64.585448" y="680.965752"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#elektrina--elektrarny-p1-glyph-3-60" x="74.535347" y="680.965752"/>
-<use xlink:href="#elektrina--elektrarny-p1-glyph-3-2" x="79.647383" y="680.965752"/>
-<use xlink:href="#elektrina--elektrarny-p1-glyph-3-15" x="84.621645" y="680.965752"/>
-<use xlink:href="#elektrina--elektrarny-p1-glyph-3-5" x="90.148203" y="680.965752"/>
-<use xlink:href="#elektrina--elektrarny-p1-glyph-3-10" x="94.570169" y="680.965752"/>
-<use xlink:href="#elektrina--elektrarny-p1-glyph-3-6" x="98.466195" y="680.965752"/>
-<use xlink:href="#elektrina--elektrarny-p1-glyph-3-26" x="103.992753" y="680.965752"/>
-<use xlink:href="#elektrina--elektrarny-p1-glyph-3-47" x="108.967015" y="680.965752"/>
+<use xlink:href="#elektrina--elektrarny-p1-glyph-3-60" x="74.534959" y="680.965752"/>
+<use xlink:href="#elektrina--elektrarny-p1-glyph-3-2" x="79.646996" y="680.965752"/>
+<use xlink:href="#elektrina--elektrarny-p1-glyph-3-15" x="84.621257" y="680.965752"/>
+<use xlink:href="#elektrina--elektrarny-p1-glyph-3-5" x="90.147816" y="680.965752"/>
+<use xlink:href="#elektrina--elektrarny-p1-glyph-3-10" x="94.569781" y="680.965752"/>
+<use xlink:href="#elektrina--elektrarny-p1-glyph-3-6" x="98.465807" y="680.965752"/>
+<use xlink:href="#elektrina--elektrarny-p1-glyph-3-26" x="103.992365" y="680.965752"/>
+<use xlink:href="#elektrina--elektrarny-p1-glyph-3-47" x="108.966627" y="680.965752"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#elektrina--elektrarny-p1-glyph-3-54" x="115.044408" y="680.965752"/>
-<use xlink:href="#elektrina--elektrarny-p1-glyph-3-57" x="120.01867" y="680.965752"/>
-<use xlink:href="#elektrina--elektrarny-p1-glyph-3-27" x="124.992932" y="680.965752"/>
-<use xlink:href="#elektrina--elektrarny-p1-glyph-3-54" x="129.967194" y="680.965752"/>
-<use xlink:href="#elektrina--elektrarny-p1-glyph-3-55" x="134.941456" y="680.965752"/>
+<use xlink:href="#elektrina--elektrarny-p1-glyph-3-54" x="115.044021" y="680.965752"/>
+<use xlink:href="#elektrina--elektrarny-p1-glyph-3-57" x="120.018282" y="680.965752"/>
+<use xlink:href="#elektrina--elektrarny-p1-glyph-3-27" x="124.992544" y="680.965752"/>
+<use xlink:href="#elektrina--elektrarny-p1-glyph-3-54" x="129.966806" y="680.965752"/>
+<use xlink:href="#elektrina--elektrarny-p1-glyph-3-55" x="134.941068" y="680.965752"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#elektrina--elektrarny-p1-glyph-3-58" x="143.229233" y="680.965752"/>
-<use xlink:href="#elektrina--elektrarny-p1-glyph-3-7" x="151.51967" y="680.965752"/>
+<use xlink:href="#elektrina--elektrarny-p1-glyph-3-58" x="143.228845" y="680.965752"/>
+<use xlink:href="#elektrina--elektrarny-p1-glyph-3-7" x="151.519282" y="680.965752"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#elektrina--elektrarny-p1-glyph-3-25" x="157.597063" y="680.965752"/>
-<use xlink:href="#elektrina--elektrarny-p1-glyph-3-26" x="162.019029" y="680.965752"/>
-<use xlink:href="#elektrina--elektrarny-p1-glyph-3-15" x="166.993291" y="680.965752"/>
-<use xlink:href="#elektrina--elektrarny-p1-glyph-3-6" x="172.519849" y="680.965752"/>
-<use xlink:href="#elektrina--elektrarny-p1-glyph-3-11" x="178.046407" y="680.965752"/>
+<use xlink:href="#elektrina--elektrarny-p1-glyph-3-25" x="157.606626" y="680.965752"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#elektrina--elektrarny-p1-glyph-3-49" x="185.791839" y="680.965752"/>
-<use xlink:href="#elektrina--elektrarny-p1-glyph-3-42" x="192.976484" y="680.965752"/>
+<use xlink:href="#elektrina--elektrarny-p1-glyph-3-26" x="162.018641" y="680.965752"/>
+<use xlink:href="#elektrina--elektrarny-p1-glyph-3-15" x="166.992903" y="680.965752"/>
+<use xlink:href="#elektrina--elektrarny-p1-glyph-3-6" x="172.519461" y="680.965752"/>
+<use xlink:href="#elektrina--elektrarny-p1-glyph-3-11" x="178.046019" y="680.965752"/>
+</g>
+<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
+<use xlink:href="#elektrina--elektrarny-p1-glyph-3-49" x="185.791451" y="680.965752"/>
+<use xlink:href="#elektrina--elektrarny-p1-glyph-3-42" x="192.976096" y="680.965752"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
 <use xlink:href="#elektrina--elektrarny-p1-glyph-7-0" x="200.709888" y="682.457937"/>
@@ -2894,110 +2914,116 @@
 <use xlink:href="#elektrina--elektrarny-p1-glyph-1-0" x="64.585448" y="692.906229"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#elektrina--elektrarny-p1-glyph-3-22" x="74.535347" y="692.906229"/>
+<use xlink:href="#elektrina--elektrarny-p1-glyph-3-22" x="74.534959" y="692.906229"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#elektrina--elektrarny-p1-glyph-3-28" x="81.170848" y="692.906229"/>
+<use xlink:href="#elektrina--elektrarny-p1-glyph-3-28" x="81.170461" y="692.906229"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#elektrina--elektrarny-p1-glyph-3-15" x="86.413774" y="692.906229"/>
-<use xlink:href="#elektrina--elektrarny-p1-glyph-3-6" x="91.940332" y="692.906229"/>
-<use xlink:href="#elektrina--elektrarny-p1-glyph-3-4" x="97.46689" y="692.906229"/>
-<use xlink:href="#elektrina--elektrarny-p1-glyph-3-47" x="100.230768" y="692.906229"/>
+<use xlink:href="#elektrina--elektrarny-p1-glyph-3-15" x="86.413386" y="692.906229"/>
+<use xlink:href="#elektrina--elektrarny-p1-glyph-3-6" x="91.939944" y="692.906229"/>
+<use xlink:href="#elektrina--elektrarny-p1-glyph-3-4" x="97.466502" y="692.906229"/>
+<use xlink:href="#elektrina--elektrarny-p1-glyph-3-47" x="100.23038" y="692.906229"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#elektrina--elektrarny-p1-glyph-3-2" x="106.318112" y="692.906229"/>
-<use xlink:href="#elektrina--elektrarny-p1-glyph-3-25" x="111.292374" y="692.906229"/>
+<use xlink:href="#elektrina--elektrarny-p1-glyph-3-2" x="106.317725" y="692.906229"/>
+<use xlink:href="#elektrina--elektrarny-p1-glyph-3-25" x="111.291986" y="692.906229"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#elektrina--elektrarny-p1-glyph-3-61" x="119.027855" y="692.906229"/>
-<use xlink:href="#elektrina--elektrarny-p1-glyph-3-57" x="124.002117" y="692.906229"/>
+<use xlink:href="#elektrina--elektrarny-p1-glyph-3-61" x="119.027468" y="692.906229"/>
+<use xlink:href="#elektrina--elektrarny-p1-glyph-3-57" x="124.001729" y="692.906229"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#elektrina--elektrarny-p1-glyph-3-58" x="132.289895" y="692.906229"/>
+<use xlink:href="#elektrina--elektrarny-p1-glyph-3-58" x="132.289507" y="692.906229"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#elektrina--elektrarny-p1-glyph-3-59" x="143.893847" y="692.906229"/>
-<use xlink:href="#elektrina--elektrarny-p1-glyph-3-29" x="149.420405" y="692.906229"/>
-<use xlink:href="#elektrina--elektrarny-p1-glyph-3-20" x="153.842371" y="692.906229"/>
-<use xlink:href="#elektrina--elektrarny-p1-glyph-3-6" x="156.606249" y="692.906229"/>
-<use xlink:href="#elektrina--elektrarny-p1-glyph-3-6" x="162.132807" y="692.906229"/>
-<use xlink:href="#elektrina--elektrarny-p1-glyph-3-28" x="167.659365" y="692.906229"/>
-<use xlink:href="#elektrina--elektrarny-p1-glyph-3-31" x="172.633627" y="692.906229"/>
-<use xlink:href="#elektrina--elektrarny-p1-glyph-3-9" x="176.557208" y="692.906229"/>
-<use xlink:href="#elektrina--elektrarny-p1-glyph-3-7" x="180.425679" y="692.906229"/>
+<use xlink:href="#elektrina--elektrarny-p1-glyph-3-59" x="143.893459" y="692.906229"/>
+<use xlink:href="#elektrina--elektrarny-p1-glyph-3-29" x="149.420017" y="692.906229"/>
+<use xlink:href="#elektrina--elektrarny-p1-glyph-3-20" x="153.841983" y="692.906229"/>
+<use xlink:href="#elektrina--elektrarny-p1-glyph-3-6" x="156.605861" y="692.906229"/>
+<use xlink:href="#elektrina--elektrarny-p1-glyph-3-6" x="162.132419" y="692.906229"/>
+<use xlink:href="#elektrina--elektrarny-p1-glyph-3-28" x="167.658977" y="692.906229"/>
+<use xlink:href="#elektrina--elektrarny-p1-glyph-3-31" x="172.633239" y="692.906229"/>
+<use xlink:href="#elektrina--elektrarny-p1-glyph-3-9" x="176.55682" y="692.906229"/>
+<use xlink:href="#elektrina--elektrarny-p1-glyph-3-7" x="180.425291" y="692.906229"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#elektrina--elektrarny-p1-glyph-3-2" x="186.503072" y="692.906229"/>
-<use xlink:href="#elektrina--elektrarny-p1-glyph-3-33" x="191.477334" y="692.906229"/>
-<use xlink:href="#elektrina--elektrarny-p1-glyph-3-5" x="194.241212" y="692.906229"/>
+<use xlink:href="#elektrina--elektrarny-p1-glyph-3-2" x="186.502685" y="692.906229"/>
+<use xlink:href="#elektrina--elektrarny-p1-glyph-3-33" x="191.476946" y="692.906229"/>
+<use xlink:href="#elektrina--elektrarny-p1-glyph-3-5" x="194.240825" y="692.906229"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#elektrina--elektrarny-p1-glyph-3-1" x="201.976694" y="692.906229"/>
-<use xlink:href="#elektrina--elektrarny-p1-glyph-3-26" x="206.398659" y="692.906229"/>
+<use xlink:href="#elektrina--elektrarny-p1-glyph-3-1" x="201.986256" y="692.906229"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#elektrina--elektrarny-p1-glyph-3-24" x="211.104257" y="692.906229"/>
-<use xlink:href="#elektrina--elektrarny-p1-glyph-3-20" x="216.354068" y="692.906229"/>
-<use xlink:href="#elektrina--elektrarny-p1-glyph-3-31" x="219.117946" y="692.906229"/>
-<use xlink:href="#elektrina--elektrarny-p1-glyph-3-33" x="223.041527" y="692.906229"/>
-<use xlink:href="#elektrina--elektrarny-p1-glyph-3-11" x="225.805405" y="692.906229"/>
+<use xlink:href="#elektrina--elektrarny-p1-glyph-3-26" x="206.398271" y="692.906229"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#elektrina--elektrarny-p1-glyph-3-6" x="233.540886" y="692.906229"/>
-<use xlink:href="#elektrina--elektrarny-p1-glyph-3-2" x="239.067445" y="692.906229"/>
+<use xlink:href="#elektrina--elektrarny-p1-glyph-3-24" x="211.103869" y="692.906229"/>
+<use xlink:href="#elektrina--elektrarny-p1-glyph-3-20" x="216.35368" y="692.906229"/>
+<use xlink:href="#elektrina--elektrarny-p1-glyph-3-31" x="219.117559" y="692.906229"/>
+<use xlink:href="#elektrina--elektrarny-p1-glyph-3-33" x="223.041139" y="692.906229"/>
+<use xlink:href="#elektrina--elektrarny-p1-glyph-3-11" x="225.805018" y="692.906229"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#elektrina--elektrarny-p1-glyph-3-24" x="247.355222" y="692.906229"/>
+<use xlink:href="#elektrina--elektrarny-p1-glyph-3-6" x="233.540499" y="692.906229"/>
+<use xlink:href="#elektrina--elektrarny-p1-glyph-3-2" x="239.067057" y="692.906229"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#elektrina--elektrarny-p1-glyph-3-28" x="252.326419" y="692.906229"/>
+<use xlink:href="#elektrina--elektrarny-p1-glyph-3-24" x="247.354834" y="692.906229"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#elektrina--elektrarny-p1-glyph-3-15" x="257.579295" y="692.906229"/>
-<use xlink:href="#elektrina--elektrarny-p1-glyph-3-13" x="263.105853" y="692.906229"/>
-<use xlink:href="#elektrina--elektrarny-p1-glyph-3-21" x="267.527819" y="692.906229"/>
+<use xlink:href="#elektrina--elektrarny-p1-glyph-3-28" x="252.326031" y="692.906229"/>
+</g>
+<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
+<use xlink:href="#elektrina--elektrarny-p1-glyph-3-15" x="257.578907" y="692.906229"/>
+<use xlink:href="#elektrina--elektrarny-p1-glyph-3-13" x="263.105465" y="692.906229"/>
+<use xlink:href="#elektrina--elektrarny-p1-glyph-3-21" x="267.527431" y="692.906229"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
 <use xlink:href="#elektrina--elektrarny-p1-glyph-1-0" x="64.585448" y="704.846707"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#elektrina--elektrarny-p1-glyph-3-43" x="74.535347" y="704.846707"/>
-<use xlink:href="#elektrina--elektrarny-p1-glyph-3-28" x="80.061905" y="704.846707"/>
-<use xlink:href="#elektrina--elektrarny-p1-glyph-3-33" x="85.036167" y="704.846707"/>
-<use xlink:href="#elektrina--elektrarny-p1-glyph-3-26" x="87.800045" y="704.846707"/>
-<use xlink:href="#elektrina--elektrarny-p1-glyph-3-10" x="92.774307" y="704.846707"/>
-<use xlink:href="#elektrina--elektrarny-p1-glyph-3-6" x="96.670333" y="704.846707"/>
-<use xlink:href="#elektrina--elektrarny-p1-glyph-3-4" x="102.196891" y="704.846707"/>
-<use xlink:href="#elektrina--elektrarny-p1-glyph-3-47" x="104.960769" y="704.846707"/>
+<use xlink:href="#elektrina--elektrarny-p1-glyph-3-43" x="74.534959" y="704.846707"/>
+<use xlink:href="#elektrina--elektrarny-p1-glyph-3-28" x="80.061517" y="704.846707"/>
+<use xlink:href="#elektrina--elektrarny-p1-glyph-3-33" x="85.035779" y="704.846707"/>
+<use xlink:href="#elektrina--elektrarny-p1-glyph-3-26" x="87.799657" y="704.846707"/>
+<use xlink:href="#elektrina--elektrarny-p1-glyph-3-10" x="92.773919" y="704.846707"/>
+<use xlink:href="#elektrina--elektrarny-p1-glyph-3-6" x="96.669945" y="704.846707"/>
+<use xlink:href="#elektrina--elektrarny-p1-glyph-3-4" x="102.196503" y="704.846707"/>
+<use xlink:href="#elektrina--elektrarny-p1-glyph-3-47" x="104.960381" y="704.846707"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#elektrina--elektrarny-p1-glyph-3-62" x="111.038163" y="704.846707"/>
-<use xlink:href="#elektrina--elektrarny-p1-glyph-3-55" x="116.012425" y="704.846707"/>
-<use xlink:href="#elektrina--elektrarny-p1-glyph-3-27" x="120.986687" y="704.846707"/>
-<use xlink:href="#elektrina--elektrarny-p1-glyph-3-44" x="125.960948" y="704.846707"/>
-<use xlink:href="#elektrina--elektrarny-p1-glyph-3-44" x="130.93521" y="704.846707"/>
+<use xlink:href="#elektrina--elektrarny-p1-glyph-3-62" x="111.037775" y="704.846707"/>
+<use xlink:href="#elektrina--elektrarny-p1-glyph-3-55" x="116.012037" y="704.846707"/>
+<use xlink:href="#elektrina--elektrarny-p1-glyph-3-27" x="120.986299" y="704.846707"/>
+<use xlink:href="#elektrina--elektrarny-p1-glyph-3-44" x="125.960561" y="704.846707"/>
+<use xlink:href="#elektrina--elektrarny-p1-glyph-3-44" x="130.934822" y="704.846707"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#elektrina--elektrarny-p1-glyph-3-58" x="139.222988" y="704.846707"/>
+<use xlink:href="#elektrina--elektrarny-p1-glyph-3-58" x="139.2226" y="704.846707"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#elektrina--elektrarny-p1-glyph-3-59" x="150.82694" y="704.846707"/>
-<use xlink:href="#elektrina--elektrarny-p1-glyph-3-29" x="156.353498" y="704.846707"/>
-<use xlink:href="#elektrina--elektrarny-p1-glyph-3-20" x="160.775463" y="704.846707"/>
-<use xlink:href="#elektrina--elektrarny-p1-glyph-3-6" x="163.539342" y="704.846707"/>
-<use xlink:href="#elektrina--elektrarny-p1-glyph-3-6" x="169.0659" y="704.846707"/>
-<use xlink:href="#elektrina--elektrarny-p1-glyph-3-28" x="174.592458" y="704.846707"/>
-<use xlink:href="#elektrina--elektrarny-p1-glyph-3-31" x="179.56672" y="704.846707"/>
-<use xlink:href="#elektrina--elektrarny-p1-glyph-3-9" x="183.490301" y="704.846707"/>
+<use xlink:href="#elektrina--elektrarny-p1-glyph-3-59" x="150.826552" y="704.846707"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#elektrina--elektrarny-p1-glyph-3-32" x="190.682238" y="704.846707"/>
-<use xlink:href="#elektrina--elektrarny-p1-glyph-3-2" x="196.208796" y="704.846707"/>
-<use xlink:href="#elektrina--elektrarny-p1-glyph-3-6" x="201.183058" y="704.846707"/>
-<use xlink:href="#elektrina--elektrarny-p1-glyph-3-5" x="206.709616" y="704.846707"/>
-<use xlink:href="#elektrina--elektrarny-p1-glyph-3-33" x="211.131581" y="704.846707"/>
-<use xlink:href="#elektrina--elektrarny-p1-glyph-3-14" x="213.895459" y="704.846707"/>
-<use xlink:href="#elektrina--elektrarny-p1-glyph-3-21" x="219.422018" y="704.846707"/>
+<use xlink:href="#elektrina--elektrarny-p1-glyph-3-29" x="156.363061" y="704.846707"/>
+</g>
+<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
+<use xlink:href="#elektrina--elektrarny-p1-glyph-3-20" x="160.775076" y="704.846707"/>
+<use xlink:href="#elektrina--elektrarny-p1-glyph-3-6" x="163.538954" y="704.846707"/>
+<use xlink:href="#elektrina--elektrarny-p1-glyph-3-6" x="169.065512" y="704.846707"/>
+<use xlink:href="#elektrina--elektrarny-p1-glyph-3-28" x="174.59207" y="704.846707"/>
+<use xlink:href="#elektrina--elektrarny-p1-glyph-3-31" x="179.566332" y="704.846707"/>
+<use xlink:href="#elektrina--elektrarny-p1-glyph-3-9" x="183.489913" y="704.846707"/>
+</g>
+<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
+<use xlink:href="#elektrina--elektrarny-p1-glyph-3-32" x="190.68185" y="704.846707"/>
+<use xlink:href="#elektrina--elektrarny-p1-glyph-3-2" x="196.208408" y="704.846707"/>
+<use xlink:href="#elektrina--elektrarny-p1-glyph-3-6" x="201.18267" y="704.846707"/>
+<use xlink:href="#elektrina--elektrarny-p1-glyph-3-5" x="206.709228" y="704.846707"/>
+<use xlink:href="#elektrina--elektrarny-p1-glyph-3-33" x="211.131194" y="704.846707"/>
+<use xlink:href="#elektrina--elektrarny-p1-glyph-3-14" x="213.895072" y="704.846707"/>
+<use xlink:href="#elektrina--elektrarny-p1-glyph-3-21" x="219.42163" y="704.846707"/>
 </g>
 </svg>

@@ -624,9 +624,9 @@
 <mask id="optika--svetlo-p1-mask-21">
 <use xlink:href="#optika--svetlo-p1-source-2269"/>
 </mask>
-<image id="optika--svetlo-p1-source-2315" x="0" y="0" width="24" height="70" xlink:href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABgAAABGCAAAAADzmAujAAAAAmJLR0QA/4ePzL8AAABfSURBVDiN7ZNLCgAhDEMTmftfeWZj/bRkI1IYNDtfKLY1EqYXANiOHPEI6Hgj9NxQgRBDQWWyYqOx2K6eXO8KYbvnyq2ko8cnwZQXhqmDKQzx5TK6usY1/mpQ/OaUyz+kTw1u9AXXKgAAAABJRU5ErkJggg=="/>
+<image id="optika--svetlo-p1-source-2353" x="0" y="0" width="24" height="70" xlink:href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABgAAABGCAAAAADzmAujAAAAAmJLR0QA/4ePzL8AAABfSURBVDiN7ZNLCgAhDEMTmftfeWZj/bRkI1IYNDtfKLY1EqYXANiOHPEI6Hgj9NxQgRBDQWWyYqOx2K6eXO8KYbvnyq2ko8cnwZQXhqmDKQzx5TK6usY1/mpQ/OaUyz+kTw1u9AXXKgAAAABJRU5ErkJggg=="/>
 <mask id="optika--svetlo-p1-mask-22">
-<use xlink:href="#optika--svetlo-p1-source-2315"/>
+<use xlink:href="#optika--svetlo-p1-source-2353"/>
 </mask>
 <image id="optika--svetlo-p1-source-2361" x="0" y="0" width="54" height="70" xlink:href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAADYAAABGCAAAAACiDDjAAAAAAmJLR0QA/4ePzL8AAADXSURBVEiJ7ZbREoQgCEXF6f9/2X3Y2R2he4GoFxt9qZDjRUpIWmqM3418L0fO246eU1sSk4TPnBjJq4Gll0jJxjb2EgwUPFsTE9gwD4w8jN9ZGZLT3gauwdAqcFaQcZ4BDioqC2qMUSdQ1UmHclLiUZjrsQuryrT58dGjEClWGWWssDOjlt5aOchSjGuUoI0tiuW/+ifUHsDyh6hfONJM7RI2yaU73I2UBHLI1lsLCp3XhIc1UEqUF+kf7E3Clm9CENr5/YU9DIOCJ3QGyO9EhCkfEP/f9AFTbSyAiwwdywAAAABJRU5ErkJggg=="/>
 <mask id="optika--svetlo-p1-mask-23">
@@ -1264,295 +1264,297 @@
 <use xlink:href="#optika--svetlo-p1-glyph-2-0" x="75.579078" y="108.734723"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#optika--svetlo-p1-glyph-3-0" x="87.26886" y="108.734723"/>
-<use xlink:href="#optika--svetlo-p1-glyph-3-1" x="93.273869" y="108.734723"/>
+<use xlink:href="#optika--svetlo-p1-glyph-3-0" x="87.274374" y="108.734723"/>
+<use xlink:href="#optika--svetlo-p1-glyph-3-1" x="93.279383" y="108.734723"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#optika--svetlo-p1-glyph-3-2" x="102.361121" y="108.734723"/>
-<use xlink:href="#optika--svetlo-p1-glyph-3-3" x="106.907138" y="108.734723"/>
+<use xlink:href="#optika--svetlo-p1-glyph-3-2" x="102.366635" y="108.734723"/>
+<use xlink:href="#optika--svetlo-p1-glyph-3-3" x="106.912652" y="108.734723"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#optika--svetlo-p1-glyph-3-4" x="116.656104" y="108.734723"/>
-<use xlink:href="#optika--svetlo-p1-glyph-3-5" x="120.22746" y="108.734723"/>
-<use xlink:href="#optika--svetlo-p1-glyph-3-6" x="126.396711" y="108.734723"/>
-<use xlink:href="#optika--svetlo-p1-glyph-3-7" x="131.591302" y="108.734723"/>
-<use xlink:href="#optika--svetlo-p1-glyph-3-8" x="134.837772" y="108.734723"/>
+<use xlink:href="#optika--svetlo-p1-glyph-3-4" x="116.649677" y="108.734723"/>
+<use xlink:href="#optika--svetlo-p1-glyph-3-5" x="120.221033" y="108.734723"/>
+<use xlink:href="#optika--svetlo-p1-glyph-3-6" x="126.390284" y="108.734723"/>
+<use xlink:href="#optika--svetlo-p1-glyph-3-7" x="131.584875" y="108.734723"/>
+<use xlink:href="#optika--svetlo-p1-glyph-3-8" x="134.831345" y="108.734723"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#optika--svetlo-p1-glyph-3-9" x="140.350286" y="108.734723"/>
-<use xlink:href="#optika--svetlo-p1-glyph-3-10" x="146.19465" y="108.734723"/>
-<use xlink:href="#optika--svetlo-p1-glyph-3-11" x="149.44112" y="108.734723"/>
-<use xlink:href="#optika--svetlo-p1-glyph-3-12" x="155.935258" y="108.734723"/>
+<use xlink:href="#optika--svetlo-p1-glyph-3-9" x="140.3558" y="108.734723"/>
+<use xlink:href="#optika--svetlo-p1-glyph-3-10" x="146.200164" y="108.734723"/>
+<use xlink:href="#optika--svetlo-p1-glyph-3-11" x="149.446634" y="108.734723"/>
+<use xlink:href="#optika--svetlo-p1-glyph-3-12" x="155.940771" y="108.734723"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#optika--svetlo-p1-glyph-3-13" x="163.086329" y="108.734723"/>
-<use xlink:href="#optika--svetlo-p1-glyph-3-14" x="169.580466" y="108.734723"/>
-<use xlink:href="#optika--svetlo-p1-glyph-3-15" x="174.775057" y="108.734723"/>
-<use xlink:href="#optika--svetlo-p1-glyph-3-16" x="178.346414" y="108.734723"/>
+<use xlink:href="#optika--svetlo-p1-glyph-3-13" x="163.079902" y="108.734723"/>
+<use xlink:href="#optika--svetlo-p1-glyph-3-14" x="169.57404" y="108.734723"/>
+<use xlink:href="#optika--svetlo-p1-glyph-3-15" x="174.768631" y="108.734723"/>
+<use xlink:href="#optika--svetlo-p1-glyph-3-16" x="178.339987" y="108.734723"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#optika--svetlo-p1-glyph-3-8" x="185.485544" y="108.734723"/>
-<use xlink:href="#optika--svetlo-p1-glyph-3-2" x="191.654795" y="108.734723"/>
-<use xlink:href="#optika--svetlo-p1-glyph-3-1" x="196.200812" y="108.734723"/>
-<use xlink:href="#optika--svetlo-p1-glyph-3-17" x="201.395403" y="108.734723"/>
-<use xlink:href="#optika--svetlo-p1-glyph-3-18" x="205.941419" y="108.734723"/>
+<use xlink:href="#optika--svetlo-p1-glyph-3-8" x="185.491058" y="108.734723"/>
+<use xlink:href="#optika--svetlo-p1-glyph-3-2" x="191.660309" y="108.734723"/>
+<use xlink:href="#optika--svetlo-p1-glyph-3-1" x="196.206326" y="108.734723"/>
+<use xlink:href="#optika--svetlo-p1-glyph-3-17" x="201.400917" y="108.734723"/>
+<use xlink:href="#optika--svetlo-p1-glyph-3-18" x="205.946933" y="108.734723"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#optika--svetlo-p1-glyph-3-19" x="216.003331" y="108.734723"/>
-<use xlink:href="#optika--svetlo-p1-glyph-3-20" x="222.497469" y="108.734723"/>
-<use xlink:href="#optika--svetlo-p1-glyph-3-21" x="228.991607" y="108.734723"/>
-<use xlink:href="#optika--svetlo-p1-glyph-3-3" x="233.602361" y="108.734723"/>
-<use xlink:href="#optika--svetlo-p1-glyph-3-22" x="239.446725" y="108.734723"/>
-<use xlink:href="#optika--svetlo-p1-glyph-3-12" x="245.940863" y="108.734723"/>
+<use xlink:href="#optika--svetlo-p1-glyph-3-19" x="216.008845" y="108.734723"/>
+<use xlink:href="#optika--svetlo-p1-glyph-3-20" x="222.502983" y="108.734723"/>
+<use xlink:href="#optika--svetlo-p1-glyph-3-21" x="228.997121" y="108.734723"/>
+<use xlink:href="#optika--svetlo-p1-glyph-3-3" x="233.607875" y="108.734723"/>
+<use xlink:href="#optika--svetlo-p1-glyph-3-22" x="239.452239" y="108.734723"/>
+<use xlink:href="#optika--svetlo-p1-glyph-3-12" x="245.946377" y="108.734723"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#optika--svetlo-p1-glyph-3-11" x="253.091934" y="108.734723"/>
-<use xlink:href="#optika--svetlo-p1-glyph-3-23" x="259.586072" y="108.734723"/>
+<use xlink:href="#optika--svetlo-p1-glyph-3-11" x="253.085508" y="108.734723"/>
+<use xlink:href="#optika--svetlo-p1-glyph-3-23" x="259.579646" y="108.734723"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#optika--svetlo-p1-glyph-3-11" x="269.323098" y="108.734723"/>
-<use xlink:href="#optika--svetlo-p1-glyph-3-23" x="275.817235" y="108.734723"/>
-<use xlink:href="#optika--svetlo-p1-glyph-3-24" x="281.6616" y="108.734723"/>
-<use xlink:href="#optika--svetlo-p1-glyph-3-1" x="286.272354" y="108.734723"/>
+<use xlink:href="#optika--svetlo-p1-glyph-3-11" x="269.328611" y="108.734723"/>
+<use xlink:href="#optika--svetlo-p1-glyph-3-23" x="275.822749" y="108.734723"/>
+<use xlink:href="#optika--svetlo-p1-glyph-3-24" x="281.667114" y="108.734723"/>
+<use xlink:href="#optika--svetlo-p1-glyph-3-1" x="286.277868" y="108.734723"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#optika--svetlo-p1-glyph-3-3" x="295.359606" y="108.734723"/>
+<use xlink:href="#optika--svetlo-p1-glyph-3-3" x="295.36512" y="108.734723"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#optika--svetlo-p1-glyph-3-25" x="301.538309" y="108.734723"/>
-<use xlink:href="#optika--svetlo-p1-glyph-3-7" x="306.7329" y="108.734723"/>
+<use xlink:href="#optika--svetlo-p1-glyph-3-25" x="301.531882" y="108.734723"/>
+<use xlink:href="#optika--svetlo-p1-glyph-3-7" x="306.726473" y="108.734723"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#optika--svetlo-p1-glyph-3-23" x="313.872031" y="108.734723"/>
+<use xlink:href="#optika--svetlo-p1-glyph-3-23" x="313.877544" y="108.734723"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#optika--svetlo-p1-glyph-1-10" x="323.612409" y="108.734723"/>
-<use xlink:href="#optika--svetlo-p1-glyph-1-11" x="331.074014" y="108.734723"/>
-<use xlink:href="#optika--svetlo-p1-glyph-1-1" x="342.265223" y="108.734723"/>
-<use xlink:href="#optika--svetlo-p1-glyph-1-12" x="348.979948" y="108.734723"/>
-<use xlink:href="#optika--svetlo-p1-glyph-1-13" x="354.948992" y="108.734723"/>
+<use xlink:href="#optika--svetlo-p1-glyph-1-10" x="323.61457" y="108.734723"/>
+<use xlink:href="#optika--svetlo-p1-glyph-1-11" x="331.076175" y="108.734723"/>
+<use xlink:href="#optika--svetlo-p1-glyph-1-1" x="342.267383" y="108.734723"/>
+<use xlink:href="#optika--svetlo-p1-glyph-1-12" x="348.982109" y="108.734723"/>
+<use xlink:href="#optika--svetlo-p1-glyph-1-13" x="354.951153" y="108.734723"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#optika--svetlo-p1-glyph-1-10" x="362.040436" y="108.734723"/>
-<use xlink:href="#optika--svetlo-p1-glyph-1-2" x="369.502041" y="108.734723"/>
-<use xlink:href="#optika--svetlo-p1-glyph-1-3" x="373.605684" y="108.734723"/>
+<use xlink:href="#optika--svetlo-p1-glyph-1-10" x="362.042597" y="108.734723"/>
+<use xlink:href="#optika--svetlo-p1-glyph-1-2" x="369.504202" y="108.734723"/>
+<use xlink:href="#optika--svetlo-p1-glyph-1-3" x="373.607845" y="108.734723"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#optika--svetlo-p1-glyph-1-14" x="384.21073" y="108.734723"/>
-<use xlink:href="#optika--svetlo-p1-glyph-1-15" x="391.672335" y="108.734723"/>
-<use xlink:href="#optika--svetlo-p1-glyph-1-11" x="398.201239" y="108.734723"/>
+<use xlink:href="#optika--svetlo-p1-glyph-1-14" x="384.20095" y="108.734723"/>
+<use xlink:href="#optika--svetlo-p1-glyph-1-15" x="391.662555" y="108.734723"/>
+<use xlink:href="#optika--svetlo-p1-glyph-1-11" x="398.191459" y="108.734723"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#optika--svetlo-p1-glyph-1-6" x="413.858261" y="108.734723"/>
+<use xlink:href="#optika--svetlo-p1-glyph-1-6" x="413.860422" y="108.734723"/>
+<use xlink:href="#optika--svetlo-p1-glyph-1-16" x="420.947988" y="108.734723"/>
+<use xlink:href="#optika--svetlo-p1-glyph-1-17" x="424.67879" y="108.734723"/>
+<use xlink:href="#optika--svetlo-p1-glyph-1-7" x="432.140395" y="108.734723"/>
+<use xlink:href="#optika--svetlo-p1-glyph-1-4" x="438.267687" y="108.734723"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#optika--svetlo-p1-glyph-1-16" x="420.957767" y="108.734723"/>
+<use xlink:href="#optika--svetlo-p1-glyph-3-3" x="447.394453" y="108.734723"/>
+<use xlink:href="#optika--svetlo-p1-glyph-3-8" x="453.238817" y="108.734723"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#optika--svetlo-p1-glyph-1-17" x="424.676629" y="108.734723"/>
-<use xlink:href="#optika--svetlo-p1-glyph-1-7" x="432.138234" y="108.734723"/>
-<use xlink:href="#optika--svetlo-p1-glyph-1-4" x="438.265526" y="108.734723"/>
+<use xlink:href="#optika--svetlo-p1-glyph-3-3" x="459.08567" y="108.734723"/>
+<use xlink:href="#optika--svetlo-p1-glyph-3-10" x="464.930035" y="108.734723"/>
+<use xlink:href="#optika--svetlo-p1-glyph-3-11" x="468.176504" y="108.734723"/>
+<use xlink:href="#optika--svetlo-p1-glyph-3-12" x="474.670642" y="108.734723"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#optika--svetlo-p1-glyph-3-3" x="447.389865" y="108.734723"/>
-<use xlink:href="#optika--svetlo-p1-glyph-3-8" x="453.23423" y="108.734723"/>
+<use xlink:href="#optika--svetlo-p1-glyph-3-21" x="481.809772" y="108.734723"/>
+<use xlink:href="#optika--svetlo-p1-glyph-3-26" x="486.420526" y="108.734723"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#optika--svetlo-p1-glyph-3-3" x="459.081083" y="108.734723"/>
-<use xlink:href="#optika--svetlo-p1-glyph-3-10" x="464.925447" y="108.734723"/>
-<use xlink:href="#optika--svetlo-p1-glyph-3-11" x="468.171917" y="108.734723"/>
-<use xlink:href="#optika--svetlo-p1-glyph-3-12" x="474.666055" y="108.734723"/>
-</g>
-<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#optika--svetlo-p1-glyph-3-21" x="481.805185" y="108.734723"/>
-<use xlink:href="#optika--svetlo-p1-glyph-3-26" x="486.415939" y="108.734723"/>
-</g>
-<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#optika--svetlo-p1-glyph-3-14" x="492.262792" y="108.734723"/>
-<use xlink:href="#optika--svetlo-p1-glyph-3-2" x="497.457383" y="108.734723"/>
-<use xlink:href="#optika--svetlo-p1-glyph-3-27" x="502.003399" y="108.734723"/>
+<use xlink:href="#optika--svetlo-p1-glyph-3-14" x="492.267379" y="108.734723"/>
+<use xlink:href="#optika--svetlo-p1-glyph-3-2" x="497.46197" y="108.734723"/>
+<use xlink:href="#optika--svetlo-p1-glyph-3-27" x="502.007987" y="108.734723"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
 <use xlink:href="#optika--svetlo-p1-glyph-2-0" x="75.579078" y="133.113073"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#optika--svetlo-p1-glyph-3-28" x="87.26886" y="133.113073"/>
-<use xlink:href="#optika--svetlo-p1-glyph-3-1" x="94.411572" y="133.113073"/>
+<use xlink:href="#optika--svetlo-p1-glyph-3-28" x="87.274374" y="133.113073"/>
+<use xlink:href="#optika--svetlo-p1-glyph-3-1" x="94.417086" y="133.113073"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#optika--svetlo-p1-glyph-3-6" x="103.498824" y="133.113073"/>
-<use xlink:href="#optika--svetlo-p1-glyph-3-13" x="108.693415" y="133.113073"/>
-<use xlink:href="#optika--svetlo-p1-glyph-3-17" x="115.187553" y="133.113073"/>
-<use xlink:href="#optika--svetlo-p1-glyph-3-3" x="119.73357" y="133.113073"/>
+<use xlink:href="#optika--svetlo-p1-glyph-3-6" x="103.504338" y="133.113073"/>
+<use xlink:href="#optika--svetlo-p1-glyph-3-13" x="108.698929" y="133.113073"/>
+<use xlink:href="#optika--svetlo-p1-glyph-3-17" x="115.193067" y="133.113073"/>
+<use xlink:href="#optika--svetlo-p1-glyph-3-3" x="119.739084" y="133.113073"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#optika--svetlo-p1-glyph-3-15" x="126.234671" y="133.113073"/>
-<use xlink:href="#optika--svetlo-p1-glyph-3-1" x="129.806028" y="133.113073"/>
+<use xlink:href="#optika--svetlo-p1-glyph-3-15" x="126.228245" y="133.113073"/>
+<use xlink:href="#optika--svetlo-p1-glyph-3-1" x="129.799601" y="133.113073"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#optika--svetlo-p1-glyph-3-21" x="138.893279" y="133.113073"/>
-<use xlink:href="#optika--svetlo-p1-glyph-3-1" x="143.504033" y="133.113073"/>
+<use xlink:href="#optika--svetlo-p1-glyph-3-21" x="138.898793" y="133.113073"/>
+<use xlink:href="#optika--svetlo-p1-glyph-3-1" x="143.509547" y="133.113073"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#optika--svetlo-p1-glyph-3-24" x="152.603226" y="133.113073"/>
-<use xlink:href="#optika--svetlo-p1-glyph-3-12" x="157.21398" y="133.113073"/>
-<use xlink:href="#optika--svetlo-p1-glyph-3-29" x="160.460449" y="133.113073"/>
-<use xlink:href="#optika--svetlo-p1-glyph-3-12" x="165.006466" y="133.113073"/>
+<use xlink:href="#optika--svetlo-p1-glyph-3-24" x="152.596799" y="133.113073"/>
+<use xlink:href="#optika--svetlo-p1-glyph-3-12" x="157.207553" y="133.113073"/>
+<use xlink:href="#optika--svetlo-p1-glyph-3-29" x="160.454023" y="133.113073"/>
+<use xlink:href="#optika--svetlo-p1-glyph-3-12" x="165.000039" y="133.113073"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#optika--svetlo-p1-glyph-1-18" x="172.336397" y="133.113073"/>
-<use xlink:href="#optika--svetlo-p1-glyph-1-19" x="179.798002" y="133.113073"/>
-<use xlink:href="#optika--svetlo-p1-glyph-1-20" x="185.282713" y="133.113073"/>
-<use xlink:href="#optika--svetlo-p1-glyph-1-11" x="189.013516" y="133.113073"/>
-<use xlink:href="#optika--svetlo-p1-glyph-1-1" x="200.204725" y="133.113073"/>
+<use xlink:href="#optika--svetlo-p1-glyph-1-18" x="172.33022" y="133.113073"/>
+<use xlink:href="#optika--svetlo-p1-glyph-1-19" x="179.791825" y="133.113073"/>
+<use xlink:href="#optika--svetlo-p1-glyph-1-20" x="185.276537" y="133.113073"/>
+<use xlink:href="#optika--svetlo-p1-glyph-1-11" x="189.007339" y="133.113073"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#optika--svetlo-p1-glyph-1-21" x="207.289611" y="133.113073"/>
-<use xlink:href="#optika--svetlo-p1-glyph-1-22" x="213.258655" y="133.113073"/>
-<use xlink:href="#optika--svetlo-p1-glyph-1-19" x="219.78756" y="133.113073"/>
-<use xlink:href="#optika--svetlo-p1-glyph-1-3" x="225.272271" y="133.113073"/>
+<use xlink:href="#optika--svetlo-p1-glyph-1-1" x="200.210488" y="133.113073"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#optika--svetlo-p1-glyph-3-30" x="235.29882" y="133.113073"/>
-<use xlink:href="#optika--svetlo-p1-glyph-3-26" x="239.844836" y="133.113073"/>
+<use xlink:href="#optika--svetlo-p1-glyph-1-21" x="207.295375" y="133.113073"/>
+<use xlink:href="#optika--svetlo-p1-glyph-1-22" x="213.264419" y="133.113073"/>
+<use xlink:href="#optika--svetlo-p1-glyph-1-19" x="219.793323" y="133.113073"/>
+<use xlink:href="#optika--svetlo-p1-glyph-1-3" x="225.278035" y="133.113073"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#optika--svetlo-p1-glyph-3-17" x="249.906748" y="133.113073"/>
-<use xlink:href="#optika--svetlo-p1-glyph-3-3" x="254.452764" y="133.113073"/>
+<use xlink:href="#optika--svetlo-p1-glyph-3-30" x="235.297987" y="133.113073"/>
+<use xlink:href="#optika--svetlo-p1-glyph-3-26" x="239.844003" y="133.113073"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#optika--svetlo-p1-glyph-3-26" x="259.974731" y="133.113073"/>
-<use xlink:href="#optika--svetlo-p1-glyph-3-11" x="266.143982" y="133.113073"/>
-<use xlink:href="#optika--svetlo-p1-glyph-3-18" x="272.63812" y="133.113073"/>
-<use xlink:href="#optika--svetlo-p1-glyph-3-31" x="278.807371" y="133.113073"/>
+<use xlink:href="#optika--svetlo-p1-glyph-3-17" x="249.905915" y="133.113073"/>
+<use xlink:href="#optika--svetlo-p1-glyph-3-3" x="254.451932" y="133.113073"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#optika--svetlo-p1-glyph-3-32" x="283.679564" y="133.113073"/>
+<use xlink:href="#optika--svetlo-p1-glyph-3-26" x="259.973898" y="133.113073"/>
+<use xlink:href="#optika--svetlo-p1-glyph-3-11" x="266.143149" y="133.113073"/>
+<use xlink:href="#optika--svetlo-p1-glyph-3-18" x="272.637287" y="133.113073"/>
+<use xlink:href="#optika--svetlo-p1-glyph-3-31" x="278.806538" y="133.113073"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#optika--svetlo-p1-glyph-3-21" x="294.066362" y="133.113073"/>
-<use xlink:href="#optika--svetlo-p1-glyph-3-26" x="298.677116" y="133.113073"/>
+<use xlink:href="#optika--svetlo-p1-glyph-3-32" x="283.678731" y="133.113073"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#optika--svetlo-p1-glyph-3-14" x="304.523969" y="133.113073"/>
-<use xlink:href="#optika--svetlo-p1-glyph-3-2" x="309.71856" y="133.113073"/>
-<use xlink:href="#optika--svetlo-p1-glyph-3-1" x="314.264577" y="133.113073"/>
-<use xlink:href="#optika--svetlo-p1-glyph-3-10" x="319.459168" y="133.113073"/>
-<use xlink:href="#optika--svetlo-p1-glyph-3-11" x="322.705637" y="133.113073"/>
-<use xlink:href="#optika--svetlo-p1-glyph-3-18" x="329.199775" y="133.113073"/>
-<use xlink:href="#optika--svetlo-p1-glyph-3-31" x="335.369026" y="133.113073"/>
+<use xlink:href="#optika--svetlo-p1-glyph-3-21" x="294.06553" y="133.113073"/>
+<use xlink:href="#optika--svetlo-p1-glyph-3-26" x="298.676284" y="133.113073"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#optika--svetlo-p1-glyph-3-32" x="340.241219" y="133.113073"/>
+<use xlink:href="#optika--svetlo-p1-glyph-3-14" x="304.523137" y="133.113073"/>
+<use xlink:href="#optika--svetlo-p1-glyph-3-2" x="309.717728" y="133.113073"/>
+<use xlink:href="#optika--svetlo-p1-glyph-3-1" x="314.263744" y="133.113073"/>
+<use xlink:href="#optika--svetlo-p1-glyph-3-10" x="319.458335" y="133.113073"/>
+<use xlink:href="#optika--svetlo-p1-glyph-3-11" x="322.704805" y="133.113073"/>
+<use xlink:href="#optika--svetlo-p1-glyph-3-18" x="329.198943" y="133.113073"/>
+<use xlink:href="#optika--svetlo-p1-glyph-3-31" x="335.368194" y="133.113073"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#optika--svetlo-p1-glyph-3-19" x="350.628018" y="133.113073"/>
-<use xlink:href="#optika--svetlo-p1-glyph-3-23" x="357.122156" y="133.113073"/>
-<use xlink:href="#optika--svetlo-p1-glyph-3-19" x="362.96652" y="133.113073"/>
-<use xlink:href="#optika--svetlo-p1-glyph-3-17" x="369.460658" y="133.113073"/>
-<use xlink:href="#optika--svetlo-p1-glyph-3-21" x="374.006675" y="133.113073"/>
-<use xlink:href="#optika--svetlo-p1-glyph-3-31" x="378.617429" y="133.113073"/>
-<use xlink:href="#optika--svetlo-p1-glyph-3-12" x="383.81202" y="133.113073"/>
-<use xlink:href="#optika--svetlo-p1-glyph-3-31" x="387.058489" y="133.113073"/>
+<use xlink:href="#optika--svetlo-p1-glyph-3-32" x="340.240387" y="133.113073"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#optika--svetlo-p1-glyph-3-32" x="391.930682" y="133.113073"/>
-<use xlink:href="#optika--svetlo-p1-glyph-3-33" x="398.42482" y="133.113073"/>
-<use xlink:href="#optika--svetlo-p1-glyph-3-27" x="402.970836" y="133.113073"/>
+<use xlink:href="#optika--svetlo-p1-glyph-3-19" x="350.627185" y="133.113073"/>
+<use xlink:href="#optika--svetlo-p1-glyph-3-23" x="357.121323" y="133.113073"/>
+<use xlink:href="#optika--svetlo-p1-glyph-3-19" x="362.965688" y="133.113073"/>
+<use xlink:href="#optika--svetlo-p1-glyph-3-17" x="369.459826" y="133.113073"/>
+<use xlink:href="#optika--svetlo-p1-glyph-3-21" x="374.005842" y="133.113073"/>
+<use xlink:href="#optika--svetlo-p1-glyph-3-31" x="378.616596" y="133.113073"/>
+<use xlink:href="#optika--svetlo-p1-glyph-3-12" x="383.811187" y="133.113073"/>
+<use xlink:href="#optika--svetlo-p1-glyph-3-31" x="387.057657" y="133.113073"/>
+</g>
+<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
+<use xlink:href="#optika--svetlo-p1-glyph-3-32" x="391.929849" y="133.113073"/>
+<use xlink:href="#optika--svetlo-p1-glyph-3-33" x="398.423987" y="133.113073"/>
+<use xlink:href="#optika--svetlo-p1-glyph-3-27" x="402.970004" y="133.113073"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
 <use xlink:href="#optika--svetlo-p1-glyph-2-0" x="75.579078" y="157.492422"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#optika--svetlo-p1-glyph-3-34" x="87.26886" y="157.492422"/>
-<use xlink:href="#optika--svetlo-p1-glyph-3-29" x="95.221991" y="157.492422"/>
-<use xlink:href="#optika--svetlo-p1-glyph-3-1" x="99.768007" y="157.492422"/>
-<use xlink:href="#optika--svetlo-p1-glyph-3-13" x="104.962598" y="157.492422"/>
-<use xlink:href="#optika--svetlo-p1-glyph-3-35" x="111.456736" y="157.492422"/>
-<use xlink:href="#optika--svetlo-p1-glyph-3-14" x="121.197344" y="157.492422"/>
-<use xlink:href="#optika--svetlo-p1-glyph-3-2" x="126.391935" y="157.492422"/>
+<use xlink:href="#optika--svetlo-p1-glyph-3-34" x="87.274374" y="157.492422"/>
+<use xlink:href="#optika--svetlo-p1-glyph-3-29" x="95.227505" y="157.492422"/>
+<use xlink:href="#optika--svetlo-p1-glyph-3-1" x="99.773521" y="157.492422"/>
+<use xlink:href="#optika--svetlo-p1-glyph-3-13" x="104.968112" y="157.492422"/>
+<use xlink:href="#optika--svetlo-p1-glyph-3-35" x="111.46225" y="157.492422"/>
+<use xlink:href="#optika--svetlo-p1-glyph-3-14" x="121.202858" y="157.492422"/>
+<use xlink:href="#optika--svetlo-p1-glyph-3-2" x="126.397449" y="157.492422"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#optika--svetlo-p1-glyph-3-5" x="130.615553" y="157.492422"/>
+<use xlink:href="#optika--svetlo-p1-glyph-3-5" x="130.609126" y="157.492422"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#optika--svetlo-p1-glyph-3-26" x="140.677465" y="157.492422"/>
-<use xlink:href="#optika--svetlo-p1-glyph-3-7" x="146.846716" y="157.492422"/>
-<use xlink:href="#optika--svetlo-p1-glyph-3-13" x="150.093186" y="157.492422"/>
-<use xlink:href="#optika--svetlo-p1-glyph-3-12" x="156.587324" y="157.492422"/>
-<use xlink:href="#optika--svetlo-p1-glyph-3-35" x="159.833793" y="157.492422"/>
-<use xlink:href="#optika--svetlo-p1-glyph-3-1" x="169.574401" y="157.492422"/>
+<use xlink:href="#optika--svetlo-p1-glyph-3-26" x="140.682979" y="157.492422"/>
+<use xlink:href="#optika--svetlo-p1-glyph-3-7" x="146.85223" y="157.492422"/>
+<use xlink:href="#optika--svetlo-p1-glyph-3-13" x="150.0987" y="157.492422"/>
+<use xlink:href="#optika--svetlo-p1-glyph-3-12" x="156.592838" y="157.492422"/>
+<use xlink:href="#optika--svetlo-p1-glyph-3-35" x="159.839307" y="157.492422"/>
+<use xlink:href="#optika--svetlo-p1-glyph-3-1" x="169.579915" y="157.492422"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#optika--svetlo-p1-glyph-3-15" x="178.673593" y="157.492422"/>
-<use xlink:href="#optika--svetlo-p1-glyph-3-1" x="182.244949" y="157.492422"/>
-<use xlink:href="#optika--svetlo-p1-glyph-3-11" x="187.43954" y="157.492422"/>
+<use xlink:href="#optika--svetlo-p1-glyph-3-15" x="178.667166" y="157.492422"/>
+<use xlink:href="#optika--svetlo-p1-glyph-3-1" x="182.238523" y="157.492422"/>
+<use xlink:href="#optika--svetlo-p1-glyph-3-11" x="187.433114" y="157.492422"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#optika--svetlo-p1-glyph-3-2" x="197.826339" y="157.492422"/>
-<use xlink:href="#optika--svetlo-p1-glyph-3-1" x="202.372356" y="157.492422"/>
-<use xlink:href="#optika--svetlo-p1-glyph-3-32" x="207.566947" y="157.492422"/>
-<use xlink:href="#optika--svetlo-p1-glyph-3-13" x="214.061084" y="157.492422"/>
-<use xlink:href="#optika--svetlo-p1-glyph-3-5" x="220.555222" y="157.492422"/>
+<use xlink:href="#optika--svetlo-p1-glyph-3-2" x="197.819912" y="157.492422"/>
+<use xlink:href="#optika--svetlo-p1-glyph-3-1" x="202.365929" y="157.492422"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#optika--svetlo-p1-glyph-3-16" x="225.745338" y="157.492422"/>
+<use xlink:href="#optika--svetlo-p1-glyph-3-32" x="207.57246" y="157.492422"/>
+<use xlink:href="#optika--svetlo-p1-glyph-3-13" x="214.066598" y="157.492422"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#optika--svetlo-p1-glyph-3-8" x="232.896409" y="157.492422"/>
-<use xlink:href="#optika--svetlo-p1-glyph-3-13" x="239.06566" y="157.492422"/>
-<use xlink:href="#optika--svetlo-p1-glyph-3-5" x="245.559798" y="157.492422"/>
-<use xlink:href="#optika--svetlo-p1-glyph-3-36" x="251.729049" y="157.492422"/>
+<use xlink:href="#optika--svetlo-p1-glyph-3-5" x="220.548796" y="157.492422"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#optika--svetlo-p1-glyph-3-6" x="260.816301" y="157.492422"/>
+<use xlink:href="#optika--svetlo-p1-glyph-3-16" x="225.750852" y="157.492422"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#optika--svetlo-p1-glyph-3-11" x="269.903553" y="157.492422"/>
-<use xlink:href="#optika--svetlo-p1-glyph-3-7" x="276.397691" y="157.492422"/>
-<use xlink:href="#optika--svetlo-p1-glyph-3-31" x="279.64416" y="157.492422"/>
+<use xlink:href="#optika--svetlo-p1-glyph-3-8" x="232.889982" y="157.492422"/>
+<use xlink:href="#optika--svetlo-p1-glyph-3-13" x="239.059233" y="157.492422"/>
+<use xlink:href="#optika--svetlo-p1-glyph-3-5" x="245.553371" y="157.492422"/>
+<use xlink:href="#optika--svetlo-p1-glyph-3-36" x="251.722623" y="157.492422"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#optika--svetlo-p1-glyph-3-32" x="284.516353" y="157.492422"/>
+<use xlink:href="#optika--svetlo-p1-glyph-3-6" x="260.821815" y="157.492422"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#optika--svetlo-p1-glyph-3-21" x="294.915093" y="157.492422"/>
-<use xlink:href="#optika--svetlo-p1-glyph-3-26" x="299.525847" y="157.492422"/>
+<use xlink:href="#optika--svetlo-p1-glyph-3-11" x="269.909067" y="157.492422"/>
+<use xlink:href="#optika--svetlo-p1-glyph-3-7" x="276.403205" y="157.492422"/>
+<use xlink:href="#optika--svetlo-p1-glyph-3-31" x="279.649674" y="157.492422"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#optika--svetlo-p1-glyph-3-14" x="305.360759" y="157.492422"/>
-<use xlink:href="#optika--svetlo-p1-glyph-3-2" x="310.55535" y="157.492422"/>
-<use xlink:href="#optika--svetlo-p1-glyph-3-10" x="315.101366" y="157.492422"/>
-<use xlink:href="#optika--svetlo-p1-glyph-3-3" x="318.347836" y="157.492422"/>
+<use xlink:href="#optika--svetlo-p1-glyph-3-32" x="284.521867" y="157.492422"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#optika--svetlo-p1-glyph-3-13" x="328.096802" y="157.492422"/>
-<use xlink:href="#optika--svetlo-p1-glyph-3-3" x="334.59094" y="157.492422"/>
-<use xlink:href="#optika--svetlo-p1-glyph-3-19" x="340.435304" y="157.492422"/>
-<use xlink:href="#optika--svetlo-p1-glyph-3-23" x="346.929442" y="157.492422"/>
-<use xlink:href="#optika--svetlo-p1-glyph-3-13" x="352.773807" y="157.492422"/>
-<use xlink:href="#optika--svetlo-p1-glyph-3-11" x="359.267944" y="157.492422"/>
-<use xlink:href="#optika--svetlo-p1-glyph-3-1" x="365.762082" y="157.492422"/>
+<use xlink:href="#optika--svetlo-p1-glyph-3-21" x="294.908666" y="157.492422"/>
+<use xlink:href="#optika--svetlo-p1-glyph-3-26" x="299.51942" y="157.492422"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#optika--svetlo-p1-glyph-3-13" x="374.849334" y="157.492422"/>
-<use xlink:href="#optika--svetlo-p1-glyph-3-3" x="381.343472" y="157.492422"/>
+<use xlink:href="#optika--svetlo-p1-glyph-3-14" x="305.366273" y="157.492422"/>
+<use xlink:href="#optika--svetlo-p1-glyph-3-2" x="310.560864" y="157.492422"/>
+<use xlink:href="#optika--svetlo-p1-glyph-3-10" x="315.10688" y="157.492422"/>
+<use xlink:href="#optika--svetlo-p1-glyph-3-3" x="318.35335" y="157.492422"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#optika--svetlo-p1-glyph-3-11" x="391.080497" y="157.492422"/>
-<use xlink:href="#optika--svetlo-p1-glyph-3-23" x="397.574635" y="157.492422"/>
-<use xlink:href="#optika--svetlo-p1-glyph-3-24" x="403.419" y="157.492422"/>
-<use xlink:href="#optika--svetlo-p1-glyph-3-1" x="408.029754" y="157.492422"/>
-<use xlink:href="#optika--svetlo-p1-glyph-3-32" x="413.224345" y="157.492422"/>
-<use xlink:href="#optika--svetlo-p1-glyph-3-3" x="419.718483" y="157.492422"/>
+<use xlink:href="#optika--svetlo-p1-glyph-3-13" x="328.090375" y="157.492422"/>
+<use xlink:href="#optika--svetlo-p1-glyph-3-3" x="334.584513" y="157.492422"/>
+<use xlink:href="#optika--svetlo-p1-glyph-3-19" x="340.428877" y="157.492422"/>
+<use xlink:href="#optika--svetlo-p1-glyph-3-23" x="346.923015" y="157.492422"/>
+<use xlink:href="#optika--svetlo-p1-glyph-3-13" x="352.76738" y="157.492422"/>
+<use xlink:href="#optika--svetlo-p1-glyph-3-11" x="359.261518" y="157.492422"/>
+<use xlink:href="#optika--svetlo-p1-glyph-3-1" x="365.755656" y="157.492422"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#optika--svetlo-p1-glyph-3-3" x="429.467449" y="157.492422"/>
-<use xlink:href="#optika--svetlo-p1-glyph-3-8" x="435.311813" y="157.492422"/>
+<use xlink:href="#optika--svetlo-p1-glyph-3-13" x="374.854848" y="157.492422"/>
+<use xlink:href="#optika--svetlo-p1-glyph-3-3" x="381.348986" y="157.492422"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#optika--svetlo-p1-glyph-3-23" x="440.824327" y="157.492422"/>
-<use xlink:href="#optika--svetlo-p1-glyph-3-27" x="446.668692" y="157.492422"/>
+<use xlink:href="#optika--svetlo-p1-glyph-3-11" x="391.086011" y="157.492422"/>
+<use xlink:href="#optika--svetlo-p1-glyph-3-23" x="397.580149" y="157.492422"/>
+<use xlink:href="#optika--svetlo-p1-glyph-3-24" x="403.424514" y="157.492422"/>
+<use xlink:href="#optika--svetlo-p1-glyph-3-1" x="408.035268" y="157.492422"/>
+<use xlink:href="#optika--svetlo-p1-glyph-3-32" x="413.229859" y="157.492422"/>
+<use xlink:href="#optika--svetlo-p1-glyph-3-3" x="419.723997" y="157.492422"/>
+</g>
+<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
+<use xlink:href="#optika--svetlo-p1-glyph-3-3" x="429.461022" y="157.492422"/>
+<use xlink:href="#optika--svetlo-p1-glyph-3-8" x="435.305386" y="157.492422"/>
+</g>
+<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
+<use xlink:href="#optika--svetlo-p1-glyph-3-23" x="440.829841" y="157.492422"/>
+<use xlink:href="#optika--svetlo-p1-glyph-3-27" x="446.674205" y="157.492422"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
 <use xlink:href="#optika--svetlo-p1-glyph-4-0" x="42.468348" y="210.054494"/>
@@ -1603,86 +1605,86 @@
 <use xlink:href="#optika--svetlo-p1-glyph-2-0" x="60.007017" y="260.802772"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#optika--svetlo-p1-glyph-5-0" x="71.697798" y="260.802772"/>
+<use xlink:href="#optika--svetlo-p1-glyph-5-0" x="71.702313" y="260.802772"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#optika--svetlo-p1-glyph-3-37" x="87.534537" y="260.802772"/>
-<use xlink:href="#optika--svetlo-p1-glyph-3-10" x="94.028675" y="260.802772"/>
-<use xlink:href="#optika--svetlo-p1-glyph-3-38" x="97.275144" y="260.802772"/>
-<use xlink:href="#optika--svetlo-p1-glyph-3-11" x="103.769282" y="260.802772"/>
-<use xlink:href="#optika--svetlo-p1-glyph-3-31" x="110.26342" y="260.802772"/>
-<use xlink:href="#optika--svetlo-p1-glyph-3-1" x="115.458011" y="260.802772"/>
-<use xlink:href="#optika--svetlo-p1-glyph-3-16" x="120.652602" y="260.802772"/>
+<use xlink:href="#optika--svetlo-p1-glyph-3-37" x="87.535651" y="260.802772"/>
+<use xlink:href="#optika--svetlo-p1-glyph-3-10" x="94.029789" y="260.802772"/>
+<use xlink:href="#optika--svetlo-p1-glyph-3-38" x="97.276259" y="260.802772"/>
+<use xlink:href="#optika--svetlo-p1-glyph-3-11" x="103.770397" y="260.802772"/>
+<use xlink:href="#optika--svetlo-p1-glyph-3-31" x="110.264535" y="260.802772"/>
+<use xlink:href="#optika--svetlo-p1-glyph-3-1" x="115.459126" y="260.802772"/>
+<use xlink:href="#optika--svetlo-p1-glyph-3-16" x="120.653717" y="260.802772"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#optika--svetlo-p1-glyph-3-32" x="127.791732" y="260.802772"/>
+<use xlink:href="#optika--svetlo-p1-glyph-3-32" x="127.792847" y="260.802772"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#optika--svetlo-p1-glyph-3-26" x="133.963472" y="260.802772"/>
+<use xlink:href="#optika--svetlo-p1-glyph-3-26" x="133.964587" y="260.802772"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#optika--svetlo-p1-glyph-3-14" x="139.810325" y="260.802772"/>
-<use xlink:href="#optika--svetlo-p1-glyph-3-6" x="145.004916" y="260.802772"/>
-<use xlink:href="#optika--svetlo-p1-glyph-3-13" x="150.199507" y="260.802772"/>
-<use xlink:href="#optika--svetlo-p1-glyph-3-5" x="156.693645" y="260.802772"/>
+<use xlink:href="#optika--svetlo-p1-glyph-3-14" x="139.811439" y="260.802772"/>
+<use xlink:href="#optika--svetlo-p1-glyph-3-6" x="145.006031" y="260.802772"/>
+<use xlink:href="#optika--svetlo-p1-glyph-3-13" x="150.200622" y="260.802772"/>
+<use xlink:href="#optika--svetlo-p1-glyph-3-5" x="156.694759" y="260.802772"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
 <use xlink:href="#optika--svetlo-p1-glyph-2-0" x="60.007017" y="285.181122"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#optika--svetlo-p1-glyph-6-0" x="71.697798" y="285.181122"/>
+<use xlink:href="#optika--svetlo-p1-glyph-6-0" x="71.702313" y="285.181122"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#optika--svetlo-p1-glyph-3-39" x="84.549168" y="285.181122"/>
-<use xlink:href="#optika--svetlo-p1-glyph-3-32" x="93.641201" y="285.181122"/>
-<use xlink:href="#optika--svetlo-p1-glyph-3-1" x="100.135338" y="285.181122"/>
-<use xlink:href="#optika--svetlo-p1-glyph-3-40" x="105.32993" y="285.181122"/>
-<use xlink:href="#optika--svetlo-p1-glyph-3-16" x="111.824067" y="285.181122"/>
+<use xlink:href="#optika--svetlo-p1-glyph-3-39" x="84.550482" y="285.181122"/>
+<use xlink:href="#optika--svetlo-p1-glyph-3-32" x="93.642515" y="285.181122"/>
+<use xlink:href="#optika--svetlo-p1-glyph-3-1" x="100.136653" y="285.181122"/>
+<use xlink:href="#optika--svetlo-p1-glyph-3-40" x="105.331244" y="285.181122"/>
+<use xlink:href="#optika--svetlo-p1-glyph-3-16" x="111.825382" y="285.181122"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#optika--svetlo-p1-glyph-3-22" x="118.963198" y="285.181122"/>
-<use xlink:href="#optika--svetlo-p1-glyph-3-10" x="125.457336" y="285.181122"/>
-<use xlink:href="#optika--svetlo-p1-glyph-3-1" x="128.703805" y="285.181122"/>
-<use xlink:href="#optika--svetlo-p1-glyph-3-21" x="133.898396" y="285.181122"/>
-<use xlink:href="#optika--svetlo-p1-glyph-3-8" x="138.50915" y="285.181122"/>
+<use xlink:href="#optika--svetlo-p1-glyph-3-22" x="118.964512" y="285.181122"/>
+<use xlink:href="#optika--svetlo-p1-glyph-3-10" x="125.45865" y="285.181122"/>
+<use xlink:href="#optika--svetlo-p1-glyph-3-1" x="128.705119" y="285.181122"/>
+<use xlink:href="#optika--svetlo-p1-glyph-3-21" x="133.89971" y="285.181122"/>
+<use xlink:href="#optika--svetlo-p1-glyph-3-8" x="138.510464" y="285.181122"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
 <use xlink:href="#optika--svetlo-p1-glyph-2-0" x="60.007017" y="309.560471"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#optika--svetlo-p1-glyph-7-0" x="71.697798" y="309.560471"/>
+<use xlink:href="#optika--svetlo-p1-glyph-7-0" x="71.702313" y="309.560471"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#optika--svetlo-p1-glyph-3-37" x="87.534537" y="309.560471"/>
-<use xlink:href="#optika--svetlo-p1-glyph-3-26" x="94.028675" y="309.560471"/>
+<use xlink:href="#optika--svetlo-p1-glyph-3-37" x="87.535651" y="309.560471"/>
+<use xlink:href="#optika--svetlo-p1-glyph-3-26" x="94.029789" y="309.560471"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#optika--svetlo-p1-glyph-3-14" x="99.875528" y="309.560471"/>
-<use xlink:href="#optika--svetlo-p1-glyph-3-2" x="105.070119" y="309.560471"/>
-<use xlink:href="#optika--svetlo-p1-glyph-3-10" x="109.616135" y="309.560471"/>
-<use xlink:href="#optika--svetlo-p1-glyph-3-38" x="112.862605" y="309.560471"/>
-<use xlink:href="#optika--svetlo-p1-glyph-3-24" x="119.356743" y="309.560471"/>
-<use xlink:href="#optika--svetlo-p1-glyph-3-8" x="123.967497" y="309.560471"/>
-<use xlink:href="#optika--svetlo-p1-glyph-3-5" x="130.136748" y="309.560471"/>
+<use xlink:href="#optika--svetlo-p1-glyph-3-14" x="99.876642" y="309.560471"/>
+<use xlink:href="#optika--svetlo-p1-glyph-3-2" x="105.071233" y="309.560471"/>
+<use xlink:href="#optika--svetlo-p1-glyph-3-10" x="109.61725" y="309.560471"/>
+<use xlink:href="#optika--svetlo-p1-glyph-3-38" x="112.863719" y="309.560471"/>
+<use xlink:href="#optika--svetlo-p1-glyph-3-24" x="119.357857" y="309.560471"/>
+<use xlink:href="#optika--svetlo-p1-glyph-3-8" x="123.968611" y="309.560471"/>
+<use xlink:href="#optika--svetlo-p1-glyph-3-5" x="130.137862" y="309.560471"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#optika--svetlo-p1-glyph-3-30" x="140.19866" y="309.560471"/>
-<use xlink:href="#optika--svetlo-p1-glyph-3-22" x="144.744676" y="309.560471"/>
-<use xlink:href="#optika--svetlo-p1-glyph-3-7" x="151.238814" y="309.560471"/>
-<use xlink:href="#optika--svetlo-p1-glyph-3-3" x="154.485284" y="309.560471"/>
-<use xlink:href="#optika--svetlo-p1-glyph-3-10" x="160.329648" y="309.560471"/>
-<use xlink:href="#optika--svetlo-p1-glyph-3-38" x="163.576118" y="309.560471"/>
-<use xlink:href="#optika--svetlo-p1-glyph-3-35" x="170.070256" y="309.560471"/>
-<use xlink:href="#optika--svetlo-p1-glyph-3-7" x="179.810863" y="309.560471"/>
-<use xlink:href="#optika--svetlo-p1-glyph-3-11" x="183.057333" y="309.560471"/>
-<use xlink:href="#optika--svetlo-p1-glyph-3-7" x="189.55147" y="309.560471"/>
-<use xlink:href="#optika--svetlo-p1-glyph-3-21" x="192.79794" y="309.560471"/>
-<use xlink:href="#optika--svetlo-p1-glyph-3-31" x="197.408694" y="309.560471"/>
-<use xlink:href="#optika--svetlo-p1-glyph-3-1" x="202.603285" y="309.560471"/>
-<use xlink:href="#optika--svetlo-p1-glyph-3-11" x="207.797876" y="309.560471"/>
-<use xlink:href="#optika--svetlo-p1-glyph-3-31" x="214.292014" y="309.560471"/>
-<use xlink:href="#optika--svetlo-p1-glyph-3-1" x="219.486605" y="309.560471"/>
-<use xlink:href="#optika--svetlo-p1-glyph-3-33" x="224.681196" y="309.560471"/>
+<use xlink:href="#optika--svetlo-p1-glyph-3-30" x="140.199774" y="309.560471"/>
+<use xlink:href="#optika--svetlo-p1-glyph-3-22" x="144.745791" y="309.560471"/>
+<use xlink:href="#optika--svetlo-p1-glyph-3-7" x="151.239929" y="309.560471"/>
+<use xlink:href="#optika--svetlo-p1-glyph-3-3" x="154.486398" y="309.560471"/>
+<use xlink:href="#optika--svetlo-p1-glyph-3-10" x="160.330763" y="309.560471"/>
+<use xlink:href="#optika--svetlo-p1-glyph-3-38" x="163.577232" y="309.560471"/>
+<use xlink:href="#optika--svetlo-p1-glyph-3-35" x="170.07137" y="309.560471"/>
+<use xlink:href="#optika--svetlo-p1-glyph-3-7" x="179.811977" y="309.560471"/>
+<use xlink:href="#optika--svetlo-p1-glyph-3-11" x="183.058447" y="309.560471"/>
+<use xlink:href="#optika--svetlo-p1-glyph-3-7" x="189.552585" y="309.560471"/>
+<use xlink:href="#optika--svetlo-p1-glyph-3-21" x="192.799054" y="309.560471"/>
+<use xlink:href="#optika--svetlo-p1-glyph-3-31" x="197.409808" y="309.560471"/>
+<use xlink:href="#optika--svetlo-p1-glyph-3-1" x="202.604399" y="309.560471"/>
+<use xlink:href="#optika--svetlo-p1-glyph-3-11" x="207.798991" y="309.560471"/>
+<use xlink:href="#optika--svetlo-p1-glyph-3-31" x="214.293128" y="309.560471"/>
+<use xlink:href="#optika--svetlo-p1-glyph-3-1" x="219.487719" y="309.560471"/>
+<use xlink:href="#optika--svetlo-p1-glyph-3-33" x="224.682311" y="309.560471"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
 <use xlink:href="#optika--svetlo-p1-glyph-1-29" x="302.251389" y="236.423423"/>
@@ -1709,70 +1711,64 @@
 <use xlink:href="#optika--svetlo-p1-glyph-2-0" x="319.790058" y="260.802772"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#optika--svetlo-p1-glyph-8-0" x="331.480839" y="260.802772"/>
+<use xlink:href="#optika--svetlo-p1-glyph-8-0" x="331.485354" y="260.802772"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#optika--svetlo-p1-glyph-3-41" x="343.580123" y="260.802772"/>
-<use xlink:href="#optika--svetlo-p1-glyph-3-9" x="350.722836" y="260.802772"/>
-<use xlink:href="#optika--svetlo-p1-glyph-3-17" x="356.5672" y="260.802772"/>
-<use xlink:href="#optika--svetlo-p1-glyph-3-3" x="361.113217" y="260.802772"/>
+<use xlink:href="#optika--svetlo-p1-glyph-3-41" x="343.58126" y="260.802772"/>
+<use xlink:href="#optika--svetlo-p1-glyph-3-9" x="350.723973" y="260.802772"/>
+<use xlink:href="#optika--svetlo-p1-glyph-3-17" x="356.568337" y="260.802772"/>
+<use xlink:href="#optika--svetlo-p1-glyph-3-3" x="361.114354" y="260.802772"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#optika--svetlo-p1-glyph-3-26" x="366.635183" y="260.802772"/>
-<use xlink:href="#optika--svetlo-p1-glyph-3-8" x="372.804434" y="260.802772"/>
+<use xlink:href="#optika--svetlo-p1-glyph-3-26" x="366.63632" y="260.802772"/>
+<use xlink:href="#optika--svetlo-p1-glyph-3-8" x="372.805571" y="260.802772"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#optika--svetlo-p1-glyph-3-23" x="378.316948" y="260.802772"/>
+<use xlink:href="#optika--svetlo-p1-glyph-3-23" x="378.318085" y="260.802772"/>
+<use xlink:href="#optika--svetlo-p1-glyph-3-16" x="384.162449" y="260.802772"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#optika--svetlo-p1-glyph-3-16" x="384.173253" y="260.802772"/>
-</g>
-<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#optika--svetlo-p1-glyph-3-42" x="391.312383" y="260.802772"/>
-<use xlink:href="#optika--svetlo-p1-glyph-3-43" x="398.615741" y="260.802772"/>
-<use xlink:href="#optika--svetlo-p1-glyph-3-44" x="406.568872" y="260.802772"/>
+<use xlink:href="#optika--svetlo-p1-glyph-3-42" x="391.31352" y="260.802772"/>
+<use xlink:href="#optika--svetlo-p1-glyph-3-43" x="398.616878" y="260.802772"/>
+<use xlink:href="#optika--svetlo-p1-glyph-3-44" x="406.570009" y="260.802772"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
 <use xlink:href="#optika--svetlo-p1-glyph-2-0" x="319.790058" y="285.181122"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#optika--svetlo-p1-glyph-7-1" x="331.480839" y="285.181122"/>
+<use xlink:href="#optika--svetlo-p1-glyph-7-1" x="331.485354" y="285.181122"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#optika--svetlo-p1-glyph-3-42" x="342.840023" y="285.181122"/>
-<use xlink:href="#optika--svetlo-p1-glyph-3-23" x="350.143381" y="285.181122"/>
-<use xlink:href="#optika--svetlo-p1-glyph-3-21" x="355.987745" y="285.181122"/>
-<use xlink:href="#optika--svetlo-p1-glyph-3-1" x="360.598499" y="285.181122"/>
-<use xlink:href="#optika--svetlo-p1-glyph-3-17" x="365.793091" y="285.181122"/>
+<use xlink:href="#optika--svetlo-p1-glyph-3-42" x="342.840938" y="285.181122"/>
+<use xlink:href="#optika--svetlo-p1-glyph-3-23" x="350.144296" y="285.181122"/>
+<use xlink:href="#optika--svetlo-p1-glyph-3-21" x="355.98866" y="285.181122"/>
+<use xlink:href="#optika--svetlo-p1-glyph-3-1" x="360.599414" y="285.181122"/>
+<use xlink:href="#optika--svetlo-p1-glyph-3-17" x="365.794005" y="285.181122"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
 <use xlink:href="#optika--svetlo-p1-glyph-2-0" x="319.790058" y="309.560471"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#optika--svetlo-p1-glyph-8-1" x="331.480839" y="309.560471"/>
+<use xlink:href="#optika--svetlo-p1-glyph-8-1" x="331.485354" y="309.560471"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#optika--svetlo-p1-glyph-3-44" x="342.840023" y="309.560471"/>
-<use xlink:href="#optika--svetlo-p1-glyph-3-7" x="351.766616" y="309.560471"/>
-<use xlink:href="#optika--svetlo-p1-glyph-3-21" x="355.013085" y="309.560471"/>
-<use xlink:href="#optika--svetlo-p1-glyph-3-19" x="359.623839" y="309.560471"/>
-<use xlink:href="#optika--svetlo-p1-glyph-3-10" x="366.117977" y="309.560471"/>
-<use xlink:href="#optika--svetlo-p1-glyph-3-1" x="369.364447" y="309.560471"/>
-<use xlink:href="#optika--svetlo-p1-glyph-3-15" x="374.559038" y="309.560471"/>
+<use xlink:href="#optika--svetlo-p1-glyph-3-44" x="342.840938" y="309.560471"/>
+<use xlink:href="#optika--svetlo-p1-glyph-3-7" x="351.76753" y="309.560471"/>
+<use xlink:href="#optika--svetlo-p1-glyph-3-21" x="355.014" y="309.560471"/>
+<use xlink:href="#optika--svetlo-p1-glyph-3-19" x="359.624754" y="309.560471"/>
+<use xlink:href="#optika--svetlo-p1-glyph-3-10" x="366.118892" y="309.560471"/>
+<use xlink:href="#optika--svetlo-p1-glyph-3-1" x="369.365361" y="309.560471"/>
+<use xlink:href="#optika--svetlo-p1-glyph-3-15" x="374.559953" y="309.560471"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#optika--svetlo-p1-glyph-3-35" x="382.023055" y="309.560471"/>
+<use xlink:href="#optika--svetlo-p1-glyph-3-35" x="382.02397" y="309.560471"/>
+<use xlink:href="#optika--svetlo-p1-glyph-3-3" x="391.764577" y="309.560471"/>
+<use xlink:href="#optika--svetlo-p1-glyph-3-22" x="397.608941" y="309.560471"/>
+<use xlink:href="#optika--svetlo-p1-glyph-3-7" x="404.103079" y="309.560471"/>
+<use xlink:href="#optika--svetlo-p1-glyph-3-10" x="407.349549" y="309.560471"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#optika--svetlo-p1-glyph-3-3" x="391.775603" y="309.560471"/>
-<use xlink:href="#optika--svetlo-p1-glyph-3-22" x="397.619967" y="309.560471"/>
-</g>
-<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#optika--svetlo-p1-glyph-3-7" x="404.102165" y="309.560471"/>
-</g>
-<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#optika--svetlo-p1-glyph-3-10" x="407.360575" y="309.560471"/>
-<use xlink:href="#optika--svetlo-p1-glyph-3-38" x="410.607044" y="309.560471"/>
+<use xlink:href="#optika--svetlo-p1-glyph-3-38" x="410.607959" y="309.560471"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
 <use xlink:href="#optika--svetlo-p1-glyph-4-12" x="42.468348" y="358.947404"/>
@@ -1831,357 +1827,363 @@
 <use xlink:href="#optika--svetlo-p1-glyph-2-0" x="60.007017" y="381.085479"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#optika--svetlo-p1-glyph-1-25" x="71.697798" y="381.085479"/>
-<use xlink:href="#optika--svetlo-p1-glyph-1-26" x="80.872551" y="381.085479"/>
-<use xlink:href="#optika--svetlo-p1-glyph-1-31" x="86.357262" y="381.085479"/>
-<use xlink:href="#optika--svetlo-p1-glyph-1-32" x="93.818867" y="381.085479"/>
-<use xlink:href="#optika--svetlo-p1-glyph-1-8" x="101.280473" y="381.085479"/>
-<use xlink:href="#optika--svetlo-p1-glyph-1-3" x="105.011275" y="381.085479"/>
-<use xlink:href="#optika--svetlo-p1-glyph-1-17" x="111.138567" y="381.085479"/>
-<use xlink:href="#optika--svetlo-p1-glyph-1-14" x="118.600172" y="381.085479"/>
-<use xlink:href="#optika--svetlo-p1-glyph-1-28" x="126.061777" y="381.085479"/>
+<use xlink:href="#optika--svetlo-p1-glyph-1-25" x="71.702313" y="381.085479"/>
+<use xlink:href="#optika--svetlo-p1-glyph-1-26" x="80.877066" y="381.085479"/>
+<use xlink:href="#optika--svetlo-p1-glyph-1-31" x="86.361778" y="381.085479"/>
+<use xlink:href="#optika--svetlo-p1-glyph-1-32" x="93.823383" y="381.085479"/>
+<use xlink:href="#optika--svetlo-p1-glyph-1-8" x="101.284988" y="381.085479"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#optika--svetlo-p1-glyph-3-19" x="136.083489" y="381.085479"/>
-<use xlink:href="#optika--svetlo-p1-glyph-3-17" x="142.577627" y="381.085479"/>
-<use xlink:href="#optika--svetlo-p1-glyph-3-3" x="147.123644" y="381.085479"/>
-<use xlink:href="#optika--svetlo-p1-glyph-3-21" x="152.968008" y="381.085479"/>
-<use xlink:href="#optika--svetlo-p1-glyph-3-2" x="157.578762" y="381.085479"/>
-<use xlink:href="#optika--svetlo-p1-glyph-3-29" x="162.124779" y="381.085479"/>
-<use xlink:href="#optika--svetlo-p1-glyph-3-1" x="166.670795" y="381.085479"/>
-<use xlink:href="#optika--svetlo-p1-glyph-3-13" x="171.865386" y="381.085479"/>
-<use xlink:href="#optika--svetlo-p1-glyph-3-12" x="178.359524" y="381.085479"/>
+<use xlink:href="#optika--svetlo-p1-glyph-1-3" x="105.003849" y="381.085479"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#optika--svetlo-p1-glyph-3-30" x="185.498654" y="381.085479"/>
-<use xlink:href="#optika--svetlo-p1-glyph-3-45" x="190.044671" y="381.085479"/>
+<use xlink:href="#optika--svetlo-p1-glyph-1-17" x="111.143082" y="381.085479"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#optika--svetlo-p1-glyph-3-6" x="197.839827" y="381.085479"/>
-<use xlink:href="#optika--svetlo-p1-glyph-3-13" x="203.034418" y="381.085479"/>
-<use xlink:href="#optika--svetlo-p1-glyph-3-38" x="209.528556" y="381.085479"/>
-<use xlink:href="#optika--svetlo-p1-glyph-3-31" x="216.022694" y="381.085479"/>
+<use xlink:href="#optika--svetlo-p1-glyph-1-14" x="118.592746" y="381.085479"/>
+<use xlink:href="#optika--svetlo-p1-glyph-1-28" x="126.054351" y="381.085479"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#optika--svetlo-p1-glyph-3-32" x="220.894886" y="381.085479"/>
-<use xlink:href="#optika--svetlo-p1-glyph-3-16" x="227.389024" y="381.085479"/>
+<use xlink:href="#optika--svetlo-p1-glyph-3-19" x="136.086244" y="381.085479"/>
+<use xlink:href="#optika--svetlo-p1-glyph-3-17" x="142.580382" y="381.085479"/>
+<use xlink:href="#optika--svetlo-p1-glyph-3-3" x="147.126399" y="381.085479"/>
+<use xlink:href="#optika--svetlo-p1-glyph-3-21" x="152.970763" y="381.085479"/>
+<use xlink:href="#optika--svetlo-p1-glyph-3-2" x="157.581517" y="381.085479"/>
+<use xlink:href="#optika--svetlo-p1-glyph-3-29" x="162.127534" y="381.085479"/>
+<use xlink:href="#optika--svetlo-p1-glyph-3-1" x="166.67355" y="381.085479"/>
+<use xlink:href="#optika--svetlo-p1-glyph-3-13" x="171.868141" y="381.085479"/>
+<use xlink:href="#optika--svetlo-p1-glyph-3-12" x="178.362279" y="381.085479"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#optika--svetlo-p1-glyph-3-25" x="234.528155" y="381.085479"/>
-<use xlink:href="#optika--svetlo-p1-glyph-3-7" x="239.722746" y="381.085479"/>
-<use xlink:href="#optika--svetlo-p1-glyph-3-17" x="242.969215" y="381.085479"/>
-<use xlink:href="#optika--svetlo-p1-glyph-3-46" x="247.515232" y="381.085479"/>
+<use xlink:href="#optika--svetlo-p1-glyph-3-30" x="185.501409" y="381.085479"/>
+<use xlink:href="#optika--svetlo-p1-glyph-3-45" x="190.047426" y="381.085479"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#optika--svetlo-p1-glyph-3-21" x="256.602483" y="381.085479"/>
-<use xlink:href="#optika--svetlo-p1-glyph-3-8" x="261.213237" y="381.085479"/>
-<use xlink:href="#optika--svetlo-p1-glyph-3-10" x="267.382489" y="381.085479"/>
-<use xlink:href="#optika--svetlo-p1-glyph-3-3" x="270.628958" y="381.085479"/>
-<use xlink:href="#optika--svetlo-p1-glyph-3-16" x="276.473323" y="381.085479"/>
+<use xlink:href="#optika--svetlo-p1-glyph-3-6" x="197.842582" y="381.085479"/>
+<use xlink:href="#optika--svetlo-p1-glyph-3-13" x="203.037173" y="381.085479"/>
+<use xlink:href="#optika--svetlo-p1-glyph-3-38" x="209.531311" y="381.085479"/>
+<use xlink:href="#optika--svetlo-p1-glyph-3-31" x="216.025448" y="381.085479"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#optika--svetlo-p1-glyph-3-26" x="283.624394" y="381.085479"/>
+<use xlink:href="#optika--svetlo-p1-glyph-3-32" x="220.885701" y="381.085479"/>
+<use xlink:href="#optika--svetlo-p1-glyph-3-16" x="227.379838" y="381.085479"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#optika--svetlo-p1-glyph-3-23" x="289.136908" y="381.085479"/>
-<use xlink:href="#optika--svetlo-p1-glyph-3-8" x="294.981272" y="381.085479"/>
-<use xlink:href="#optika--svetlo-p1-glyph-3-38" x="301.150523" y="381.085479"/>
-<use xlink:href="#optika--svetlo-p1-glyph-3-38" x="307.644661" y="381.085479"/>
-<use xlink:href="#optika--svetlo-p1-glyph-3-35" x="314.138799" y="381.085479"/>
-<use xlink:href="#optika--svetlo-p1-glyph-3-33" x="323.879407" y="381.085479"/>
+<use xlink:href="#optika--svetlo-p1-glyph-3-25" x="234.530909" y="381.085479"/>
+<use xlink:href="#optika--svetlo-p1-glyph-3-7" x="239.7255" y="381.085479"/>
+<use xlink:href="#optika--svetlo-p1-glyph-3-17" x="242.97197" y="381.085479"/>
+<use xlink:href="#optika--svetlo-p1-glyph-3-46" x="247.517986" y="381.085479"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#optika--svetlo-p1-glyph-3-47" x="332.330024" y="381.085479"/>
+<use xlink:href="#optika--svetlo-p1-glyph-3-21" x="256.605238" y="381.085479"/>
+<use xlink:href="#optika--svetlo-p1-glyph-3-8" x="261.215992" y="381.085479"/>
+<use xlink:href="#optika--svetlo-p1-glyph-3-10" x="267.385243" y="381.085479"/>
+<use xlink:href="#optika--svetlo-p1-glyph-3-3" x="270.631713" y="381.085479"/>
+<use xlink:href="#optika--svetlo-p1-glyph-3-16" x="276.476077" y="381.085479"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#optika--svetlo-p1-glyph-3-21" x="342.06705" y="381.085479"/>
-<use xlink:href="#optika--svetlo-p1-glyph-3-26" x="346.677804" y="381.085479"/>
+<use xlink:href="#optika--svetlo-p1-glyph-3-26" x="283.627148" y="381.085479"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#optika--svetlo-p1-glyph-3-14" x="352.524657" y="381.085479"/>
-<use xlink:href="#optika--svetlo-p1-glyph-3-2" x="357.719248" y="381.085479"/>
-<use xlink:href="#optika--svetlo-p1-glyph-3-10" x="362.265264" y="381.085479"/>
-<use xlink:href="#optika--svetlo-p1-glyph-3-3" x="365.511734" y="381.085479"/>
+<use xlink:href="#optika--svetlo-p1-glyph-3-23" x="289.139662" y="381.085479"/>
+<use xlink:href="#optika--svetlo-p1-glyph-3-8" x="294.984027" y="381.085479"/>
+<use xlink:href="#optika--svetlo-p1-glyph-3-38" x="301.153278" y="381.085479"/>
+<use xlink:href="#optika--svetlo-p1-glyph-3-38" x="307.647416" y="381.085479"/>
+<use xlink:href="#optika--svetlo-p1-glyph-3-35" x="314.141554" y="381.085479"/>
+<use xlink:href="#optika--svetlo-p1-glyph-3-33" x="323.882161" y="381.085479"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#optika--svetlo-p1-glyph-3-19" x="375.248759" y="381.085479"/>
-<use xlink:href="#optika--svetlo-p1-glyph-3-17" x="381.742897" y="381.085479"/>
-<use xlink:href="#optika--svetlo-p1-glyph-3-3" x="386.288913" y="381.085479"/>
+<use xlink:href="#optika--svetlo-p1-glyph-3-47" x="332.320839" y="381.085479"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#optika--svetlo-p1-glyph-3-15" x="392.778074" y="381.085479"/>
+<use xlink:href="#optika--svetlo-p1-glyph-3-21" x="342.069805" y="381.085479"/>
+<use xlink:href="#optika--svetlo-p1-glyph-3-26" x="346.680559" y="381.085479"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#optika--svetlo-p1-glyph-3-13" x="396.361371" y="381.085479"/>
+<use xlink:href="#optika--svetlo-p1-glyph-3-14" x="352.527411" y="381.085479"/>
+<use xlink:href="#optika--svetlo-p1-glyph-3-2" x="357.722002" y="381.085479"/>
+<use xlink:href="#optika--svetlo-p1-glyph-3-10" x="362.268019" y="381.085479"/>
+<use xlink:href="#optika--svetlo-p1-glyph-3-3" x="365.514488" y="381.085479"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#optika--svetlo-p1-glyph-3-1" x="402.843568" y="381.085479"/>
+<use xlink:href="#optika--svetlo-p1-glyph-3-19" x="375.251514" y="381.085479"/>
+<use xlink:href="#optika--svetlo-p1-glyph-3-17" x="381.745652" y="381.085479"/>
+<use xlink:href="#optika--svetlo-p1-glyph-3-3" x="386.291668" y="381.085479"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#optika--svetlo-p1-glyph-3-25" x="411.942761" y="381.085479"/>
-<use xlink:href="#optika--svetlo-p1-glyph-3-7" x="417.137352" y="381.085479"/>
-<use xlink:href="#optika--svetlo-p1-glyph-3-21" x="420.383821" y="381.085479"/>
-<use xlink:href="#optika--svetlo-p1-glyph-3-2" x="424.994576" y="381.085479"/>
-<use xlink:href="#optika--svetlo-p1-glyph-3-14" x="429.540592" y="381.085479"/>
-<use xlink:href="#optika--svetlo-p1-glyph-3-16" x="434.735183" y="381.085479"/>
+<use xlink:href="#optika--svetlo-p1-glyph-3-15" x="392.780829" y="381.085479"/>
+<use xlink:href="#optika--svetlo-p1-glyph-3-13" x="396.352185" y="381.085479"/>
+<use xlink:href="#optika--svetlo-p1-glyph-3-1" x="402.846323" y="381.085479"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#optika--svetlo-p1-glyph-3-26" x="441.874313" y="381.085479"/>
-<use xlink:href="#optika--svetlo-p1-glyph-3-7" x="448.043564" y="381.085479"/>
-<use xlink:href="#optika--svetlo-p1-glyph-3-13" x="451.290034" y="381.085479"/>
-<use xlink:href="#optika--svetlo-p1-glyph-3-12" x="457.784172" y="381.085479"/>
-<use xlink:href="#optika--svetlo-p1-glyph-3-35" x="461.030641" y="381.085479"/>
-<use xlink:href="#optika--svetlo-p1-glyph-3-1" x="470.771249" y="381.085479"/>
+<use xlink:href="#optika--svetlo-p1-glyph-3-25" x="411.945516" y="381.085479"/>
+<use xlink:href="#optika--svetlo-p1-glyph-3-7" x="417.140107" y="381.085479"/>
+<use xlink:href="#optika--svetlo-p1-glyph-3-21" x="420.386576" y="381.085479"/>
+<use xlink:href="#optika--svetlo-p1-glyph-3-2" x="424.99733" y="381.085479"/>
+<use xlink:href="#optika--svetlo-p1-glyph-3-14" x="429.543347" y="381.085479"/>
+<use xlink:href="#optika--svetlo-p1-glyph-3-16" x="434.737938" y="381.085479"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#optika--svetlo-p1-glyph-3-3" x="479.870441" y="381.085479"/>
-<use xlink:href="#optika--svetlo-p1-glyph-3-21" x="485.714806" y="381.085479"/>
-<use xlink:href="#optika--svetlo-p1-glyph-3-2" x="490.32556" y="381.085479"/>
-<use xlink:href="#optika--svetlo-p1-glyph-3-29" x="494.871576" y="381.085479"/>
-<use xlink:href="#optika--svetlo-p1-glyph-3-1" x="499.417593" y="381.085479"/>
-<use xlink:href="#optika--svetlo-p1-glyph-3-27" x="504.612184" y="381.085479"/>
+<use xlink:href="#optika--svetlo-p1-glyph-3-26" x="441.877068" y="381.085479"/>
+<use xlink:href="#optika--svetlo-p1-glyph-3-7" x="448.046319" y="381.085479"/>
+<use xlink:href="#optika--svetlo-p1-glyph-3-13" x="451.292789" y="381.085479"/>
+<use xlink:href="#optika--svetlo-p1-glyph-3-12" x="457.786927" y="381.085479"/>
+<use xlink:href="#optika--svetlo-p1-glyph-3-35" x="461.033396" y="381.085479"/>
+<use xlink:href="#optika--svetlo-p1-glyph-3-1" x="470.774004" y="381.085479"/>
+</g>
+<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
+<use xlink:href="#optika--svetlo-p1-glyph-3-3" x="479.861256" y="381.085479"/>
+</g>
+<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
+<use xlink:href="#optika--svetlo-p1-glyph-3-21" x="485.717561" y="381.085479"/>
+<use xlink:href="#optika--svetlo-p1-glyph-3-2" x="490.328315" y="381.085479"/>
+</g>
+<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
+<use xlink:href="#optika--svetlo-p1-glyph-3-29" x="494.86239" y="381.085479"/>
+<use xlink:href="#optika--svetlo-p1-glyph-3-1" x="499.408407" y="381.085479"/>
+</g>
+<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
+<use xlink:href="#optika--svetlo-p1-glyph-3-27" x="504.614939" y="381.085479"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
 <use xlink:href="#optika--svetlo-p1-glyph-2-0" x="60.007017" y="405.464828"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#optika--svetlo-p1-glyph-1-25" x="71.697798" y="405.464828"/>
-<use xlink:href="#optika--svetlo-p1-glyph-1-26" x="80.872551" y="405.464828"/>
-<use xlink:href="#optika--svetlo-p1-glyph-1-31" x="86.357262" y="405.464828"/>
-<use xlink:href="#optika--svetlo-p1-glyph-1-5" x="93.818867" y="405.464828"/>
-<use xlink:href="#optika--svetlo-p1-glyph-1-6" x="99.116559" y="405.464828"/>
-<use xlink:href="#optika--svetlo-p1-glyph-1-16" x="106.204125" y="405.464828"/>
-<use xlink:href="#optika--svetlo-p1-glyph-1-4" x="109.934927" y="405.464828"/>
-<use xlink:href="#optika--svetlo-p1-glyph-1-14" x="115.157092" y="405.464828"/>
-<use xlink:href="#optika--svetlo-p1-glyph-1-28" x="122.618697" y="405.464828"/>
+<use xlink:href="#optika--svetlo-p1-glyph-1-25" x="71.702313" y="405.464828"/>
+<use xlink:href="#optika--svetlo-p1-glyph-1-26" x="80.877066" y="405.464828"/>
+<use xlink:href="#optika--svetlo-p1-glyph-1-31" x="86.361778" y="405.464828"/>
+<use xlink:href="#optika--svetlo-p1-glyph-1-5" x="93.823383" y="405.464828"/>
+<use xlink:href="#optika--svetlo-p1-glyph-1-6" x="99.121074" y="405.464828"/>
+<use xlink:href="#optika--svetlo-p1-glyph-1-16" x="106.20864" y="405.464828"/>
+<use xlink:href="#optika--svetlo-p1-glyph-1-4" x="109.939442" y="405.464828"/>
+<use xlink:href="#optika--svetlo-p1-glyph-1-14" x="115.161607" y="405.464828"/>
+<use xlink:href="#optika--svetlo-p1-glyph-1-28" x="122.623212" y="405.464828"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#optika--svetlo-p1-glyph-3-19" x="132.313075" y="405.464828"/>
-<use xlink:href="#optika--svetlo-p1-glyph-3-17" x="138.807213" y="405.464828"/>
-<use xlink:href="#optika--svetlo-p1-glyph-3-3" x="143.35323" y="405.464828"/>
-<use xlink:href="#optika--svetlo-p1-glyph-3-21" x="149.197594" y="405.464828"/>
-<use xlink:href="#optika--svetlo-p1-glyph-3-2" x="153.808348" y="405.464828"/>
-<use xlink:href="#optika--svetlo-p1-glyph-3-29" x="158.354364" y="405.464828"/>
-<use xlink:href="#optika--svetlo-p1-glyph-3-1" x="162.900381" y="405.464828"/>
-<use xlink:href="#optika--svetlo-p1-glyph-3-13" x="168.094972" y="405.464828"/>
-<use xlink:href="#optika--svetlo-p1-glyph-3-12" x="174.58911" y="405.464828"/>
+<use xlink:href="#optika--svetlo-p1-glyph-3-19" x="132.308825" y="405.464828"/>
+<use xlink:href="#optika--svetlo-p1-glyph-3-17" x="138.802963" y="405.464828"/>
+<use xlink:href="#optika--svetlo-p1-glyph-3-3" x="143.34898" y="405.464828"/>
+<use xlink:href="#optika--svetlo-p1-glyph-3-21" x="149.193344" y="405.464828"/>
+<use xlink:href="#optika--svetlo-p1-glyph-3-2" x="153.804098" y="405.464828"/>
+<use xlink:href="#optika--svetlo-p1-glyph-3-29" x="158.350115" y="405.464828"/>
+<use xlink:href="#optika--svetlo-p1-glyph-3-1" x="162.896131" y="405.464828"/>
+<use xlink:href="#optika--svetlo-p1-glyph-3-13" x="168.090722" y="405.464828"/>
+<use xlink:href="#optika--svetlo-p1-glyph-3-12" x="174.58486" y="405.464828"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#optika--svetlo-p1-glyph-3-30" x="181.405842" y="405.464828"/>
-<use xlink:href="#optika--svetlo-p1-glyph-3-48" x="185.951858" y="405.464828"/>
-<use xlink:href="#optika--svetlo-p1-glyph-3-10" x="196.662331" y="405.464828"/>
-<use xlink:href="#optika--svetlo-p1-glyph-3-32" x="199.9088" y="405.464828"/>
-<use xlink:href="#optika--svetlo-p1-glyph-3-23" x="206.402938" y="405.464828"/>
-<use xlink:href="#optika--svetlo-p1-glyph-3-16" x="212.247302" y="405.464828"/>
+<use xlink:href="#optika--svetlo-p1-glyph-3-30" x="181.401592" y="405.464828"/>
+<use xlink:href="#optika--svetlo-p1-glyph-3-48" x="185.947608" y="405.464828"/>
+<use xlink:href="#optika--svetlo-p1-glyph-3-10" x="196.658081" y="405.464828"/>
+<use xlink:href="#optika--svetlo-p1-glyph-3-32" x="199.90455" y="405.464828"/>
+<use xlink:href="#optika--svetlo-p1-glyph-3-23" x="206.398688" y="405.464828"/>
+<use xlink:href="#optika--svetlo-p1-glyph-3-16" x="212.243053" y="405.464828"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#optika--svetlo-p1-glyph-3-35" x="219.064035" y="405.464828"/>
-<use xlink:href="#optika--svetlo-p1-glyph-3-23" x="228.804642" y="405.464828"/>
-<use xlink:href="#optika--svetlo-p1-glyph-3-2" x="234.649006" y="405.464828"/>
-<use xlink:href="#optika--svetlo-p1-glyph-3-11" x="239.195023" y="405.464828"/>
+<use xlink:href="#optika--svetlo-p1-glyph-3-35" x="219.059785" y="405.464828"/>
+<use xlink:href="#optika--svetlo-p1-glyph-3-23" x="228.800392" y="405.464828"/>
+<use xlink:href="#optika--svetlo-p1-glyph-3-2" x="234.644757" y="405.464828"/>
+<use xlink:href="#optika--svetlo-p1-glyph-3-11" x="239.190773" y="405.464828"/>
+<use xlink:href="#optika--svetlo-p1-glyph-3-46" x="245.684911" y="405.464828"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#optika--svetlo-p1-glyph-3-46" x="245.67722" y="405.464828"/>
+<use xlink:href="#optika--svetlo-p1-glyph-3-21" x="254.449765" y="405.464828"/>
+<use xlink:href="#optika--svetlo-p1-glyph-3-8" x="259.060519" y="405.464828"/>
+<use xlink:href="#optika--svetlo-p1-glyph-3-10" x="265.22977" y="405.464828"/>
+<use xlink:href="#optika--svetlo-p1-glyph-3-3" x="268.476239" y="405.464828"/>
+<use xlink:href="#optika--svetlo-p1-glyph-3-16" x="274.320604" y="405.464828"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#optika--svetlo-p1-glyph-3-21" x="254.442074" y="405.464828"/>
-<use xlink:href="#optika--svetlo-p1-glyph-3-8" x="259.052828" y="405.464828"/>
-<use xlink:href="#optika--svetlo-p1-glyph-3-10" x="265.222079" y="405.464828"/>
-<use xlink:href="#optika--svetlo-p1-glyph-3-3" x="268.468548" y="405.464828"/>
-<use xlink:href="#optika--svetlo-p1-glyph-3-16" x="274.312913" y="405.464828"/>
+<use xlink:href="#optika--svetlo-p1-glyph-3-19" x="281.125395" y="405.464828"/>
+<use xlink:href="#optika--svetlo-p1-glyph-3-23" x="287.619533" y="405.464828"/>
+<use xlink:href="#optika--svetlo-p1-glyph-3-19" x="293.463897" y="405.464828"/>
+<use xlink:href="#optika--svetlo-p1-glyph-3-12" x="299.958035" y="405.464828"/>
+<use xlink:href="#optika--svetlo-p1-glyph-3-17" x="303.204505" y="405.464828"/>
+<use xlink:href="#optika--svetlo-p1-glyph-3-33" x="307.750521" y="405.464828"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#optika--svetlo-p1-glyph-3-19" x="281.129645" y="405.464828"/>
-<use xlink:href="#optika--svetlo-p1-glyph-3-23" x="287.623783" y="405.464828"/>
-<use xlink:href="#optika--svetlo-p1-glyph-3-19" x="293.468147" y="405.464828"/>
-<use xlink:href="#optika--svetlo-p1-glyph-3-12" x="299.962285" y="405.464828"/>
-<use xlink:href="#optika--svetlo-p1-glyph-3-17" x="303.208755" y="405.464828"/>
-<use xlink:href="#optika--svetlo-p1-glyph-3-33" x="307.754771" y="405.464828"/>
+<use xlink:href="#optika--svetlo-p1-glyph-3-47" x="315.8668" y="405.464828"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#optika--svetlo-p1-glyph-3-47" x="315.87105" y="405.464828"/>
+<use xlink:href="#optika--svetlo-p1-glyph-3-21" x="325.281427" y="405.464828"/>
+<use xlink:href="#optika--svetlo-p1-glyph-3-26" x="329.892181" y="405.464828"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#optika--svetlo-p1-glyph-3-21" x="325.285677" y="405.464828"/>
-<use xlink:href="#optika--svetlo-p1-glyph-3-26" x="329.896431" y="405.464828"/>
+<use xlink:href="#optika--svetlo-p1-glyph-3-14" x="335.739034" y="405.464828"/>
+<use xlink:href="#optika--svetlo-p1-glyph-3-2" x="340.933625" y="405.464828"/>
+<use xlink:href="#optika--svetlo-p1-glyph-3-10" x="345.479642" y="405.464828"/>
+<use xlink:href="#optika--svetlo-p1-glyph-3-3" x="348.726111" y="405.464828"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#optika--svetlo-p1-glyph-3-14" x="335.731343" y="405.464828"/>
-<use xlink:href="#optika--svetlo-p1-glyph-3-2" x="340.925934" y="405.464828"/>
-<use xlink:href="#optika--svetlo-p1-glyph-3-10" x="345.471951" y="405.464828"/>
-<use xlink:href="#optika--svetlo-p1-glyph-3-3" x="348.71842" y="405.464828"/>
+<use xlink:href="#optika--svetlo-p1-glyph-3-19" x="358.140738" y="405.464828"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#optika--svetlo-p1-glyph-3-19" x="358.133047" y="405.464828"/>
-<use xlink:href="#optika--svetlo-p1-glyph-3-17" x="364.627185" y="405.464828"/>
-<use xlink:href="#optika--svetlo-p1-glyph-3-3" x="369.173202" y="405.464828"/>
+<use xlink:href="#optika--svetlo-p1-glyph-3-17" x="364.622935" y="405.464828"/>
+<use xlink:href="#optika--svetlo-p1-glyph-3-3" x="369.168952" y="405.464828"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#optika--svetlo-p1-glyph-3-15" x="375.662363" y="405.464828"/>
+<use xlink:href="#optika--svetlo-p1-glyph-3-15" x="375.670054" y="405.464828"/>
+<use xlink:href="#optika--svetlo-p1-glyph-3-13" x="379.24141" y="405.464828"/>
+<use xlink:href="#optika--svetlo-p1-glyph-3-1" x="385.735548" y="405.464828"/>
+<use xlink:href="#optika--svetlo-p1-glyph-3-16" x="390.930139" y="405.464828"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#optika--svetlo-p1-glyph-3-13" x="379.24566" y="405.464828"/>
-<use xlink:href="#optika--svetlo-p1-glyph-3-1" x="385.739798" y="405.464828"/>
-<use xlink:href="#optika--svetlo-p1-glyph-3-16" x="390.934389" y="405.464828"/>
+<use xlink:href="#optika--svetlo-p1-glyph-3-23" x="397.746871" y="405.464828"/>
+<use xlink:href="#optika--svetlo-p1-glyph-3-10" x="403.591235" y="405.464828"/>
+<use xlink:href="#optika--svetlo-p1-glyph-3-1" x="406.837705" y="405.464828"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#optika--svetlo-p1-glyph-3-23" x="397.73918" y="405.464828"/>
-<use xlink:href="#optika--svetlo-p1-glyph-3-10" x="403.583544" y="405.464828"/>
-<use xlink:href="#optika--svetlo-p1-glyph-3-1" x="406.830014" y="405.464828"/>
+<use xlink:href="#optika--svetlo-p1-glyph-3-17" x="415.602558" y="405.464828"/>
+<use xlink:href="#optika--svetlo-p1-glyph-3-3" x="420.148575" y="405.464828"/>
+<use xlink:href="#optika--svetlo-p1-glyph-3-6" x="425.992939" y="405.464828"/>
+<use xlink:href="#optika--svetlo-p1-glyph-3-19" x="431.18753" y="405.464828"/>
+<use xlink:href="#optika--svetlo-p1-glyph-3-2" x="437.681668" y="405.464828"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#optika--svetlo-p1-glyph-3-17" x="415.594867" y="405.464828"/>
-<use xlink:href="#optika--svetlo-p1-glyph-3-3" x="420.140884" y="405.464828"/>
-<use xlink:href="#optika--svetlo-p1-glyph-3-6" x="425.985248" y="405.464828"/>
-<use xlink:href="#optika--svetlo-p1-glyph-3-19" x="431.179839" y="405.464828"/>
-<use xlink:href="#optika--svetlo-p1-glyph-3-2" x="437.673977" y="405.464828"/>
+<use xlink:href="#optika--svetlo-p1-glyph-3-18" x="441.893346" y="405.464828"/>
+<use xlink:href="#optika--svetlo-p1-glyph-3-10" x="448.062597" y="405.464828"/>
+<use xlink:href="#optika--svetlo-p1-glyph-3-12" x="451.309066" y="405.464828"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#optika--svetlo-p1-glyph-3-18" x="441.897595" y="405.464828"/>
-<use xlink:href="#optika--svetlo-p1-glyph-3-10" x="448.066847" y="405.464828"/>
-<use xlink:href="#optika--svetlo-p1-glyph-3-12" x="451.313316" y="405.464828"/>
+<use xlink:href="#optika--svetlo-p1-glyph-3-21" x="458.125798" y="405.464828"/>
+<use xlink:href="#optika--svetlo-p1-glyph-3-1" x="462.736552" y="405.464828"/>
+<use xlink:href="#optika--svetlo-p1-glyph-3-16" x="467.931143" y="405.464828"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#optika--svetlo-p1-glyph-3-21" x="458.130048" y="405.464828"/>
-<use xlink:href="#optika--svetlo-p1-glyph-3-1" x="462.740802" y="405.464828"/>
-<use xlink:href="#optika--svetlo-p1-glyph-3-16" x="467.935393" y="405.464828"/>
+<use xlink:href="#optika--svetlo-p1-glyph-3-26" x="474.747875" y="405.464828"/>
+<use xlink:href="#optika--svetlo-p1-glyph-3-7" x="480.917127" y="405.464828"/>
+<use xlink:href="#optika--svetlo-p1-glyph-3-13" x="484.163596" y="405.464828"/>
+<use xlink:href="#optika--svetlo-p1-glyph-3-12" x="490.657734" y="405.464828"/>
+<use xlink:href="#optika--svetlo-p1-glyph-3-35" x="493.904204" y="405.464828"/>
+<use xlink:href="#optika--svetlo-p1-glyph-3-1" x="503.644811" y="405.464828"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#optika--svetlo-p1-glyph-3-26" x="474.752125" y="405.464828"/>
-<use xlink:href="#optika--svetlo-p1-glyph-3-7" x="480.921376" y="405.464828"/>
-<use xlink:href="#optika--svetlo-p1-glyph-3-13" x="484.167846" y="405.464828"/>
-<use xlink:href="#optika--svetlo-p1-glyph-3-12" x="490.661984" y="405.464828"/>
-<use xlink:href="#optika--svetlo-p1-glyph-3-35" x="493.908453" y="405.464828"/>
-<use xlink:href="#optika--svetlo-p1-glyph-3-1" x="503.649061" y="405.464828"/>
-</g>
-<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#optika--svetlo-p1-glyph-3-11" x="512.401974" y="405.464828"/>
-<use xlink:href="#optika--svetlo-p1-glyph-3-1" x="518.896112" y="405.464828"/>
-<use xlink:href="#optika--svetlo-p1-glyph-3-3" x="524.090703" y="405.464828"/>
-<use xlink:href="#optika--svetlo-p1-glyph-3-21" x="529.935067" y="405.464828"/>
-<use xlink:href="#optika--svetlo-p1-glyph-3-2" x="534.545821" y="405.464828"/>
-<use xlink:href="#optika--svetlo-p1-glyph-3-29" x="539.091838" y="405.464828"/>
-<use xlink:href="#optika--svetlo-p1-glyph-3-1" x="543.637854" y="405.464828"/>
-<use xlink:href="#optika--svetlo-p1-glyph-3-27" x="548.832445" y="405.464828"/>
+<use xlink:href="#optika--svetlo-p1-glyph-3-11" x="512.409665" y="405.464828"/>
+<use xlink:href="#optika--svetlo-p1-glyph-3-1" x="518.903803" y="405.464828"/>
+<use xlink:href="#optika--svetlo-p1-glyph-3-3" x="524.098394" y="405.464828"/>
+<use xlink:href="#optika--svetlo-p1-glyph-3-21" x="529.942758" y="405.464828"/>
+<use xlink:href="#optika--svetlo-p1-glyph-3-2" x="534.553512" y="405.464828"/>
+<use xlink:href="#optika--svetlo-p1-glyph-3-29" x="539.099529" y="405.464828"/>
+<use xlink:href="#optika--svetlo-p1-glyph-3-1" x="543.645545" y="405.464828"/>
+<use xlink:href="#optika--svetlo-p1-glyph-3-27" x="548.840136" y="405.464828"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
 <use xlink:href="#optika--svetlo-p1-glyph-2-0" x="60.007017" y="429.843178"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#optika--svetlo-p1-glyph-1-33" x="71.697798" y="429.843178"/>
-<use xlink:href="#optika--svetlo-p1-glyph-1-3" x="82.198473" y="429.843178"/>
-<use xlink:href="#optika--svetlo-p1-glyph-1-18" x="88.325764" y="429.843178"/>
-<use xlink:href="#optika--svetlo-p1-glyph-1-26" x="95.787369" y="429.843178"/>
-<use xlink:href="#optika--svetlo-p1-glyph-1-31" x="101.272081" y="429.843178"/>
-<use xlink:href="#optika--svetlo-p1-glyph-1-32" x="108.733686" y="429.843178"/>
-<use xlink:href="#optika--svetlo-p1-glyph-1-8" x="116.195291" y="429.843178"/>
-<use xlink:href="#optika--svetlo-p1-glyph-1-3" x="119.926093" y="429.843178"/>
-<use xlink:href="#optika--svetlo-p1-glyph-1-17" x="126.053385" y="429.843178"/>
-<use xlink:href="#optika--svetlo-p1-glyph-1-14" x="133.51499" y="429.843178"/>
-<use xlink:href="#optika--svetlo-p1-glyph-1-28" x="140.976595" y="429.843178"/>
+<use xlink:href="#optika--svetlo-p1-glyph-1-33" x="71.702313" y="429.843178"/>
+<use xlink:href="#optika--svetlo-p1-glyph-1-3" x="82.202988" y="429.843178"/>
+<use xlink:href="#optika--svetlo-p1-glyph-1-18" x="88.330279" y="429.843178"/>
+<use xlink:href="#optika--svetlo-p1-glyph-1-26" x="95.791884" y="429.843178"/>
+<use xlink:href="#optika--svetlo-p1-glyph-1-31" x="101.276596" y="429.843178"/>
+<use xlink:href="#optika--svetlo-p1-glyph-1-32" x="108.738201" y="429.843178"/>
+<use xlink:href="#optika--svetlo-p1-glyph-1-8" x="116.199806" y="429.843178"/>
+<use xlink:href="#optika--svetlo-p1-glyph-1-3" x="119.930608" y="429.843178"/>
+<use xlink:href="#optika--svetlo-p1-glyph-1-17" x="126.0579" y="429.843178"/>
+<use xlink:href="#optika--svetlo-p1-glyph-1-14" x="133.519505" y="429.843178"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#optika--svetlo-p1-glyph-3-19" x="150.999348" y="429.843178"/>
-<use xlink:href="#optika--svetlo-p1-glyph-3-17" x="157.493486" y="429.843178"/>
-<use xlink:href="#optika--svetlo-p1-glyph-3-3" x="162.039503" y="429.843178"/>
-<use xlink:href="#optika--svetlo-p1-glyph-3-21" x="167.883867" y="429.843178"/>
-<use xlink:href="#optika--svetlo-p1-glyph-3-2" x="172.494621" y="429.843178"/>
-<use xlink:href="#optika--svetlo-p1-glyph-3-29" x="177.040637" y="429.843178"/>
-<use xlink:href="#optika--svetlo-p1-glyph-3-1" x="181.586654" y="429.843178"/>
-<use xlink:href="#optika--svetlo-p1-glyph-3-13" x="186.781245" y="429.843178"/>
-<use xlink:href="#optika--svetlo-p1-glyph-3-12" x="193.275383" y="429.843178"/>
+<use xlink:href="#optika--svetlo-p1-glyph-1-28" x="140.969169" y="429.843178"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#optika--svetlo-p1-glyph-3-30" x="200.414513" y="429.843178"/>
-<use xlink:href="#optika--svetlo-p1-glyph-3-44" x="204.96053" y="429.843178"/>
-<use xlink:href="#optika--svetlo-p1-glyph-3-29" x="213.887122" y="429.843178"/>
-<use xlink:href="#optika--svetlo-p1-glyph-3-1" x="218.433138" y="429.843178"/>
-<use xlink:href="#optika--svetlo-p1-glyph-3-26" x="223.627729" y="429.843178"/>
+<use xlink:href="#optika--svetlo-p1-glyph-3-19" x="151.001062" y="429.843178"/>
+<use xlink:href="#optika--svetlo-p1-glyph-3-17" x="157.4952" y="429.843178"/>
+<use xlink:href="#optika--svetlo-p1-glyph-3-3" x="162.041217" y="429.843178"/>
+<use xlink:href="#optika--svetlo-p1-glyph-3-21" x="167.885581" y="429.843178"/>
+<use xlink:href="#optika--svetlo-p1-glyph-3-2" x="172.496335" y="429.843178"/>
+<use xlink:href="#optika--svetlo-p1-glyph-3-29" x="177.042352" y="429.843178"/>
+<use xlink:href="#optika--svetlo-p1-glyph-3-1" x="181.588368" y="429.843178"/>
+<use xlink:href="#optika--svetlo-p1-glyph-3-13" x="186.782959" y="429.843178"/>
+<use xlink:href="#optika--svetlo-p1-glyph-3-12" x="193.277097" y="429.843178"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#optika--svetlo-p1-glyph-3-3" x="229.474582" y="429.843178"/>
-<use xlink:href="#optika--svetlo-p1-glyph-3-16" x="235.318947" y="429.843178"/>
+<use xlink:href="#optika--svetlo-p1-glyph-3-30" x="200.416227" y="429.843178"/>
+<use xlink:href="#optika--svetlo-p1-glyph-3-44" x="204.962244" y="429.843178"/>
+<use xlink:href="#optika--svetlo-p1-glyph-3-29" x="213.888836" y="429.843178"/>
+<use xlink:href="#optika--svetlo-p1-glyph-3-1" x="218.434853" y="429.843178"/>
+<use xlink:href="#optika--svetlo-p1-glyph-3-26" x="223.629444" y="429.843178"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#optika--svetlo-p1-glyph-3-6" x="242.458077" y="429.843178"/>
+<use xlink:href="#optika--svetlo-p1-glyph-3-3" x="229.476297" y="429.843178"/>
+<use xlink:href="#optika--svetlo-p1-glyph-3-16" x="235.320661" y="429.843178"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#optika--svetlo-p1-glyph-3-1" x="247.664609" y="429.843178"/>
-<use xlink:href="#optika--svetlo-p1-glyph-3-49" x="252.8592" y="429.843178"/>
-<use xlink:href="#optika--svetlo-p1-glyph-3-16" x="260.675663" y="429.843178"/>
+<use xlink:href="#optika--svetlo-p1-glyph-3-6" x="242.459791" y="429.843178"/>
+<use xlink:href="#optika--svetlo-p1-glyph-3-1" x="247.654382" y="429.843178"/>
+<use xlink:href="#optika--svetlo-p1-glyph-3-49" x="252.848973" y="429.843178"/>
+<use xlink:href="#optika--svetlo-p1-glyph-3-16" x="260.665436" y="429.843178"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#optika--svetlo-p1-glyph-3-8" x="267.814793" y="429.843178"/>
+<use xlink:href="#optika--svetlo-p1-glyph-3-8" x="267.816507" y="429.843178"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#optika--svetlo-p1-glyph-3-3" x="273.661646" y="429.843178"/>
+<use xlink:href="#optika--svetlo-p1-glyph-3-3" x="273.66336" y="429.843178"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#optika--svetlo-p1-glyph-3-26" x="279.183612" y="429.843178"/>
-<use xlink:href="#optika--svetlo-p1-glyph-3-33" x="285.352863" y="429.843178"/>
+<use xlink:href="#optika--svetlo-p1-glyph-3-26" x="279.173386" y="429.843178"/>
+<use xlink:href="#optika--svetlo-p1-glyph-3-33" x="285.342637" y="429.843178"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#optika--svetlo-p1-glyph-3-47" x="293.791541" y="429.843178"/>
+<use xlink:href="#optika--svetlo-p1-glyph-3-47" x="293.793255" y="429.843178"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#optika--svetlo-p1-glyph-3-21" x="303.528566" y="429.843178"/>
-<use xlink:href="#optika--svetlo-p1-glyph-3-26" x="308.13932" y="429.843178"/>
+<use xlink:href="#optika--svetlo-p1-glyph-3-21" x="303.53028" y="429.843178"/>
+<use xlink:href="#optika--svetlo-p1-glyph-3-26" x="308.141034" y="429.843178"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#optika--svetlo-p1-glyph-3-14" x="313.986173" y="429.843178"/>
-<use xlink:href="#optika--svetlo-p1-glyph-3-2" x="319.180764" y="429.843178"/>
-<use xlink:href="#optika--svetlo-p1-glyph-3-10" x="323.72678" y="429.843178"/>
-<use xlink:href="#optika--svetlo-p1-glyph-3-3" x="326.97325" y="429.843178"/>
+<use xlink:href="#optika--svetlo-p1-glyph-3-14" x="313.987887" y="429.843178"/>
+<use xlink:href="#optika--svetlo-p1-glyph-3-2" x="319.182478" y="429.843178"/>
+<use xlink:href="#optika--svetlo-p1-glyph-3-10" x="323.728494" y="429.843178"/>
+<use xlink:href="#optika--svetlo-p1-glyph-3-3" x="326.974964" y="429.843178"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#optika--svetlo-p1-glyph-3-11" x="336.710275" y="429.843178"/>
-<use xlink:href="#optika--svetlo-p1-glyph-3-1" x="343.204413" y="429.843178"/>
-<use xlink:href="#optika--svetlo-p1-glyph-3-19" x="348.399004" y="429.843178"/>
-<use xlink:href="#optika--svetlo-p1-glyph-3-17" x="354.893142" y="429.843178"/>
-<use xlink:href="#optika--svetlo-p1-glyph-3-3" x="359.439158" y="429.843178"/>
+<use xlink:href="#optika--svetlo-p1-glyph-3-11" x="336.711989" y="429.843178"/>
+<use xlink:href="#optika--svetlo-p1-glyph-3-1" x="343.206127" y="429.843178"/>
+<use xlink:href="#optika--svetlo-p1-glyph-3-19" x="348.400718" y="429.843178"/>
+<use xlink:href="#optika--svetlo-p1-glyph-3-17" x="354.894856" y="429.843178"/>
+<use xlink:href="#optika--svetlo-p1-glyph-3-3" x="359.440873" y="429.843178"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#optika--svetlo-p1-glyph-3-15" x="365.94026" y="429.843178"/>
-<use xlink:href="#optika--svetlo-p1-glyph-3-13" x="369.511616" y="429.843178"/>
-<use xlink:href="#optika--svetlo-p1-glyph-3-1" x="376.005754" y="429.843178"/>
-<use xlink:href="#optika--svetlo-p1-glyph-3-16" x="381.200345" y="429.843178"/>
+<use xlink:href="#optika--svetlo-p1-glyph-3-15" x="365.941974" y="429.843178"/>
+<use xlink:href="#optika--svetlo-p1-glyph-3-13" x="369.513331" y="429.843178"/>
+<use xlink:href="#optika--svetlo-p1-glyph-3-1" x="376.007468" y="429.843178"/>
+<use xlink:href="#optika--svetlo-p1-glyph-3-16" x="381.202059" y="429.843178"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#optika--svetlo-p1-glyph-3-3" x="388.339475" y="429.843178"/>
+<use xlink:href="#optika--svetlo-p1-glyph-3-3" x="388.34119" y="429.843178"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#optika--svetlo-p1-glyph-3-13" x="394.506238" y="429.843178"/>
-<use xlink:href="#optika--svetlo-p1-glyph-3-17" x="401.000376" y="429.843178"/>
-<use xlink:href="#optika--svetlo-p1-glyph-3-23" x="405.546393" y="429.843178"/>
-<use xlink:href="#optika--svetlo-p1-glyph-3-6" x="411.390757" y="429.843178"/>
-<use xlink:href="#optika--svetlo-p1-glyph-3-12" x="416.585348" y="429.843178"/>
+<use xlink:href="#optika--svetlo-p1-glyph-3-13" x="394.507953" y="429.843178"/>
+<use xlink:href="#optika--svetlo-p1-glyph-3-17" x="401.00209" y="429.843178"/>
+<use xlink:href="#optika--svetlo-p1-glyph-3-23" x="405.548107" y="429.843178"/>
+<use xlink:href="#optika--svetlo-p1-glyph-3-6" x="411.392471" y="429.843178"/>
+<use xlink:href="#optika--svetlo-p1-glyph-3-12" x="416.587062" y="429.843178"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#optika--svetlo-p1-glyph-3-21" x="423.736419" y="429.843178"/>
-<use xlink:href="#optika--svetlo-p1-glyph-3-1" x="428.347173" y="429.843178"/>
+<use xlink:href="#optika--svetlo-p1-glyph-3-21" x="423.738133" y="429.843178"/>
+<use xlink:href="#optika--svetlo-p1-glyph-3-1" x="428.348887" y="429.843178"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#optika--svetlo-p1-glyph-3-11" x="437.434425" y="429.843178"/>
-<use xlink:href="#optika--svetlo-p1-glyph-3-1" x="443.928563" y="429.843178"/>
-<use xlink:href="#optika--svetlo-p1-glyph-3-22" x="449.123154" y="429.843178"/>
+<use xlink:href="#optika--svetlo-p1-glyph-3-11" x="437.436139" y="429.843178"/>
+<use xlink:href="#optika--svetlo-p1-glyph-3-1" x="443.930277" y="429.843178"/>
+<use xlink:href="#optika--svetlo-p1-glyph-3-22" x="449.124868" y="429.843178"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#optika--svetlo-p1-glyph-3-3" x="455.93969" y="429.843178"/>
+<use xlink:href="#optika--svetlo-p1-glyph-3-3" x="455.941404" y="429.843178"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#optika--svetlo-p1-glyph-3-21" x="465.688656" y="429.843178"/>
-<use xlink:href="#optika--svetlo-p1-glyph-3-1" x="470.29941" y="429.843178"/>
+<use xlink:href="#optika--svetlo-p1-glyph-3-21" x="465.67843" y="429.843178"/>
+<use xlink:href="#optika--svetlo-p1-glyph-3-1" x="470.289184" y="429.843178"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#optika--svetlo-p1-glyph-3-19" x="479.386662" y="429.843178"/>
+<use xlink:href="#optika--svetlo-p1-glyph-3-19" x="479.388376" y="429.843178"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#optika--svetlo-p1-glyph-3-3" x="486.203198" y="429.843178"/>
-<use xlink:href="#optika--svetlo-p1-glyph-3-32" x="492.047563" y="429.843178"/>
-<use xlink:href="#optika--svetlo-p1-glyph-3-10" x="498.5417" y="429.843178"/>
-<use xlink:href="#optika--svetlo-p1-glyph-3-2" x="501.78817" y="429.843178"/>
-<use xlink:href="#optika--svetlo-p1-glyph-3-12" x="506.334186" y="429.843178"/>
-<use xlink:href="#optika--svetlo-p1-glyph-3-27" x="509.580656" y="429.843178"/>
+<use xlink:href="#optika--svetlo-p1-glyph-3-3" x="486.204912" y="429.843178"/>
+<use xlink:href="#optika--svetlo-p1-glyph-3-32" x="492.049277" y="429.843178"/>
+<use xlink:href="#optika--svetlo-p1-glyph-3-10" x="498.543415" y="429.843178"/>
+<use xlink:href="#optika--svetlo-p1-glyph-3-2" x="501.789884" y="429.843178"/>
+<use xlink:href="#optika--svetlo-p1-glyph-3-12" x="506.335901" y="429.843178"/>
+<use xlink:href="#optika--svetlo-p1-glyph-3-27" x="509.58237" y="429.843178"/>
 </g>
 <path fill-rule="nonzero" fill="rgb(0%, 50%, 0%)" fill-opacity="1" d="M 42.46875 557.792969 L 42.46875 461.398438 C 42.46875 459.054688 44.371094 457.152344 46.714844 457.152344 L 547.84375 457.152344 C 550.191406 457.152344 552.089844 459.054688 552.089844 461.398438 L 552.089844 557.792969 C 552.089844 560.136719 550.191406 562.039062 547.84375 562.039062 L 46.714844 562.039062 C 44.371094 562.039062 42.46875 560.136719 42.46875 557.792969 Z M 42.46875 557.792969 "/>
 <path fill-rule="nonzero" fill="rgb(94.999695%, 100%, 94.999695%)" fill-opacity="1" d="M 43.882812 557.792969 L 43.882812 476.207031 L 550.675781 476.207031 L 550.675781 557.792969 C 550.675781 559.355469 549.40625 560.625 547.84375 560.625 L 46.714844 560.625 C 45.152344 560.625 43.882812 559.355469 43.882812 557.792969 Z M 43.882812 557.792969 "/>
@@ -2438,201 +2440,207 @@
 <use xlink:href="#optika--svetlo-p1-glyph-2-0" x="75.579078" y="618.665524"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#optika--svetlo-p1-glyph-1-25" x="87.26886" y="618.665524"/>
-<use xlink:href="#optika--svetlo-p1-glyph-1-42" x="96.443613" y="618.665524"/>
-<use xlink:href="#optika--svetlo-p1-glyph-1-43" x="106.529488" y="618.665524"/>
-<use xlink:href="#optika--svetlo-p1-glyph-1-42" x="114.736774" y="618.665524"/>
-<use xlink:href="#optika--svetlo-p1-glyph-1-34" x="124.822648" y="618.665524"/>
-<use xlink:href="#optika--svetlo-p1-glyph-1-44" x="134.840188" y="618.665524"/>
+<use xlink:href="#optika--svetlo-p1-glyph-1-25" x="87.274374" y="618.665524"/>
+<use xlink:href="#optika--svetlo-p1-glyph-1-42" x="96.449127" y="618.665524"/>
+<use xlink:href="#optika--svetlo-p1-glyph-1-43" x="106.535001" y="618.665524"/>
+<use xlink:href="#optika--svetlo-p1-glyph-1-42" x="114.742287" y="618.665524"/>
+<use xlink:href="#optika--svetlo-p1-glyph-1-34" x="124.828162" y="618.665524"/>
+<use xlink:href="#optika--svetlo-p1-glyph-1-44" x="134.845702" y="618.665524"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#optika--svetlo-p1-glyph-3-51" x="142.826289" y="618.665524"/>
-<use xlink:href="#optika--svetlo-p1-glyph-3-1" x="151.588639" y="618.665524"/>
-<use xlink:href="#optika--svetlo-p1-glyph-3-11" x="156.78323" y="618.665524"/>
-<use xlink:href="#optika--svetlo-p1-glyph-3-12" x="163.277368" y="618.665524"/>
+<use xlink:href="#optika--svetlo-p1-glyph-3-51" x="142.82762" y="618.665524"/>
+<use xlink:href="#optika--svetlo-p1-glyph-3-1" x="151.589971" y="618.665524"/>
+<use xlink:href="#optika--svetlo-p1-glyph-3-11" x="156.784562" y="618.665524"/>
+<use xlink:href="#optika--svetlo-p1-glyph-3-12" x="163.2787" y="618.665524"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#optika--svetlo-p1-glyph-3-2" x="170.416499" y="618.665524"/>
-<use xlink:href="#optika--svetlo-p1-glyph-3-3" x="174.962515" y="618.665524"/>
+<use xlink:href="#optika--svetlo-p1-glyph-3-2" x="170.41783" y="618.665524"/>
+<use xlink:href="#optika--svetlo-p1-glyph-3-3" x="174.963846" y="618.665524"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#optika--svetlo-p1-glyph-3-15" x="184.711481" y="618.665524"/>
-<use xlink:href="#optika--svetlo-p1-glyph-3-1" x="188.282837" y="618.665524"/>
-<use xlink:href="#optika--svetlo-p1-glyph-3-13" x="193.477428" y="618.665524"/>
-<use xlink:href="#optika--svetlo-p1-glyph-3-11" x="199.971566" y="618.665524"/>
-<use xlink:href="#optika--svetlo-p1-glyph-3-3" x="206.465704" y="618.665524"/>
-<use xlink:href="#optika--svetlo-p1-glyph-3-2" x="212.310069" y="618.665524"/>
-<use xlink:href="#optika--svetlo-p1-glyph-3-8" x="216.856085" y="618.665524"/>
+<use xlink:href="#optika--svetlo-p1-glyph-3-15" x="184.712812" y="618.665524"/>
+<use xlink:href="#optika--svetlo-p1-glyph-3-1" x="188.284169" y="618.665524"/>
+<use xlink:href="#optika--svetlo-p1-glyph-3-13" x="193.47876" y="618.665524"/>
+<use xlink:href="#optika--svetlo-p1-glyph-3-11" x="199.972898" y="618.665524"/>
+<use xlink:href="#optika--svetlo-p1-glyph-3-3" x="206.467036" y="618.665524"/>
+<use xlink:href="#optika--svetlo-p1-glyph-3-2" x="212.3114" y="618.665524"/>
+<use xlink:href="#optika--svetlo-p1-glyph-3-8" x="216.857416" y="618.665524"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#optika--svetlo-p1-glyph-3-23" x="222.368599" y="618.665524"/>
+<use xlink:href="#optika--svetlo-p1-glyph-3-23" x="222.36993" y="618.665524"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#optika--svetlo-p1-glyph-3-25" x="232.117565" y="618.665524"/>
-<use xlink:href="#optika--svetlo-p1-glyph-3-23" x="237.312156" y="618.665524"/>
-<use xlink:href="#optika--svetlo-p1-glyph-3-21" x="243.15652" y="618.665524"/>
-<use xlink:href="#optika--svetlo-p1-glyph-3-38" x="247.767274" y="618.665524"/>
-<use xlink:href="#optika--svetlo-p1-glyph-3-16" x="254.261412" y="618.665524"/>
+<use xlink:href="#optika--svetlo-p1-glyph-3-25" x="232.118896" y="618.665524"/>
+<use xlink:href="#optika--svetlo-p1-glyph-3-23" x="237.313487" y="618.665524"/>
+<use xlink:href="#optika--svetlo-p1-glyph-3-21" x="243.157852" y="618.665524"/>
+<use xlink:href="#optika--svetlo-p1-glyph-3-38" x="247.768606" y="618.665524"/>
+<use xlink:href="#optika--svetlo-p1-glyph-3-16" x="254.262744" y="618.665524"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#optika--svetlo-p1-glyph-3-23" x="261.400543" y="618.665524"/>
-<use xlink:href="#optika--svetlo-p1-glyph-3-10" x="267.244907" y="618.665524"/>
-<use xlink:href="#optika--svetlo-p1-glyph-3-1" x="270.491377" y="618.665524"/>
+<use xlink:href="#optika--svetlo-p1-glyph-3-23" x="261.401874" y="618.665524"/>
+<use xlink:href="#optika--svetlo-p1-glyph-3-10" x="267.246239" y="618.665524"/>
+<use xlink:href="#optika--svetlo-p1-glyph-3-1" x="270.492708" y="618.665524"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#optika--svetlo-p1-glyph-1-45" x="279.583958" y="618.665524"/>
-<use xlink:href="#optika--svetlo-p1-glyph-1-43" x="289.724979" y="618.665524"/>
-<use xlink:href="#optika--svetlo-p1-glyph-1-46" x="297.932265" y="618.665524"/>
+<use xlink:href="#optika--svetlo-p1-glyph-1-45" x="279.57996" y="618.665524"/>
+<use xlink:href="#optika--svetlo-p1-glyph-1-43" x="289.720981" y="618.665524"/>
+<use xlink:href="#optika--svetlo-p1-glyph-1-46" x="297.928267" y="618.665524"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#optika--svetlo-p1-glyph-1-47" x="307.855379" y="618.665524"/>
-<use xlink:href="#optika--svetlo-p1-glyph-1-48" x="317.9964" y="618.665524"/>
-<use xlink:href="#optika--svetlo-p1-glyph-1-49" x="326.065819" y="618.665524"/>
-<use xlink:href="#optika--svetlo-p1-glyph-1-33" x="334.880919" y="618.665524"/>
-<use xlink:href="#optika--svetlo-p1-glyph-1-42" x="345.381594" y="618.665524"/>
-<use xlink:href="#optika--svetlo-p1-glyph-1-37" x="355.467468" y="618.665524"/>
-<use xlink:href="#optika--svetlo-p1-glyph-1-50" x="362.929073" y="618.665524"/>
-<use xlink:href="#optika--svetlo-p1-glyph-1-51" x="372.269267" y="618.665524"/>
+<use xlink:href="#optika--svetlo-p1-glyph-1-47" x="307.851381" y="618.665524"/>
+<use xlink:href="#optika--svetlo-p1-glyph-1-48" x="317.992402" y="618.665524"/>
+<use xlink:href="#optika--svetlo-p1-glyph-1-49" x="326.061821" y="618.665524"/>
+<use xlink:href="#optika--svetlo-p1-glyph-1-33" x="334.876921" y="618.665524"/>
+<use xlink:href="#optika--svetlo-p1-glyph-1-42" x="345.377596" y="618.665524"/>
+<use xlink:href="#optika--svetlo-p1-glyph-1-37" x="355.46347" y="618.665524"/>
+<use xlink:href="#optika--svetlo-p1-glyph-1-50" x="362.925075" y="618.665524"/>
+<use xlink:href="#optika--svetlo-p1-glyph-1-51" x="372.265269" y="618.665524"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#optika--svetlo-p1-glyph-3-27" x="377.26815" y="618.665524"/>
+<use xlink:href="#optika--svetlo-p1-glyph-3-27" x="377.266846" y="618.665524"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
 <use xlink:href="#optika--svetlo-p1-glyph-2-0" x="75.579078" y="643.044873"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#optika--svetlo-p1-glyph-3-0" x="87.26886" y="643.044873"/>
-<use xlink:href="#optika--svetlo-p1-glyph-3-1" x="93.273869" y="643.044873"/>
+<use xlink:href="#optika--svetlo-p1-glyph-3-0" x="87.274374" y="643.044873"/>
+<use xlink:href="#optika--svetlo-p1-glyph-3-1" x="93.279383" y="643.044873"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#optika--svetlo-p1-glyph-3-2" x="102.361121" y="643.044873"/>
-<use xlink:href="#optika--svetlo-p1-glyph-3-3" x="106.907138" y="643.044873"/>
+<use xlink:href="#optika--svetlo-p1-glyph-3-2" x="102.366635" y="643.044873"/>
+<use xlink:href="#optika--svetlo-p1-glyph-3-3" x="106.912652" y="643.044873"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#optika--svetlo-p1-glyph-3-13" x="116.656104" y="643.044873"/>
-<use xlink:href="#optika--svetlo-p1-glyph-3-17" x="123.150242" y="643.044873"/>
-<use xlink:href="#optika--svetlo-p1-glyph-3-9" x="127.696258" y="643.044873"/>
-<use xlink:href="#optika--svetlo-p1-glyph-3-32" x="133.540622" y="643.044873"/>
-<use xlink:href="#optika--svetlo-p1-glyph-3-23" x="140.03476" y="643.044873"/>
-<use xlink:href="#optika--svetlo-p1-glyph-3-16" x="145.879125" y="643.044873"/>
+<use xlink:href="#optika--svetlo-p1-glyph-3-13" x="116.649677" y="643.044873"/>
+<use xlink:href="#optika--svetlo-p1-glyph-3-17" x="123.143815" y="643.044873"/>
+<use xlink:href="#optika--svetlo-p1-glyph-3-9" x="127.689831" y="643.044873"/>
+<use xlink:href="#optika--svetlo-p1-glyph-3-32" x="133.534196" y="643.044873"/>
+<use xlink:href="#optika--svetlo-p1-glyph-3-23" x="140.028334" y="643.044873"/>
+<use xlink:href="#optika--svetlo-p1-glyph-3-16" x="145.872698" y="643.044873"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#optika--svetlo-p1-glyph-3-8" x="153.018255" y="643.044873"/>
-<use xlink:href="#optika--svetlo-p1-glyph-3-2" x="159.187506" y="643.044873"/>
-<use xlink:href="#optika--svetlo-p1-glyph-3-1" x="163.733523" y="643.044873"/>
-<use xlink:href="#optika--svetlo-p1-glyph-3-17" x="168.928114" y="643.044873"/>
-<use xlink:href="#optika--svetlo-p1-glyph-3-3" x="173.47413" y="643.044873"/>
-<use xlink:href="#optika--svetlo-p1-glyph-3-38" x="179.318495" y="643.044873"/>
+<use xlink:href="#optika--svetlo-p1-glyph-3-8" x="153.011828" y="643.044873"/>
+<use xlink:href="#optika--svetlo-p1-glyph-3-2" x="159.18108" y="643.044873"/>
+<use xlink:href="#optika--svetlo-p1-glyph-3-1" x="163.727096" y="643.044873"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#optika--svetlo-p1-glyph-3-38" x="189.705293" y="643.044873"/>
-<use xlink:href="#optika--svetlo-p1-glyph-3-17" x="196.199431" y="643.044873"/>
-<use xlink:href="#optika--svetlo-p1-glyph-3-23" x="200.745448" y="643.044873"/>
-<use xlink:href="#optika--svetlo-p1-glyph-3-6" x="206.589812" y="643.044873"/>
-<use xlink:href="#optika--svetlo-p1-glyph-3-12" x="211.784403" y="643.044873"/>
+<use xlink:href="#optika--svetlo-p1-glyph-3-17" x="168.933628" y="643.044873"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#optika--svetlo-p1-glyph-3-21" x="218.935474" y="643.044873"/>
-<use xlink:href="#optika--svetlo-p1-glyph-3-26" x="223.546228" y="643.044873"/>
+<use xlink:href="#optika--svetlo-p1-glyph-3-3" x="173.467704" y="643.044873"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#optika--svetlo-p1-glyph-3-14" x="229.381141" y="643.044873"/>
-<use xlink:href="#optika--svetlo-p1-glyph-3-2" x="234.575732" y="643.044873"/>
-<use xlink:href="#optika--svetlo-p1-glyph-3-10" x="239.121748" y="643.044873"/>
-<use xlink:href="#optika--svetlo-p1-glyph-3-3" x="242.368218" y="643.044873"/>
+<use xlink:href="#optika--svetlo-p1-glyph-3-38" x="179.324009" y="643.044873"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#optika--svetlo-p1-glyph-3-6" x="252.117183" y="643.044873"/>
-<use xlink:href="#optika--svetlo-p1-glyph-3-23" x="257.311774" y="643.044873"/>
+<use xlink:href="#optika--svetlo-p1-glyph-3-38" x="189.710807" y="643.044873"/>
+<use xlink:href="#optika--svetlo-p1-glyph-3-17" x="196.204945" y="643.044873"/>
+<use xlink:href="#optika--svetlo-p1-glyph-3-23" x="200.750962" y="643.044873"/>
+<use xlink:href="#optika--svetlo-p1-glyph-3-6" x="206.595326" y="643.044873"/>
+<use xlink:href="#optika--svetlo-p1-glyph-3-12" x="211.789917" y="643.044873"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#optika--svetlo-p1-glyph-3-52" x="267.0488" y="643.044873"/>
+<use xlink:href="#optika--svetlo-p1-glyph-3-21" x="218.929048" y="643.044873"/>
+<use xlink:href="#optika--svetlo-p1-glyph-3-26" x="223.539802" y="643.044873"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#optika--svetlo-p1-glyph-3-17" x="276.785825" y="643.044873"/>
-<use xlink:href="#optika--svetlo-p1-glyph-3-3" x="281.331841" y="643.044873"/>
-<use xlink:href="#optika--svetlo-p1-glyph-3-8" x="287.176206" y="643.044873"/>
-<use xlink:href="#optika--svetlo-p1-glyph-3-27" x="293.345457" y="643.044873"/>
+<use xlink:href="#optika--svetlo-p1-glyph-3-14" x="229.386654" y="643.044873"/>
+<use xlink:href="#optika--svetlo-p1-glyph-3-2" x="234.581245" y="643.044873"/>
+<use xlink:href="#optika--svetlo-p1-glyph-3-10" x="239.127262" y="643.044873"/>
+<use xlink:href="#optika--svetlo-p1-glyph-3-3" x="242.373731" y="643.044873"/>
+</g>
+<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
+<use xlink:href="#optika--svetlo-p1-glyph-3-6" x="252.110757" y="643.044873"/>
+<use xlink:href="#optika--svetlo-p1-glyph-3-23" x="257.305348" y="643.044873"/>
+</g>
+<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
+<use xlink:href="#optika--svetlo-p1-glyph-3-52" x="267.054314" y="643.044873"/>
+</g>
+<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
+<use xlink:href="#optika--svetlo-p1-glyph-3-17" x="276.791339" y="643.044873"/>
+<use xlink:href="#optika--svetlo-p1-glyph-3-3" x="281.337355" y="643.044873"/>
+<use xlink:href="#optika--svetlo-p1-glyph-3-8" x="287.18172" y="643.044873"/>
+<use xlink:href="#optika--svetlo-p1-glyph-3-27" x="293.350971" y="643.044873"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
 <use xlink:href="#optika--svetlo-p1-glyph-2-0" x="75.579078" y="667.423223"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#optika--svetlo-p1-glyph-3-34" x="87.26886" y="667.423223"/>
+<use xlink:href="#optika--svetlo-p1-glyph-3-34" x="87.274374" y="667.423223"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#optika--svetlo-p1-glyph-3-3" x="94.899593" y="667.423223"/>
-<use xlink:href="#optika--svetlo-p1-glyph-3-38" x="100.743957" y="667.423223"/>
-<use xlink:href="#optika--svetlo-p1-glyph-3-36" x="107.238095" y="667.423223"/>
-<use xlink:href="#optika--svetlo-p1-glyph-3-12" x="112.432686" y="667.423223"/>
-<use xlink:href="#optika--svetlo-p1-glyph-3-26" x="115.679156" y="667.423223"/>
+<use xlink:href="#optika--svetlo-p1-glyph-3-3" x="94.893166" y="667.423223"/>
+<use xlink:href="#optika--svetlo-p1-glyph-3-38" x="100.73753" y="667.423223"/>
+<use xlink:href="#optika--svetlo-p1-glyph-3-36" x="107.231668" y="667.423223"/>
+<use xlink:href="#optika--svetlo-p1-glyph-3-12" x="112.426259" y="667.423223"/>
+<use xlink:href="#optika--svetlo-p1-glyph-3-26" x="115.672729" y="667.423223"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#optika--svetlo-p1-glyph-3-9" x="121.19167" y="667.423223"/>
+<use xlink:href="#optika--svetlo-p1-glyph-3-9" x="121.197184" y="667.423223"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#optika--svetlo-p1-glyph-3-21" x="130.940636" y="667.423223"/>
-<use xlink:href="#optika--svetlo-p1-glyph-3-1" x="135.55139" y="667.423223"/>
+<use xlink:href="#optika--svetlo-p1-glyph-3-21" x="130.934209" y="667.423223"/>
+<use xlink:href="#optika--svetlo-p1-glyph-3-1" x="135.544963" y="667.423223"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#optika--svetlo-p1-glyph-3-26" x="144.638641" y="667.423223"/>
+<use xlink:href="#optika--svetlo-p1-glyph-3-26" x="144.644155" y="667.423223"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#optika--svetlo-p1-glyph-3-23" x="154.700553" y="667.423223"/>
-<use xlink:href="#optika--svetlo-p1-glyph-3-21" x="160.544918" y="667.423223"/>
-<use xlink:href="#optika--svetlo-p1-glyph-3-2" x="165.155672" y="667.423223"/>
-<use xlink:href="#optika--svetlo-p1-glyph-3-17" x="169.701688" y="667.423223"/>
-<use xlink:href="#optika--svetlo-p1-glyph-3-3" x="174.247705" y="667.423223"/>
-<use xlink:href="#optika--svetlo-p1-glyph-3-11" x="180.092069" y="667.423223"/>
-<use xlink:href="#optika--svetlo-p1-glyph-3-3" x="186.586207" y="667.423223"/>
-<use xlink:href="#optika--svetlo-p1-glyph-3-35" x="192.430572" y="667.423223"/>
-<use xlink:href="#optika--svetlo-p1-glyph-3-7" x="202.171179" y="667.423223"/>
-<use xlink:href="#optika--svetlo-p1-glyph-3-7" x="205.417649" y="667.423223"/>
+<use xlink:href="#optika--svetlo-p1-glyph-3-23" x="154.706067" y="667.423223"/>
+<use xlink:href="#optika--svetlo-p1-glyph-3-21" x="160.550432" y="667.423223"/>
+<use xlink:href="#optika--svetlo-p1-glyph-3-2" x="165.161186" y="667.423223"/>
+<use xlink:href="#optika--svetlo-p1-glyph-3-17" x="169.707202" y="667.423223"/>
+<use xlink:href="#optika--svetlo-p1-glyph-3-3" x="174.253219" y="667.423223"/>
+<use xlink:href="#optika--svetlo-p1-glyph-3-11" x="180.097583" y="667.423223"/>
+<use xlink:href="#optika--svetlo-p1-glyph-3-3" x="186.591721" y="667.423223"/>
+<use xlink:href="#optika--svetlo-p1-glyph-3-35" x="192.436085" y="667.423223"/>
+<use xlink:href="#optika--svetlo-p1-glyph-3-7" x="202.176693" y="667.423223"/>
+<use xlink:href="#optika--svetlo-p1-glyph-3-7" x="205.423162" y="667.423223"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#optika--svetlo-p1-glyph-3-8" x="212.56872" y="667.423223"/>
+<use xlink:href="#optika--svetlo-p1-glyph-3-8" x="212.562293" y="667.423223"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#optika--svetlo-p1-glyph-3-35" x="222.630631" y="667.423223"/>
-<use xlink:href="#optika--svetlo-p1-glyph-3-14" x="232.371239" y="667.423223"/>
-<use xlink:href="#optika--svetlo-p1-glyph-3-29" x="237.56583" y="667.423223"/>
-<use xlink:href="#optika--svetlo-p1-glyph-3-1" x="242.111846" y="667.423223"/>
-<use xlink:href="#optika--svetlo-p1-glyph-3-11" x="247.306437" y="667.423223"/>
-<use xlink:href="#optika--svetlo-p1-glyph-3-12" x="253.800575" y="667.423223"/>
+<use xlink:href="#optika--svetlo-p1-glyph-3-35" x="222.636145" y="667.423223"/>
+<use xlink:href="#optika--svetlo-p1-glyph-3-14" x="232.376753" y="667.423223"/>
+<use xlink:href="#optika--svetlo-p1-glyph-3-29" x="237.571344" y="667.423223"/>
+<use xlink:href="#optika--svetlo-p1-glyph-3-1" x="242.11736" y="667.423223"/>
+<use xlink:href="#optika--svetlo-p1-glyph-3-11" x="247.311951" y="667.423223"/>
+<use xlink:href="#optika--svetlo-p1-glyph-3-12" x="253.806089" y="667.423223"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#optika--svetlo-p1-glyph-3-26" x="260.951646" y="667.423223"/>
-<use xlink:href="#optika--svetlo-p1-glyph-3-6" x="267.120898" y="667.423223"/>
-<use xlink:href="#optika--svetlo-p1-glyph-3-13" x="272.315489" y="667.423223"/>
-<use xlink:href="#optika--svetlo-p1-glyph-3-9" x="278.809627" y="667.423223"/>
-<use xlink:href="#optika--svetlo-p1-glyph-3-10" x="284.653991" y="667.423223"/>
-<use xlink:href="#optika--svetlo-p1-glyph-3-1" x="287.900461" y="667.423223"/>
-<use xlink:href="#optika--svetlo-p1-glyph-3-11" x="293.095052" y="667.423223"/>
-<use xlink:href="#optika--svetlo-p1-glyph-3-3" x="299.589189" y="667.423223"/>
-<use xlink:href="#optika--svetlo-p1-glyph-3-21" x="305.433554" y="667.423223"/>
-<use xlink:href="#optika--svetlo-p1-glyph-3-2" x="310.044308" y="667.423223"/>
-<use xlink:href="#optika--svetlo-p1-glyph-3-12" x="314.590324" y="667.423223"/>
+<use xlink:href="#optika--svetlo-p1-glyph-3-26" x="260.94522" y="667.423223"/>
+<use xlink:href="#optika--svetlo-p1-glyph-3-6" x="267.114471" y="667.423223"/>
+<use xlink:href="#optika--svetlo-p1-glyph-3-13" x="272.309062" y="667.423223"/>
+<use xlink:href="#optika--svetlo-p1-glyph-3-9" x="278.8032" y="667.423223"/>
+<use xlink:href="#optika--svetlo-p1-glyph-3-10" x="284.647564" y="667.423223"/>
+<use xlink:href="#optika--svetlo-p1-glyph-3-1" x="287.894034" y="667.423223"/>
+<use xlink:href="#optika--svetlo-p1-glyph-3-11" x="293.088625" y="667.423223"/>
+<use xlink:href="#optika--svetlo-p1-glyph-3-3" x="299.582763" y="667.423223"/>
+<use xlink:href="#optika--svetlo-p1-glyph-3-21" x="305.427127" y="667.423223"/>
+<use xlink:href="#optika--svetlo-p1-glyph-3-2" x="310.037881" y="667.423223"/>
+<use xlink:href="#optika--svetlo-p1-glyph-3-12" x="314.583898" y="667.423223"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#optika--svetlo-p1-glyph-3-35" x="321.729455" y="667.423223"/>
-<use xlink:href="#optika--svetlo-p1-glyph-3-1" x="331.470062" y="667.423223"/>
-<use xlink:href="#optika--svetlo-p1-glyph-3-6" x="336.664653" y="667.423223"/>
-<use xlink:href="#optika--svetlo-p1-glyph-3-7" x="341.859244" y="667.423223"/>
+<use xlink:href="#optika--svetlo-p1-glyph-3-35" x="321.734969" y="667.423223"/>
+<use xlink:href="#optika--svetlo-p1-glyph-3-1" x="331.475576" y="667.423223"/>
+<use xlink:href="#optika--svetlo-p1-glyph-3-6" x="336.670167" y="667.423223"/>
+<use xlink:href="#optika--svetlo-p1-glyph-3-7" x="341.864758" y="667.423223"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#optika--svetlo-p1-glyph-3-32" x="348.998375" y="667.423223"/>
+<use xlink:href="#optika--svetlo-p1-glyph-3-32" x="349.003888" y="667.423223"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#optika--svetlo-p1-glyph-3-26" x="355.170114" y="667.423223"/>
+<use xlink:href="#optika--svetlo-p1-glyph-3-26" x="355.175628" y="667.423223"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#optika--svetlo-p1-glyph-3-14" x="361.016967" y="667.423223"/>
-<use xlink:href="#optika--svetlo-p1-glyph-3-6" x="366.211558" y="667.423223"/>
-<use xlink:href="#optika--svetlo-p1-glyph-3-13" x="371.406149" y="667.423223"/>
-<use xlink:href="#optika--svetlo-p1-glyph-3-23" x="377.900287" y="667.423223"/>
-<use xlink:href="#optika--svetlo-p1-glyph-3-35" x="383.744652" y="667.423223"/>
-<use xlink:href="#optika--svetlo-p1-glyph-3-7" x="393.485259" y="667.423223"/>
-<use xlink:href="#optika--svetlo-p1-glyph-3-27" x="396.731729" y="667.423223"/>
+<use xlink:href="#optika--svetlo-p1-glyph-3-14" x="361.022481" y="667.423223"/>
+<use xlink:href="#optika--svetlo-p1-glyph-3-6" x="366.217072" y="667.423223"/>
+<use xlink:href="#optika--svetlo-p1-glyph-3-13" x="371.411663" y="667.423223"/>
+<use xlink:href="#optika--svetlo-p1-glyph-3-23" x="377.905801" y="667.423223"/>
+<use xlink:href="#optika--svetlo-p1-glyph-3-35" x="383.750165" y="667.423223"/>
+<use xlink:href="#optika--svetlo-p1-glyph-3-7" x="393.490773" y="667.423223"/>
+<use xlink:href="#optika--svetlo-p1-glyph-3-27" x="396.737242" y="667.423223"/>
 </g>
 </svg>
 
@@ -3252,22 +3260,22 @@
 <use xlink:href="#optika--svetlo-p2-glyph-2-9" x="150.391242" y="99.925438"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#optika--svetlo-p2-glyph-3-0" x="158.975647" y="99.925438"/>
+<use xlink:href="#optika--svetlo-p2-glyph-3-0" x="158.972639" y="99.925438"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#optika--svetlo-p2-glyph-2-10" x="175.39268" y="99.925438"/>
-<use xlink:href="#optika--svetlo-p2-glyph-2-11" x="185.478554" y="99.925438"/>
-<use xlink:href="#optika--svetlo-p2-glyph-2-12" x="192.94016" y="99.925438"/>
-<use xlink:href="#optika--svetlo-p2-glyph-2-13" x="202.280353" y="99.925438"/>
+<use xlink:href="#optika--svetlo-p2-glyph-2-10" x="175.39107" y="99.925438"/>
+<use xlink:href="#optika--svetlo-p2-glyph-2-11" x="185.476945" y="99.925438"/>
+<use xlink:href="#optika--svetlo-p2-glyph-2-12" x="192.93855" y="99.925438"/>
+<use xlink:href="#optika--svetlo-p2-glyph-2-13" x="202.278743" y="99.925438"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#optika--svetlo-p2-glyph-2-14" x="211.17547" y="99.925438"/>
+<use xlink:href="#optika--svetlo-p2-glyph-2-14" x="211.17386" y="99.925438"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#optika--svetlo-p2-glyph-2-15" x="225.794245" y="99.925438"/>
-<use xlink:href="#optika--svetlo-p2-glyph-2-16" x="231.091937" y="99.925438"/>
-<use xlink:href="#optika--svetlo-p2-glyph-2-17" x="236.314101" y="99.925438"/>
-<use xlink:href="#optika--svetlo-p2-glyph-2-18" x="240.044904" y="99.925438"/>
+<use xlink:href="#optika--svetlo-p2-glyph-2-15" x="225.792635" y="99.925438"/>
+<use xlink:href="#optika--svetlo-p2-glyph-2-16" x="231.090327" y="99.925438"/>
+<use xlink:href="#optika--svetlo-p2-glyph-2-17" x="236.312491" y="99.925438"/>
+<use xlink:href="#optika--svetlo-p2-glyph-2-18" x="240.043294" y="99.925438"/>
 </g>
 <path fill-rule="nonzero" fill="rgb(100%, 99.488831%, 90.000916%)" fill-opacity="1" d="M 186.292969 197.714844 L 387.878906 129.765625 L 387.878906 265.667969 Z M 186.292969 197.714844 "/>
 <path fill-rule="nonzero" fill="rgb(69.999695%, 69.999695%, 69.999695%)" fill-opacity="1" d="M 274.628906 179.597656 L 387.878906 156.265625 L 387.878906 239.164062 L 274.628906 215.835938 Z M 274.628906 179.597656 "/>
@@ -3310,32 +3318,32 @@
 <use xlink:href="#optika--svetlo-p2-glyph-2-9" x="145.244605" y="315.112718"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#optika--svetlo-p2-glyph-3-0" x="153.826909" y="315.112718"/>
+<use xlink:href="#optika--svetlo-p2-glyph-3-0" x="153.826002" y="315.112718"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#optika--svetlo-p2-glyph-2-20" x="170.244941" y="315.112718"/>
-<use xlink:href="#optika--svetlo-p2-glyph-2-23" x="179.419694" y="315.112718"/>
-<use xlink:href="#optika--svetlo-p2-glyph-2-24" x="187.489113" y="315.112718"/>
-<use xlink:href="#optika--svetlo-p2-glyph-2-14" x="197.989787" y="315.112718"/>
+<use xlink:href="#optika--svetlo-p2-glyph-2-20" x="170.244433" y="315.112718"/>
+<use xlink:href="#optika--svetlo-p2-glyph-2-23" x="179.419186" y="315.112718"/>
+<use xlink:href="#optika--svetlo-p2-glyph-2-24" x="187.488605" y="315.112718"/>
+<use xlink:href="#optika--svetlo-p2-glyph-2-14" x="197.989279" y="315.112718"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#optika--svetlo-p2-glyph-2-11" x="212.608563" y="315.112718"/>
-<use xlink:href="#optika--svetlo-p2-glyph-2-12" x="220.070168" y="315.112718"/>
-<use xlink:href="#optika--svetlo-p2-glyph-2-25" x="229.410361" y="315.112718"/>
-<use xlink:href="#optika--svetlo-p2-glyph-2-24" x="234.411938" y="315.112718"/>
+<use xlink:href="#optika--svetlo-p2-glyph-2-11" x="212.608055" y="315.112718"/>
+<use xlink:href="#optika--svetlo-p2-glyph-2-12" x="220.06966" y="315.112718"/>
+<use xlink:href="#optika--svetlo-p2-glyph-2-25" x="229.409853" y="315.112718"/>
+<use xlink:href="#optika--svetlo-p2-glyph-2-24" x="234.41143" y="315.112718"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#optika--svetlo-p2-glyph-2-26" x="249.390367" y="315.112718"/>
+<use xlink:href="#optika--svetlo-p2-glyph-2-26" x="249.389859" y="315.112718"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#optika--svetlo-p2-glyph-2-20" x="260.397025" y="315.112718"/>
-<use xlink:href="#optika--svetlo-p2-glyph-2-10" x="269.571778" y="315.112718"/>
-<use xlink:href="#optika--svetlo-p2-glyph-2-23" x="279.657653" y="315.112718"/>
-<use xlink:href="#optika--svetlo-p2-glyph-2-10" x="287.727072" y="315.112718"/>
-<use xlink:href="#optika--svetlo-p2-glyph-2-11" x="297.812946" y="315.112718"/>
-<use xlink:href="#optika--svetlo-p2-glyph-2-12" x="305.274551" y="315.112718"/>
-<use xlink:href="#optika--svetlo-p2-glyph-2-25" x="314.614745" y="315.112718"/>
-<use xlink:href="#optika--svetlo-p2-glyph-2-24" x="319.616322" y="315.112718"/>
+<use xlink:href="#optika--svetlo-p2-glyph-2-20" x="260.396517" y="315.112718"/>
+<use xlink:href="#optika--svetlo-p2-glyph-2-10" x="269.57127" y="315.112718"/>
+<use xlink:href="#optika--svetlo-p2-glyph-2-23" x="279.657145" y="315.112718"/>
+<use xlink:href="#optika--svetlo-p2-glyph-2-10" x="287.726564" y="315.112718"/>
+<use xlink:href="#optika--svetlo-p2-glyph-2-11" x="297.812438" y="315.112718"/>
+<use xlink:href="#optika--svetlo-p2-glyph-2-12" x="305.274043" y="315.112718"/>
+<use xlink:href="#optika--svetlo-p2-glyph-2-25" x="314.614237" y="315.112718"/>
+<use xlink:href="#optika--svetlo-p2-glyph-2-24" x="319.615814" y="315.112718"/>
 </g>
 <path fill-rule="nonzero" fill="rgb(100%, 99.488831%, 90.000916%)" fill-opacity="1" d="M 186.292969 394.785156 L 387.878906 333.628906 L 387.878906 492.179688 L 186.292969 431.023438 Z M 186.292969 394.785156 "/>
 <path fill-rule="nonzero" fill="rgb(89.99939%, 89.99939%, 89.99939%)" fill-opacity="1" d="M 274.628906 394.785156 L 387.878906 349.484375 L 387.878906 394.785156 Z M 274.628906 394.785156 "/>

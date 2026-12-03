@@ -643,13 +643,13 @@
 <mask id="elektrina--elektromagnetismus-a-indukce-p1-mask-34">
 <use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-source-2223"/>
 </mask>
-<image id="elektrina--elektromagnetismus-a-indukce-p1-source-2307" x="0" y="0" width="39" height="53" xlink:href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACcAAAA1CAAAAADn1q15AAAAAmJLR0QA/4ePzL8AAADUSURBVEiJpVXLEsQgCCM7/f9fZi9beaZ1kUsdyCSmKkAlBe5FqHwyjMQuDkEBsaiWhk8k2C8P0y0Axw+/v0DbxasPdDhOeOP6HerK//X/nGbgNbrxuTEnhqtOnOzAR3Hi6Q7un6ZvxWUnILiniBzOicbSyTtSqecScSDrqY/lRHPhrB/U29U/7Zqf+vC9YsI31xXtske6jcj5+3jn63rXrm6V3dft4krnSfuV5nLfgZMubeRlf2Tk5LnAJtPuPIK7Ru2Fsu3o6jwcJvByHObn9ANK5As+uCtcdLx9NgAAAABJRU5ErkJggg=="/>
+<image id="elektrina--elektromagnetismus-a-indukce-p1-source-2269" x="0" y="0" width="39" height="53" xlink:href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACcAAAA1CAAAAADn1q15AAAAAmJLR0QA/4ePzL8AAADUSURBVEiJpVXLEsQgCCM7/f9fZi9beaZ1kUsdyCSmKkAlBe5FqHwyjMQuDkEBsaiWhk8k2C8P0y0Axw+/v0DbxasPdDhOeOP6HerK//X/nGbgNbrxuTEnhqtOnOzAR3Hi6Q7un6ZvxWUnILiniBzOicbSyTtSqecScSDrqY/lRHPhrB/U29U/7Zqf+vC9YsI31xXtske6jcj5+3jn63rXrm6V3dft4krnSfuV5nLfgZMubeRlf2Tk5LnAJtPuPIK7Ru2Fsu3o6jwcJvByHObn9ANK5As+uCtcdLx9NgAAAABJRU5ErkJggg=="/>
 <mask id="elektrina--elektromagnetismus-a-indukce-p1-mask-35">
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-source-2307"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-source-2269"/>
 </mask>
-<image id="elektrina--elektromagnetismus-a-indukce-p1-source-2315" x="0" y="0" width="40" height="59" xlink:href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACgAAAA7CAAAAAAs15eEAAAAAmJLR0QA/4ePzL8AAAC5SURBVEiJ7ZRLEsQgCEQbK/e/MrMJEWkUF25SE1Z+XrWg0gIAgAIABPO4dLHpo21y+6AAluE6x3uvLuZ8jh/4gRRXspb+YwbVjWQOKvyvd2hoBfUHDv0xFjNw91ATxViA1wzXI9lUGaR+7WRbci6ql3kkT7+1HlS0AncV9Q2t8JeglKB10+mjpQSfPm7pKgtWit0ByFJm4UEhMrcUIQPwdsb+GGzPpt3Nus14u2MjtZUhSzLLLLWw9QN/tiZ5CWYAWQAAAABJRU5ErkJggg=="/>
+<image id="elektrina--elektromagnetismus-a-indukce-p1-source-2391" x="0" y="0" width="40" height="59" xlink:href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACgAAAA7CAAAAAAs15eEAAAAAmJLR0QA/4ePzL8AAAC5SURBVEiJ7ZRLEsQgCEQbK/e/MrMJEWkUF25SE1Z+XrWg0gIAgAIABPO4dLHpo21y+6AAluE6x3uvLuZ8jh/4gRRXspb+YwbVjWQOKvyvd2hoBfUHDv0xFjNw91ATxViA1wzXI9lUGaR+7WRbci6ql3kkT7+1HlS0AncV9Q2t8JeglKB10+mjpQSfPm7pKgtWit0ByFJm4UEhMrcUIQPwdsb+GGzPpt3Nus14u2MjtZUhSzLLLLWw9QN/tiZ5CWYAWQAAAABJRU5ErkJggg=="/>
 <mask id="elektrina--elektromagnetismus-a-indukce-p1-mask-36">
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-source-2315"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-source-2391"/>
 </mask>
 <image id="elektrina--elektromagnetismus-a-indukce-p1-source-2399" x="0" y="0" width="19" height="54" xlink:href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABMAAAA2CAAAAAAAWv2VAAAAAmJLR0QA/4ePzL8AAABhSURBVDiN7ZOxDoBACEPby/3/L5+DcinQQQcnZeMBBRIAsq0FsCAAZEMl70SJXUjZRjRZLIhSqx0pKOLsCBMpaCZ7x3S+cKZpOUytY7Lb1hvqPNT72fdYuqH4o36TvKt3AF60ElKos8SvAAAAAElFTkSuQmCC"/>
 <mask id="elektrina--elektromagnetismus-a-indukce-p1-mask-37">
@@ -1213,308 +1213,298 @@
 <use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-1-0" x="64.585448" y="101.616381"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-0" x="74.535347" y="101.616381"/>
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-1" x="83.654827" y="101.616381"/>
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-2" x="88.076792" y="101.616381"/>
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-3" x="92.498758" y="101.616381"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-0" x="74.534959" y="101.616381"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-1" x="83.654439" y="101.616381"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-2" x="88.076404" y="101.616381"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-3" x="92.49837" y="101.616381"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-3-0" x="98.576108" y="101.616381"/>
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-3-1" x="103.819928" y="101.616381"/>
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-3-0" x="106.998328" y="101.616381"/>
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-3-2" x="112.242149" y="101.616381"/>
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-3-3" x="118.28027" y="101.616381"/>
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-3-4" x="122.729791" y="101.616381"/>
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-3-5" x="127.441682" y="101.616381"/>
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-3-6" x="130.620082" y="101.616381"/>
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-3-7" x="136.975683" y="101.616381"/>
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-3-8" x="142.696324" y="101.616381"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-3-0" x="98.575764" y="101.616381"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-3-1" x="103.819585" y="101.616381"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-3-0" x="106.997984" y="101.616381"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-3-2" x="112.241805" y="101.616381"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-3-3" x="118.279927" y="101.616381"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-3-4" x="122.729447" y="101.616381"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-3-5" x="127.441338" y="101.616381"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-3-6" x="130.619738" y="101.616381"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-3-7" x="136.97534" y="101.616381"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-3-8" x="142.69598" y="101.616381"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-4" x="152.364688" y="101.616381"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-4" x="152.365098" y="101.616381"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-3-9" x="160.655604" y="101.616381"/>
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-3-10" x="170.189606" y="101.616381"/>
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-3-11" x="175.750907" y="101.616381"/>
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-3-6" x="181.471548" y="101.616381"/>
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-3-0" x="187.827149" y="101.616381"/>
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-3-3" x="193.07097" y="101.616381"/>
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-3-5" x="197.520491" y="101.616381"/>
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-3-12" x="200.698891" y="101.616381"/>
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-3-9" x="205.211907" y="101.616381"/>
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-3-0" x="214.745909" y="101.616381"/>
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-3-9" x="219.98973" y="101.616381"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-3-9" x="160.652876" y="101.616381"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-3-10" x="170.186877" y="101.616381"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-3-11" x="175.748179" y="101.616381"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-3-6" x="181.468819" y="101.616381"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-3-0" x="187.824421" y="101.616381"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-3-3" x="193.068242" y="101.616381"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-3-5" x="197.517762" y="101.616381"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-3-12" x="200.696162" y="101.616381"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-3-9" x="205.209179" y="101.616381"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-3-0" x="214.74318" y="101.616381"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-3-9" x="219.987001" y="101.616381"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-5" x="232.835815" y="101.616381"/>
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-1" x="235.875242" y="101.616381"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-5" x="232.834519" y="101.616381"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-1" x="235.873946" y="101.616381"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-6" x="243.610724" y="101.616381"/>
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-2" x="249.137282" y="101.616381"/>
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-7" x="253.559247" y="101.616381"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-6" x="243.609427" y="101.616381"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-2" x="249.135985" y="101.616381"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-7" x="253.557951" y="101.616381"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-8" x="258.261781" y="101.616381"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-8" x="258.260484" y="101.616381"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-9" x="266.549558" y="101.616381"/>
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-10" x="270.473139" y="101.616381"/>
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-11" x="275.447401" y="101.616381"/>
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-12" x="280.973959" y="101.616381"/>
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-3" x="286.22377" y="101.616381"/>
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-9" x="288.987648" y="101.616381"/>
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-13" x="292.911229" y="101.616381"/>
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-10" x="295.675107" y="101.616381"/>
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-9" x="300.649369" y="101.616381"/>
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-14" x="304.57295" y="101.616381"/>
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-15" x="308.441421" y="101.616381"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-9" x="266.548262" y="101.616381"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-10" x="270.471843" y="101.616381"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-11" x="275.446105" y="101.616381"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-12" x="280.972663" y="101.616381"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-3" x="286.222474" y="101.616381"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-9" x="288.986352" y="101.616381"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-13" x="292.909933" y="101.616381"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-10" x="295.673811" y="101.616381"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-9" x="300.648073" y="101.616381"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-14" x="304.571653" y="101.616381"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-15" x="308.440124" y="101.616381"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
 <use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-1-0" x="64.585448" y="113.556859"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-16" x="74.535347" y="113.556859"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-16" x="74.534959" y="113.556859"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-10" x="81.026857" y="113.556859"/>
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-17" x="86.001118" y="113.556859"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-10" x="81.026469" y="113.556859"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-17" x="86.000731" y="113.556859"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-18" x="91.249063" y="113.556859"/>
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-19" x="96.498874" y="113.556859"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-18" x="91.248675" y="113.556859"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-11" x="102.035382" y="113.556859"/>
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-5" x="107.561941" y="113.556859"/>
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-20" x="110.601368" y="113.556859"/>
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-21" x="113.365246" y="113.556859"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-19" x="96.508436" y="113.556859"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-11" x="102.034995" y="113.556859"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-5" x="107.561553" y="113.556859"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-20" x="110.60098" y="113.556859"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-21" x="113.364858" y="113.556859"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-20" x="117.777261" y="113.556859"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-20" x="117.776873" y="113.556859"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-9" x="123.864605" y="113.556859"/>
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-1" x="127.788186" y="113.556859"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-9" x="123.864218" y="113.556859"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-1" x="127.787798" y="113.556859"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-22" x="135.523667" y="113.556859"/>
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-8" x="141.050225" y="113.556859"/>
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-19" x="146.024487" y="113.556859"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-22" x="135.523279" y="113.556859"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-8" x="141.049838" y="113.556859"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-19" x="146.024099" y="113.556859"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-10" x="151.829659" y="113.556859"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-10" x="151.829272" y="113.556859"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-5" x="157.351199" y="113.556859"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-5" x="157.350811" y="113.556859"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-12" x="163.704142" y="113.556859"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-12" x="163.713704" y="113.556859"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-18" x="168.963515" y="113.556859"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-14" x="174.213326" y="113.556859"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-12" x="178.081797" y="113.556859"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-18" x="168.963903" y="113.556859"/>
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-14" x="174.213714" y="113.556859"/>
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-12" x="178.082185" y="113.556859"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-8" x="182.77438" y="113.556859"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-23" x="187.748642" y="113.556859"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-20" x="191.644668" y="113.556859"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-8" x="182.774768" y="113.556859"/>
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-23" x="187.74903" y="113.556859"/>
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-20" x="191.645056" y="113.556859"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-24" x="197.722062" y="113.556859"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-4" x="206.012498" y="113.556859"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-25" x="210.98676" y="113.556859"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-22" x="215.961022" y="113.556859"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-1" x="221.48758" y="113.556859"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-14" x="225.909545" y="113.556859"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-3" x="229.778016" y="113.556859"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-21" x="232.541895" y="113.556859"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-24" x="197.72245" y="113.556859"/>
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-4" x="206.012886" y="113.556859"/>
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-25" x="210.987148" y="113.556859"/>
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-22" x="215.96141" y="113.556859"/>
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-1" x="221.487968" y="113.556859"/>
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-14" x="225.909933" y="113.556859"/>
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-3" x="229.778404" y="113.556859"/>
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-21" x="232.542282" y="113.556859"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-7" x="236.685246" y="113.556859"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-7" x="236.685634" y="113.556859"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-26" x="241.666394" y="113.556859"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-26" x="241.666781" y="113.556859"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-27" x="249.401875" y="113.556859"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-27" x="249.402263" y="113.556859"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-10" x="255.207047" y="113.556859"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-13" x="260.181309" y="113.556859"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-1" x="262.945187" y="113.556859"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-15" x="267.367152" y="113.556859"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-10" x="255.207435" y="113.556859"/>
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-13" x="260.181696" y="113.556859"/>
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-1" x="262.945575" y="113.556859"/>
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-15" x="267.36754" y="113.556859"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-16" x="273.444546" y="113.556859"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-16" x="273.444934" y="113.556859"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-10" x="279.936056" y="113.556859"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-17" x="284.910318" y="113.556859"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-10" x="279.936444" y="113.556859"/>
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-17" x="284.910705" y="113.556859"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-18" x="290.158262" y="113.556859"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-19" x="295.408073" y="113.556859"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-11" x="300.934631" y="113.556859"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-5" x="306.461189" y="113.556859"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-20" x="309.500617" y="113.556859"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-21" x="312.264495" y="113.556859"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-20" x="316.68646" y="113.556859"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-18" x="290.15865" y="113.556859"/>
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-19" x="295.408461" y="113.556859"/>
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-11" x="300.935019" y="113.556859"/>
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-5" x="306.461577" y="113.556859"/>
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-20" x="309.501004" y="113.556859"/>
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-21" x="312.264883" y="113.556859"/>
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-20" x="316.686848" y="113.556859"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-9" x="322.763854" y="113.556859"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-1" x="326.687435" y="113.556859"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-9" x="322.764242" y="113.556859"/>
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-1" x="326.687823" y="113.556859"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-24" x="334.432866" y="113.556859"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-4" x="342.723303" y="113.556859"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-25" x="347.697565" y="113.556859"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-22" x="352.671826" y="113.556859"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-1" x="358.198385" y="113.556859"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-14" x="362.62035" y="113.556859"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-24" x="334.433254" y="113.556859"/>
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-4" x="342.723691" y="113.556859"/>
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-25" x="347.697952" y="113.556859"/>
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-22" x="352.672214" y="113.556859"/>
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-1" x="358.198772" y="113.556859"/>
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-14" x="362.620738" y="113.556859"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-12" x="369.802337" y="113.556859"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-18" x="375.052148" y="113.556859"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-14" x="380.301959" y="113.556859"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-12" x="384.17043" y="113.556859"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-12" x="369.802724" y="113.556859"/>
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-18" x="375.052535" y="113.556859"/>
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-14" x="380.302346" y="113.556859"/>
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-12" x="384.170817" y="113.556859"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-8" x="388.863013" y="113.556859"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-23" x="393.837274" y="113.556859"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-20" x="397.7333" y="113.556859"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-8" x="388.8634" y="113.556859"/>
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-23" x="393.837662" y="113.556859"/>
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-20" x="397.733688" y="113.556859"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-1" x="403.820645" y="113.556859"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-13" x="408.24261" y="113.556859"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-1" x="411.006488" y="113.556859"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-7" x="415.428454" y="113.556859"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-14" x="420.678265" y="113.556859"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-28" x="424.546736" y="113.556859"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-3" x="428.442761" y="113.556859"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-21" x="431.20664" y="113.556859"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-1" x="403.821033" y="113.556859"/>
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-13" x="408.242998" y="113.556859"/>
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-1" x="411.006876" y="113.556859"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-7" x="435.349991" y="113.556859"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-29" x="440.599802" y="113.556859"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-7" x="415.418891" y="113.556859"/>
-</g>
-<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-14" x="420.678652" y="113.556859"/>
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-28" x="424.547123" y="113.556859"/>
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-3" x="428.443149" y="113.556859"/>
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-21" x="431.207027" y="113.556859"/>
-</g>
-<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-7" x="435.350379" y="113.556859"/>
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-29" x="440.60019" y="113.556859"/>
-</g>
-<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-27" x="449.163517" y="113.556859"/>
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-28" x="454.690075" y="113.556859"/>
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-10" x="458.586101" y="113.556859"/>
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-11" x="463.560362" y="113.556859"/>
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-30" x="469.086921" y="113.556859"/>
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-15" x="474.613479" y="113.556859"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-27" x="449.163129" y="113.556859"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-28" x="454.689687" y="113.556859"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-10" x="458.585713" y="113.556859"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-11" x="463.559975" y="113.556859"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-30" x="469.086533" y="113.556859"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-15" x="474.613091" y="113.556859"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
 <use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-1-0" x="64.585448" y="125.497336"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-31" x="74.535347" y="125.497336"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-31" x="74.534959" y="125.497336"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-1" x="80.894101" y="125.497336"/>
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-22" x="85.316066" y="125.497336"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-1" x="80.893713" y="125.497336"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-22" x="85.315679" y="125.497336"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-14" x="90.564011" y="125.497336"/>
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-10" x="94.432482" y="125.497336"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-14" x="90.563623" y="125.497336"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-10" x="94.432094" y="125.497336"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-5" x="102.720259" y="125.497336"/>
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-1" x="105.759687" y="125.497336"/>
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-12" x="110.181652" y="125.497336"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-5" x="102.719871" y="125.497336"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-1" x="105.759299" y="125.497336"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-12" x="110.181264" y="125.497336"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-10" x="118.744979" y="125.497336"/>
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-19" x="123.719241" y="125.497336"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-10" x="118.744591" y="125.497336"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-19" x="123.718853" y="125.497336"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-5" x="129.803027" y="125.497336"/>
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-1" x="132.842454" y="125.497336"/>
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-12" x="137.264419" y="125.497336"/>
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-3" x="142.51423" y="125.497336"/>
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-13" x="145.278108" y="125.497336"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-5" x="129.802639" y="125.497336"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-1" x="132.842066" y="125.497336"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-12" x="137.264031" y="125.497336"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-3" x="142.513842" y="125.497336"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-13" x="145.277721" y="125.497336"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-3-13" x="151.356913" y="125.497336"/>
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-3-5" x="162.217145" y="125.497336"/>
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-3-14" x="165.395545" y="125.497336"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-3-13" x="151.355114" y="125.497336"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-3-5" x="162.215346" y="125.497336"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-3-14" x="165.393746" y="125.497336"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-3-15" x="170.161611" y="125.497336"/>
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-3-10" x="176.517213" y="125.497336"/>
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-3-0" x="182.078514" y="125.497336"/>
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-3-1" x="187.322335" y="125.497336"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-3-15" x="170.159812" y="125.497336"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-3-10" x="176.515414" y="125.497336"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-3-0" x="182.076715" y="125.497336"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-3-1" x="187.320536" y="125.497336"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-3-16" x="194.311775" y="125.497336"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-3-16" x="194.309977" y="125.497336"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-3-10" x="200.55555" y="125.497336"/>
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-3-17" x="206.116851" y="125.497336"/>
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-3-10" x="210.828742" y="125.497336"/>
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-3-18" x="216.390043" y="125.497336"/>
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-3-10" x="222.745645" y="125.497336"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-3-10" x="200.553751" y="125.497336"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-3-17" x="206.115052" y="125.497336"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-3-10" x="210.826943" y="125.497336"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-3-18" x="216.388245" y="125.497336"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-3-10" x="222.743846" y="125.497336"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-3-19" x="227.988531" y="125.497336"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-3-19" x="227.986732" y="125.497336"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-32" x="237.504137" y="125.497336"/>
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-33" x="241.372608" y="125.497336"/>
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-34" x="246.34687" y="125.497336"/>
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-35" x="251.321132" y="125.497336"/>
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-33" x="256.295394" y="125.497336"/>
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-36" x="261.269656" y="125.497336"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-32" x="237.507527" y="125.497336"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-33" x="241.375998" y="125.497336"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-34" x="246.35026" y="125.497336"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-35" x="251.324522" y="125.497336"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-33" x="256.298784" y="125.497336"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-36" x="261.273045" y="125.497336"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-37" x="268.451642" y="125.497336"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-37" x="268.455032" y="125.497336"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-4-0" x="276.744412" y="125.497336"/>
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-4-1" x="281.320924" y="125.497336"/>
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-4-0" x="283.863165" y="125.497336"/>
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-4-2" x="288.439677" y="125.497336"/>
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-4-3" x="293.01619" y="125.497336"/>
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-4-4" x="296.321582" y="125.497336"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-4-0" x="276.74281" y="125.497336"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-4-1" x="281.319322" y="125.497336"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-4-0" x="283.861563" y="125.497336"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-4-2" x="288.438076" y="125.497336"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-4-3" x="293.014588" y="125.497336"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-4-4" x="296.31998" y="125.497336"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-4-5" x="300.008445" y="125.497336"/>
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-4-6" x="305.092926" y="125.497336"/>
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-4-7" x="313.228815" y="125.497336"/>
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-4-8" x="318.313297" y="125.497336"/>
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-4-9" x="322.889809" y="125.497336"/>
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-4-0" x="328.48226" y="125.497336"/>
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-4-3" x="333.058772" y="125.497336"/>
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-4-10" x="336.364164" y="125.497336"/>
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-4-11" x="339.414374" y="125.497336"/>
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-4-2" x="343.990887" y="125.497336"/>
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-4-12" x="348.567399" y="125.497336"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-4-5" x="300.006843" y="125.497336"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-4-6" x="305.091324" y="125.497336"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-4-7" x="313.227213" y="125.497336"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-4-8" x="318.311695" y="125.497336"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-4-9" x="322.888207" y="125.497336"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-4-0" x="328.480658" y="125.497336"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-4-3" x="333.05717" y="125.497336"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-4-10" x="336.362562" y="125.497336"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-4-11" x="339.412772" y="125.497336"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-4-2" x="343.989285" y="125.497336"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-4-12" x="348.565797" y="125.497336"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-4-10" x="357.204208" y="125.497336"/>
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-4-9" x="360.254418" y="125.497336"/>
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-4-13" x="365.846868" y="125.497336"/>
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-4-14" x="370.93135" y="125.497336"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-4-10" x="357.212557" y="125.497336"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-4-9" x="360.262767" y="125.497336"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-4-13" x="365.855217" y="125.497336"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-4-14" x="370.939698" y="125.497336"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-4-2" x="376.278164" y="125.497336"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-4-11" x="380.854677" y="125.497336"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-4-2" x="376.279766" y="125.497336"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-4-0" x="384.913764" y="125.497336"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-4-11" x="380.846328" y="125.497336"/>
-</g>
-<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-4-0" x="384.915366" y="125.497336"/>
-</g>
-<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-15" x="389.49428" y="125.497336"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-15" x="389.490276" y="125.497336"/>
 </g>
 <g fill="rgb(16.471863%, 42.74292%, 67.059326%)" fill-opacity="1">
 <use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-5-0" x="56.624131" y="154.173459"/>
@@ -1589,242 +1579,246 @@
 <use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-1-0" x="64.585448" y="267.018212"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-16" x="74.535347" y="267.018212"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-16" x="74.534959" y="267.018212"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-10" x="81.026857" y="267.018212"/>
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-17" x="86.001118" y="267.018212"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-10" x="81.026469" y="267.018212"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-17" x="86.000731" y="267.018212"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-18" x="91.249063" y="267.018212"/>
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-19" x="96.498874" y="267.018212"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-18" x="91.248675" y="267.018212"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-24" x="105.348898" y="267.018212"/>
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-4" x="113.639335" y="267.018212"/>
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-25" x="118.613596" y="267.018212"/>
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-22" x="123.587858" y="267.018212"/>
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-1" x="129.114416" y="267.018212"/>
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-14" x="133.536382" y="267.018212"/>
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-11" x="137.404853" y="267.018212"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-19" x="96.508436" y="267.018212"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-21" x="146.244927" y="267.018212"/>
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-20" x="150.666892" y="267.018212"/>
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-12" x="153.43077" y="267.018212"/>
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-7" x="158.680581" y="267.018212"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-24" x="105.34851" y="267.018212"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-4" x="113.638947" y="267.018212"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-25" x="118.613209" y="267.018212"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-22" x="123.58747" y="267.018212"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-1" x="129.114029" y="267.018212"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-14" x="133.535994" y="267.018212"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-11" x="137.404465" y="267.018212"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-10" x="163.651778" y="267.018212"/>
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-11" x="168.62604" y="267.018212"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-21" x="146.244539" y="267.018212"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-20" x="150.666504" y="267.018212"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-12" x="153.430382" y="267.018212"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-7" x="158.680193" y="267.018212"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-3-5" x="177.470153" y="267.018212"/>
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-3-6" x="180.648553" y="267.018212"/>
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-3-18" x="187.004155" y="267.018212"/>
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-3-8" x="193.359757" y="267.018212"/>
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-3-2" x="199.715359" y="267.018212"/>
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-3-8" x="205.75348" y="267.018212"/>
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-3-21" x="212.109082" y="267.018212"/>
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-3-0" x="215.604962" y="267.018212"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-10" x="163.65139" y="267.018212"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-11" x="168.625652" y="267.018212"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-32" x="224.164362" y="267.018212"/>
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-12" x="228.032833" y="267.018212"/>
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-18" x="233.282644" y="267.018212"/>
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-14" x="238.532455" y="267.018212"/>
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-12" x="242.400926" y="267.018212"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-3-5" x="177.465726" y="267.018212"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-3-6" x="180.644126" y="267.018212"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-3-18" x="186.999728" y="267.018212"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-3-8" x="193.35533" y="267.018212"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-3-2" x="199.710932" y="267.018212"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-3-8" x="205.749053" y="267.018212"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-3-21" x="212.104655" y="267.018212"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-3-0" x="215.600535" y="267.018212"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-8" x="247.103459" y="267.018212"/>
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-23" x="252.077721" y="267.018212"/>
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-20" x="255.973747" y="267.018212"/>
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-36" x="258.737625" y="267.018212"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-32" x="224.167822" y="267.018212"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-12" x="228.036293" y="267.018212"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-18" x="233.286104" y="267.018212"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-14" x="238.535915" y="267.018212"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-12" x="242.404386" y="267.018212"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-22" x="265.919612" y="267.018212"/>
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-4" x="271.44617" y="267.018212"/>
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-27" x="276.420432" y="267.018212"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-8" x="247.096969" y="267.018212"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-23" x="252.071231" y="267.018212"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-20" x="255.967257" y="267.018212"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-36" x="258.731135" y="267.018212"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-38" x="282.225604" y="267.018212"/>
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-14" x="286.647569" y="267.018212"/>
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-20" x="290.51604" y="267.018212"/>
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-15" x="293.279918" y="267.018212"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-22" x="265.923072" y="267.018212"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-4" x="271.44963" y="267.018212"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-27" x="276.423892" y="267.018212"/>
+</g>
+<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-38" x="282.219114" y="267.018212"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-14" x="286.641079" y="267.018212"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-20" x="290.50955" y="267.018212"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-15" x="293.273428" y="267.018212"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
 <use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-1-0" x="64.585448" y="278.95869"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-16" x="74.535347" y="278.95869"/>
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-23" x="81.305471" y="278.95869"/>
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-3" x="85.201496" y="278.95869"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-16" x="74.534959" y="278.95869"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-23" x="81.305083" y="278.95869"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-3" x="85.201109" y="278.95869"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-2" x="91.27889" y="278.95869"/>
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-4" x="95.700856" y="278.95869"/>
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-9" x="100.675118" y="278.95869"/>
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-14" x="104.598698" y="278.95869"/>
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-4" x="108.467169" y="278.95869"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-2" x="91.278503" y="278.95869"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-4" x="95.700468" y="278.95869"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-9" x="100.67473" y="278.95869"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-14" x="104.598311" y="278.95869"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-4" x="108.466781" y="278.95869"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-12" x="113.162817" y="278.95869"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-12" x="113.162429" y="278.95869"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-1" x="118.143965" y="278.95869"/>
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-22" x="122.56593" y="278.95869"/>
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-20" x="128.092488" y="278.95869"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-1" x="118.143577" y="278.95869"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-22" x="122.565542" y="278.95869"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-20" x="128.0921" y="278.95869"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-24" x="134.169882" y="278.95869"/>
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-4" x="142.460318" y="278.95869"/>
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-25" x="147.43458" y="278.95869"/>
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-22" x="152.408842" y="278.95869"/>
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-1" x="157.9354" y="278.95869"/>
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-14" x="162.357366" y="278.95869"/>
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-11" x="166.225837" y="278.95869"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-24" x="134.169494" y="278.95869"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-4" x="142.459931" y="278.95869"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-25" x="147.434192" y="278.95869"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-22" x="152.408454" y="278.95869"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-1" x="157.935012" y="278.95869"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-14" x="162.356978" y="278.95869"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-11" x="166.225449" y="278.95869"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-22" x="175.065911" y="278.95869"/>
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-4" x="180.592469" y="278.95869"/>
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-27" x="185.566731" y="278.95869"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-22" x="175.065523" y="278.95869"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-4" x="180.592081" y="278.95869"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-27" x="185.566343" y="278.95869"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-38" x="191.371903" y="278.95869"/>
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-14" x="195.793868" y="278.95869"/>
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-20" x="199.662339" y="278.95869"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-38" x="191.371515" y="278.95869"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-14" x="195.79348" y="278.95869"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-20" x="199.661951" y="278.95869"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-2" x="205.739733" y="278.95869"/>
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-24" x="210.161698" y="278.95869"/>
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-3" x="218.452135" y="278.95869"/>
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-2" x="221.216013" y="278.95869"/>
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-20" x="225.637978" y="278.95869"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-2" x="205.739345" y="278.95869"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-24" x="210.161311" y="278.95869"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-3" x="218.451747" y="278.95869"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-2" x="221.215625" y="278.95869"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-20" x="225.63759" y="278.95869"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-37" x="231.715372" y="278.95869"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-37" x="231.714984" y="278.95869"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-24" x="240.00315" y="278.95869"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-24" x="240.002762" y="278.95869"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-11" x="248.014972" y="278.95869"/>
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-9" x="253.54153" y="278.95869"/>
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-20" x="257.465111" y="278.95869"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-11" x="248.014584" y="278.95869"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-9" x="253.541142" y="278.95869"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-19" x="263.552455" y="278.95869"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-20" x="257.474674" y="278.95869"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-29" x="268.8004" y="278.95869"/>
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-14" x="274.050211" y="278.95869"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-19" x="263.552068" y="278.95869"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-4-15" x="281.23495" y="278.95869"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-29" x="268.800012" y="278.95869"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-14" x="274.049823" y="278.95869"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-4-5" x="285.811956" y="278.95869"/>
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-4-16" x="290.896438" y="278.95869"/>
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-4-17" x="295.980919" y="278.95869"/>
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-4-18" x="300.811416" y="278.95869"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-4-15" x="281.23181" y="278.95869"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-15" x="305.386576" y="278.95869"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-4-5" x="285.808816" y="278.95869"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-4-16" x="290.893297" y="278.95869"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-4-17" x="295.977779" y="278.95869"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-4-18" x="300.808276" y="278.95869"/>
+</g>
+<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-15" x="305.384788" y="278.95869"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
 <use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-1-0" x="64.585448" y="290.899167"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-39" x="74.535347" y="290.899167"/>
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-20" x="81.719992" y="290.899167"/>
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-24" x="84.483871" y="290.899167"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-39" x="74.534959" y="290.899167"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-20" x="81.719605" y="290.899167"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-24" x="84.483483" y="290.899167"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-28" x="96.087823" y="290.899167"/>
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-18" x="99.983849" y="290.899167"/>
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-21" x="105.233659" y="290.899167"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-28" x="96.087435" y="290.899167"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-18" x="99.983461" y="290.899167"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-21" x="105.233272" y="290.899167"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-17" x="109.377011" y="290.899167"/>
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-13" x="114.903569" y="290.899167"/>
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-1" x="117.667447" y="290.899167"/>
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-5" x="122.089413" y="290.899167"/>
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-40" x="125.12884" y="290.899167"/>
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-20" x="129.052421" y="290.899167"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-17" x="109.376623" y="290.899167"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-13" x="114.903181" y="290.899167"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-1" x="117.667059" y="290.899167"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-5" x="122.089025" y="290.899167"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-40" x="125.128452" y="290.899167"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-20" x="129.052033" y="290.899167"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-27" x="135.139765" y="290.899167"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-27" x="135.139377" y="290.899167"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-10" x="140.934987" y="290.899167"/>
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-17" x="145.909249" y="290.899167"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-10" x="140.934599" y="290.899167"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-17" x="145.908861" y="290.899167"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-18" x="151.167143" y="290.899167"/>
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-19" x="156.416954" y="290.899167"/>
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-41" x="161.943513" y="290.899167"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-18" x="151.166756" y="290.899167"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-19" x="156.416567" y="290.899167"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-41" x="161.943125" y="290.899167"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-12" x="168.020906" y="290.899167"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-12" x="168.020519" y="290.899167"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-38" x="172.992103" y="290.899167"/>
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-14" x="177.414069" y="290.899167"/>
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-40" x="181.28254" y="290.899167"/>
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-20" x="185.206121" y="290.899167"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-38" x="172.991716" y="290.899167"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-14" x="177.413681" y="290.899167"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-40" x="181.282152" y="290.899167"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-20" x="185.205733" y="290.899167"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-24" x="191.283514" y="290.899167"/>
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-4" x="199.573951" y="290.899167"/>
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-25" x="204.548213" y="290.899167"/>
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-22" x="209.522474" y="290.899167"/>
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-1" x="215.049033" y="290.899167"/>
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-14" x="219.470998" y="290.899167"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-24" x="191.283127" y="290.899167"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-4" x="199.573563" y="290.899167"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-25" x="204.547825" y="290.899167"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-22" x="209.522087" y="290.899167"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-1" x="215.048645" y="290.899167"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-14" x="219.47061" y="290.899167"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-4" x="226.662935" y="290.899167"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-4" x="226.662547" y="290.899167"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-12" x="234.950713" y="290.899167"/>
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-20" x="240.200524" y="290.899167"/>
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-21" x="242.964402" y="290.899167"/>
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-1" x="247.386367" y="290.899167"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-12" x="234.950325" y="290.899167"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-20" x="240.200136" y="290.899167"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-21" x="242.964014" y="290.899167"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-1" x="247.385979" y="290.899167"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-2" x="255.121848" y="290.899167"/>
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-8" x="259.543814" y="290.899167"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-2" x="255.121461" y="290.899167"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-8" x="259.543426" y="290.899167"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-12" x="264.239462" y="290.899167"/>
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-3" x="269.489273" y="290.899167"/>
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-14" x="272.253151" y="290.899167"/>
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-42" x="276.121622" y="290.899167"/>
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-41" x="281.64818" y="290.899167"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-12" x="264.239074" y="290.899167"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-3" x="269.488885" y="290.899167"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-14" x="272.252763" y="290.899167"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-42" x="276.121234" y="290.899167"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-41" x="281.647792" y="290.899167"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-14" x="287.725574" y="290.899167"/>
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-20" x="291.594045" y="290.899167"/>
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-24" x="294.357923" y="290.899167"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-14" x="287.725186" y="290.899167"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-20" x="291.593657" y="290.899167"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-24" x="294.357535" y="290.899167"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-12" x="305.961875" y="290.899167"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-12" x="305.971438" y="290.899167"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-38" x="310.943023" y="290.899167"/>
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-14" x="315.364988" y="290.899167"/>
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-40" x="319.233459" y="290.899167"/>
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-20" x="323.15704" y="290.899167"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-38" x="310.942635" y="290.899167"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-14" x="315.3646" y="290.899167"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-40" x="319.233071" y="290.899167"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-20" x="323.156652" y="290.899167"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-22" x="329.234434" y="290.899167"/>
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-4" x="334.760992" y="290.899167"/>
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-27" x="339.735254" y="290.899167"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-22" x="329.234046" y="290.899167"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-4" x="334.760604" y="290.899167"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-27" x="339.734866" y="290.899167"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-38" x="345.540426" y="290.899167"/>
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-14" x="349.962391" y="290.899167"/>
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-20" x="353.830862" y="290.899167"/>
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-15" x="356.59474" y="290.899167"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-38" x="345.540038" y="290.899167"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-14" x="349.962003" y="290.899167"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-20" x="353.830474" y="290.899167"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-15" x="356.594352" y="290.899167"/>
 </g>
 <g fill="rgb(16.471863%, 42.74292%, 67.059326%)" fill-opacity="1">
 <use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-5-12" x="56.624131" y="318.14503"/>
@@ -1890,224 +1884,220 @@
 <use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-1-0" x="64.585448" y="478.833593"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-43" x="74.535347" y="478.833593"/>
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-1" x="82.341775" y="478.833593"/>
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-22" x="86.763741" y="478.833593"/>
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-1" x="92.290299" y="478.833593"/>
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-28" x="96.712264" y="478.833593"/>
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-8" x="100.60829" y="478.833593"/>
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-14" x="105.582552" y="478.833593"/>
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-10" x="109.451023" y="478.833593"/>
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-28" x="114.425285" y="478.833593"/>
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-44" x="118.32131" y="478.833593"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-43" x="74.534959" y="478.833593"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-1" x="82.341387" y="478.833593"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-22" x="86.763353" y="478.833593"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-1" x="92.289911" y="478.833593"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-28" x="96.711876" y="478.833593"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-8" x="100.607902" y="478.833593"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-14" x="105.582164" y="478.833593"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-10" x="109.450635" y="478.833593"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-28" x="114.424897" y="478.833593"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-44" x="118.320923" y="478.833593"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-3-14" x="124.3997" y="478.833593"/>
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-3-22" x="129.484181" y="478.833593"/>
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-3-23" x="132.662581" y="478.833593"/>
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-3-2" x="138.700702" y="478.833593"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-3-14" x="124.398316" y="478.833593"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-3-22" x="129.482798" y="478.833593"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-3-23" x="132.661198" y="478.833593"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-3-2" x="138.699319" y="478.833593"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-3-10" x="144.101992" y="478.833593"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-3-10" x="144.100609" y="478.833593"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-3-12" x="153.474334" y="478.833593"/>
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-3-0" x="157.98735" y="478.833593"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-3-12" x="153.472951" y="478.833593"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-3-0" x="157.985967" y="478.833593"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-3-7" x="167.042212" y="478.833593"/>
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-3-3" x="172.762852" y="478.833593"/>
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-3-24" x="177.212373" y="478.833593"/>
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-3-25" x="182.773674" y="478.833593"/>
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-3-22" x="187.858156" y="478.833593"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-3-7" x="167.050779" y="478.833593"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-3-3" x="172.77142" y="478.833593"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-3-24" x="177.22094" y="478.833593"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-3-25" x="182.782241" y="478.833593"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-3-22" x="187.866723" y="478.833593"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-12" x="194.62429" y="478.833593"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-12" x="194.627302" y="478.833593"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-24" x="203.187616" y="478.833593"/>
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-4" x="211.478053" y="478.833593"/>
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-25" x="216.452315" y="478.833593"/>
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-22" x="221.426576" y="478.833593"/>
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-1" x="226.953135" y="478.833593"/>
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-14" x="231.3751" y="478.833593"/>
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-3" x="235.243571" y="478.833593"/>
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-21" x="238.007449" y="478.833593"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-24" x="203.190629" y="478.833593"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-4" x="211.481065" y="478.833593"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-25" x="216.455327" y="478.833593"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-22" x="221.429589" y="478.833593"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-1" x="226.956147" y="478.833593"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-14" x="231.378112" y="478.833593"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-3" x="235.246583" y="478.833593"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-21" x="238.010461" y="478.833593"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-7" x="242.1508" y="478.833593"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-7" x="242.153813" y="478.833593"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-26" x="247.131948" y="478.833593"/>
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-24" x="251.553913" y="478.833593"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-26" x="247.12501" y="478.833593"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-24" x="251.546975" y="478.833593"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-27" x="263.157866" y="478.833593"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-27" x="263.150927" y="478.833593"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-10" x="268.963038" y="478.833593"/>
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-13" x="273.937299" y="478.833593"/>
-</g>
-<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-3" x="276.691227" y="478.833593"/>
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-15" x="279.455105" y="478.833593"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-10" x="268.956099" y="478.833593"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-13" x="273.930361" y="478.833593"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-3" x="276.694239" y="478.833593"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-15" x="279.458117" y="478.833593"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
 <use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-1-0" x="64.585448" y="490.774071"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-45" x="74.535347" y="490.774071"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-45" x="74.534959" y="490.774071"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-21" x="85.310255" y="490.774071"/>
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-20" x="89.732221" y="490.774071"/>
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-12" x="92.496099" y="490.774071"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-21" x="85.309868" y="490.774071"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-20" x="89.731833" y="490.774071"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-12" x="92.495711" y="490.774071"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-21" x="97.467296" y="490.774071"/>
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-1" x="101.889261" y="490.774071"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-21" x="97.466908" y="490.774071"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-1" x="101.888874" y="490.774071"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-9" x="109.634693" y="490.774071"/>
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-1" x="113.558274" y="490.774071"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-9" x="109.634305" y="490.774071"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-1" x="113.557886" y="490.774071"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-3" x="121.293755" y="490.774071"/>
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-22" x="124.057633" y="490.774071"/>
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-30" x="129.584191" y="490.774071"/>
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-11" x="135.110749" y="490.774071"/>
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-7" x="140.637308" y="490.774071"/>
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-11" x="145.887119" y="490.774071"/>
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-5" x="151.413677" y="490.774071"/>
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-1" x="154.453104" y="490.774071"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-3" x="121.293367" y="490.774071"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-22" x="124.057245" y="490.774071"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-30" x="129.583803" y="490.774071"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-11" x="135.110362" y="490.774071"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-7" x="140.63692" y="490.774071"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-11" x="145.886731" y="490.774071"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-5" x="151.413289" y="490.774071"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-1" x="154.452716" y="490.774071"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-3-12" x="162.188739" y="490.774071"/>
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-3-3" x="166.701756" y="490.774071"/>
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-3-4" x="171.151276" y="490.774071"/>
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-3-22" x="175.863167" y="490.774071"/>
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-3-18" x="179.041567" y="490.774071"/>
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-3-10" x="185.397169" y="490.774071"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-3-12" x="162.188198" y="490.774071"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-3-3" x="166.701214" y="490.774071"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-3-4" x="171.150734" y="490.774071"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-3-22" x="175.862625" y="490.774071"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-3-18" x="179.041025" y="490.774071"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-3-10" x="185.396627" y="490.774071"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-3-23" x="190.640054" y="490.774071"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-3-23" x="190.639513" y="490.774071"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-3-26" x="196.35976" y="490.774071"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-3-26" x="196.359218" y="490.774071"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-3-6" x="205.414621" y="490.774071"/>
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-3-10" x="211.770223" y="490.774071"/>
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-3-27" x="217.331524" y="490.774071"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-3-6" x="205.414079" y="490.774071"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-3-10" x="211.769681" y="490.774071"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-3-27" x="217.330983" y="490.774071"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-3-28" x="224.005542" y="490.774071"/>
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-3-3" x="229.249363" y="490.774071"/>
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-3-22" x="233.698883" y="490.774071"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-3-28" x="224.005" y="490.774071"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-3-3" x="229.248821" y="490.774071"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-3-22" x="233.698341" y="490.774071"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-15" x="236.8769" y="490.774071"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-15" x="236.876741" y="490.774071"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
 <use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-1-0" x="64.585448" y="502.714548"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-31" x="74.535347" y="502.714548"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-31" x="74.534959" y="502.714548"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-4" x="80.894101" y="502.714548"/>
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-7" x="85.868363" y="502.714548"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-4" x="80.893713" y="502.714548"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-7" x="85.867975" y="502.714548"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-12" x="94.43169" y="502.714548"/>
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-18" x="99.681501" y="502.714548"/>
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-28" x="104.931312" y="502.714548"/>
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-8" x="108.827337" y="502.714548"/>
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-19" x="113.801599" y="502.714548"/>
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-20" x="119.328157" y="502.714548"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-12" x="94.431302" y="502.714548"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-18" x="99.681113" y="502.714548"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-28" x="104.930924" y="502.714548"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-8" x="108.82695" y="502.714548"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-19" x="113.801211" y="502.714548"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-20" x="119.32777" y="502.714548"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-1" x="125.405551" y="502.714548"/>
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-13" x="129.827517" y="502.714548"/>
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-1" x="132.591395" y="502.714548"/>
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-7" x="137.01336" y="502.714548"/>
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-14" x="142.263171" y="502.714548"/>
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-23" x="146.131642" y="502.714548"/>
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-3" x="150.027668" y="502.714548"/>
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-22" x="152.791546" y="502.714548"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-1" x="125.405164" y="502.714548"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-13" x="129.827129" y="502.714548"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-1" x="132.591007" y="502.714548"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-7" x="137.012972" y="502.714548"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-14" x="142.262783" y="502.714548"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-23" x="146.131254" y="502.714548"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-3" x="150.02728" y="502.714548"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-22" x="152.791158" y="502.714548"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-11" x="158.03949" y="502.714548"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-11" x="158.039103" y="502.714548"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-4-19" x="166.887025" y="502.714548"/>
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-4-20" x="171.463537" y="502.714548"/>
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-4-0" x="175.530883" y="502.714548"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-4-19" x="166.889127" y="502.714548"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-4-20" x="171.46564" y="502.714548"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-4-0" x="175.532985" y="502.714548"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-4-11" x="179.59992" y="502.714548"/>
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-4-16" x="184.176433" y="502.714548"/>
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-4-9" x="189.260914" y="502.714548"/>
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-4-17" x="194.853365" y="502.714548"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-4-11" x="179.602022" y="502.714548"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-4-16" x="184.178535" y="502.714548"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-4-9" x="189.263016" y="502.714548"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-4-17" x="194.855467" y="502.714548"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-4-0" x="203.24614" y="502.714548"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-4-0" x="203.238292" y="502.714548"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-4-1" x="207.814804" y="502.714548"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-4-0" x="210.357045" y="502.714548"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-4-2" x="214.933557" y="502.714548"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-4-3" x="219.51007" y="502.714548"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-4-4" x="222.815462" y="502.714548"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-4-1" x="207.812702" y="502.714548"/>
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-4-0" x="210.354943" y="502.714548"/>
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-4-2" x="214.931455" y="502.714548"/>
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-4-3" x="219.507968" y="502.714548"/>
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-4-4" x="222.81336" y="502.714548"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-4-12" x="226.502325" y="502.714548"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-4-4" x="231.586806" y="502.714548"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-4-9" x="235.781144" y="502.714548"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-4-17" x="241.373594" y="502.714548"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-4-12" x="226.500222" y="502.714548"/>
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-4-4" x="231.584704" y="502.714548"/>
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-4-9" x="235.779042" y="502.714548"/>
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-4-17" x="241.371492" y="502.714548"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-32" x="250.403201" y="502.714548"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-27" x="254.271672" y="502.714548"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-4" x="259.79823" y="502.714548"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-28" x="264.772492" y="502.714548"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-22" x="268.668518" y="502.714548"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-20" x="274.195076" y="502.714548"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-41" x="276.958954" y="502.714548"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-32" x="250.40245" y="502.714548"/>
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-27" x="254.270921" y="502.714548"/>
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-4" x="259.797479" y="502.714548"/>
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-28" x="264.771741" y="502.714548"/>
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-22" x="268.667767" y="502.714548"/>
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-20" x="274.194325" y="502.714548"/>
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-41" x="276.958203" y="502.714548"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-12" x="283.036348" y="502.714548"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-12" x="283.035597" y="502.714548"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-10" x="288.007545" y="502.714548"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-10" x="288.006794" y="502.714548"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-30" x="293.260421" y="502.714548"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-22" x="298.786979" y="502.714548"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-20" x="304.313538" y="502.714548"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-41" x="307.077416" y="502.714548"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-30" x="293.25967" y="502.714548"/>
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-22" x="298.786228" y="502.714548"/>
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-20" x="304.312786" y="502.714548"/>
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-41" x="307.076664" y="502.714548"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-12" x="313.15481" y="502.714548"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-12" x="313.154058" y="502.714548"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-38" x="318.135957" y="502.714548"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-14" x="322.557922" y="502.714548"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-28" x="326.426393" y="502.714548"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-22" x="330.322419" y="502.714548"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-26" x="335.848977" y="502.714548"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-41" x="340.270943" y="502.714548"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-38" x="318.135206" y="502.714548"/>
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-14" x="322.557171" y="502.714548"/>
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-28" x="326.425642" y="502.714548"/>
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-22" x="330.321668" y="502.714548"/>
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-26" x="335.848226" y="502.714548"/>
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-41" x="340.270191" y="502.714548"/>
-</g>
-<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-5" x="346.347585" y="502.714548"/>
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-4" x="349.387013" y="502.714548"/>
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-30" x="354.361274" y="502.714548"/>
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-1" x="359.887833" y="502.714548"/>
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-28" x="364.309798" y="502.714548"/>
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-22" x="368.205824" y="502.714548"/>
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-26" x="373.732382" y="502.714548"/>
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-36" x="378.154348" y="502.714548"/>
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-15" x="382.022818" y="502.714548"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-5" x="346.348337" y="502.714548"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-4" x="349.387764" y="502.714548"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-30" x="354.362026" y="502.714548"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-1" x="359.888584" y="502.714548"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-28" x="364.310549" y="502.714548"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-22" x="368.206575" y="502.714548"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-26" x="373.733134" y="502.714548"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-36" x="378.155099" y="502.714548"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-15" x="382.02357" y="502.714548"/>
 </g>
 <g fill="rgb(16.471863%, 42.74292%, 67.059326%)" fill-opacity="1">
 <use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-5-12" x="56.624131" y="531.390671"/>
@@ -2158,260 +2148,256 @@
 <use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-1-0" x="64.585448" y="552.973421"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-3-29" x="74.535347" y="552.973421"/>
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-3-0" x="83.530231" y="552.973421"/>
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-3-6" x="88.774052" y="552.973421"/>
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-3-0" x="95.129653" y="552.973421"/>
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-3-17" x="100.373474" y="552.973421"/>
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-3-24" x="105.085365" y="552.973421"/>
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-3-3" x="110.646667" y="552.973421"/>
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-3-7" x="115.096187" y="552.973421"/>
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-3-17" x="120.816828" y="552.973421"/>
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-3-19" x="125.528719" y="552.973421"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-3-29" x="74.534959" y="552.973421"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-3-0" x="83.529843" y="552.973421"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-3-6" x="88.773664" y="552.973421"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-3-0" x="95.129266" y="552.973421"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-3-17" x="100.373086" y="552.973421"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-3-24" x="105.084977" y="552.973421"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-3-3" x="110.646279" y="552.973421"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-3-7" x="115.095799" y="552.973421"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-3-17" x="120.81644" y="552.973421"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-3-19" x="125.528331" y="552.973421"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-4" x="135.03876" y="552.973421"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-4" x="135.039176" y="552.973421"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-3-10" x="143.328678" y="552.973421"/>
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-3-1" x="148.889979" y="552.973421"/>
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-3-3" x="152.068379" y="552.973421"/>
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-3-0" x="156.517899" y="552.973421"/>
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-3-17" x="161.76172" y="552.973421"/>
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-3-6" x="166.473611" y="552.973421"/>
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-3-24" x="172.829213" y="552.973421"/>
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-3-3" x="178.390514" y="552.973421"/>
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-3-7" x="182.840035" y="552.973421"/>
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-3-17" x="188.560675" y="552.973421"/>
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-3-19" x="193.272566" y="552.973421"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-3-10" x="143.326953" y="552.973421"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-3-1" x="148.888255" y="552.973421"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-3-3" x="152.066655" y="552.973421"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-3-0" x="156.516175" y="552.973421"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-3-17" x="161.759996" y="552.973421"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-3-6" x="166.471887" y="552.973421"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-3-24" x="172.827489" y="552.973421"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-3-3" x="178.38879" y="552.973421"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-3-7" x="182.83831" y="552.973421"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-3-17" x="188.558951" y="552.973421"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-3-19" x="193.270842" y="552.973421"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-32" x="202.782367" y="552.973421"/>
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-12" x="206.650838" y="552.973421"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-32" x="202.781687" y="552.973421"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-12" x="206.650158" y="552.973421"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-1" x="215.214165" y="552.973421"/>
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-13" x="219.636131" y="552.973421"/>
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-1" x="222.400009" y="552.973421"/>
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-7" x="226.821974" y="552.973421"/>
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-14" x="232.071785" y="552.973421"/>
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-28" x="235.940256" y="552.973421"/>
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-8" x="239.836282" y="552.973421"/>
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-28" x="244.810544" y="552.973421"/>
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-22" x="248.70657" y="552.973421"/>
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-8" x="254.233128" y="552.973421"/>
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-21" x="259.20739" y="552.973421"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-1" x="215.213485" y="552.973421"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-13" x="219.63545" y="552.973421"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-1" x="222.399328" y="552.973421"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-7" x="226.821294" y="552.973421"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-14" x="232.071105" y="552.973421"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-28" x="235.939576" y="552.973421"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-8" x="239.835601" y="552.973421"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-28" x="244.809863" y="552.973421"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-22" x="248.705889" y="552.973421"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-8" x="254.232447" y="552.973421"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-21" x="259.206709" y="552.973421"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-17" x="263.350741" y="552.973421"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-17" x="263.360011" y="552.973421"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-41" x="268.886569" y="552.973421"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-41" x="268.88725" y="552.973421"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-4" x="274.963963" y="552.973421"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-11" x="279.938225" y="552.973421"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-14" x="285.464783" y="552.973421"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-38" x="289.333254" y="552.973421"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-41" x="293.75522" y="552.973421"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-4" x="274.964644" y="552.973421"/>
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-11" x="279.938905" y="552.973421"/>
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-14" x="285.465464" y="552.973421"/>
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-38" x="289.333935" y="552.973421"/>
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-41" x="293.7559" y="552.973421"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-7" x="299.832613" y="552.973421"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-7" x="299.833294" y="552.973421"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-10" x="304.80381" y="552.973421"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-13" x="309.778072" y="552.973421"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-1" x="312.54195" y="552.973421"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-10" x="304.804491" y="552.973421"/>
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-13" x="309.778753" y="552.973421"/>
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-1" x="312.542631" y="552.973421"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-37" x="320.277432" y="552.973421"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-37" x="320.278112" y="552.973421"/>
-</g>
-<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-30" x="328.57584" y="552.973421"/>
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-18" x="334.102398" y="552.973421"/>
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-22" x="339.352209" y="552.973421"/>
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-4" x="344.878767" y="552.973421"/>
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-24" x="349.853029" y="552.973421"/>
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-10" x="358.143466" y="552.973421"/>
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-36" x="363.117727" y="552.973421"/>
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-15" x="366.986198" y="552.973421"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-30" x="328.57516" y="552.973421"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-18" x="334.101718" y="552.973421"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-22" x="339.351529" y="552.973421"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-4" x="344.878087" y="552.973421"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-24" x="349.852349" y="552.973421"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-10" x="358.142785" y="552.973421"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-36" x="363.117047" y="552.973421"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-15" x="366.985518" y="552.973421"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
 <use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-1-0" x="64.585448" y="564.913899"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-3-30" x="74.535347" y="564.913899"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-3-30" x="74.534959" y="564.913899"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-3-17" x="81.538678" y="564.913899"/>
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-3-10" x="86.250569" y="564.913899"/>
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-3-6" x="91.811871" y="564.913899"/>
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-3-12" x="98.167473" y="564.913899"/>
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-3-31" x="102.680489" y="564.913899"/>
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-3-7" x="106.17637" y="564.913899"/>
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-3-17" x="111.89701" y="564.913899"/>
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-3-9" x="116.608901" y="564.913899"/>
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-3-24" x="126.142903" y="564.913899"/>
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-3-3" x="131.704205" y="564.913899"/>
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-3-7" x="136.153725" y="564.913899"/>
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-3-17" x="141.874366" y="564.913899"/>
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-3-19" x="146.586257" y="564.913899"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-3-17" x="81.538291" y="564.913899"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-3-10" x="86.250182" y="564.913899"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-3-6" x="91.811483" y="564.913899"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-3-12" x="98.167085" y="564.913899"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-3-31" x="102.680101" y="564.913899"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-3-7" x="106.175982" y="564.913899"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-3-17" x="111.896623" y="564.913899"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-3-9" x="116.608514" y="564.913899"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-3-24" x="126.142515" y="564.913899"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-3-3" x="131.703817" y="564.913899"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-3-7" x="136.153337" y="564.913899"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-3-17" x="141.873978" y="564.913899"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-3-19" x="146.585869" y="564.913899"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-37" x="156.097148" y="564.913899"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-37" x="156.096714" y="564.913899"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-24" x="164.384926" y="564.913899"/>
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-38" x="172.675362" y="564.913899"/>
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-22" x="177.097327" y="564.913899"/>
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-20" x="182.623886" y="564.913899"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-24" x="164.384491" y="564.913899"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-38" x="172.674928" y="564.913899"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-22" x="177.096893" y="564.913899"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-20" x="182.623451" y="564.913899"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-22" x="188.701279" y="564.913899"/>
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-4" x="194.227838" y="564.913899"/>
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-27" x="199.202099" y="564.913899"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-22" x="188.700845" y="564.913899"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-4" x="194.227403" y="564.913899"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-27" x="199.201665" y="564.913899"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-38" x="205.007272" y="564.913899"/>
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-14" x="209.429237" y="564.913899"/>
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-20" x="213.297708" y="564.913899"/>
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-15" x="216.061586" y="564.913899"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-38" x="205.006837" y="564.913899"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-14" x="209.428803" y="564.913899"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-20" x="213.297274" y="564.913899"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-15" x="216.061152" y="564.913899"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
 <use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-1-0" x="64.585448" y="576.855375"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-3-32" x="74.535347" y="576.855375"/>
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-3-6" x="78.87345" y="576.855375"/>
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-3-18" x="85.229051" y="576.855375"/>
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-3-8" x="91.584653" y="576.855375"/>
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-3-2" x="97.940255" y="576.855375"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-3-32" x="74.534959" y="576.855375"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-3-6" x="78.873062" y="576.855375"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-3-18" x="85.228664" y="576.855375"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-3-8" x="91.584265" y="576.855375"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-3-2" x="97.939867" y="576.855375"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-3-25" x="103.65996" y="576.855375"/>
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-3-6" x="108.744442" y="576.855375"/>
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-3-22" x="115.100044" y="576.855375"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-3-25" x="103.659573" y="576.855375"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-3-6" x="108.744054" y="576.855375"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-3-22" x="115.099656" y="576.855375"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-3-23" x="122.089484" y="576.855375"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-3-23" x="122.089096" y="576.855375"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-3-10" x="127.490774" y="576.855375"/>
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-3-4" x="133.052075" y="576.855375"/>
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-3-5" x="137.763966" y="576.855375"/>
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-3-25" x="140.942366" y="576.855375"/>
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-3-0" x="146.026848" y="576.855375"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-3-10" x="127.490386" y="576.855375"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-3-4" x="133.051687" y="576.855375"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-3-5" x="137.763578" y="576.855375"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-3-25" x="140.941978" y="576.855375"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-3-0" x="146.02646" y="576.855375"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-37" x="154.589981" y="576.855375"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-37" x="154.593747" y="576.855375"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-12" x="162.877759" y="576.855375"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-12" x="162.881524" y="576.855375"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-30" x="171.451036" y="576.855375"/>
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-10" x="176.977594" y="576.855375"/>
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-13" x="181.951856" y="576.855375"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-30" x="171.444851" y="576.855375"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-10" x="176.971409" y="576.855375"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-13" x="181.945671" y="576.855375"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-11" x="184.709549" y="576.855375"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-11" x="184.705784" y="576.855375"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-9" x="193.549623" y="576.855375"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-1" x="197.473204" y="576.855375"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-9" x="193.555808" y="576.855375"/>
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-1" x="197.479389" y="576.855375"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-10" x="205.218636" y="576.855375"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-17" x="210.192897" y="576.855375"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-23" x="215.719456" y="576.855375"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-1" x="219.615482" y="576.855375"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-5" x="224.037447" y="576.855375"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-1" x="227.076874" y="576.855375"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-10" x="205.21487" y="576.855375"/>
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-17" x="210.189132" y="576.855375"/>
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-23" x="215.71569" y="576.855375"/>
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-1" x="219.611716" y="576.855375"/>
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-5" x="224.033681" y="576.855375"/>
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-1" x="227.073109" y="576.855375"/>
-</g>
-<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-17" x="234.80859" y="576.855375"/>
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-28" x="240.335148" y="576.855375"/>
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-22" x="244.231174" y="576.855375"/>
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-1" x="249.757732" y="576.855375"/>
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-21" x="254.179697" y="576.855375"/>
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-15" x="258.601663" y="576.855375"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-17" x="234.812355" y="576.855375"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-28" x="240.338914" y="576.855375"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-22" x="244.234939" y="576.855375"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-1" x="249.761498" y="576.855375"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-21" x="254.183463" y="576.855375"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-15" x="258.605428" y="576.855375"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
 <use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-1-0" x="64.585448" y="588.795853"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-3-33" x="74.535347" y="588.795853"/>
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-3-0" x="82.673632" y="588.795853"/>
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-3-34" x="87.917453" y="588.795853"/>
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-3-2" x="93.001934" y="588.795853"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-3-33" x="74.534959" y="588.795853"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-3-0" x="82.673244" y="588.795853"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-3-34" x="87.917065" y="588.795853"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-3-2" x="93.001547" y="588.795853"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-3-7" x="98.72164" y="588.795853"/>
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-3-6" x="104.44228" y="588.795853"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-3-7" x="98.721252" y="588.795853"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-3-6" x="104.441893" y="588.795853"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-3-3" x="110.479466" y="588.795853"/>
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-3-10" x="114.928987" y="588.795853"/>
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-3-2" x="120.490288" y="588.795853"/>
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-3-3" x="126.528409" y="588.795853"/>
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-3-6" x="130.97793" y="588.795853"/>
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-3-22" x="137.333531" y="588.795853"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-3-3" x="110.479079" y="588.795853"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-3-10" x="114.928599" y="588.795853"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-3-2" x="120.4899" y="588.795853"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-3-3" x="126.528022" y="588.795853"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-3-6" x="130.977542" y="588.795853"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-3-22" x="137.333144" y="588.795853"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-3-6" x="144.322972" y="588.795853"/>
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-3-10" x="150.678574" y="588.795853"/>
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-3-35" x="156.239875" y="588.795853"/>
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-3-22" x="162.595477" y="588.795853"/>
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-3-21" x="165.773877" y="588.795853"/>
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-3-0" x="169.269758" y="588.795853"/>
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-3-6" x="174.513578" y="588.795853"/>
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-3-22" x="180.86918" y="588.795853"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-3-6" x="144.322584" y="588.795853"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-3-10" x="150.678186" y="588.795853"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-3-35" x="156.239487" y="588.795853"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-3-22" x="162.595089" y="588.795853"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-3-21" x="165.773489" y="588.795853"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-3-0" x="169.26937" y="588.795853"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-3-6" x="174.513191" y="588.795853"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-3-22" x="180.868792" y="588.795853"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-24" x="187.631794" y="588.795853"/>
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-10" x="195.922231" y="588.795853"/>
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-19" x="200.896492" y="588.795853"/>
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-3" x="206.423051" y="588.795853"/>
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-13" x="209.186929" y="588.795853"/>
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-42" x="211.950807" y="588.795853"/>
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-15" x="217.477365" y="588.795853"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-24" x="187.629372" y="588.795853"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-10" x="195.919808" y="588.795853"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-19" x="200.89407" y="588.795853"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-3" x="206.420628" y="588.795853"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-13" x="209.184506" y="588.795853"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-42" x="211.948384" y="588.795853"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-15" x="217.474942" y="588.795853"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
 <use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-1-0" x="64.585448" y="600.73633"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-3-13" x="74.535347" y="600.73633"/>
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-3-5" x="85.395579" y="600.73633"/>
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-3-2" x="88.573979" y="600.73633"/>
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-3-17" x="94.6121" y="600.73633"/>
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-3-7" x="99.323991" y="600.73633"/>
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-3-31" x="105.044632" y="600.73633"/>
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-3-7" x="108.540512" y="600.73633"/>
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-3-6" x="114.261153" y="600.73633"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-3-13" x="74.534959" y="600.73633"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-3-5" x="85.395191" y="600.73633"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-3-2" x="88.573591" y="600.73633"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-3-17" x="94.611712" y="600.73633"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-3-7" x="99.323603" y="600.73633"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-3-31" x="105.044244" y="600.73633"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-3-7" x="108.540125" y="600.73633"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-3-6" x="114.260765" y="600.73633"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-3-19" x="120.298339" y="600.73633"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-3-19" x="120.297951" y="600.73633"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-3-36" x="125.381212" y="600.73633"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-3-36" x="125.380825" y="600.73633"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-3-17" x="132.370653" y="600.73633"/>
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-3-0" x="137.082544" y="600.73633"/>
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-3-27" x="142.326365" y="600.73633"/>
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-3-17" x="148.681967" y="600.73633"/>
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-3-7" x="153.393858" y="600.73633"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-3-17" x="132.370265" y="600.73633"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-3-0" x="137.082156" y="600.73633"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-3-27" x="142.325977" y="600.73633"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-3-17" x="148.681579" y="600.73633"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-3-7" x="153.39347" y="600.73633"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-3-18" x="159.432914" y="600.73633"/>
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-3-8" x="165.788516" y="600.73633"/>
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-3-2" x="172.144118" y="600.73633"/>
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-3-3" x="178.182239" y="600.73633"/>
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-3-7" x="182.63176" y="600.73633"/>
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-3-17" x="188.3524" y="600.73633"/>
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-3-19" x="193.064291" y="600.73633"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-3-18" x="159.432527" y="600.73633"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-3-8" x="165.788128" y="600.73633"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-3-2" x="172.14373" y="600.73633"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-3-3" x="178.181852" y="600.73633"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-3-7" x="182.631372" y="600.73633"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-3-17" x="188.352013" y="600.73633"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-3-19" x="193.063904" y="600.73633"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-15" x="199.100845" y="600.73633"/>
+<use xlink:href="#elektrina--elektromagnetismus-a-indukce-p1-glyph-2-15" x="199.102025" y="600.73633"/>
 </g>
 </svg>

@@ -703,9 +703,9 @@
 <mask id="mikrosvet--jaderna-energie-p1-mask-16">
 <use xlink:href="#mikrosvet--jaderna-energie-p1-source-1487"/>
 </mask>
-<image id="mikrosvet--jaderna-energie-p1-source-1533" x="0" y="0" width="37" height="39" xlink:href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACUAAAAnCAAAAACtPd7UAAAAAmJLR0QA/4ePzL8AAACWSURBVDiN1ZRRDoAgDENb7n/n+SO4jQ40MTHux9k9WxQiEcp6wyBTMnnCxHDufWeLZ8Y1Q1HRCVljCXmVNeT0hvQBJNr6jbC6tLazAsx5LYunlQpEz+E9r1ep3RsCgH2wrn9TxTaHerjbeqNsUPtI3j6rqE/rGDQ9Tz5X4rx+C2SR6UROioAe/r+SXfL2IWn9lG0Ao34A0XkmPX+oaiQAAAAASUVORK5CYII="/>
+<image id="mikrosvet--jaderna-energie-p1-source-1609" x="0" y="0" width="37" height="39" xlink:href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACUAAAAnCAAAAACtPd7UAAAAAmJLR0QA/4ePzL8AAACWSURBVDiN1ZRRDoAgDENb7n/n+SO4jQ40MTHux9k9WxQiEcp6wyBTMnnCxHDufWeLZ8Y1Q1HRCVljCXmVNeT0hvQBJNr6jbC6tLazAsx5LYunlQpEz+E9r1ep3RsCgH2wrn9TxTaHerjbeqNsUPtI3j6rqE/rGDQ9Tz5X4rx+C2SR6UROioAe/r+SXfL2IWn9lG0Ao34A0XkmPX+oaiQAAAAASUVORK5CYII="/>
 <mask id="mikrosvet--jaderna-energie-p1-mask-17">
-<use xlink:href="#mikrosvet--jaderna-energie-p1-source-1533"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-source-1609"/>
 </mask>
 <image id="mikrosvet--jaderna-energie-p1-source-1617" x="0" y="0" width="18" height="58" xlink:href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABIAAAA6CAAAAACYWlbQAAAAAmJLR0QA/4ePzL8AAABASURBVDiN7dShDoAwDEXR88j+/5eZWAgjmyAIVOt6xHVtgBMEtLHMcyyyo9ylq5U1/65VVFT0B42rfJxtvn6ADt5rBnBz/TIhAAAAAElFTkSuQmCC"/>
 <mask id="mikrosvet--jaderna-energie-p1-mask-18">
@@ -735,17 +735,17 @@
 <mask id="mikrosvet--jaderna-energie-p1-mask-24">
 <use xlink:href="#mikrosvet--jaderna-energie-p1-source-1855"/>
 </mask>
-<image id="mikrosvet--jaderna-energie-p1-source-2053" x="0" y="0" width="64" height="37" xlink:href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAEAAAAAlCAAAAADXO7DrAAAAAmJLR0QA/4ePzL8AAACGSURBVEiJ7ZY7DsAwCEMfvf+d6VIphpT0K7VDstmQJ8OSGAA4AIaqpke2uYrQl3oLuwN4Alm7vmP3AJeatBa2lDfhO6kTNhEWAJPtpcWN7AY4aBzd1x2JjGEL2/oEd04EFEnrAV5P8BRwY4K/jTABEzABE/ApIH4JrjxMmx2ed/FP29/vYAU6AyJI6PDDpQAAAABJRU5ErkJggg=="/>
+<image id="mikrosvet--jaderna-energie-p1-source-1977" x="0" y="0" width="64" height="37" xlink:href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAEAAAAAlCAAAAADXO7DrAAAAAmJLR0QA/4ePzL8AAACGSURBVEiJ7ZY7DsAwCEMfvf+d6VIphpT0K7VDstmQJ8OSGAA4AIaqpke2uYrQl3oLuwN4Alm7vmP3AJeatBa2lDfhO6kTNhEWAJPtpcWN7AY4aBzd1x2JjGEL2/oEd04EFEnrAV5P8BRwY4K/jTABEzABE/ApIH4JrjxMmx2ed/FP29/vYAU6AyJI6PDDpQAAAABJRU5ErkJggg=="/>
 <mask id="mikrosvet--jaderna-energie-p1-mask-25">
-<use xlink:href="#mikrosvet--jaderna-energie-p1-source-2053"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-source-1977"/>
 </mask>
-<image id="mikrosvet--jaderna-energie-p1-source-2061" x="0" y="0" width="41" height="37" xlink:href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACkAAAAlCAAAAAD6yZ9RAAAAAmJLR0QA/4ePzL8AAABsSURBVDiN7ZQxDsAgDAMvqP//cjp0IA4pQpWYijdHR+yFGAA4AEZ03T/GoxEusRdJLi+8s20EzcoE014ugdK+Qd+SQJWkz8Dc0wrnJTmRku/Z33cuk7Pw/emHPOQPSD1o6cvJWC5tmI/jHT1vzK8TTPagMo4AAAAASUVORK5CYII="/>
+<image id="mikrosvet--jaderna-energie-p1-source-1985" x="0" y="0" width="41" height="37" xlink:href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACkAAAAlCAAAAAD6yZ9RAAAAAmJLR0QA/4ePzL8AAABsSURBVDiN7ZQxDsAgDAMvqP//cjp0IA4pQpWYijdHR+yFGAA4AEZ03T/GoxEusRdJLi+8s20EzcoE014ugdK+Qd+SQJWkz8Dc0wrnJTmRku/Z33cuk7Pw/emHPOQPSD1o6cvJWC5tmI/jHT1vzK8TTPagMo4AAAAASUVORK5CYII="/>
 <mask id="mikrosvet--jaderna-energie-p1-mask-26">
-<use xlink:href="#mikrosvet--jaderna-energie-p1-source-2061"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-source-1985"/>
 </mask>
-<image id="mikrosvet--jaderna-energie-p1-source-2069" x="0" y="0" width="31" height="54" xlink:href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAB8AAAA2CAAAAAAaZh0bAAAAAmJLR0QA/4ePzL8AAADISURBVDiNzZRJFsMgDENlv9z/yu6C0KBYIumurEAfy5gJAAqyFQAk3IQhHmc/JMXQa3YIx5eP2UH0HEZTeEAagnpkOmXG96RNXZZdSqSyqkumbNfKnMXftrDXZ+B8iD9Wp6vVnetdC6TE9VVzjwffHEmK8pZwiPpWjGz27Gf3Jwwn985v2PtzGheu176IP/n3cOoLLN4fr+h9fhVeV7x0f/af3IRP7vDJ/Q9M+cU9Xf9ngSM3uPCqvl349T40xqFLa+/bbcHT+j6gvDZQgO58TwAAAABJRU5ErkJggg=="/>
+<image id="mikrosvet--jaderna-energie-p1-source-1993" x="0" y="0" width="31" height="54" xlink:href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAB8AAAA2CAAAAAAaZh0bAAAAAmJLR0QA/4ePzL8AAADISURBVDiNzZRJFsMgDENlv9z/yu6C0KBYIumurEAfy5gJAAqyFQAk3IQhHmc/JMXQa3YIx5eP2UH0HEZTeEAagnpkOmXG96RNXZZdSqSyqkumbNfKnMXftrDXZ+B8iD9Wp6vVnetdC6TE9VVzjwffHEmK8pZwiPpWjGz27Gf3Jwwn985v2PtzGheu176IP/n3cOoLLN4fr+h9fhVeV7x0f/af3IRP7vDJ/Q9M+cU9Xf9ngSM3uPCqvl349T40xqFLa+/bbcHT+j6gvDZQgO58TwAAAABJRU5ErkJggg=="/>
 <mask id="mikrosvet--jaderna-energie-p1-mask-27">
-<use xlink:href="#mikrosvet--jaderna-energie-p1-source-2069"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-source-1993"/>
 </mask>
 <image id="mikrosvet--jaderna-energie-p1-source-2077" x="0" y="0" width="26" height="52" xlink:href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABoAAAA0CAAAAACxh3dUAAAAAmJLR0QA/4ePzL8AAABtSURBVDiN7dNLDoAwCATQwfT+Vx43yqfARmt0Ibv2xYGkAliR8LWhrSeJPV0KnPPuBqY8pSwnFXJQJZAeRnkfJ6wDrZt4eumVf1pPowN+ZcLlpL8y07H/SpTCJoC5l22bOBJnTDluQ2VuEQbdAY/nFFuKqqb5AAAAAElFTkSuQmCC"/>
 <mask id="mikrosvet--jaderna-energie-p1-mask-28">
@@ -971,13 +971,13 @@
 <mask id="mikrosvet--jaderna-energie-p1-mask-83">
 <use xlink:href="#mikrosvet--jaderna-energie-p1-source-935"/>
 </mask>
-<image id="mikrosvet--jaderna-energie-p1-source-1057" x="0" y="0" width="42" height="37" xlink:href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACoAAAAlCAAAAAAR/iRSAAAAAmJLR0QA/4ePzL8AAACsSURBVDiNtdTRDoUgCIBhcL7/K9uFRyP4UdtOXLSFX4ZGqsxoYkIlhAJLuKYwYLVyjDTEagfuPOWKfcX6oQfFKqfNKERK47TvZr2fh0/kChhiLaV207bwRw+cvFpWjamseeoJ8nTtDH1CDZlJm2P5rNzKQM+g29ddD1DrM93uERWw64N//DDf0LjckgzCxpST/u/BZ5afU8fFN0G/V/RQGHQsn9qYNasKJ7LDFyh2JE/LFUbcAAAAAElFTkSuQmCC"/>
+<image id="mikrosvet--jaderna-energie-p1-source-1019" x="0" y="0" width="42" height="37" xlink:href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACoAAAAlCAAAAAAR/iRSAAAAAmJLR0QA/4ePzL8AAACsSURBVDiNtdTRDoUgCIBhcL7/K9uFRyP4UdtOXLSFX4ZGqsxoYkIlhAJLuKYwYLVyjDTEagfuPOWKfcX6oQfFKqfNKERK47TvZr2fh0/kChhiLaV207bwRw+cvFpWjamseeoJ8nTtDH1CDZlJm2P5rNzKQM+g29ddD1DrM93uERWw64N//DDf0LjckgzCxpST/u/BZ5afU8fFN0G/V/RQGHQsn9qYNasKJ7LDFyh2JE/LFUbcAAAAAElFTkSuQmCC"/>
 <mask id="mikrosvet--jaderna-energie-p1-mask-84">
-<use xlink:href="#mikrosvet--jaderna-energie-p1-source-1057"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-source-1019"/>
 </mask>
-<image id="mikrosvet--jaderna-energie-p1-source-1065" x="0" y="0" width="29" height="53" xlink:href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAB0AAAA1CAAAAACYB7+IAAAAAmJLR0QA/4ePzL8AAABvSURBVDiN7ZPBDsAgCEPLwv//cnfAZODAuMOmh3EyvNaSKAJXBCC+cWBU31Cuyb3HTnsT60UzOHlzaoUOmD1nzbRCD6aqc0P0dv/qp6uoloSv5m5H6ajEbiupvIymuGe0g/RyeJVfSPYwrqsTWP8E8toTYXFZ7R8AAAAASUVORK5CYII="/>
+<image id="mikrosvet--jaderna-energie-p1-source-1027" x="0" y="0" width="29" height="53" xlink:href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAB0AAAA1CAAAAACYB7+IAAAAAmJLR0QA/4ePzL8AAABvSURBVDiN7ZPBDsAgCEPLwv//cnfAZODAuMOmh3EyvNaSKAJXBCC+cWBU31Cuyb3HTnsT60UzOHlzaoUOmD1nzbRCD6aqc0P0dv/qp6uoloSv5m5H6ajEbiupvIymuGe0g/RyeJVfSPYwrqsTWP8E8toTYXFZ7R8AAAAASUVORK5CYII="/>
 <mask id="mikrosvet--jaderna-energie-p1-mask-85">
-<use xlink:href="#mikrosvet--jaderna-energie-p1-source-1065"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-source-1027"/>
 </mask>
 <image id="mikrosvet--jaderna-energie-p1-source-1073" x="0" y="0" width="41" height="37" xlink:href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACkAAAAlCAAAAAD6yZ9RAAAAAmJLR0QA/4ePzL8AAACESURBVDiN5ZTBDoAwCEMp///P82QchRow2UlOszwLMwgsxnqOiBkILGehMQKQQNTPUs8aJMgqNEg6XsCYcU7KcPl52Hz3TMWD4i1LszXrs0v2iputI9X/TOaxqANn+uyVR/DMw7IrXo16ZTnoc/a/D3bIYC/tt+R3b+HD/qxZlEemKXUBisEgPOugSGkAAAAASUVORK5CYII="/>
 <mask id="mikrosvet--jaderna-energie-p1-mask-86">
@@ -1473,156 +1473,160 @@
 <use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-1-0" x="64.585448" y="101.616381"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-0" x="74.535347" y="101.616381"/>
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-1" x="81.305471" y="101.616381"/>
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-2" x="85.201496" y="101.616381"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-0" x="74.534959" y="101.616381"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-1" x="81.305083" y="101.616381"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-2" x="85.201109" y="101.616381"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-3-0" x="91.28098" y="101.616381"/>
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-3-1" x="96.365462" y="101.616381"/>
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-3-2" x="105.899463" y="101.616381"/>
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-3-3" x="111.143284" y="101.616381"/>
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-3-4" x="117.498886" y="101.616381"/>
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-3-5" x="123.060187" y="101.616381"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-3-0" x="91.278503" y="101.616381"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-3-1" x="96.362984" y="101.616381"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-3-2" x="105.896986" y="101.616381"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-3-3" x="111.140807" y="101.616381"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-3-4" x="117.496408" y="101.616381"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-3-5" x="123.05771" y="101.616381"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-3-6" x="127.826253" y="101.616381"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-3-6" x="127.823775" y="101.616381"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-3-7" x="137.992895" y="101.616381"/>
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-3-8" x="143.554197" y="101.616381"/>
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-3-9" x="148.003717" y="101.616381"/>
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-3-1" x="153.724358" y="101.616381"/>
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-3-9" x="163.25836" y="101.616381"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-3-7" x="138.000368" y="101.616381"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-3-8" x="143.56167" y="101.616381"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-3-10" x="168.660584" y="101.616381"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-3-9" x="148.00124" y="101.616381"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-3-1" x="153.72188" y="101.616381"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-3-9" x="163.255882" y="101.616381"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-3-11" x="174.38029" y="101.616381"/>
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-3-6" x="179.624111" y="101.616381"/>
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-3-9" x="185.979712" y="101.616381"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-3-10" x="168.658107" y="101.616381"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-3-12" x="195.511394" y="101.616381"/>
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-3-4" x="199.007274" y="101.616381"/>
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-3-13" x="204.568576" y="101.616381"/>
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-3-14" x="210.924177" y="101.616381"/>
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-3-7" x="215.636068" y="101.616381"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-3-11" x="174.377812" y="101.616381"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-3-6" x="179.621633" y="101.616381"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-3-9" x="185.977235" y="101.616381"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-3" x="224.516933" y="101.616381"/>
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-4" x="228.440514" y="101.616381"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-3-12" x="195.518867" y="101.616381"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-3-4" x="199.014747" y="101.616381"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-3-13" x="204.576048" y="101.616381"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-3-14" x="210.93165" y="101.616381"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-3-7" x="215.643541" y="101.616381"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-5" x="236.175995" y="101.616381"/>
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-6" x="241.702553" y="101.616381"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-3" x="224.518358" y="101.616381"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-4" x="228.441939" y="101.616381"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-7" x="246.683701" y="101.616381"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-5" x="236.17742" y="101.616381"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-6" x="241.703979" y="101.616381"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-8" x="251.648012" y="101.616381"/>
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-9" x="254.41189" y="101.616381"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-7" x="246.675176" y="101.616381"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-8" x="251.649437" y="101.616381"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-9" x="254.413316" y="101.616381"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-5" x="259.669785" y="101.616381"/>
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-10" x="265.196343" y="101.616381"/>
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-4" x="268.23577" y="101.616381"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-5" x="259.67121" y="101.616381"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-10" x="265.197769" y="101.616381"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-4" x="268.237196" y="101.616381"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-7" x="275.971252" y="101.616381"/>
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-11" x="280.945513" y="101.616381"/>
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-12" x="286.472072" y="101.616381"/>
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-7" x="290.368097" y="101.616381"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-7" x="275.972677" y="101.616381"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-11" x="280.946939" y="101.616381"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-12" x="286.473497" y="101.616381"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-7" x="290.369523" y="101.616381"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-6" x="295.063745" y="101.616381"/>
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-3" x="300.313556" y="101.616381"/>
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-13" x="304.237137" y="101.616381"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-6" x="295.065171" y="101.616381"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-3" x="300.314982" y="101.616381"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-13" x="304.238562" y="101.616381"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-14" x="309.218285" y="101.616381"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-14" x="309.20976" y="101.616381"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-15" x="316.953766" y="101.616381"/>
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-16" x="325.244202" y="101.616381"/>
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-7" x="330.77076" y="101.616381"/>
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-17" x="335.745022" y="101.616381"/>
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-3" x="340.166987" y="101.616381"/>
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-18" x="344.090568" y="101.616381"/>
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-6" x="347.959039" y="101.616381"/>
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-19" x="353.20885" y="101.616381"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-15" x="316.955191" y="101.616381"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-16" x="325.245628" y="101.616381"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-7" x="330.772186" y="101.616381"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-17" x="335.746448" y="101.616381"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-4" x="359.286244" y="101.616381"/>
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-16" x="363.708209" y="101.616381"/>
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-4" x="369.234768" y="101.616381"/>
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-12" x="373.656733" y="101.616381"/>
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-20" x="377.552759" y="101.616381"/>
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-2" x="382.527021" y="101.616381"/>
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-4" x="385.290899" y="101.616381"/>
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-21" x="389.712864" y="101.616381"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-3" x="340.158462" y="101.616381"/>
+</g>
+<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-18" x="344.091994" y="101.616381"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-6" x="347.960465" y="101.616381"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-19" x="353.210276" y="101.616381"/>
+</g>
+<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-4" x="359.28767" y="101.616381"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-16" x="363.709635" y="101.616381"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-4" x="369.236193" y="101.616381"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-12" x="373.658159" y="101.616381"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-20" x="377.554184" y="101.616381"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-2" x="382.528446" y="101.616381"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-4" x="385.292324" y="101.616381"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-21" x="389.71429" y="101.616381"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
 <use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-1-0" x="64.585448" y="113.556859"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-22" x="74.535347" y="113.556859"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-22" x="74.534959" y="113.556859"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-23" x="81.170848" y="113.556859"/>
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-24" x="86.420659" y="113.556859"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-23" x="81.170461" y="113.556859"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-24" x="86.420271" y="113.556859"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-25" x="90.564011" y="113.556859"/>
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-26" x="96.090569" y="113.556859"/>
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-27" x="101.064831" y="113.556859"/>
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-19" x="105.486796" y="113.556859"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-25" x="90.563623" y="113.556859"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-26" x="96.090181" y="113.556859"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-27" x="101.064443" y="113.556859"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-19" x="105.486408" y="113.556859"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-27" x="111.56419" y="113.556859"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-27" x="111.563802" y="113.556859"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-28" x="119.299671" y="113.556859"/>
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-2" x="126.069795" y="113.556859"/>
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-16" x="128.833673" y="113.556859"/>
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-3" x="134.360231" y="113.556859"/>
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-18" x="138.283812" y="113.556859"/>
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-4" x="142.152283" y="113.556859"/>
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-2" x="146.574248" y="113.556859"/>
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-16" x="149.338126" y="113.556859"/>
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-7" x="154.864685" y="113.556859"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-28" x="119.299283" y="113.556859"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-2" x="126.069407" y="113.556859"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-16" x="128.833285" y="113.556859"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-3" x="134.359843" y="113.556859"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-18" x="138.283424" y="113.556859"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-4" x="142.151895" y="113.556859"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-2" x="146.573861" y="113.556859"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-16" x="149.337739" y="113.556859"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-7" x="154.864297" y="113.556859"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-6" x="159.560333" y="113.556859"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-6" x="159.559945" y="113.556859"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-29" x="164.262866" y="113.556859"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-29" x="164.262478" y="113.556859"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-6" x="172.550644" y="113.556859"/>
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-27" x="177.800455" y="113.556859"/>
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-7" x="182.22242" y="113.556859"/>
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-12" x="187.196682" y="113.556859"/>
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-24" x="191.092708" y="113.556859"/>
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-4" x="195.514673" y="113.556859"/>
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-30" x="199.936639" y="113.556859"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-6" x="172.550256" y="113.556859"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-27" x="177.800067" y="113.556859"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-7" x="182.222032" y="113.556859"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-12" x="187.196294" y="113.556859"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-24" x="191.09232" y="113.556859"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-4" x="195.514285" y="113.556859"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-30" x="199.936251" y="113.556859"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-4-0" x="206.015435" y="113.556859"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-4-0" x="206.013645" y="113.556859"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-5-0" x="216.698442" y="113.556859"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-5-0" x="216.702469" y="113.556859"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-4-1" x="227.201668" y="113.556859"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-4-1" x="227.198254" y="113.556859"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-6-0" x="238.150351" y="113.556859"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-6-0" x="238.153752" y="113.556859"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-4-2" x="243.125301" y="113.556859"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-4-2" x="243.127011" y="113.556859"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
 <use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-7-0" x="247.431064" y="109.94625"/>
@@ -1679,56 +1683,56 @@
 <use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-1-0" x="64.585448" y="125.497336"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-34" x="74.535347" y="125.497336"/>
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-6" x="82.134514" y="125.497336"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-34" x="74.534959" y="125.497336"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-6" x="82.134126" y="125.497336"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-29" x="86.827097" y="125.497336"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-29" x="86.83666" y="125.497336"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-25" x="95.124825" y="125.497336"/>
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-8" x="100.651384" y="125.497336"/>
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-29" x="103.415262" y="125.497336"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-25" x="95.124438" y="125.497336"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-8" x="100.650996" y="125.497336"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-29" x="103.414874" y="125.497336"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-6" x="108.11091" y="125.497336"/>
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-16" x="113.360721" y="125.497336"/>
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-19" x="118.887279" y="125.497336"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-6" x="108.110522" y="125.497336"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-16" x="113.360333" y="125.497336"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-19" x="118.886891" y="125.497336"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-35" x="124.964673" y="125.497336"/>
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-12" x="130.491231" y="125.497336"/>
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-7" x="134.387257" y="125.497336"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-35" x="124.964285" y="125.497336"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-12" x="130.490843" y="125.497336"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-7" x="134.386869" y="125.497336"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-24" x="139.640132" y="125.497336"/>
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-4" x="144.062098" y="125.497336"/>
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-3" x="148.484063" y="125.497336"/>
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-23" x="152.407644" y="125.497336"/>
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-30" x="157.657455" y="125.497336"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-24" x="139.639745" y="125.497336"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-4" x="144.06171" y="125.497336"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-3" x="148.483675" y="125.497336"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-23" x="152.407256" y="125.497336"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-30" x="157.657067" y="125.497336"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-3-15" x="163.736856" y="125.497336"/>
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-3-8" x="168.249873" y="125.497336"/>
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-3-2" x="172.699393" y="125.497336"/>
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-3-16" x="177.943214" y="125.497336"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-3-15" x="163.734461" y="125.497336"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-3-8" x="168.247478" y="125.497336"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-3-2" x="172.696998" y="125.497336"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-3-16" x="177.940819" y="125.497336"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-3-17" x="184.617232" y="125.497336"/>
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-3-3" x="189.861052" y="125.497336"/>
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-3-18" x="196.216654" y="125.497336"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-3-17" x="184.614836" y="125.497336"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-3-3" x="189.858657" y="125.497336"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-3-18" x="196.214259" y="125.497336"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-29" x="202.976132" y="125.497336"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-29" x="202.974838" y="125.497336"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-3-19" x="211.267048" y="125.497336"/>
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-3-20" x="214.762929" y="125.497336"/>
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-3-0" x="221.11853" y="125.497336"/>
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-3-17" x="226.203012" y="125.497336"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-3-19" x="211.262616" y="125.497336"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-3-20" x="214.758496" y="125.497336"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-3-0" x="221.114098" y="125.497336"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-3-17" x="226.19858" y="125.497336"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-21" x="231.446505" y="125.497336"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-21" x="231.4424" y="125.497336"/>
 </g>
 <g fill="rgb(16.471863%, 42.74292%, 67.059326%)" fill-opacity="1">
 <use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-8-0" x="56.624131" y="156.545574"/>
@@ -1804,295 +1808,293 @@
 <use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-1-0" x="64.585448" y="278.228578"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-0" x="74.535347" y="278.228578"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-0" x="74.534959" y="278.228578"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-7" x="81.026857" y="278.228578"/>
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-15" x="86.001118" y="278.228578"/>
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-29" x="94.291555" y="278.228578"/>
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-8" x="99.265817" y="278.228578"/>
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-36" x="102.029695" y="278.228578"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-7" x="81.026469" y="278.228578"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-15" x="86.000731" y="278.228578"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-29" x="94.291167" y="278.228578"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-8" x="99.265429" y="278.228578"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-36" x="102.029307" y="278.228578"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-16" x="110.593021" y="278.228578"/>
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-4" x="116.11958" y="278.228578"/>
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-5" x="120.541545" y="278.228578"/>
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-18" x="126.068103" y="278.228578"/>
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-12" x="129.936574" y="278.228578"/>
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-7" x="133.8326" y="278.228578"/>
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-16" x="138.806862" y="278.228578"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-16" x="110.592634" y="278.228578"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-4" x="116.119192" y="278.228578"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-5" x="120.541157" y="278.228578"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-18" x="126.067715" y="278.228578"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-12" x="129.936186" y="278.228578"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-7" x="133.832212" y="278.228578"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-16" x="138.806474" y="278.228578"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-16" x="147.656886" y="278.228578"/>
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-29" x="153.183445" y="278.228578"/>
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-12" x="158.157706" y="278.228578"/>
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-29" x="162.053732" y="278.228578"/>
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-27" x="167.027994" y="278.228578"/>
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-19" x="171.449959" y="278.228578"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-16" x="147.656499" y="278.228578"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-29" x="153.183057" y="278.228578"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-12" x="158.157319" y="278.228578"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-29" x="162.053344" y="278.228578"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-27" x="167.027606" y="278.228578"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-19" x="171.449572" y="278.228578"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-37" x="177.527353" y="278.228578"/>
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-7" x="183.053912" y="278.228578"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-37" x="177.526965" y="278.228578"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-7" x="183.053524" y="278.228578"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-10" x="191.341689" y="278.228578"/>
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-26" x="194.381116" y="278.228578"/>
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-37" x="199.355378" y="278.228578"/>
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-12" x="204.881936" y="278.228578"/>
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-29" x="208.777962" y="278.228578"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-10" x="191.341301" y="278.228578"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-26" x="194.380729" y="278.228578"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-37" x="199.35499" y="278.228578"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-12" x="204.881549" y="278.228578"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-29" x="208.777574" y="278.228578"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-3-21" x="217.068991" y="278.228578"/>
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-3-14" x="223.424593" y="278.228578"/>
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-3-7" x="228.136484" y="278.228578"/>
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-3-3" x="233.697786" y="278.228578"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-3-21" x="217.065352" y="278.228578"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-3-14" x="223.420954" y="278.228578"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-3-7" x="228.132845" y="278.228578"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-3-3" x="233.694146" y="278.228578"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-3-21" x="239.734972" y="278.228578"/>
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-3-22" x="246.090573" y="278.228578"/>
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-3-23" x="249.903935" y="278.228578"/>
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-3-24" x="255.624575" y="278.228578"/>
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-3-25" x="261.345216" y="278.228578"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-3-21" x="239.731332" y="278.228578"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-3-22" x="246.086934" y="278.228578"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-3-23" x="249.900295" y="278.228578"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-3-24" x="255.620936" y="278.228578"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-3-25" x="261.341577" y="278.228578"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-21" x="267.065184" y="278.228578"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-21" x="267.062217" y="278.228578"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
 <use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-1-0" x="64.585448" y="290.169055"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-38" x="74.535347" y="290.169055"/>
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-26" x="79.647383" y="290.169055"/>
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-37" x="84.621645" y="290.169055"/>
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-12" x="90.148203" y="290.169055"/>
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-7" x="94.044229" y="290.169055"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-38" x="74.534959" y="290.169055"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-26" x="79.646996" y="290.169055"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-37" x="84.621257" y="290.169055"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-12" x="90.147816" y="290.169055"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-7" x="94.043841" y="290.169055"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-3" x="102.332007" y="290.169055"/>
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-4" x="106.255588" y="290.169055"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-3" x="102.331619" y="290.169055"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-4" x="106.2552" y="290.169055"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-12" x="113.991069" y="290.169055"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-12" x="114.000631" y="290.169055"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-7" x="117.896657" y="290.169055"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-27" x="122.870919" y="290.169055"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-7" x="117.897045" y="290.169055"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-35" x="127.282934" y="290.169055"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-29" x="132.809492" y="290.169055"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-37" x="137.783754" y="290.169055"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-16" x="143.310312" y="290.169055"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-27" x="122.861356" y="290.169055"/>
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-35" x="127.283322" y="290.169055"/>
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-29" x="132.80988" y="290.169055"/>
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-37" x="137.784142" y="290.169055"/>
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-16" x="143.3107" y="290.169055"/>
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-4" x="148.837258" y="290.169055"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-4" x="148.846821" y="290.169055"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-16" x="156.58269" y="290.169055"/>
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-29" x="162.109248" y="290.169055"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-16" x="156.582302" y="290.169055"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-29" x="162.10886" y="290.169055"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-39" x="170.397026" y="290.169055"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-39" x="170.396638" y="290.169055"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-15" x="178.684803" y="290.169055"/>
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-4" x="186.97524" y="290.169055"/>
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-16" x="191.397205" y="290.169055"/>
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-40" x="196.923763" y="290.169055"/>
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-19" x="200.847344" y="290.169055"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-15" x="178.684415" y="290.169055"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-4" x="186.974852" y="290.169055"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-16" x="191.396817" y="290.169055"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-40" x="196.923375" y="290.169055"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-19" x="200.846956" y="290.169055"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-31" x="206.924738" y="290.169055"/>
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-16" x="210.793209" y="290.169055"/>
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-29" x="216.319767" y="290.169055"/>
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-35" x="221.294029" y="290.169055"/>
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-1" x="226.820587" y="290.169055"/>
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-21" x="230.716613" y="290.169055"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-31" x="206.92435" y="290.169055"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-16" x="210.792821" y="290.169055"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-29" x="216.319379" y="290.169055"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-35" x="221.293641" y="290.169055"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-1" x="226.820199" y="290.169055"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-21" x="230.716225" y="290.169055"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-11" x="236.803957" y="290.169055"/>
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-29" x="242.330515" y="290.169055"/>
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-12" x="247.304777" y="290.169055"/>
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-23" x="251.200803" y="290.169055"/>
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-5" x="256.450614" y="290.169055"/>
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-15" x="261.977172" y="290.169055"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-11" x="236.803569" y="290.169055"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-29" x="242.330128" y="290.169055"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-12" x="247.304389" y="290.169055"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-23" x="251.200415" y="290.169055"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-5" x="256.450226" y="290.169055"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-15" x="261.976784" y="290.169055"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-41" x="273.581124" y="290.169055"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-41" x="273.580737" y="290.169055"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-13" x="284.631582" y="290.169055"/>
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-12" x="289.881393" y="290.169055"/>
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-23" x="293.777419" y="290.169055"/>
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-35" x="299.02723" y="290.169055"/>
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-18" x="304.553788" y="290.169055"/>
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-7" x="308.422259" y="290.169055"/>
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-16" x="313.396521" y="290.169055"/>
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-33" x="318.923079" y="290.169055"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-13" x="284.631194" y="290.169055"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-12" x="289.881005" y="290.169055"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-23" x="293.777031" y="290.169055"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-35" x="299.026842" y="290.169055"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-18" x="304.5534" y="290.169055"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-7" x="308.421871" y="290.169055"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-16" x="313.396133" y="290.169055"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-33" x="318.922691" y="290.169055"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-29" x="326.115016" y="290.169055"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-29" x="326.114628" y="290.169055"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-6" x="334.402794" y="290.169055"/>
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-27" x="339.652605" y="290.169055"/>
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-16" x="344.07457" y="290.169055"/>
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-2" x="349.601128" y="290.169055"/>
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-13" x="352.365006" y="290.169055"/>
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-16" x="357.614817" y="290.169055"/>
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-7" x="363.141376" y="290.169055"/>
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-5" x="368.115637" y="290.169055"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-6" x="334.402406" y="290.169055"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-27" x="339.652217" y="290.169055"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-16" x="344.074182" y="290.169055"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-2" x="349.600741" y="290.169055"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-13" x="352.364619" y="290.169055"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-16" x="357.61443" y="290.169055"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-7" x="363.140988" y="290.169055"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-5" x="368.11525" y="290.169055"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-39" x="376.955711" y="290.169055"/>
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-42" x="381.929973" y="290.169055"/>
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-43" x="386.904235" y="290.169055"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-39" x="376.955324" y="290.169055"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-42" x="381.929585" y="290.169055"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-43" x="386.903847" y="290.169055"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-11-0" x="395.195347" y="290.169055"/>
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-11-1" x="400.787797" y="290.169055"/>
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-11-2" x="405.872278" y="290.169055"/>
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-11-3" x="410.448791" y="290.169055"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-11-0" x="395.191625" y="290.169055"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-11-1" x="400.784075" y="290.169055"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-11-2" x="405.868557" y="290.169055"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-11-3" x="410.445069" y="290.169055"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-11-0" x="418.587582" y="290.169055"/>
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-11-4" x="424.180032" y="290.169055"/>
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-11-5" x="428.756545" y="290.169055"/>
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-11-6" x="434.095011" y="290.169055"/>
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-11-7" x="437.400403" y="290.169055"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-11-0" x="418.58386" y="290.169055"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-11-4" x="424.17631" y="290.169055"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-11-5" x="428.752823" y="290.169055"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-11-6" x="434.091289" y="290.169055"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-11-7" x="437.396681" y="290.169055"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-11-1" x="441.087265" y="290.169055"/>
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-11-0" x="446.171747" y="290.169055"/>
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-11-8" x="451.764197" y="290.169055"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-11-1" x="441.083543" y="290.169055"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-11-0" x="446.168025" y="290.169055"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-11-8" x="451.760475" y="290.169055"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-21" x="456.591674" y="290.169055"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-21" x="456.590972" y="290.169055"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
 <use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-1-0" x="64.585448" y="302.110532"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-44" x="74.535347" y="302.110532"/>
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-7" x="81.99674" y="302.110532"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-44" x="74.534959" y="302.110532"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-7" x="81.996352" y="302.110532"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-6" x="86.692388" y="302.110532"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-6" x="86.692" y="302.110532"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-14" x="91.663585" y="302.110532"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-14" x="91.663197" y="302.110532"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-16" x="99.409016" y="302.110532"/>
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-4" x="104.935574" y="302.110532"/>
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-5" x="109.35754" y="302.110532"/>
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-18" x="114.884098" y="302.110532"/>
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-12" x="118.752569" y="302.110532"/>
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-7" x="122.648595" y="302.110532"/>
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-16" x="127.622857" y="302.110532"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-16" x="99.408628" y="302.110532"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-4" x="104.935187" y="302.110532"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-5" x="109.357152" y="302.110532"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-18" x="114.88371" y="302.110532"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-12" x="118.752181" y="302.110532"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-7" x="122.648207" y="302.110532"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-16" x="127.622469" y="302.110532"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-23" x="132.870801" y="302.110532"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-23" x="132.870413" y="302.110532"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-3" x="141.434128" y="302.110532"/>
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-35" x="145.357708" y="302.110532"/>
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-5" x="150.884267" y="302.110532"/>
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-3" x="156.410825" y="302.110532"/>
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-18" x="160.334406" y="302.110532"/>
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-19" x="164.202877" y="302.110532"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-3" x="141.43374" y="302.110532"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-35" x="145.357321" y="302.110532"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-5" x="150.883879" y="302.110532"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-3" x="156.410437" y="302.110532"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-18" x="160.334018" y="302.110532"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-19" x="164.202489" y="302.110532"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-37" x="170.290221" y="302.110532"/>
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-29" x="175.816779" y="302.110532"/>
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-8" x="180.791041" y="302.110532"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-37" x="170.289833" y="302.110532"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-29" x="175.816391" y="302.110532"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-8" x="180.790653" y="302.110532"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-40" x="183.554531" y="302.110532"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-19" x="187.478112" y="302.110532"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-40" x="183.544969" y="302.110532"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-40" x="193.555506" y="302.110532"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-18" x="197.479087" y="302.110532"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-45" x="201.347558" y="302.110532"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-35" x="205.769523" y="302.110532"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-19" x="187.4785" y="302.110532"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-4" x="211.574695" y="302.110532"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-40" x="193.555894" y="302.110532"/>
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-18" x="197.479475" y="302.110532"/>
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-45" x="201.347945" y="302.110532"/>
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-35" x="205.769911" y="302.110532"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-16" x="215.98671" y="302.110532"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-4" x="211.575083" y="302.110532"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-19" x="221.523219" y="302.110532"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-16" x="215.987098" y="302.110532"/>
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-19" x="221.513656" y="302.110532"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-42" x="227.600613" y="302.110532"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-42" x="227.601001" y="302.110532"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-3-26" x="235.88839" y="302.110532"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-3-17" x="240.600281" y="302.110532"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-3-8" x="245.844102" y="302.110532"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-3-2" x="250.293622" y="302.110532"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-3-0" x="255.537443" y="302.110532"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-3-9" x="260.621925" y="302.110532"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-3-26" x="235.888103" y="302.110532"/>
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-3-17" x="240.599994" y="302.110532"/>
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-3-8" x="245.843815" y="302.110532"/>
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-3-2" x="250.293335" y="302.110532"/>
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-3-0" x="255.537156" y="302.110532"/>
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-3-9" x="260.621637" y="302.110532"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-3-10" x="266.024149" y="302.110532"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-3-10" x="266.023862" y="302.110532"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-3-4" x="271.425439" y="302.110532"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-3-4" x="271.425151" y="302.110532"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-3-14" x="280.797781" y="302.110532"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-3-17" x="285.509672" y="302.110532"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-3-7" x="290.753493" y="302.110532"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-3-27" x="296.314794" y="302.110532"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-3-14" x="280.797493" y="302.110532"/>
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-3-17" x="285.509384" y="302.110532"/>
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-3-7" x="290.753205" y="302.110532"/>
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-3-27" x="296.314507" y="302.110532"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-3-5" x="302.034499" y="302.110532"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-3-17" x="307.118981" y="302.110532"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-3-5" x="302.034212" y="302.110532"/>
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-3-17" x="307.118693" y="302.110532"/>
-</g>
-<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-21" x="312.36409" y="302.110532"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-21" x="312.362802" y="302.110532"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
 <use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-1-0" x="64.585448" y="314.051009"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-46" x="74.535347" y="314.051009"/>
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-6" x="81.99674" y="314.051009"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-46" x="74.534959" y="314.051009"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-6" x="81.996352" y="314.051009"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-7" x="86.967937" y="314.051009"/>
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-8" x="91.942198" y="314.051009"/>
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-9" x="94.706077" y="314.051009"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-7" x="86.967549" y="314.051009"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-8" x="91.941811" y="314.051009"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-9" x="94.705689" y="314.051009"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-5" x="99.954021" y="314.051009"/>
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-10" x="105.480579" y="314.051009"/>
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-4" x="108.520006" y="314.051009"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-5" x="99.953633" y="314.051009"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-10" x="105.480191" y="314.051009"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-4" x="108.519619" y="314.051009"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-3" x="116.265438" y="314.051009"/>
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-4" x="120.189019" y="314.051009"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-3" x="116.26505" y="314.051009"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-4" x="120.188631" y="314.051009"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-3-9" x="127.923414" y="314.051009"/>
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-3-6" x="133.644055" y="314.051009"/>
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-3-14" x="139.999657" y="314.051009"/>
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-3-9" x="144.711548" y="314.051009"/>
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-3-1" x="150.432188" y="314.051009"/>
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-3-3" x="159.96619" y="314.051009"/>
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-3-11" x="166.321792" y="314.051009"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-3-9" x="127.924112" y="314.051009"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-3-6" x="133.644753" y="314.051009"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-3-14" x="140.000355" y="314.051009"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-3-9" x="144.712246" y="314.051009"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-3-1" x="150.432886" y="314.051009"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-3-3" x="159.966888" y="314.051009"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-3-11" x="166.32249" y="314.051009"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-3-8" x="175.376653" y="314.051009"/>
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-3-17" x="179.826174" y="314.051009"/>
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-3-16" x="185.069995" y="314.051009"/>
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-3-28" x="191.425596" y="314.051009"/>
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-3-9" x="194.603996" y="314.051009"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-3-8" x="175.377351" y="314.051009"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-3-17" x="179.826872" y="314.051009"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-3-16" x="185.070693" y="314.051009"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-3-28" x="191.426294" y="314.051009"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-3-9" x="194.604694" y="314.051009"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-21" x="200.323358" y="314.051009"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-21" x="200.325335" y="314.051009"/>
 </g>
 <g fill="rgb(16.471863%, 42.74292%, 67.059326%)" fill-opacity="1">
 <use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-8-17" x="56.624131" y="341.296871"/>
@@ -2158,13 +2160,13 @@
 <use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-12-2" x="236.088064" y="377.456892"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-13-0" x="243.756533" y="377.456892"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-13-0" x="243.761072" y="377.456892"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-12-8" x="256.028607" y="377.456892"/>
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-12-9" x="261.140329" y="377.456892"/>
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-12-0" x="265.741597" y="377.456892"/>
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-12-2" x="269.341131" y="377.456892"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-12-8" x="256.028327" y="377.456892"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-12-9" x="261.140048" y="377.456892"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-12-0" x="265.741317" y="377.456892"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-12-2" x="269.340851" y="377.456892"/>
 </g>
 <path fill-rule="nonzero" fill="rgb(70.001221%, 90.351868%, 98.118591%)" fill-opacity="1" stroke-width="0.79701" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M 228.459617 14.174866 L 168.398376 14.174866 C 166.196482 14.174866 164.413066 12.387538 164.413066 10.189556 L 164.413066 -10.186759 C 164.413066 -12.388653 166.196482 -14.172069 168.398376 -14.172069 L 228.459617 -14.172069 C 230.661511 -14.172069 232.444927 -12.388653 232.444927 -10.186759 L 232.444927 10.189556 C 232.444927 12.387538 230.661511 14.174866 228.459617 14.174866 Z M 228.459617 14.174866 " transform="matrix(0.998785, 0, 0, -0.998785, 148.63822, 375.243584)"/>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
@@ -2222,302 +2224,306 @@
 <use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-1-0" x="64.585448" y="423.345081"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-47" x="74.535347" y="423.345081"/>
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-18" x="80.061905" y="423.345081"/>
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-45" x="83.930376" y="423.345081"/>
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-35" x="88.352341" y="423.345081"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-47" x="74.534959" y="423.345081"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-18" x="80.061517" y="423.345081"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-45" x="83.929988" y="423.345081"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-35" x="88.351954" y="423.345081"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-4" x="94.157514" y="423.345081"/>
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-16" x="98.579479" y="423.345081"/>
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-19" x="104.106037" y="423.345081"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-4" x="94.157126" y="423.345081"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-16" x="98.579091" y="423.345081"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-19" x="104.105649" y="423.345081"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-6" x="110.183431" y="423.345081"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-6" x="110.183043" y="423.345081"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-12" x="118.746758" y="423.345081"/>
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-4" x="122.642784" y="423.345081"/>
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-29" x="127.064749" y="423.345081"/>
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-13" x="132.039011" y="423.345081"/>
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-18" x="137.288822" y="423.345081"/>
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-7" x="141.157293" y="423.345081"/>
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-12" x="146.131555" y="423.345081"/>
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-5" x="150.027581" y="423.345081"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-12" x="118.74637" y="423.345081"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-4" x="122.642396" y="423.345081"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-29" x="127.064361" y="423.345081"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-13" x="132.038623" y="423.345081"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-18" x="137.288434" y="423.345081"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-7" x="141.156905" y="423.345081"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-12" x="146.131167" y="423.345081"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-5" x="150.027193" y="423.345081"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-3" x="158.877605" y="423.345081"/>
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-4" x="162.801186" y="423.345081"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-3" x="158.877217" y="423.345081"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-4" x="162.800798" y="423.345081"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-12" x="170.536667" y="423.345081"/>
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-4" x="174.432693" y="423.345081"/>
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-20" x="178.854658" y="423.345081"/>
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-5" x="183.82892" y="423.345081"/>
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-8" x="189.355478" y="423.345081"/>
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-5" x="192.119356" y="423.345081"/>
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-10" x="197.645915" y="423.345081"/>
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-4" x="200.685342" y="423.345081"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-12" x="170.536279" y="423.345081"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-4" x="174.432305" y="423.345081"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-20" x="178.85427" y="423.345081"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-5" x="183.828532" y="423.345081"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-8" x="189.35509" y="423.345081"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-5" x="192.118968" y="423.345081"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-10" x="197.645527" y="423.345081"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-4" x="200.684954" y="423.345081"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-3-26" x="208.419511" y="423.345081"/>
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-3-18" x="213.131402" y="423.345081"/>
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-3-13" x="216.309802" y="423.345081"/>
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-3-29" x="222.665404" y="423.345081"/>
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-3-5" x="225.843804" y="423.345081"/>
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-3-18" x="230.928286" y="423.345081"/>
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-3-1" x="234.106686" y="423.345081"/>
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-3-29" x="243.640687" y="423.345081"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-3-26" x="208.420435" y="423.345081"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-3-18" x="213.132326" y="423.345081"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-3-13" x="216.310726" y="423.345081"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-3-29" x="222.666328" y="423.345081"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-3-5" x="225.844728" y="423.345081"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-3-18" x="230.929209" y="423.345081"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-3-1" x="234.107609" y="423.345081"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-3-29" x="243.641611" y="423.345081"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-3-8" x="250.630128" y="423.345081"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-3-8" x="250.631052" y="423.345081"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-3-30" x="254.761232" y="423.345081"/>
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-3-31" x="260.799354" y="423.345081"/>
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-3-17" x="265.883835" y="423.345081"/>
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-3-1" x="271.127656" y="423.345081"/>
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-3-29" x="280.661658" y="423.345081"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-3-30" x="254.762156" y="423.345081"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-3-31" x="260.800277" y="423.345081"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-3-17" x="265.884759" y="423.345081"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-3-1" x="271.12858" y="423.345081"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-3-29" x="280.662581" y="423.345081"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-31" x="287.15475" y="423.345081"/>
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-27" x="291.023221" y="423.345081"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-31" x="287.154497" y="423.345081"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-27" x="291.022968" y="423.345081"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-11" x="298.758702" y="423.345081"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-11" x="298.758449" y="423.345081"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-48" x="304.563874" y="423.345081"/>
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-12" x="309.538136" y="423.345081"/>
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-5" x="313.434162" y="423.345081"/>
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-49" x="318.96072" y="423.345081"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-48" x="304.563621" y="423.345081"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-12" x="309.537883" y="423.345081"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-5" x="313.433909" y="423.345081"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-49" x="318.960467" y="423.345081"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-13" x="325.038114" y="423.345081"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-13" x="325.037861" y="423.345081"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-29" x="329.740648" y="423.345081"/>
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-37" x="334.71491" y="423.345081"/>
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-15" x="340.241468" y="423.345081"/>
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-2" x="348.531904" y="423.345081"/>
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-29" x="351.295782" y="423.345081"/>
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-33" x="356.270044" y="423.345081"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-29" x="329.740395" y="423.345081"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-37" x="334.714657" y="423.345081"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-15" x="340.241215" y="423.345081"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-2" x="348.531651" y="423.345081"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-29" x="351.295529" y="423.345081"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-33" x="356.269791" y="423.345081"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-42" x="363.452031" y="423.345081"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-42" x="363.451778" y="423.345081"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-18" x="371.739808" y="423.345081"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-18" x="371.739555" y="423.345081"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-23" x="375.329665" y="423.345081"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-23" x="375.329412" y="423.345081"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-35" x="383.902943" y="423.345081"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-35" x="383.90269" y="423.345081"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-7" x="389.708115" y="423.345081"/>
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-25" x="394.682377" y="423.345081"/>
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-8" x="400.208935" y="423.345081"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-7" x="389.707862" y="423.345081"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-25" x="394.682123" y="423.345081"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-8" x="400.208682" y="423.345081"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-24" x="402.97256" y="423.345081"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-24" x="402.962862" y="423.345081"/>
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-5" x="407.384828" y="423.345081"/>
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-10" x="412.911386" y="423.345081"/>
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-19" x="415.950813" y="423.345081"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-5" x="407.384575" y="423.345081"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-10" x="412.911133" y="423.345081"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-16" x="422.038158" y="423.345081"/>
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-4" x="427.564716" y="423.345081"/>
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-5" x="431.986681" y="423.345081"/>
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-18" x="437.513239" y="423.345081"/>
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-12" x="441.38171" y="423.345081"/>
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-7" x="445.277736" y="423.345081"/>
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-16" x="450.251998" y="423.345081"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-19" x="415.960511" y="423.345081"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-23" x="455.499942" y="423.345081"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-16" x="422.037905" y="423.345081"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-4" x="427.564463" y="423.345081"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-5" x="431.986428" y="423.345081"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-18" x="437.512986" y="423.345081"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-12" x="441.381457" y="423.345081"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-7" x="445.277483" y="423.345081"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-16" x="450.251745" y="423.345081"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-21" x="459.923862" y="423.345081"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-23" x="455.499689" y="423.345081"/>
+</g>
+<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-21" x="459.923609" y="423.345081"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
 <use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-1-0" x="64.585448" y="435.285558"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-50" x="74.535347" y="435.285558"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-50" x="74.534959" y="435.285558"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-4" x="80.894101" y="435.285558"/>
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-35" x="85.316066" y="435.285558"/>
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-8" x="90.842625" y="435.285558"/>
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-7" x="93.606503" y="435.285558"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-4" x="80.893713" y="435.285558"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-35" x="85.315679" y="435.285558"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-8" x="90.842237" y="435.285558"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-7" x="93.606115" y="435.285558"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-7" x="101.89428" y="435.285558"/>
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-25" x="106.868542" y="435.285558"/>
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-1" x="112.3951" y="435.285558"/>
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-19" x="116.291126" y="435.285558"/>
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-6" x="119.055004" y="435.285558"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-7" x="101.893893" y="435.285558"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-25" x="106.868154" y="435.285558"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-1" x="112.394713" y="435.285558"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-19" x="116.290738" y="435.285558"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-6" x="119.054617" y="435.285558"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-26" x="123.747587" y="435.285558"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-26" x="123.7472" y="435.285558"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-6" x="132.045316" y="435.285558"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-6" x="132.044928" y="435.285558"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-7" x="137.016513" y="435.285558"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-7" x="137.016125" y="435.285558"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-37" x="142.269388" y="435.285558"/>
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-5" x="147.795947" y="435.285558"/>
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-49" x="153.322505" y="435.285558"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-37" x="142.269001" y="435.285558"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-5" x="147.795559" y="435.285558"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-49" x="153.322117" y="435.285558"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-27" x="159.399899" y="435.285558"/>
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-4" x="163.821864" y="435.285558"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-27" x="159.399511" y="435.285558"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-4" x="163.821476" y="435.285558"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-13" x="171.557345" y="435.285558"/>
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-18" x="176.807156" y="435.285558"/>
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-4" x="180.675627" y="435.285558"/>
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-12" x="185.097593" y="435.285558"/>
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-14" x="188.993618" y="435.285558"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-13" x="171.556957" y="435.285558"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-18" x="176.806768" y="435.285558"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-4" x="180.675239" y="435.285558"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-12" x="185.097205" y="435.285558"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-14" x="188.993231" y="435.285558"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-6" x="196.7291" y="435.285558"/>
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-27" x="201.978911" y="435.285558"/>
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-16" x="206.400876" y="435.285558"/>
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-2" x="211.927434" y="435.285558"/>
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-13" x="214.691312" y="435.285558"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-6" x="196.728712" y="435.285558"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-27" x="201.978523" y="435.285558"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-16" x="206.400488" y="435.285558"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-2" x="211.927046" y="435.285558"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-13" x="214.690924" y="435.285558"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-26" x="219.393846" y="435.285558"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-26" x="219.393458" y="435.285558"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-35" x="227.681623" y="435.285558"/>
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-26" x="233.208182" y="435.285558"/>
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-12" x="238.182443" y="435.285558"/>
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-29" x="242.078469" y="435.285558"/>
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-21" x="247.052731" y="435.285558"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-35" x="227.681236" y="435.285558"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-26" x="233.207794" y="435.285558"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-12" x="238.182056" y="435.285558"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-29" x="242.078081" y="435.285558"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-21" x="247.052343" y="435.285558"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-50" x="253.130125" y="435.285558"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-50" x="253.129737" y="435.285558"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-29" x="259.488879" y="435.285558"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-29" x="259.488491" y="435.285558"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-12" x="267.776657" y="435.285558"/>
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-7" x="271.672683" y="435.285558"/>
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-27" x="276.646944" y="435.285558"/>
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-18" x="281.06891" y="435.285558"/>
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-26" x="284.937381" y="435.285558"/>
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-51" x="289.911643" y="435.285558"/>
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-19" x="294.333608" y="435.285558"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-12" x="267.776269" y="435.285558"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-7" x="271.672295" y="435.285558"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-27" x="276.646557" y="435.285558"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-18" x="281.068522" y="435.285558"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-26" x="284.936993" y="435.285558"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-51" x="289.911255" y="435.285558"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-19" x="294.33322" y="435.285558"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-18" x="300.411002" y="435.285558"/>
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-5" x="304.279473" y="435.285558"/>
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-12" x="309.806031" y="435.285558"/>
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-11" x="313.702057" y="435.285558"/>
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-19" x="319.228615" y="435.285558"/>
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-16" x="321.992493" y="435.285558"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-18" x="300.410614" y="435.285558"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-5" x="304.279085" y="435.285558"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-12" x="309.805643" y="435.285558"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-11" x="313.701669" y="435.285558"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-19" x="319.228227" y="435.285558"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-16" x="321.992105" y="435.285558"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-5" x="327.240437" y="435.285558"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-5" x="327.24005" y="435.285558"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-29" x="336.090462" y="435.285558"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-29" x="336.090074" y="435.285558"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-20" x="344.378239" y="435.285558"/>
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-4" x="349.352501" y="435.285558"/>
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-16" x="353.774467" y="435.285558"/>
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-4" x="359.301025" y="435.285558"/>
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-12" x="363.72299" y="435.285558"/>
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-26" x="367.619016" y="435.285558"/>
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-18" x="372.593278" y="435.285558"/>
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-7" x="376.461749" y="435.285558"/>
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-12" x="381.436011" y="435.285558"/>
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-21" x="385.332037" y="435.285558"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-20" x="344.377852" y="435.285558"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-4" x="349.352113" y="435.285558"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-16" x="353.774079" y="435.285558"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-4" x="359.300637" y="435.285558"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-12" x="363.722602" y="435.285558"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-26" x="367.618628" y="435.285558"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-18" x="372.59289" y="435.285558"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-7" x="376.461361" y="435.285558"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-12" x="381.435623" y="435.285558"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-21" x="385.331649" y="435.285558"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
 <use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-1-0" x="64.585448" y="447.226036"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-52" x="74.535347" y="447.226036"/>
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-53" x="81.719992" y="447.226036"/>
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-30" x="89.042412" y="447.226036"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-52" x="74.534959" y="447.226036"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-53" x="81.719605" y="447.226036"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-30" x="89.042025" y="447.226036"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-3-32" x="95.122308" y="447.226036"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-3-32" x="95.119419" y="447.226036"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-3-17" x="102.12564" y="447.226036"/>
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-3-1" x="107.36946" y="447.226036"/>
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-3-17" x="116.903462" y="447.226036"/>
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-3-28" x="122.147283" y="447.226036"/>
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-3-18" x="125.325683" y="447.226036"/>
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-3-3" x="128.504083" y="447.226036"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-3-17" x="102.12275" y="447.226036"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-3-1" x="107.366571" y="447.226036"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-3-17" x="116.900573" y="447.226036"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-3-28" x="122.144393" y="447.226036"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-3-18" x="125.322793" y="447.226036"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-3-3" x="128.501193" y="447.226036"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-31" x="138.174946" y="447.226036"/>
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-39" x="142.043417" y="447.226036"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-31" x="138.170311" y="447.226036"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-6-1" x="147.01819" y="447.226036"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-39" x="142.048732" y="447.226036"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-54" x="154.757777" y="447.226036"/>
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-55" x="159.732039" y="447.226036"/>
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-55" x="164.706301" y="447.226036"/>
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-55" x="169.680562" y="447.226036"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-6-1" x="147.022994" y="447.226036"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-56" x="177.96834" y="447.226036"/>
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-57" x="187.08782" y="447.226036"/>
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-33" x="197.311893" y="447.226036"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-54" x="154.752541" y="447.226036"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-55" x="159.726803" y="447.226036"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-55" x="164.701064" y="447.226036"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-55" x="169.675326" y="447.226036"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-29" x="204.493879" y="447.226036"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-56" x="177.973054" y="447.226036"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-57" x="187.092534" y="447.226036"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-33" x="197.316607" y="447.226036"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-3-33" x="212.788198" y="447.226036"/>
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-3-21" x="221.561444" y="447.226036"/>
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-3-27" x="227.917046" y="447.226036"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-29" x="204.498594" y="447.226036"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-3-9" x="233.636752" y="447.226036"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-3-33" x="212.786371" y="447.226036"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-3-21" x="221.559618" y="447.226036"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-3-27" x="227.91522" y="447.226036"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-3-10" x="239.038976" y="447.226036"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-3-9" x="233.634925" y="447.226036"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-3-7" x="244.440266" y="447.226036"/>
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-3-3" x="250.001567" y="447.226036"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-3-10" x="239.03715" y="447.226036"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-3-30" x="256.038753" y="447.226036"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-3-7" x="244.438439" y="447.226036"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-3-3" x="249.99974" y="447.226036"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-31" x="265.554022" y="447.226036"/>
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-58" x="269.422493" y="447.226036"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-3-30" x="256.036926" y="447.226036"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-6-1" x="274.397266" y="447.226036"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-31" x="265.557722" y="447.226036"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-58" x="269.426193" y="447.226036"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-59" x="282.136853" y="447.226036"/>
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-54" x="287.111115" y="447.226036"/>
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-55" x="292.085377" y="447.226036"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-6-1" x="274.400455" y="447.226036"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-56" x="300.373154" y="447.226036"/>
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-57" x="309.492634" y="447.226036"/>
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-33" x="319.716707" y="447.226036"/>
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-21" x="323.585178" y="447.226036"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-59" x="282.139952" y="447.226036"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-54" x="287.114214" y="447.226036"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-55" x="292.088475" y="447.226036"/>
+</g>
+<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-56" x="300.376253" y="447.226036"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-57" x="309.495733" y="447.226036"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-33" x="319.719806" y="447.226036"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-21" x="323.588277" y="447.226036"/>
 </g>
 <g fill="rgb(16.471863%, 42.74292%, 67.059326%)" fill-opacity="1">
 <use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-8-17" x="56.624131" y="476.647253"/>
@@ -2586,356 +2592,346 @@
 <use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-1-0" x="64.585448" y="588.688983"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-60" x="74.535347" y="588.688983"/>
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-35" x="80.061905" y="588.688983"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-60" x="74.534959" y="588.688983"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-35" x="80.061517" y="588.688983"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-7" x="85.867077" y="588.688983"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-7" x="85.866689" y="588.688983"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-10" x="91.388616" y="588.688983"/>
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-4" x="94.428044" y="588.688983"/>
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-16" x="98.850009" y="588.688983"/>
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-19" x="104.376567" y="588.688983"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-10" x="91.388229" y="588.688983"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-4" x="94.427656" y="588.688983"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-16" x="98.849621" y="588.688983"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-19" x="104.37618" y="588.688983"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-15" x="110.453961" y="588.688983"/>
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-29" x="118.744398" y="588.688983"/>
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-8" x="123.718659" y="588.688983"/>
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-36" x="126.482538" y="588.688983"/>
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-24" x="131.732349" y="588.688983"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-15" x="110.463524" y="588.688983"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-25" x="135.88565" y="588.688983"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-29" x="118.74401" y="588.688983"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-8" x="123.718272" y="588.688983"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-36" x="126.48215" y="588.688983"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-24" x="131.731961" y="588.688983"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-10" x="144.725724" y="588.688983"/>
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-29" x="147.765152" y="588.688983"/>
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-37" x="152.739414" y="588.688983"/>
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-4" x="158.265972" y="588.688983"/>
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-12" x="162.687937" y="588.688983"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-25" x="135.885263" y="588.688983"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-31" x="169.897479" y="588.688983"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-10" x="144.725337" y="588.688983"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-29" x="147.764764" y="588.688983"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-37" x="152.739026" y="588.688983"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-4" x="158.265584" y="588.688983"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-12" x="162.687549" y="588.688983"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-3-13" x="173.767656" y="588.688983"/>
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-3-17" x="180.123258" y="588.688983"/>
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-3-21" x="185.367079" y="588.688983"/>
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-3-8" x="191.722681" y="588.688983"/>
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-3-17" x="196.172201" y="588.688983"/>
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-3-14" x="201.416022" y="588.688983"/>
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-3-29" x="206.127913" y="588.688983"/>
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-3-21" x="209.306313" y="588.688983"/>
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-3-1" x="215.661915" y="588.688983"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-31" x="169.897091" y="588.688983"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-41" x="228.510076" y="588.688983"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-3-13" x="173.765562" y="588.688983"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-3-17" x="180.121164" y="588.688983"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-3-21" x="185.364985" y="588.688983"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-3-8" x="191.720586" y="588.688983"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-3-17" x="196.170107" y="588.688983"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-3-14" x="201.413927" y="588.688983"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-3-29" x="206.125819" y="588.688983"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-3-21" x="209.304218" y="588.688983"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-3-1" x="215.65982" y="588.688983"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-3-8" x="239.562634" y="588.688983"/>
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-3-14" x="244.012154" y="588.688983"/>
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-3-29" x="248.724045" y="588.688983"/>
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-3-8" x="251.902445" y="588.688983"/>
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-3-29" x="256.351965" y="588.688983"/>
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-3-21" x="259.530365" y="588.688983"/>
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-3-1" x="265.885967" y="588.688983"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-41" x="228.507338" y="588.688983"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-42" x="278.733992" y="588.688983"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-3-8" x="239.567746" y="588.688983"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-18" x="287.021769" y="588.688983"/>
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-45" x="290.89024" y="588.688983"/>
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-17" x="295.312206" y="588.688983"/>
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-13" x="299.734171" y="588.688983"/>
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-36" x="304.983982" y="588.688983"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-3-14" x="244.007316" y="588.688983"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-3-29" x="248.719207" y="588.688983"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-3-8" x="251.897607" y="588.688983"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-3-29" x="256.347127" y="588.688983"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-3-21" x="259.525527" y="588.688983"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-3-1" x="265.881129" y="588.688983"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-6" x="313.547309" y="588.688983"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-42" x="278.738597" y="588.688983"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-7" x="318.528456" y="588.688983"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-18" x="287.026375" y="588.688983"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-45" x="290.894845" y="588.688983"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-17" x="295.316811" y="588.688983"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-13" x="299.738776" y="588.688983"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-36" x="304.988587" y="588.688983"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-37" x="323.781332" y="588.688983"/>
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-19" x="329.30789" y="588.688983"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-6" x="313.551914" y="588.688983"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-13" x="332.061818" y="588.688983"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-7" x="318.523111" y="588.688983"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-33" x="337.321579" y="588.688983"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-37" x="323.775987" y="588.688983"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-19" x="329.302545" y="588.688983"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-13" x="332.066423" y="588.688983"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-33" x="337.316234" y="588.688983"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-16" x="344.503566" y="588.688983"/>
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-29" x="350.030124" y="588.688983"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-16" x="344.498221" y="588.688983"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-29" x="350.024779" y="588.688983"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-25" x="358.317902" y="588.688983"/>
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-4" x="363.84446" y="588.688983"/>
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-8" x="368.266426" y="588.688983"/>
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-2" x="371.030304" y="588.688983"/>
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-5" x="373.794182" y="588.688983"/>
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-15" x="379.32074" y="588.688983"/>
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-21" x="387.611176" y="588.688983"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-25" x="358.322507" y="588.688983"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-4" x="363.849065" y="588.688983"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-8" x="368.271031" y="588.688983"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-2" x="371.034909" y="588.688983"/>
+</g>
+<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-5" x="373.788836" y="588.688983"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-15" x="379.315395" y="588.688983"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-21" x="387.605831" y="588.688983"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
 <use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-1-0" x="64.585448" y="600.62946"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-0" x="74.535347" y="600.62946"/>
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-12" x="81.305471" y="600.62946"/>
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-7" x="85.201496" y="600.62946"/>
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-11" x="90.175758" y="600.62946"/>
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-19" x="95.702316" y="600.62946"/>
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-25" x="98.466195" y="600.62946"/>
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-26" x="103.992753" y="600.62946"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-0" x="74.534959" y="600.62946"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-12" x="81.305083" y="600.62946"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-7" x="85.201109" y="600.62946"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-11" x="90.17537" y="600.62946"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-19" x="95.701929" y="600.62946"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-25" x="98.465807" y="600.62946"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-26" x="103.992365" y="600.62946"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-6" x="112.28053" y="600.62946"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-6" x="112.280143" y="600.62946"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-4" x="117.251727" y="600.62946"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-4" x="117.26129" y="600.62946"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-3-34" x="124.993977" y="600.62946"/>
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-3-28" x="131.349579" y="600.62946"/>
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-3-21" x="134.527979" y="600.62946"/>
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-3-3" x="140.883581" y="600.62946"/>
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-3-5" x="147.239182" y="600.62946"/>
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-3-29" x="152.323664" y="600.62946"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-3-34" x="124.996771" y="600.62946"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-3-28" x="131.352373" y="600.62946"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-3-21" x="134.530773" y="600.62946"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-3-3" x="140.886375" y="600.62946"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-3-5" x="147.241977" y="600.62946"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-3-29" x="152.326458" y="600.62946"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-3-7" x="159.313105" y="600.62946"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-3-7" x="159.315899" y="600.62946"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-3-6" x="168.685447" y="600.62946"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-3-6" x="168.688241" y="600.62946"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-3-10" x="174.732583" y="600.62946"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-3-10" x="174.725427" y="600.62946"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-3-2" x="180.452288" y="600.62946"/>
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-3-0" x="185.696109" y="600.62946"/>
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-3-13" x="190.780591" y="600.62946"/>
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-3-4" x="197.136192" y="600.62946"/>
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-3-5" x="202.697494" y="600.62946"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-3-2" x="180.445132" y="600.62946"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-3-0" x="185.688953" y="600.62946"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-3-13" x="190.773434" y="600.62946"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-3-4" x="197.129036" y="600.62946"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-3-5" x="202.690338" y="600.62946"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-3-6" x="207.463559" y="600.62946"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-3-6" x="207.456403" y="600.62946"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-35" x="217.131915" y="600.62946"/>
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-1" x="222.658473" y="600.62946"/>
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-2" x="226.554499" y="600.62946"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-35" x="217.135471" y="600.62946"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-1" x="222.662029" y="600.62946"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-2" x="226.558055" y="600.62946"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-18" x="232.631893" y="600.62946"/>
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-4" x="236.500364" y="600.62946"/>
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-35" x="240.922329" y="600.62946"/>
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-8" x="246.448887" y="600.62946"/>
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-7" x="249.212766" y="600.62946"/>
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-18" x="254.187027" y="600.62946"/>
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-26" x="258.055498" y="600.62946"/>
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-24" x="263.02976" y="600.62946"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-18" x="232.635449" y="600.62946"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-4" x="236.50392" y="600.62946"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-35" x="240.925885" y="600.62946"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-8" x="246.452444" y="600.62946"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-7" x="249.216322" y="600.62946"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-18" x="254.190584" y="600.62946"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-26" x="258.059055" y="600.62946"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-24" x="263.033316" y="600.62946"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-25" x="267.173112" y="600.62946"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-25" x="267.176668" y="600.62946"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-11-9" x="276.018295" y="600.62946"/>
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-11-10" x="284.154184" y="600.62946"/>
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-11-11" x="287.204394" y="600.62946"/>
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-11-10" x="289.746634" y="600.62946"/>
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-11-1" x="292.796844" y="600.62946"/>
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-11-0" x="297.881326" y="600.62946"/>
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-11-12" x="303.473776" y="600.62946"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-11-9" x="276.016742" y="600.62946"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-11-10" x="284.152631" y="600.62946"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-11-11" x="287.202841" y="600.62946"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-11-10" x="289.745081" y="600.62946"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-11-1" x="292.795291" y="600.62946"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-11-0" x="297.879773" y="600.62946"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-11-12" x="303.472223" y="600.62946"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-11-13" x="312.37452" y="600.62946"/>
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-11-6" x="316.441866" y="600.62946"/>
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-11-5" x="319.747258" y="600.62946"/>
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-11-14" x="325.085724" y="600.62946"/>
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-11-15" x="330.170205" y="600.62946"/>
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-11-12" x="335.762656" y="600.62946"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-11-13" x="312.372967" y="600.62946"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-11-6" x="316.440313" y="600.62946"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-11-5" x="319.745705" y="600.62946"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-11-14" x="325.084171" y="600.62946"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-11-15" x="330.168652" y="600.62946"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-11-12" x="335.761103" y="600.62946"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-21" x="341.101138" y="600.62946"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-21" x="341.099569" y="600.62946"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
 <use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-1-0" x="64.585448" y="612.569938"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-46" x="74.535347" y="612.569938"/>
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-6" x="81.99674" y="612.569938"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-46" x="74.534959" y="612.569938"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-6" x="81.996352" y="612.569938"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-7" x="86.967937" y="612.569938"/>
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-8" x="91.942198" y="612.569938"/>
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-9" x="94.706077" y="612.569938"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-7" x="86.967549" y="612.569938"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-8" x="91.941811" y="612.569938"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-9" x="94.705689" y="612.569938"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-5" x="99.954021" y="612.569938"/>
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-10" x="105.480579" y="612.569938"/>
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-4" x="108.520006" y="612.569938"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-5" x="99.953633" y="612.569938"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-10" x="105.480191" y="612.569938"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-4" x="108.519619" y="612.569938"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-10" x="116.265438" y="612.569938"/>
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-4" x="119.304865" y="612.569938"/>
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-40" x="123.726831" y="612.569938"/>
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-18" x="127.650412" y="612.569938"/>
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-45" x="131.518882" y="612.569938"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-10" x="116.26505" y="612.569938"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-4" x="119.304478" y="612.569938"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-40" x="123.726443" y="612.569938"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-18" x="127.650024" y="612.569938"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-45" x="131.518495" y="612.569938"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-6" x="139.254364" y="612.569938"/>
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-19" x="144.504175" y="612.569938"/>
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-24" x="147.268053" y="612.569938"/>
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-4" x="151.690018" y="612.569938"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-6" x="139.253976" y="612.569938"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-19" x="144.503787" y="612.569938"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-24" x="147.267665" y="612.569938"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-4" x="151.68963" y="612.569938"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-4" x="159.425499" y="612.569938"/>
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-16" x="163.847465" y="612.569938"/>
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-4" x="169.374023" y="612.569938"/>
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-12" x="173.795988" y="612.569938"/>
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-20" x="177.692014" y="612.569938"/>
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-2" x="182.666276" y="612.569938"/>
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-4" x="185.430154" y="612.569938"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-4" x="159.425111" y="612.569938"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-16" x="163.847077" y="612.569938"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-4" x="169.373635" y="612.569938"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-12" x="173.7956" y="612.569938"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-20" x="177.691626" y="612.569938"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-2" x="182.665888" y="612.569938"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-4" x="185.429766" y="612.569938"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-16" x="193.165635" y="612.569938"/>
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-4" x="198.692193" y="612.569938"/>
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-17" x="203.114159" y="612.569938"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-16" x="193.165247" y="612.569938"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-4" x="198.691806" y="612.569938"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-17" x="203.113771" y="612.569938"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-40" x="210.84964" y="612.569938"/>
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-18" x="214.773221" y="612.569938"/>
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-45" x="218.641692" y="612.569938"/>
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-35" x="223.063657" y="612.569938"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-40" x="210.849252" y="612.569938"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-18" x="214.772833" y="612.569938"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-45" x="218.641304" y="612.569938"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-35" x="223.063269" y="612.569938"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-4" x="228.868829" y="612.569938"/>
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-16" x="233.290795" y="612.569938"/>
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-19" x="238.817353" y="612.569938"/>
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-21" x="241.581231" y="612.569938"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-4" x="228.868441" y="612.569938"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-16" x="233.290407" y="612.569938"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-19" x="238.816965" y="612.569938"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-21" x="241.580843" y="612.569938"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
 <use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-1-0" x="64.585448" y="624.510415"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-61" x="74.535347" y="624.510415"/>
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-2" x="80.753174" y="624.510415"/>
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-37" x="83.517052" y="624.510415"/>
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-3" x="89.043611" y="624.510415"/>
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-18" x="92.967191" y="624.510415"/>
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-6" x="96.835662" y="624.510415"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-61" x="74.534959" y="624.510415"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-2" x="80.752786" y="624.510415"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-37" x="83.516664" y="624.510415"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-3" x="89.043223" y="624.510415"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-18" x="92.966803" y="624.510415"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-6" x="96.835274" y="624.510415"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-7" x="101.806859" y="624.510415"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-7" x="101.806471" y="624.510415"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-3" x="110.094637" y="624.510415"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-3" x="110.1042" y="624.510415"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-4" x="114.02778" y="624.510415"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-4" x="114.028168" y="624.510415"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-10" x="121.763261" y="624.510415"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-2" x="124.802689" y="624.510415"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-10" x="121.763649" y="624.510415"/>
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-2" x="124.803077" y="624.510415"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-3" x="130.880083" y="624.510415"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-16" x="134.803663" y="624.510415"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-29" x="140.330222" y="624.510415"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-17" x="145.304483" y="624.510415"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-19" x="149.726449" y="624.510415"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-3" x="130.88047" y="624.510415"/>
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-16" x="134.804051" y="624.510415"/>
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-29" x="140.330609" y="624.510415"/>
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-17" x="145.304871" y="624.510415"/>
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-19" x="149.726837" y="624.510415"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-16" x="155.803843" y="624.510415"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-29" x="161.330401" y="624.510415"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-35" x="166.304663" y="624.510415"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-16" x="155.804231" y="624.510415"/>
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-29" x="161.330789" y="624.510415"/>
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-35" x="166.305051" y="624.510415"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-7" x="172.109835" y="624.510415"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-7" x="172.110223" y="624.510415"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-37" x="177.362711" y="624.510415"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-7" x="182.889269" y="624.510415"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-11" x="187.863531" y="624.510415"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-2" x="193.390089" y="624.510415"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-18" x="196.153967" y="624.510415"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-37" x="177.363098" y="624.510415"/>
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-7" x="182.889657" y="624.510415"/>
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-11" x="187.863918" y="624.510415"/>
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-2" x="193.390477" y="624.510415"/>
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-18" x="196.154355" y="624.510415"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-31" x="203.335954" y="624.510415"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-35" x="207.204425" y="624.510415"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-12" x="212.730983" y="624.510415"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-7" x="216.627009" y="624.510415"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-31" x="203.336342" y="624.510415"/>
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-35" x="207.204812" y="624.510415"/>
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-12" x="212.731371" y="624.510415"/>
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-7" x="216.627397" y="624.510415"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-10" x="222.158498" y="624.510415"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-4" x="225.197926" y="624.510415"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-13" x="229.619891" y="624.510415"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-18" x="234.869702" y="624.510415"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-10" x="222.158886" y="624.510415"/>
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-4" x="225.198314" y="624.510415"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-3-35" x="242.051689" y="624.510415"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-3-32" x="246.389791" y="624.510415"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-3-36" x="254.348371" y="624.510415"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-3-37" x="261.864873" y="624.510415"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-13" x="229.610328" y="624.510415"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-6" x="273.758751" y="624.510415"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-18" x="234.87009" y="624.510415"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-4" x="278.729948" y="624.510415"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-3-35" x="242.049609" y="624.510415"/>
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-3-32" x="246.387712" y="624.510415"/>
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-3-36" x="254.346291" y="624.510415"/>
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-3-37" x="261.862793" y="624.510415"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-62" x="286.47538" y="624.510415"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-6" x="273.760041" y="624.510415"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-12" x="292.132914" y="624.510415"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-29" x="296.02894" y="624.510415"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-16" x="301.003202" y="624.510415"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-24" x="306.52976" y="624.510415"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-2" x="310.951726" y="624.510415"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-2" x="313.715604" y="624.510415"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-33" x="316.479482" y="624.510415"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-4" x="278.731238" y="624.510415"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-42" x="323.661468" y="624.510415"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-62" x="286.46672" y="624.510415"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-27" x="331.959197" y="624.510415"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-29" x="336.381162" y="624.510415"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-18" x="341.355424" y="624.510415"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-19" x="345.223895" y="624.510415"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-15" x="347.987773" y="624.510415"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-12" x="292.134205" y="624.510415"/>
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-29" x="296.030231" y="624.510415"/>
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-16" x="301.004492" y="624.510415"/>
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-24" x="306.531051" y="624.510415"/>
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-2" x="310.953016" y="624.510415"/>
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-2" x="313.716894" y="624.510415"/>
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-33" x="316.480772" y="624.510415"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-16" x="359.591725" y="624.510415"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-4" x="365.118283" y="624.510415"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-37" x="369.540249" y="624.510415"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-7" x="375.066807" y="624.510415"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-13" x="380.041069" y="624.510415"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-42" x="323.662759" y="624.510415"/>
-</g>
-<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-27" x="331.960487" y="624.510415"/>
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-29" x="336.382452" y="624.510415"/>
-</g>
-<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-18" x="341.346764" y="624.510415"/>
-</g>
-<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-19" x="345.225185" y="624.510415"/>
-</g>
-<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-15" x="347.979113" y="624.510415"/>
-</g>
-<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-16" x="359.593015" y="624.510415"/>
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-4" x="365.119574" y="624.510415"/>
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-37" x="369.541539" y="624.510415"/>
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-7" x="375.068097" y="624.510415"/>
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-13" x="380.042359" y="624.510415"/>
-</g>
-<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-7" x="385.013556" y="624.510415"/>
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-16" x="389.987818" y="624.510415"/>
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-51" x="395.514376" y="624.510415"/>
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-4" x="399.936341" y="624.510415"/>
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-16" x="404.358307" y="624.510415"/>
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-7" x="409.884865" y="624.510415"/>
-<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-21" x="414.859127" y="624.510415"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-7" x="385.012266" y="624.510415"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-16" x="389.986527" y="624.510415"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-51" x="395.513086" y="624.510415"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-4" x="399.935051" y="624.510415"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-16" x="404.357016" y="624.510415"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-7" x="409.883575" y="624.510415"/>
+<use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-2-21" x="414.857836" y="624.510415"/>
 </g>
 <g fill="rgb(16.471863%, 42.74292%, 67.059326%)" fill-opacity="1">
 <use xlink:href="#mikrosvet--jaderna-energie-p1-glyph-8-26" x="56.624131" y="653.186538"/>

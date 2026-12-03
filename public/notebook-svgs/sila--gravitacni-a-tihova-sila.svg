@@ -682,9 +682,9 @@
 <mask id="sila--gravitacni-a-tihova-sila-p1-mask-34">
 <use xlink:href="#sila--gravitacni-a-tihova-sila-p1-source-4529"/>
 </mask>
-<image id="sila--gravitacni-a-tihova-sila-p1-source-4751" x="0" y="0" width="47" height="58" xlink:href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAC8AAAA6CAAAAAAFV19YAAAAAmJLR0QA/4ePzL8AAAC9SURBVEiJ7ZRBDsUgCEQZ0/tf2b8xEWEQTJOfLmTTVh6DNAAksz6eEBGRJ+VWa6n+f3ns3aoIVPSd3Nfqvfzltdn5nQ3PJ2Phu/kgIc8CuGQuAtNnjmw4uFMprhGa74S2EWre+Srz4YPf/MP9fkiW0eDD2wT8kbW0A97qH/JH1X5vvi6f8JUme6Ov3iut1Epdz/WL/EzANiLRj2/kBZoIXaIB7vanztUJCudbFMC3dJBcEGx1HoHgTJstxPI/C4MkbMc2DqcAAAAASUVORK5CYII="/>
+<image id="sila--gravitacni-a-tihova-sila-p1-source-4713" x="0" y="0" width="47" height="58" xlink:href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAC8AAAA6CAAAAAAFV19YAAAAAmJLR0QA/4ePzL8AAAC9SURBVEiJ7ZRBDsUgCEQZ0/tf2b8xEWEQTJOfLmTTVh6DNAAksz6eEBGRJ+VWa6n+f3ns3aoIVPSd3Nfqvfzltdn5nQ3PJ2Phu/kgIc8CuGQuAtNnjmw4uFMprhGa74S2EWre+Srz4YPf/MP9fkiW0eDD2wT8kbW0A97qH/JH1X5vvi6f8JUme6Ov3iut1Epdz/WL/EzANiLRj2/kBZoIXaIB7vanztUJCudbFMC3dJBcEGx1HoHgTJstxPI/C4MkbMc2DqcAAAAASUVORK5CYII="/>
 <mask id="sila--gravitacni-a-tihova-sila-p1-mask-35">
-<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-source-4751"/>
+<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-source-4713"/>
 </mask>
 <image id="sila--gravitacni-a-tihova-sila-p1-source-4759" x="0" y="0" width="48" height="55" xlink:href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAADAAAAA3CAAAAABvbJbjAAAAAmJLR0QA/4ePzL8AAACeSURBVEiJ7VZbDoAgDHPG+1+5/iiBtQPxkahhP7JutUzIpk3CsD1NxBhDPU4AGgneRw5CZMy0pSzlQA1wkPe1QtWeJ6ivZIEXKoAWFYXug+u/GjlHBn9gqa640DKyqMMpE0t77W2FB5JRZFZZ9MIrWxqEQRiETxOo/d2twP31rELQyUQDJwUE692jgeL/luK5LeeHVQc9UUyAre5OhBWERSNRaTA2VwAAAABJRU5ErkJggg=="/>
 <mask id="sila--gravitacni-a-tihova-sila-p1-mask-36">
@@ -1251,279 +1251,269 @@
 <use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-1-0" x="64.585448" y="98.271449"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-2-0" x="74.535347" y="98.271449"/>
-<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-2-1" x="83.530231" y="98.271449"/>
-<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-2-2" x="88.242122" y="98.271449"/>
+<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-2-0" x="74.534959" y="98.271449"/>
+<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-2-1" x="83.529843" y="98.271449"/>
+<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-2-2" x="88.241734" y="98.271449"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-2-3" x="93.485007" y="98.271449"/>
-<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-2-4" x="99.523129" y="98.271449"/>
-<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-2-5" x="102.701528" y="98.271449"/>
-<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-2-2" x="107.151049" y="98.271449"/>
-<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-2-6" x="112.71235" y="98.271449"/>
-<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-2-7" x="117.796832" y="98.271449"/>
-<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-2-8" x="124.152433" y="98.271449"/>
+<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-2-3" x="93.484619" y="98.271449"/>
+<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-2-4" x="99.522741" y="98.271449"/>
+<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-2-5" x="102.701141" y="98.271449"/>
+<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-2-2" x="107.150661" y="98.271449"/>
+<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-2-6" x="112.711962" y="98.271449"/>
+<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-2-7" x="117.796444" y="98.271449"/>
+<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-2-8" x="124.152046" y="98.271449"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-2-9" x="131.141874" y="98.271449"/>
-<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-2-8" x="135.65489" y="98.271449"/>
-<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-2-10" x="138.83329" y="98.271449"/>
-<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-2-2" x="142.01169" y="98.271449"/>
+<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-2-9" x="131.141486" y="98.271449"/>
+<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-2-8" x="135.654503" y="98.271449"/>
+<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-2-10" x="138.832903" y="98.271449"/>
+<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-2-2" x="142.011303" y="98.271449"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-0" x="150.888483" y="98.271449"/>
+<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-0" x="150.88612" y="98.271449"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-1" x="159.176261" y="98.271449"/>
-<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-2" x="163.099841" y="98.271449"/>
-<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-3" x="165.863719" y="98.271449"/>
-<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-4" x="168.627598" y="98.271449"/>
-<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-5" x="173.601859" y="98.271449"/>
+<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-1" x="159.173897" y="98.271449"/>
+<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-2" x="163.097478" y="98.271449"/>
+<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-3" x="165.861356" y="98.271449"/>
+<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-4" x="168.625234" y="98.271449"/>
+<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-5" x="173.599496" y="98.271449"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-6" x="179.679253" y="98.271449"/>
-<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-7" x="184.929064" y="98.271449"/>
-<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-8" x="188.797535" y="98.271449"/>
-<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-9" x="193.219501" y="98.271449"/>
-<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-10" x="197.115526" y="98.271449"/>
-<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-11" x="202.089788" y="98.271449"/>
+<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-6" x="179.68684" y="98.271449"/>
+<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-7" x="184.936651" y="98.271449"/>
+<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-8" x="188.805122" y="98.271449"/>
+<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-9" x="193.227088" y="98.271449"/>
+<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-10" x="197.123114" y="98.271449"/>
+<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-11" x="202.097375" y="98.271449"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-1" x="210.939813" y="98.271449"/>
-<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-8" x="214.863394" y="98.271449"/>
+<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-1" x="210.937449" y="98.271449"/>
+<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-8" x="214.86103" y="98.271449"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-12" x="222.598875" y="98.271449"/>
-<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-4" x="228.125433" y="98.271449"/>
+<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-12" x="222.596511" y="98.271449"/>
+<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-4" x="228.12307" y="98.271449"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-13" x="232.821081" y="98.271449"/>
-<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-14" x="238.070892" y="98.271449"/>
-<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-15" x="242.492857" y="98.271449"/>
+<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-13" x="232.818717" y="98.271449"/>
+<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-14" x="238.068528" y="98.271449"/>
+<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-15" x="242.490494" y="98.271449"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-16" x="248.024347" y="98.271449"/>
-<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-8" x="251.063774" y="98.271449"/>
-<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-17" x="255.48574" y="98.271449"/>
+<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-16" x="248.021983" y="98.271449"/>
+<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-8" x="251.061411" y="98.271449"/>
+<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-17" x="255.483376" y="98.271449"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-18" x="267.089692" y="98.271449"/>
-<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-19" x="272.61625" y="98.271449"/>
-<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-20" x="276.512276" y="98.271449"/>
-<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-7" x="279.276154" y="98.271449"/>
-<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-4" x="283.144625" y="98.271449"/>
-<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-21" x="288.118887" y="98.271449"/>
+<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-18" x="267.087328" y="98.271449"/>
+<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-19" x="272.613886" y="98.271449"/>
+<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-20" x="276.509912" y="98.271449"/>
+<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-7" x="279.27379" y="98.271449"/>
+<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-4" x="283.142261" y="98.271449"/>
+<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-21" x="288.116523" y="98.271449"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-11" x="293.366831" y="98.271449"/>
-<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-16" x="298.893389" y="98.271449"/>
-<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-2" x="301.932816" y="98.271449"/>
+<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-11" x="293.364467" y="98.271449"/>
+<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-16" x="298.891026" y="98.271449"/>
+<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-2" x="301.930453" y="98.271449"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-13" x="308.01021" y="98.271449"/>
-<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-22" x="313.260021" y="98.271449"/>
-<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-8" x="317.183602" y="98.271449"/>
-<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-23" x="321.605567" y="98.271449"/>
+<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-13" x="308.017797" y="98.271449"/>
+<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-22" x="313.267608" y="98.271449"/>
+<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-8" x="317.191189" y="98.271449"/>
+<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-23" x="321.613155" y="98.271449"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-21" x="325.748919" y="98.271449"/>
+<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-21" x="325.756506" y="98.271449"/>
+<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-12" x="331.283064" y="98.271449"/>
+<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-4" x="336.809622" y="98.271449"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-12" x="331.285428" y="98.271449"/>
-<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-4" x="336.811986" y="98.271449"/>
+<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-7" x="345.0974" y="98.271449"/>
+<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-24" x="348.965871" y="98.271449"/>
+<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-3" x="353.387836" y="98.271449"/>
+<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-8" x="356.151714" y="98.271449"/>
+<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-1" x="360.57368" y="98.271449"/>
+<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-4" x="364.497261" y="98.271449"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-7" x="345.099763" y="98.271449"/>
-<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-24" x="348.968234" y="98.271449"/>
-<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-3" x="353.3902" y="98.271449"/>
-<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-8" x="356.154078" y="98.271449"/>
-<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-1" x="360.576043" y="98.271449"/>
-<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-4" x="364.499624" y="98.271449"/>
+<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-1" x="372.785038" y="98.271449"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-1" x="372.787402" y="98.271449"/>
-</g>
-<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-21" x="380.024498" y="98.271449"/>
-<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-17" x="385.551056" y="98.271449"/>
-<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-10" x="393.841493" y="98.271449"/>
-<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-7" x="398.815754" y="98.271449"/>
-<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-12" x="402.684225" y="98.271449"/>
-<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-10" x="408.210784" y="98.271449"/>
-<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-1" x="413.185045" y="98.271449"/>
-<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-7" x="417.108626" y="98.271449"/>
-<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-2" x="420.977097" y="98.271449"/>
-<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-25" x="423.740975" y="98.271449"/>
+<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-21" x="380.022135" y="98.271449"/>
+<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-17" x="385.548693" y="98.271449"/>
+<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-10" x="393.839129" y="98.271449"/>
+<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-7" x="398.813391" y="98.271449"/>
+<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-12" x="402.681862" y="98.271449"/>
+<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-10" x="408.20842" y="98.271449"/>
+<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-1" x="413.182682" y="98.271449"/>
+<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-7" x="417.106263" y="98.271449"/>
+<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-2" x="420.974734" y="98.271449"/>
+<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-25" x="423.738612" y="98.271449"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
 <use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-1-0" x="64.585448" y="110.211927"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-26" x="74.535347" y="110.211927"/>
-<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-2" x="81.719992" y="110.211927"/>
-<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-17" x="84.483871" y="110.211927"/>
+<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-26" x="74.534959" y="110.211927"/>
+<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-2" x="81.719605" y="110.211927"/>
+<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-17" x="84.483483" y="110.211927"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-13" x="96.087823" y="110.211927"/>
+<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-13" x="96.087435" y="110.211927"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-24" x="101.05902" y="110.211927"/>
-<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-7" x="105.480985" y="110.211927"/>
-<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-22" x="109.349456" y="110.211927"/>
-<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-2" x="113.273037" y="110.211927"/>
+<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-24" x="101.058632" y="110.211927"/>
+<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-7" x="105.480597" y="110.211927"/>
+<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-22" x="109.349068" y="110.211927"/>
+<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-2" x="113.272649" y="110.211927"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-21" x="119.360381" y="110.211927"/>
-<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-17" x="124.886939" y="110.211927"/>
-<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-10" x="133.177376" y="110.211927"/>
-<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-7" x="138.151638" y="110.211927"/>
-<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-12" x="142.020108" y="110.211927"/>
-<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-10" x="147.546667" y="110.211927"/>
-<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-1" x="152.520928" y="110.211927"/>
-<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-7" x="156.444509" y="110.211927"/>
-<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-5" x="160.31298" y="110.211927"/>
+<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-21" x="119.359993" y="110.211927"/>
+<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-17" x="124.886552" y="110.211927"/>
+<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-10" x="133.176988" y="110.211927"/>
+<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-7" x="138.15125" y="110.211927"/>
+<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-12" x="142.019721" y="110.211927"/>
+<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-10" x="147.546279" y="110.211927"/>
+<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-1" x="152.520541" y="110.211927"/>
+<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-7" x="156.444121" y="110.211927"/>
+<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-5" x="160.312592" y="110.211927"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-7" x="166.390374" y="110.211927"/>
-<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-2" x="170.258845" y="110.211927"/>
-<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-17" x="173.022723" y="110.211927"/>
+<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-7" x="166.389986" y="110.211927"/>
+<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-2" x="170.258457" y="110.211927"/>
+<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-17" x="173.022335" y="110.211927"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-13" x="184.626675" y="110.211927"/>
+<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-13" x="184.626287" y="110.211927"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-24" x="189.597872" y="110.211927"/>
-<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-7" x="194.019838" y="110.211927"/>
-<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-22" x="197.888309" y="110.211927"/>
-<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-2" x="201.811889" y="110.211927"/>
+<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-24" x="189.597484" y="110.211927"/>
+<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-7" x="194.01945" y="110.211927"/>
+<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-22" x="197.887921" y="110.211927"/>
+<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-2" x="201.811502" y="110.211927"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-18" x="207.899234" y="110.211927"/>
-<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-19" x="213.425792" y="110.211927"/>
-<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-20" x="217.321818" y="110.211927"/>
-<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-7" x="220.085696" y="110.211927"/>
-<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-4" x="223.954167" y="110.211927"/>
-<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-27" x="228.928429" y="110.211927"/>
-<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-3" x="233.350394" y="110.211927"/>
+<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-18" x="207.898846" y="110.211927"/>
+<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-19" x="213.425404" y="110.211927"/>
+<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-20" x="217.32143" y="110.211927"/>
+<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-7" x="220.085308" y="110.211927"/>
+<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-4" x="223.953779" y="110.211927"/>
+<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-27" x="228.928041" y="110.211927"/>
+<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-3" x="233.350006" y="110.211927"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-20" x="236.104322" y="110.211927"/>
-<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-13" x="238.8682" y="110.211927"/>
+<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-20" x="236.103934" y="110.211927"/>
+<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-13" x="238.867812" y="110.211927"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-10" x="243.849347" y="110.211927"/>
-<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-1" x="248.823609" y="110.211927"/>
-<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-7" x="252.74719" y="110.211927"/>
-<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-25" x="256.615661" y="110.211927"/>
+<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-10" x="243.84896" y="110.211927"/>
+<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-1" x="248.823221" y="110.211927"/>
+<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-7" x="252.746802" y="110.211927"/>
+<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-25" x="256.615273" y="110.211927"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-26" x="262.693055" y="110.211927"/>
-<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-2" x="269.8777" y="110.211927"/>
-<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-17" x="272.641578" y="110.211927"/>
+<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-26" x="262.692667" y="110.211927"/>
+<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-2" x="269.877313" y="110.211927"/>
+<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-17" x="272.641191" y="110.211927"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-13" x="284.245531" y="110.211927"/>
+<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-13" x="284.245143" y="110.211927"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-24" x="289.216728" y="110.211927"/>
-<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-7" x="293.638693" y="110.211927"/>
-<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-22" x="297.507164" y="110.211927"/>
-<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-2" x="301.430745" y="110.211927"/>
+<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-24" x="289.21634" y="110.211927"/>
+<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-7" x="293.638305" y="110.211927"/>
+<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-22" x="297.506776" y="110.211927"/>
+<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-2" x="301.430357" y="110.211927"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-13" x="307.518089" y="110.211927"/>
-<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-14" x="312.7679" y="110.211927"/>
-<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-28" x="317.189865" y="110.211927"/>
-<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-15" x="322.716424" y="110.211927"/>
-<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-3" x="327.690685" y="110.211927"/>
-<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-8" x="330.454564" y="110.211927"/>
-<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-12" x="334.876529" y="110.211927"/>
-<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-10" x="340.403087" y="110.211927"/>
+<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-13" x="307.517701" y="110.211927"/>
+<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-14" x="312.767512" y="110.211927"/>
+<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-28" x="317.189478" y="110.211927"/>
+<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-15" x="322.716036" y="110.211927"/>
+<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-3" x="327.690298" y="110.211927"/>
+<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-8" x="330.454176" y="110.211927"/>
+<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-12" x="334.876141" y="110.211927"/>
+<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-10" x="340.402699" y="110.211927"/>
+<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-1" x="345.376961" y="110.211927"/>
+<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-7" x="349.300542" y="110.211927"/>
+<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-5" x="353.169013" y="110.211927"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-1" x="345.367399" y="110.211927"/>
+<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-7" x="359.246407" y="110.211927"/>
+<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-2" x="363.114878" y="110.211927"/>
+<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-17" x="365.878756" y="110.211927"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-7" x="349.30093" y="110.211927"/>
-<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-5" x="353.169401" y="110.211927"/>
-</g>
-<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-7" x="359.246795" y="110.211927"/>
-<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-2" x="363.115266" y="110.211927"/>
-<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-17" x="365.879144" y="110.211927"/>
-</g>
-<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-17" x="377.483096" y="110.211927"/>
-<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-8" x="385.773532" y="110.211927"/>
-<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-12" x="390.195498" y="110.211927"/>
-<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-22" x="395.722056" y="110.211927"/>
-<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-2" x="399.645637" y="110.211927"/>
-<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-25" x="402.409515" y="110.211927"/>
+<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-17" x="377.482708" y="110.211927"/>
+<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-8" x="385.773144" y="110.211927"/>
+<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-12" x="390.19511" y="110.211927"/>
+<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-22" x="395.721668" y="110.211927"/>
+<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-2" x="399.645249" y="110.211927"/>
+<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-25" x="402.409127" y="110.211927"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
 <use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-1-0" x="64.585448" y="122.152404"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-29" x="74.535347" y="122.152404"/>
+<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-29" x="74.534959" y="122.152404"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-8" x="81.170848" y="122.152404"/>
-<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-3" x="85.592814" y="122.152404"/>
-<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-17" x="88.356692" y="122.152404"/>
+<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-8" x="81.170461" y="122.152404"/>
+<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-3" x="85.592426" y="122.152404"/>
+<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-17" x="88.356304" y="122.152404"/>
+<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-20" x="96.64674" y="122.152404"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-20" x="96.637178" y="122.152404"/>
+<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-13" x="102.724134" y="122.152404"/>
+<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-30" x="107.973945" y="122.152404"/>
+<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-9" x="113.223756" y="122.152404"/>
+<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-4" x="117.119782" y="122.152404"/>
+<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-14" x="122.094044" y="122.152404"/>
+<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-12" x="126.516009" y="122.152404"/>
+<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-15" x="132.042567" y="122.152404"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-13" x="102.724522" y="122.152404"/>
-<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-30" x="107.974333" y="122.152404"/>
-<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-9" x="113.224144" y="122.152404"/>
-<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-4" x="117.12017" y="122.152404"/>
-<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-14" x="122.094432" y="122.152404"/>
-<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-12" x="126.516397" y="122.152404"/>
-<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-15" x="132.042955" y="122.152404"/>
+<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-16" x="140.330345" y="122.152404"/>
+<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-8" x="143.369772" y="122.152404"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-16" x="140.330733" y="122.152404"/>
-<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-8" x="143.37016" y="122.152404"/>
+<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-11" x="151.105254" y="122.152404"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-11" x="151.105641" y="122.152404"/>
+<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-31" x="159.955278" y="122.152404"/>
+<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-8" x="166.034133" y="122.152404"/>
+<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-17" x="170.456098" y="122.152404"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-31" x="159.945715" y="122.152404"/>
+<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-24" x="178.736584" y="122.152404"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-8" x="166.03452" y="122.152404"/>
+<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-32" x="186.482015" y="122.152404"/>
+<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-4" x="190.350486" y="122.152404"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-17" x="170.446535" y="122.152404"/>
-<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-24" x="178.736972" y="122.152404"/>
+<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-28" x="198.638264" y="122.152404"/>
+<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-4" x="204.164822" y="122.152404"/>
+<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-3" x="209.139084" y="122.152404"/>
+<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-22" x="211.902962" y="122.152404"/>
+<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-2" x="215.826543" y="122.152404"/>
+<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-23" x="218.590421" y="122.152404"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-32" x="186.482403" y="122.152404"/>
-<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-4" x="190.350874" y="122.152404"/>
+<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-21" x="222.733772" y="122.152404"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-28" x="198.638652" y="122.152404"/>
-<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-4" x="204.16521" y="122.152404"/>
-<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-3" x="209.139472" y="122.152404"/>
-<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-22" x="211.90335" y="122.152404"/>
-<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-2" x="215.826931" y="122.152404"/>
-<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-23" x="218.590809" y="122.152404"/>
-</g>
-<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-21" x="222.73416" y="122.152404"/>
-</g>
-<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-18" x="231.574234" y="122.152404"/>
-<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-3" x="237.100792" y="122.152404"/>
-<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-4" x="239.864671" y="122.152404"/>
-<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-12" x="244.838932" y="122.152404"/>
-<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-8" x="250.365491" y="122.152404"/>
-<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-7" x="254.787456" y="122.152404"/>
-<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-33" x="258.655927" y="122.152404"/>
-<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-25" x="262.524398" y="122.152404"/>
+<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-18" x="231.573846" y="122.152404"/>
+<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-3" x="237.100405" y="122.152404"/>
+<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-4" x="239.864283" y="122.152404"/>
+<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-12" x="244.838545" y="122.152404"/>
+<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-8" x="250.365103" y="122.152404"/>
+<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-7" x="254.787068" y="122.152404"/>
+<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-33" x="258.655539" y="122.152404"/>
+<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-25" x="262.52401" y="122.152404"/>
 </g>
 <g fill="rgb(16.471863%, 42.74292%, 67.059326%)" fill-opacity="1">
 <use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-4-0" x="56.624131" y="150.825531"/>
@@ -1646,28 +1636,28 @@
 <use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-1-0" x="64.585448" y="367.34519"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-2-16" x="74.535347" y="367.34519"/>
-<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-2-8" x="82.493926" y="367.34519"/>
-<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-2-17" x="85.672326" y="367.34519"/>
-<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-2-18" x="92.027928" y="367.34519"/>
+<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-2-16" x="74.534959" y="367.34519"/>
+<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-2-8" x="82.493538" y="367.34519"/>
+<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-2-17" x="85.671938" y="367.34519"/>
+<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-2-18" x="92.02754" y="367.34519"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-2-3" x="97.430153" y="367.34519"/>
+<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-2-3" x="97.429765" y="367.34519"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-2-19" x="102.831442" y="367.34519"/>
+<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-2-19" x="102.831054" y="367.34519"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-2-9" x="112.203784" y="367.34519"/>
-<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-2-8" x="116.716801" y="367.34519"/>
-<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-2-10" x="119.895201" y="367.34519"/>
-<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-2-2" x="123.0736" y="367.34519"/>
+<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-2-9" x="112.203396" y="367.34519"/>
+<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-2-8" x="116.716413" y="367.34519"/>
+<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-2-10" x="119.894813" y="367.34519"/>
+<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-2-2" x="123.073213" y="367.34519"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-32" x="131.952514" y="367.34519"/>
+<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-32" x="131.94803" y="367.34519"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-6-0" x="135.820809" y="367.34519"/>
+<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-6-0" x="135.816501" y="367.34519"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
 <use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-7-0" x="142.220026" y="368.837376"/>
@@ -1732,156 +1722,150 @@
 <use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-1-0" x="64.585448" y="379.285668"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-34" x="74.535347" y="379.285668"/>
-<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-35" x="81.305471" y="379.285668"/>
-<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-1" x="86.832029" y="379.285668"/>
-<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-10" x="90.75561" y="379.285668"/>
-<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-36" x="95.729871" y="379.285668"/>
-<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-2" x="101.25643" y="379.285668"/>
+<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-34" x="74.534959" y="379.285668"/>
+<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-35" x="81.305083" y="379.285668"/>
+<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-1" x="86.831641" y="379.285668"/>
+<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-10" x="90.755222" y="379.285668"/>
+<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-36" x="95.729484" y="379.285668"/>
+<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-2" x="101.256042" y="379.285668"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-1" x="107.333823" y="379.285668"/>
-<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-13" x="111.257404" y="379.285668"/>
-<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-20" x="116.507215" y="379.285668"/>
-<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-1" x="119.271093" y="379.285668"/>
-<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-3" x="123.194674" y="379.285668"/>
-<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-8" x="125.958552" y="379.285668"/>
+<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-1" x="107.333436" y="379.285668"/>
+<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-13" x="111.257016" y="379.285668"/>
+<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-20" x="116.506827" y="379.285668"/>
+<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-1" x="119.270706" y="379.285668"/>
+<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-3" x="123.194286" y="379.285668"/>
+<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-8" x="125.958164" y="379.285668"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-2-20" x="133.69839" y="379.285668"/>
-<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-2-18" x="140.053992" y="379.285668"/>
-<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-2-10" x="145.774633" y="379.285668"/>
-<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-2-21" x="148.953033" y="379.285668"/>
+<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-2-20" x="133.693646" y="379.285668"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-5" x="155.308108" y="379.285668"/>
+<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-2-18" x="140.059198" y="379.285668"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-28" x="161.385502" y="379.285668"/>
-<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-10" x="166.91206" y="379.285668"/>
+<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-2-10" x="145.769888" y="379.285668"/>
+<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-2-21" x="148.948288" y="379.285668"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-1" x="175.199837" y="379.285668"/>
-<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-7" x="179.123418" y="379.285668"/>
+<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-5" x="155.30389" y="379.285668"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-19" x="183.00184" y="379.285668"/>
-<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-8" x="186.897865" y="379.285668"/>
+<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-28" x="161.391234" y="379.285668"/>
+<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-10" x="166.917793" y="379.285668"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-28" x="191.30988" y="379.285668"/>
+<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-1" x="175.20557" y="379.285668"/>
+<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-7" x="179.129151" y="379.285668"/>
+<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-19" x="182.997622" y="379.285668"/>
+<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-8" x="186.893648" y="379.285668"/>
+<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-28" x="191.315613" y="379.285668"/>
+<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-11" x="196.842171" y="379.285668"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-11" x="196.846389" y="379.285668"/>
-</g>
-<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-31" x="205.686463" y="379.285668"/>
-<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-8" x="211.765318" y="379.285668"/>
-<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-17" x="216.187283" y="379.285668"/>
-<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-24" x="224.477719" y="379.285668"/>
-<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-25" x="228.899685" y="379.285668"/>
+<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-31" x="205.682245" y="379.285668"/>
+<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-8" x="211.7611" y="379.285668"/>
+<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-17" x="216.183065" y="379.285668"/>
+<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-24" x="224.473502" y="379.285668"/>
+<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-25" x="228.895467" y="379.285668"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
 <use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-1-0" x="64.585448" y="391.226145"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-37" x="74.535347" y="391.226145"/>
-<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-17" x="81.99674" y="391.226145"/>
-<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-10" x="90.287176" y="391.226145"/>
-<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-7" x="95.261438" y="391.226145"/>
-<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-12" x="99.129909" y="391.226145"/>
-<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-10" x="104.656467" y="391.226145"/>
-<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-1" x="109.630729" y="391.226145"/>
-<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-7" x="113.55431" y="391.226145"/>
+<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-37" x="74.534959" y="391.226145"/>
+<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-17" x="81.996352" y="391.226145"/>
+<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-10" x="90.286788" y="391.226145"/>
+<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-7" x="95.26105" y="391.226145"/>
+<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-12" x="99.129521" y="391.226145"/>
+<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-10" x="104.656079" y="391.226145"/>
+<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-1" x="109.630341" y="391.226145"/>
+<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-7" x="113.553922" y="391.226145"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-2-7" x="120.738153" y="391.226145"/>
-<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-2-12" x="127.093755" y="391.226145"/>
-<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-2-22" x="132.337576" y="391.226145"/>
-<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-2-19" x="137.422057" y="391.226145"/>
-<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-2-10" x="142.983359" y="391.226145"/>
-<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-2-12" x="146.161759" y="391.226145"/>
-<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-2-23" x="151.405579" y="391.226145"/>
-<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-2-8" x="156.490061" y="391.226145"/>
+<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-2-7" x="120.735908" y="391.226145"/>
+<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-2-12" x="127.09151" y="391.226145"/>
+<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-2-22" x="132.335331" y="391.226145"/>
+<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-2-19" x="137.419813" y="391.226145"/>
+<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-2-10" x="142.981114" y="391.226145"/>
+<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-2-12" x="146.159514" y="391.226145"/>
+<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-2-23" x="151.403335" y="391.226145"/>
+<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-2-8" x="156.487816" y="391.226145"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-12" x="163.251447" y="391.226145"/>
-<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-4" x="168.778005" y="391.226145"/>
+<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-12" x="163.248395" y="391.226145"/>
+<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-4" x="168.774953" y="391.226145"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-17" x="177.065782" y="391.226145"/>
-<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-2" x="185.356219" y="391.226145"/>
-<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-1" x="188.120097" y="391.226145"/>
-<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-7" x="192.043678" y="391.226145"/>
-<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-24" x="195.912149" y="391.226145"/>
-<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-5" x="200.334114" y="391.226145"/>
+<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-17" x="177.072681" y="391.226145"/>
+<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-2" x="185.363118" y="391.226145"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-4" x="206.411508" y="391.226145"/>
-<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-3" x="211.38577" y="391.226145"/>
-<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-8" x="214.149648" y="391.226145"/>
+<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-1" x="188.117045" y="391.226145"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-7" x="221.895079" y="391.226145"/>
-<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-2" x="225.76355" y="391.226145"/>
+<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-7" x="192.050577" y="391.226145"/>
+<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-24" x="195.919048" y="391.226145"/>
+<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-5" x="200.341013" y="391.226145"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-21" x="228.517478" y="391.226145"/>
+<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-4" x="206.418407" y="391.226145"/>
+<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-3" x="211.392669" y="391.226145"/>
+<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-8" x="214.156547" y="391.226145"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-10" x="234.053987" y="391.226145"/>
+<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-7" x="221.892028" y="391.226145"/>
+<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-2" x="225.760499" y="391.226145"/>
+<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-21" x="228.524377" y="391.226145"/>
+<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-10" x="234.050935" y="391.226145"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-13" x="238.749635" y="391.226145"/>
+<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-13" x="238.746583" y="391.226145"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-15" x="243.442218" y="391.226145"/>
+<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-15" x="243.449117" y="391.226145"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-1" x="251.729995" y="391.226145"/>
+<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-1" x="251.736894" y="391.226145"/>
+<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-2" x="255.660475" y="391.226145"/>
+<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-3" x="258.424353" y="391.226145"/>
+<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-4" x="261.188231" y="391.226145"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-2" x="255.663527" y="391.226145"/>
+<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-1" x="269.476009" y="391.226145"/>
+<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-8" x="273.39959" y="391.226145"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-3" x="258.417454" y="391.226145"/>
-<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-4" x="261.181332" y="391.226145"/>
+<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-1" x="281.135071" y="391.226145"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-1" x="269.47906" y="391.226145"/>
-<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-8" x="273.402641" y="391.226145"/>
+<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-17" x="288.372167" y="391.226145"/>
+<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-2" x="296.662604" y="391.226145"/>
+<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-1" x="299.426482" y="391.226145"/>
+<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-7" x="303.350063" y="391.226145"/>
+<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-8" x="307.218534" y="391.226145"/>
+<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-17" x="311.640499" y="391.226145"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-1" x="281.138122" y="391.226145"/>
+<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-7" x="323.254402" y="391.226145"/>
+<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-9" x="327.122873" y="391.226145"/>
+<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-10" x="331.018898" y="391.226145"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-17" x="288.375219" y="391.226145"/>
-<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-2" x="296.665655" y="391.226145"/>
-<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-1" x="299.429533" y="391.226145"/>
-<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-7" x="303.353114" y="391.226145"/>
-<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-8" x="307.221585" y="391.226145"/>
-<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-17" x="311.64355" y="391.226145"/>
+<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-23" x="336.261824" y="391.226145"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-7" x="323.247503" y="391.226145"/>
-<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-9" x="327.115973" y="391.226145"/>
-<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-10" x="331.011999" y="391.226145"/>
+<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-21" x="340.415126" y="391.226145"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-23" x="336.264875" y="391.226145"/>
+<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-11" x="345.66307" y="391.226145"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-21" x="340.408227" y="391.226145"/>
-</g>
-<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-11" x="345.666121" y="391.226145"/>
-</g>
-<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-17" x="354.506195" y="391.226145"/>
-<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-24" x="362.796632" y="391.226145"/>
-<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-12" x="367.218597" y="391.226145"/>
-<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-2" x="372.745155" y="391.226145"/>
-<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-25" x="375.509033" y="391.226145"/>
+<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-17" x="354.503144" y="391.226145"/>
+<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-24" x="362.79358" y="391.226145"/>
+<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-12" x="367.215546" y="391.226145"/>
+<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-2" x="372.742104" y="391.226145"/>
+<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-25" x="375.505982" y="391.226145"/>
 </g>
 <path fill-rule="nonzero" fill="rgb(58.236694%, 71.369934%, 83.529663%)" fill-opacity="1" d="M 56.625 442.171875 L 56.625 418.652344 C 56.625 417.277344 57.738281 416.164062 59.113281 416.164062 L 294.792969 416.164062 C 296.164062 416.164062 297.28125 417.277344 297.28125 418.652344 L 297.28125 442.171875 C 297.28125 443.546875 296.164062 444.660156 294.792969 444.660156 L 59.113281 444.660156 C 57.738281 444.660156 56.625 443.546875 56.625 442.171875 Z M 56.625 442.171875 "/>
 <path fill-rule="nonzero" fill="rgb(98.039246%, 98.039246%, 98.039246%)" fill-opacity="1" d="M 57.121094 442.171875 L 57.121094 418.652344 C 57.121094 417.554688 58.011719 416.664062 59.113281 416.664062 L 294.792969 416.664062 C 295.890625 416.664062 296.78125 417.554688 296.78125 418.652344 L 296.78125 442.171875 C 296.78125 443.269531 295.890625 444.160156 294.792969 444.160156 L 59.113281 444.160156 C 58.011719 444.160156 57.121094 443.269531 57.121094 442.171875 Z M 57.121094 442.171875 "/>
@@ -1895,19 +1879,19 @@
 <use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-9-0" x="163.908647" y="433.266015"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-8-1" x="178.801534" y="433.266015"/>
+<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-8-1" x="178.804839" y="433.266015"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-10-0" x="194.257735" y="433.266015"/>
+<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-10-0" x="194.258421" y="433.266015"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-8-2" x="201.422022" y="433.266015"/>
+<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-8-2" x="201.419941" y="433.266015"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
 <use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-1-0" x="64.585448" y="458.987731"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-6-0" x="74.535347" y="458.987731"/>
+<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-6-0" x="74.534959" y="458.987731"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
 <use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-7-0" x="80.933565" y="460.480915"/>
@@ -1942,77 +1926,77 @@
 <use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-1-0" x="64.585448" y="470.928208"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-2-13" x="74.535347" y="470.928208"/>
+<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-2-13" x="74.534959" y="470.928208"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-0" x="87.384719" y="470.928208"/>
+<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-0" x="87.382477" y="470.928208"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-21" x="95.672497" y="470.928208"/>
-<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-17" x="101.199055" y="470.928208"/>
-<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-10" x="109.489491" y="470.928208"/>
-<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-7" x="114.463753" y="470.928208"/>
-<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-12" x="118.332224" y="470.928208"/>
-<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-10" x="123.858782" y="470.928208"/>
-<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-1" x="128.833044" y="470.928208"/>
-<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-7" x="132.756625" y="470.928208"/>
+<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-21" x="95.670254" y="470.928208"/>
+<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-17" x="101.196812" y="470.928208"/>
+<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-10" x="109.487249" y="470.928208"/>
+<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-7" x="114.461511" y="470.928208"/>
+<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-12" x="118.329982" y="470.928208"/>
+<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-10" x="123.85654" y="470.928208"/>
+<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-1" x="128.830802" y="470.928208"/>
+<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-7" x="132.754382" y="470.928208"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-32" x="139.948562" y="470.928208"/>
-<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-6" x="143.817033" y="470.928208"/>
-<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-39" x="149.066844" y="470.928208"/>
-<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-33" x="154.041106" y="470.928208"/>
+<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-32" x="139.94632" y="470.928208"/>
+<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-6" x="143.81479" y="470.928208"/>
+<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-39" x="149.064601" y="470.928208"/>
+<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-33" x="154.038863" y="470.928208"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
 <use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-1-0" x="64.585448" y="482.869685"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-2-15" x="74.535347" y="482.869685"/>
+<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-2-15" x="74.534959" y="482.869685"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-0" x="83.730164" y="482.869685"/>
+<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-0" x="83.728324" y="482.869685"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-7" x="92.017941" y="482.869685"/>
-<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-2" x="95.886412" y="482.869685"/>
-<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-21" x="98.65029" y="482.869685"/>
-<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-10" x="104.176849" y="482.869685"/>
+<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-7" x="92.016101" y="482.869685"/>
+<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-2" x="95.884572" y="482.869685"/>
+<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-21" x="98.64845" y="482.869685"/>
+<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-10" x="104.175008" y="482.869685"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-13" x="108.872497" y="482.869685"/>
+<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-13" x="108.880607" y="482.869685"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-40" x="113.853644" y="482.869685"/>
+<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-40" x="113.851804" y="482.869685"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-14" x="121.589125" y="482.869685"/>
-<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-9" x="126.011091" y="482.869685"/>
-<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-41" x="129.907116" y="482.869685"/>
-<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-23" x="135.156927" y="482.869685"/>
+<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-14" x="121.587285" y="482.869685"/>
+<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-9" x="126.00925" y="482.869685"/>
+<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-41" x="129.905276" y="482.869685"/>
+<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-23" x="135.155087" y="482.869685"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-21" x="139.300279" y="482.869685"/>
-<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-3" x="144.826837" y="482.869685"/>
-<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-8" x="147.590715" y="482.869685"/>
-<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-12" x="152.012681" y="482.869685"/>
-<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-2" x="157.539239" y="482.869685"/>
+<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-21" x="139.298439" y="482.869685"/>
+<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-3" x="144.824997" y="482.869685"/>
+<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-8" x="147.588875" y="482.869685"/>
+<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-12" x="152.01084" y="482.869685"/>
+<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-2" x="157.537399" y="482.869685"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-32" x="163.616633" y="482.869685"/>
+<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-32" x="163.614792" y="482.869685"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-11-0" x="167.487295" y="482.869685"/>
+<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-11-0" x="167.483263" y="482.869685"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-12-0" x="177.99052" y="482.869685"/>
-<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-12-1" x="182.965769" y="482.869685"/>
+<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-12-0" x="177.988999" y="482.869685"/>
+<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-12-1" x="182.964248" y="482.869685"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-38" x="191.257385" y="482.869685"/>
-<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-42" x="198.718777" y="482.869685"/>
-<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-6" x="203.693039" y="482.869685"/>
-<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-39" x="208.94285" y="482.869685"/>
-<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-33" x="213.917112" y="482.869685"/>
+<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-38" x="191.253012" y="482.869685"/>
+<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-42" x="198.714405" y="482.869685"/>
+<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-6" x="203.688667" y="482.869685"/>
+<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-39" x="208.938478" y="482.869685"/>
+<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-33" x="213.91274" y="482.869685"/>
 </g>
 <path fill="none" stroke-width="0.79701" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M -0.000616779 -0.000413496 L 90.711139 -0.000413496 L 45.355261 77.10497 Z M -0.000616779 -0.000413496 " transform="matrix(0.998785, 0, 0, -0.998785, 384.336554, 481.202712)"/>
 <path fill="none" stroke-width="0.79701" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M 23.809557 38.550323 L 66.897054 38.550323 " transform="matrix(0.998785, 0, 0, -0.998785, 384.336554, 481.202712)"/>
@@ -2082,126 +2066,140 @@
 <use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-2-15" x="90.95756" y="513.254729"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-1" x="100.154188" y="513.254729"/>
-<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-8" x="104.077769" y="513.254729"/>
+<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-1" x="100.150924" y="513.254729"/>
+<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-8" x="104.074505" y="513.254729"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-12" x="111.81325" y="513.254729"/>
-<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-8" x="117.339808" y="513.254729"/>
-<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-18" x="121.761774" y="513.254729"/>
-<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-4" x="127.288332" y="513.254729"/>
-<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-7" x="132.262594" y="513.254729"/>
-<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-9" x="136.131065" y="513.254729"/>
-<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-12" x="140.027091" y="513.254729"/>
-<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-24" x="145.553649" y="513.254729"/>
+<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-12" x="111.819937" y="513.254729"/>
+<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-8" x="117.346495" y="513.254729"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-3" x="153.28913" y="513.254729"/>
-<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-20" x="156.053008" y="513.254729"/>
-<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-22" x="158.816886" y="513.254729"/>
-<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-2" x="162.740467" y="513.254729"/>
-<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-43" x="165.504345" y="513.254729"/>
+<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-18" x="121.75851" y="513.254729"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-12" x="171.591689" y="513.254729"/>
-<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-4" x="177.118248" y="513.254729"/>
+<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-4" x="127.295018" y="513.254729"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-9" x="185.406025" y="513.254729"/>
-<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-10" x="189.302051" y="513.254729"/>
+<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-7" x="132.25933" y="513.254729"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-13" x="193.997699" y="513.254729"/>
-<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-12" x="199.24751" y="513.254729"/>
-<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-2" x="204.774068" y="513.254729"/>
-<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-6" x="207.537946" y="513.254729"/>
-<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-11" x="212.787757" y="513.254729"/>
+<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-9" x="136.137751" y="513.254729"/>
+<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-12" x="140.033777" y="513.254729"/>
+<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-24" x="145.560335" y="513.254729"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-44" x="221.627831" y="513.254729"/>
-<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-5" x="226.602093" y="513.254729"/>
-<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-45" x="229.365971" y="513.254729"/>
-<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-46" x="234.340233" y="513.254729"/>
-<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-47" x="239.314495" y="513.254729"/>
+<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-3" x="153.295816" y="513.254729"/>
+<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-20" x="156.059694" y="513.254729"/>
+<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-22" x="158.823573" y="513.254729"/>
+<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-2" x="162.747153" y="513.254729"/>
+<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-43" x="165.511031" y="513.254729"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-12" x="245.391889" y="513.254729"/>
-<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-4" x="250.918447" y="513.254729"/>
+<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-12" x="171.588425" y="513.254729"/>
+<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-4" x="177.114984" y="513.254729"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-18" x="259.216175" y="513.254729"/>
+<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-9" x="185.402761" y="513.254729"/>
+<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-10" x="189.298787" y="513.254729"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-48" x="265.011397" y="513.254729"/>
-<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-3" x="269.985658" y="513.254729"/>
-<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-8" x="272.749537" y="513.254729"/>
-<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-23" x="277.171502" y="513.254729"/>
+<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-13" x="193.994435" y="513.254729"/>
+<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-12" x="199.244246" y="513.254729"/>
+<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-2" x="204.770804" y="513.254729"/>
+<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-6" x="207.534682" y="513.254729"/>
+<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-11" x="212.784493" y="513.254729"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-21" x="281.324804" y="513.254729"/>
+<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-44" x="221.634518" y="513.254729"/>
+<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-5" x="226.608779" y="513.254729"/>
+<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-45" x="229.372658" y="513.254729"/>
+<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-46" x="234.346919" y="513.254729"/>
+<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-47" x="239.321181" y="513.254729"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-44" x="290.164878" y="513.254729"/>
-<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-5" x="295.13914" y="513.254729"/>
-<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-46" x="297.903018" y="513.254729"/>
-<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-49" x="302.87728" y="513.254729"/>
+<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-12" x="245.398575" y="513.254729"/>
+<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-4" x="250.925133" y="513.254729"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-38" x="311.165057" y="513.254729"/>
-<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-42" x="318.62645" y="513.254729"/>
-<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-6" x="323.600712" y="513.254729"/>
-<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-39" x="328.850523" y="513.254729"/>
-<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-25" x="333.824784" y="513.254729"/>
+<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-18" x="259.212911" y="513.254729"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-34" x="339.902178" y="513.254729"/>
-<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-9" x="346.672302" y="513.254729"/>
-<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-10" x="350.568328" y="513.254729"/>
+<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-48" x="265.018083" y="513.254729"/>
+<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-3" x="269.992345" y="513.254729"/>
+<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-8" x="272.756223" y="513.254729"/>
+<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-23" x="277.178188" y="513.254729"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-31" x="358.856105" y="513.254729"/>
-<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-50" x="364.93496" y="513.254729"/>
+<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-21" x="281.32154" y="513.254729"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-18" x="373.784984" y="513.254729"/>
+<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-44" x="290.161614" y="513.254729"/>
+<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-5" x="295.135876" y="513.254729"/>
+<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-46" x="297.899754" y="513.254729"/>
+<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-49" x="302.874015" y="513.254729"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-10" x="379.590157" y="513.254729"/>
+<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-38" x="311.161793" y="513.254729"/>
+<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-42" x="318.623186" y="513.254729"/>
+<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-6" x="323.597448" y="513.254729"/>
+<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-39" x="328.847259" y="513.254729"/>
+<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-25" x="333.82152" y="513.254729"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-51" x="384.833082" y="513.254729"/>
-<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-2" x="389.255047" y="513.254729"/>
-<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-7" x="392.018925" y="513.254729"/>
-<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-15" x="395.887396" y="513.254729"/>
-<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-17" x="400.861658" y="513.254729"/>
-<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-8" x="409.152094" y="513.254729"/>
+<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-34" x="339.898914" y="513.254729"/>
+<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-9" x="346.669038" y="513.254729"/>
+<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-10" x="350.565064" y="513.254729"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-6-1" x="416.890959" y="513.254729"/>
+<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-31" x="358.862792" y="513.254729"/>
+<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-50" x="364.941646" y="513.254729"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-12-2" x="424.757392" y="513.254729"/>
+<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-18" x="373.78172" y="513.254729"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-12-0" x="435.263128" y="513.254729"/>
-<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-12-1" x="440.238376" y="513.254729"/>
+<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-10" x="379.586893" y="513.254729"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-2-27" x="449.024877" y="513.254729"/>
-<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-2-28" x="457.977829" y="513.254729"/>
-<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-2-29" x="463.69847" y="513.254729"/>
-<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-2-15" x="469.736591" y="513.254729"/>
+<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-51" x="384.839768" y="513.254729"/>
+<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-2" x="389.261734" y="513.254729"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-0" x="478.931503" y="513.254729"/>
+<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-7" x="392.015661" y="513.254729"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-1" x="487.219281" y="513.254729"/>
-<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-12" x="491.142861" y="513.254729"/>
-<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-4" x="496.66942" y="513.254729"/>
-<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-28" x="501.643681" y="513.254729"/>
-<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-12" x="507.17024" y="513.254729"/>
-<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-40" x="512.696798" y="513.254729"/>
+<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-15" x="395.894083" y="513.254729"/>
+</g>
+<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
+<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-17" x="400.858394" y="513.254729"/>
+<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-8" x="409.14883" y="513.254729"/>
+</g>
+<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
+<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-6-1" x="416.894262" y="513.254729"/>
+</g>
+<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
+<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-12-2" x="424.755155" y="513.254729"/>
+</g>
+<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
+<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-12-0" x="435.260891" y="513.254729"/>
+<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-12-1" x="440.23614" y="513.254729"/>
+</g>
+<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
+<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-2-27" x="449.022429" y="513.254729"/>
+<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-2-28" x="457.975382" y="513.254729"/>
+<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-2-29" x="463.696022" y="513.254729"/>
+<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-2-15" x="469.734144" y="513.254729"/>
+</g>
+<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
+<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-0" x="478.927508" y="513.254729"/>
+</g>
+<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
+<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-1" x="487.225236" y="513.254729"/>
+<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-12" x="491.148817" y="513.254729"/>
+<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-4" x="496.675375" y="513.254729"/>
+<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-28" x="501.649637" y="513.254729"/>
+<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-12" x="507.176195" y="513.254729"/>
+<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-40" x="512.702753" y="513.254729"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
 <use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-18" x="56.624131" y="525.195206"/>
@@ -2570,13 +2568,13 @@
 <use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-57" x="337.172962" y="738.051322"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-11-1" x="342.14387" y="738.051322"/>
+<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-11-1" x="342.147224" y="738.051322"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-17" x="353.199424" y="738.051322"/>
-<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-40" x="361.48986" y="738.051322"/>
-<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-12" x="365.911826" y="738.051322"/>
-<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-24" x="371.438384" y="738.051322"/>
+<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-17" x="353.200237" y="738.051322"/>
+<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-40" x="361.490674" y="738.051322"/>
+<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-12" x="365.912639" y="738.051322"/>
+<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-24" x="371.439197" y="738.051322"/>
 </g>
 <path fill="none" stroke-width="0.398" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M 0.000369776 0.00162808 L 0.000369776 15.543946 " transform="matrix(0.998785, 0, 0, -0.998785, 398.995724, 742.708657)"/>
 <path fill="none" stroke-width="0.398" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M 0.00144043 0.000310312 L 0.00144043 15.542628 " transform="matrix(0.998785, 0, 0, -0.998785, 195.557155, 758.230779)"/>
@@ -2613,13 +2611,13 @@
 <use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-49" x="352.148199" y="753.574442"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-11-1" x="357.121653" y="753.574442"/>
+<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-11-1" x="357.122461" y="753.574442"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-17" x="368.176208" y="753.574442"/>
-<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-40" x="376.466645" y="753.574442"/>
-<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-12" x="380.88861" y="753.574442"/>
-<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-24" x="386.415168" y="753.574442"/>
+<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-17" x="368.175474" y="753.574442"/>
+<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-40" x="376.46591" y="753.574442"/>
+<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-12" x="380.887875" y="753.574442"/>
+<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-24" x="386.414434" y="753.574442"/>
 </g>
 <path fill="none" stroke-width="0.398" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M 0.000369776 0.000310312 L 0.000369776 15.542628 " transform="matrix(0.998785, 0, 0, -0.998785, 398.995724, 758.230779)"/>
 <path fill="none" stroke-width="0.398" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M 0.00144043 -0.00000745369 L 0.00144043 15.54231 " transform="matrix(0.998785, 0, 0, -0.998785, 195.557155, 773.753899)"/>
@@ -2678,12 +2676,12 @@
 <use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-54" x="344.911102" y="784.619683"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-11-1" x="349.881459" y="784.619683"/>
+<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-11-1" x="349.885364" y="784.619683"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-13" x="360.937013" y="784.619683"/>
-<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-2" x="366.186824" y="784.619683"/>
-<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-23" x="368.950702" y="784.619683"/>
+<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-13" x="360.938377" y="784.619683"/>
+<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-2" x="366.188188" y="784.619683"/>
+<use xlink:href="#sila--gravitacni-a-tihova-sila-p1-glyph-3-23" x="368.952066" y="784.619683"/>
 </g>
 <path fill="none" stroke-width="0.398" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M 0.000369776 -0.000325219 L 0.000369776 15.541993 " transform="matrix(0.998785, 0, 0, -0.998785, 398.995724, 789.277019)"/>
 <path fill="none" stroke-width="0.398" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M -0.00193162 -0.000786267 L 204.085831 -0.000786267 " transform="matrix(0.998785, 0, 0, -0.998785, 195.357398, 789.475777)"/>
@@ -3059,17 +3057,17 @@
 <mask id="sila--gravitacni-a-tihova-sila-p2-mask-35">
 <use xlink:href="#sila--gravitacni-a-tihova-sila-p2-source-886"/>
 </mask>
-<image id="sila--gravitacni-a-tihova-sila-p2-source-1084" x="0" y="0" width="41" height="58" xlink:href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACkAAAA6CAAAAAAISS8fAAAAAmJLR0QA/4ePzL8AAACDSURBVEiJ7ZbBDsAgCEOL8f9/ubtsCzBkbIk3elJ4kZogUQAAIABAkGgyy2qNKviBFOBy+eLzTBZutMNnk03mmlEw7OyApFpJQvI+i5b1PgmI6NpckNTmLDrWoNOogr66BDuGZCJLZqNhe4f0XGqyyc2knVLuyZmwPP825sPxp3qdPADq2hV45oaIawAAAABJRU5ErkJggg=="/>
+<image id="sila--gravitacni-a-tihova-sila-p2-source-970" x="0" y="0" width="41" height="58" xlink:href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACkAAAA6CAAAAAAISS8fAAAAAmJLR0QA/4ePzL8AAACDSURBVEiJ7ZbBDsAgCEOL8f9/ubtsCzBkbIk3elJ4kZogUQAAIABAkGgyy2qNKviBFOBy+eLzTBZutMNnk03mmlEw7OyApFpJQvI+i5b1PgmI6NpckNTmLDrWoNOogr66BDuGZCJLZqNhe4f0XGqyyc2knVLuyZmwPP825sPxp3qdPADq2hV45oaIawAAAABJRU5ErkJggg=="/>
 <mask id="sila--gravitacni-a-tihova-sila-p2-mask-36">
-<use xlink:href="#sila--gravitacni-a-tihova-sila-p2-source-1084"/>
+<use xlink:href="#sila--gravitacni-a-tihova-sila-p2-source-970"/>
 </mask>
-<image id="sila--gravitacni-a-tihova-sila-p2-source-1092" x="0" y="0" width="37" height="39" xlink:href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACUAAAAnCAAAAACtPd7UAAAAAmJLR0QA/4ePzL8AAACWSURBVDiN1ZRRDoAgDENb7n/n+SO4jQ40MTHux9k9WxQiEcp6wyBTMnnCxHDufWeLZ8Y1Q1HRCVljCXmVNeT0hvQBJNr6jbC6tLazAsx5LYunlQpEz+E9r1ep3RsCgH2wrn9TxTaHerjbeqNsUPtI3j6rqE/rGDQ9Tz5X4rx+C2SR6UROioAe/r+SXfL2IWn9lG0Ao34A0XkmPX+oaiQAAAAASUVORK5CYII="/>
+<image id="sila--gravitacni-a-tihova-sila-p2-source-978" x="0" y="0" width="37" height="39" xlink:href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACUAAAAnCAAAAACtPd7UAAAAAmJLR0QA/4ePzL8AAACWSURBVDiN1ZRRDoAgDENb7n/n+SO4jQ40MTHux9k9WxQiEcp6wyBTMnnCxHDufWeLZ8Y1Q1HRCVljCXmVNeT0hvQBJNr6jbC6tLazAsx5LYunlQpEz+E9r1ep3RsCgH2wrn9TxTaHerjbeqNsUPtI3j6rqE/rGDQ9Tz5X4rx+C2SR6UROioAe/r+SXfL2IWn9lG0Ao34A0XkmPX+oaiQAAAAASUVORK5CYII="/>
 <mask id="sila--gravitacni-a-tihova-sila-p2-mask-37">
-<use xlink:href="#sila--gravitacni-a-tihova-sila-p2-source-1092"/>
+<use xlink:href="#sila--gravitacni-a-tihova-sila-p2-source-978"/>
 </mask>
-<image id="sila--gravitacni-a-tihova-sila-p2-source-1100" x="0" y="0" width="26" height="52" xlink:href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABoAAAA0CAAAAACxh3dUAAAAAmJLR0QA/4ePzL8AAABtSURBVDiN7dNLDoAwCATQwfT+Vx43yqfARmt0Ibv2xYGkAliR8LWhrSeJPV0KnPPuBqY8pSwnFXJQJZAeRnkfJ6wDrZt4eumVf1pPowN+ZcLlpL8y07H/SpTCJoC5l22bOBJnTDluQ2VuEQbdAY/nFFuKqqb5AAAAAElFTkSuQmCC"/>
+<image id="sila--gravitacni-a-tihova-sila-p2-source-1024" x="0" y="0" width="26" height="52" xlink:href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABoAAAA0CAAAAACxh3dUAAAAAmJLR0QA/4ePzL8AAABtSURBVDiN7dNLDoAwCATQwfT+Vx43yqfARmt0Ibv2xYGkAliR8LWhrSeJPV0KnPPuBqY8pSwnFXJQJZAeRnkfJ6wDrZt4eumVf1pPowN+ZcLlpL8y07H/SpTCJoC5l22bOBJnTDluQ2VuEQbdAY/nFFuKqqb5AAAAAElFTkSuQmCC"/>
 <mask id="sila--gravitacni-a-tihova-sila-p2-mask-38">
-<use xlink:href="#sila--gravitacni-a-tihova-sila-p2-source-1100"/>
+<use xlink:href="#sila--gravitacni-a-tihova-sila-p2-source-1024"/>
 </mask>
 <image id="sila--gravitacni-a-tihova-sila-p2-source-1108" x="0" y="0" width="41" height="37" xlink:href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACkAAAAlCAAAAAD6yZ9RAAAAAmJLR0QA/4ePzL8AAABsSURBVDiN7ZQxDsAgDAMvqP//cjp0IA4pQpWYijdHR+yFGAA4AEZ03T/GoxEusRdJLi+8s20EzcoE014ugdK+Qd+SQJWkz8Dc0wrnJTmRku/Z33cuk7Pw/emHPOQPSD1o6cvJWC5tmI/jHT1vzK8TTPagMo4AAAAASUVORK5CYII="/>
 <mask id="sila--gravitacni-a-tihova-sila-p2-mask-39">
@@ -3127,9 +3125,9 @@
 <mask id="sila--gravitacni-a-tihova-sila-p2-mask-52">
 <use xlink:href="#sila--gravitacni-a-tihova-sila-p2-source-1668"/>
 </mask>
-<image id="sila--gravitacni-a-tihova-sila-p2-source-1714" x="0" y="0" width="32" height="55" xlink:href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACAAAAA3CAAAAABIwhcLAAAAAmJLR0QA/4ePzL8AAADTSURBVDiNvVXREsMgCAvc/v+X2UNrBUxqd7uNJyQREBQBAAhQCQAOzQgAeF0LYzCGOaaKarHMtwIfS1tNddE2wYpWAw97wUtm+ay2KJVhRGuJCAIpSJcQffmhrB1qVlUoUsnUoFyN0j/WW6N4YjjHJ8sFXrrJ959BvLvt4jKB0432YMPDpr27HGIQ5C3y3QV6csx7sa9DjAGiT7Hz8A/C/Uv9IISs177Uj6+ciuG3EyeOHPKLXVJwHb/8F9RFAKam/YWLaT9xOu1BBghJYv0OMmea3wUXOkiDDdlBAAAAAElFTkSuQmCC"/>
+<image id="sila--gravitacni-a-tihova-sila-p2-source-1752" x="0" y="0" width="32" height="55" xlink:href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACAAAAA3CAAAAABIwhcLAAAAAmJLR0QA/4ePzL8AAADTSURBVDiNvVXREsMgCAvc/v+X2UNrBUxqd7uNJyQREBQBAAhQCQAOzQgAeF0LYzCGOaaKarHMtwIfS1tNddE2wYpWAw97wUtm+ay2KJVhRGuJCAIpSJcQffmhrB1qVlUoUsnUoFyN0j/WW6N4YjjHJ8sFXrrJ959BvLvt4jKB0432YMPDpr27HGIQ5C3y3QV6csx7sa9DjAGiT7Hz8A/C/Uv9IISs177Uj6+ciuG3EyeOHPKLXVJwHb/8F9RFAKam/YWLaT9xOu1BBghJYv0OMmea3wUXOkiDDdlBAAAAAElFTkSuQmCC"/>
 <mask id="sila--gravitacni-a-tihova-sila-p2-mask-53">
-<use xlink:href="#sila--gravitacni-a-tihova-sila-p2-source-1714"/>
+<use xlink:href="#sila--gravitacni-a-tihova-sila-p2-source-1752"/>
 </mask>
 <image id="sila--gravitacni-a-tihova-sila-p2-source-1760" x="0" y="0" width="21" height="73" xlink:href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABUAAABJCAAAAAD3MDLGAAAAAmJLR0QA/4ePzL8AAABqSURBVDiN7ZNBDsAgCARnTf//ZXpoa4HQpI3pxbgnHBBXDSLKQKDMAKQCQqPSOH3hgcvvzCpu7Kn53PD7Ppz21x8vuuh8dDvGRrnWIM0rtHMdsFJf++pBnepuIGhy0FU7vz1SshW2mmewA/3OFHDB382hAAAAAElFTkSuQmCC"/>
 <mask id="sila--gravitacni-a-tihova-sila-p2-mask-54">
@@ -3192,97 +3190,97 @@
 <use xlink:href="#sila--gravitacni-a-tihova-sila-p2-glyph-1-7" x="93.468651" y="84.634036"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#sila--gravitacni-a-tihova-sila-p2-glyph-2-0" x="99.960424" y="84.634036"/>
-<use xlink:href="#sila--gravitacni-a-tihova-sila-p2-glyph-2-1" x="106.039278" y="84.634036"/>
-<use xlink:href="#sila--gravitacni-a-tihova-sila-p2-glyph-2-2" x="111.01354" y="84.634036"/>
+<use xlink:href="#sila--gravitacni-a-tihova-sila-p2-glyph-2-0" x="99.960567" y="84.634036"/>
+<use xlink:href="#sila--gravitacni-a-tihova-sila-p2-glyph-2-1" x="106.039422" y="84.634036"/>
+<use xlink:href="#sila--gravitacni-a-tihova-sila-p2-glyph-2-2" x="111.013684" y="84.634036"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#sila--gravitacni-a-tihova-sila-p2-glyph-2-3" x="119.576867" y="84.634036"/>
-<use xlink:href="#sila--gravitacni-a-tihova-sila-p2-glyph-2-1" x="127.867303" y="84.634036"/>
+<use xlink:href="#sila--gravitacni-a-tihova-sila-p2-glyph-2-3" x="119.57701" y="84.634036"/>
+<use xlink:href="#sila--gravitacni-a-tihova-sila-p2-glyph-2-1" x="127.867447" y="84.634036"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#sila--gravitacni-a-tihova-sila-p2-glyph-2-4" x="136.165031" y="84.634036"/>
-<use xlink:href="#sila--gravitacni-a-tihova-sila-p2-glyph-2-3" x="141.69159" y="84.634036"/>
-<use xlink:href="#sila--gravitacni-a-tihova-sila-p2-glyph-2-5" x="149.982026" y="84.634036"/>
-<use xlink:href="#sila--gravitacni-a-tihova-sila-p2-glyph-2-6" x="154.956288" y="84.634036"/>
-<use xlink:href="#sila--gravitacni-a-tihova-sila-p2-glyph-2-7" x="158.824759" y="84.634036"/>
-<use xlink:href="#sila--gravitacni-a-tihova-sila-p2-glyph-2-5" x="164.351317" y="84.634036"/>
-<use xlink:href="#sila--gravitacni-a-tihova-sila-p2-glyph-2-8" x="169.325579" y="84.634036"/>
-<use xlink:href="#sila--gravitacni-a-tihova-sila-p2-glyph-2-6" x="173.24916" y="84.634036"/>
+<use xlink:href="#sila--gravitacni-a-tihova-sila-p2-glyph-2-4" x="136.165175" y="84.634036"/>
+<use xlink:href="#sila--gravitacni-a-tihova-sila-p2-glyph-2-3" x="141.691733" y="84.634036"/>
+<use xlink:href="#sila--gravitacni-a-tihova-sila-p2-glyph-2-5" x="149.982169" y="84.634036"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#sila--gravitacni-a-tihova-sila-p2-glyph-2-9" x="180.431146" y="84.634036"/>
-<use xlink:href="#sila--gravitacni-a-tihova-sila-p2-glyph-2-10" x="185.405408" y="84.634036"/>
+<use xlink:href="#sila--gravitacni-a-tihova-sila-p2-glyph-2-6" x="154.946481" y="84.634036"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#sila--gravitacni-a-tihova-sila-p2-glyph-2-2" x="193.693186" y="84.634036"/>
-<use xlink:href="#sila--gravitacni-a-tihova-sila-p2-glyph-2-11" x="198.942997" y="84.634036"/>
-<use xlink:href="#sila--gravitacni-a-tihova-sila-p2-glyph-2-12" x="203.917258" y="84.634036"/>
+<use xlink:href="#sila--gravitacni-a-tihova-sila-p2-glyph-2-7" x="158.824902" y="84.634036"/>
+<use xlink:href="#sila--gravitacni-a-tihova-sila-p2-glyph-2-5" x="164.35146" y="84.634036"/>
+<use xlink:href="#sila--gravitacni-a-tihova-sila-p2-glyph-2-8" x="169.325722" y="84.634036"/>
+<use xlink:href="#sila--gravitacni-a-tihova-sila-p2-glyph-2-6" x="173.249303" y="84.634036"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#sila--gravitacni-a-tihova-sila-p2-glyph-2-13" x="209.994652" y="84.634036"/>
-<use xlink:href="#sila--gravitacni-a-tihova-sila-p2-glyph-2-14" x="215.106689" y="84.634036"/>
-<use xlink:href="#sila--gravitacni-a-tihova-sila-p2-glyph-2-2" x="220.08095" y="84.634036"/>
+<use xlink:href="#sila--gravitacni-a-tihova-sila-p2-glyph-2-9" x="180.431289" y="84.634036"/>
+<use xlink:href="#sila--gravitacni-a-tihova-sila-p2-glyph-2-10" x="185.405551" y="84.634036"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#sila--gravitacni-a-tihova-sila-p2-glyph-2-15" x="228.654228" y="84.634036"/>
+<use xlink:href="#sila--gravitacni-a-tihova-sila-p2-glyph-2-2" x="193.693329" y="84.634036"/>
+<use xlink:href="#sila--gravitacni-a-tihova-sila-p2-glyph-2-11" x="198.94314" y="84.634036"/>
+<use xlink:href="#sila--gravitacni-a-tihova-sila-p2-glyph-2-12" x="203.917402" y="84.634036"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#sila--gravitacni-a-tihova-sila-p2-glyph-2-16" x="233.625425" y="84.634036"/>
-<use xlink:href="#sila--gravitacni-a-tihova-sila-p2-glyph-2-17" x="238.04739" y="84.634036"/>
-<use xlink:href="#sila--gravitacni-a-tihova-sila-p2-glyph-2-2" x="240.811268" y="84.634036"/>
+<use xlink:href="#sila--gravitacni-a-tihova-sila-p2-glyph-2-13" x="209.994796" y="84.634036"/>
+<use xlink:href="#sila--gravitacni-a-tihova-sila-p2-glyph-2-14" x="215.106832" y="84.634036"/>
+<use xlink:href="#sila--gravitacni-a-tihova-sila-p2-glyph-2-2" x="220.081094" y="84.634036"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#sila--gravitacni-a-tihova-sila-p2-glyph-2-5" x="245.782465" y="84.634036"/>
-<use xlink:href="#sila--gravitacni-a-tihova-sila-p2-glyph-2-18" x="250.756727" y="84.634036"/>
+<use xlink:href="#sila--gravitacni-a-tihova-sila-p2-glyph-2-15" x="228.654371" y="84.634036"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#sila--gravitacni-a-tihova-sila-p2-glyph-2-6" x="259.596801" y="84.634036"/>
-<use xlink:href="#sila--gravitacni-a-tihova-sila-p2-glyph-2-19" x="263.465272" y="84.634036"/>
-<use xlink:href="#sila--gravitacni-a-tihova-sila-p2-glyph-2-4" x="266.22915" y="84.634036"/>
-<use xlink:href="#sila--gravitacni-a-tihova-sila-p2-glyph-2-5" x="271.755708" y="84.634036"/>
+<use xlink:href="#sila--gravitacni-a-tihova-sila-p2-glyph-2-16" x="233.625568" y="84.634036"/>
+<use xlink:href="#sila--gravitacni-a-tihova-sila-p2-glyph-2-17" x="238.047533" y="84.634036"/>
+<use xlink:href="#sila--gravitacni-a-tihova-sila-p2-glyph-2-2" x="240.811412" y="84.634036"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#sila--gravitacni-a-tihova-sila-p2-glyph-2-15" x="276.461307" y="84.634036"/>
+<use xlink:href="#sila--gravitacni-a-tihova-sila-p2-glyph-2-5" x="245.782609" y="84.634036"/>
+<use xlink:href="#sila--gravitacni-a-tihova-sila-p2-glyph-2-18" x="250.75687" y="84.634036"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#sila--gravitacni-a-tihova-sila-p2-glyph-2-5" x="281.432504" y="84.634036"/>
-<use xlink:href="#sila--gravitacni-a-tihova-sila-p2-glyph-2-18" x="286.406766" y="84.634036"/>
+<use xlink:href="#sila--gravitacni-a-tihova-sila-p2-glyph-2-6" x="259.596944" y="84.634036"/>
+<use xlink:href="#sila--gravitacni-a-tihova-sila-p2-glyph-2-19" x="263.465415" y="84.634036"/>
+<use xlink:href="#sila--gravitacni-a-tihova-sila-p2-glyph-2-4" x="266.229293" y="84.634036"/>
+<use xlink:href="#sila--gravitacni-a-tihova-sila-p2-glyph-2-5" x="271.755852" y="84.634036"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#sila--gravitacni-a-tihova-sila-p2-glyph-2-8" x="295.24684" y="84.634036"/>
-<use xlink:href="#sila--gravitacni-a-tihova-sila-p2-glyph-2-20" x="299.17042" y="84.634036"/>
-<use xlink:href="#sila--gravitacni-a-tihova-sila-p2-glyph-2-17" x="301.934298" y="84.634036"/>
-<use xlink:href="#sila--gravitacni-a-tihova-sila-p2-glyph-2-5" x="304.698177" y="84.634036"/>
-<use xlink:href="#sila--gravitacni-a-tihova-sila-p2-glyph-2-18" x="309.672438" y="84.634036"/>
+<use xlink:href="#sila--gravitacni-a-tihova-sila-p2-glyph-2-15" x="276.46145" y="84.634036"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#sila--gravitacni-a-tihova-sila-p2-glyph-2-7" x="318.512512" y="84.634036"/>
-<use xlink:href="#sila--gravitacni-a-tihova-sila-p2-glyph-2-14" x="324.039071" y="84.634036"/>
+<use xlink:href="#sila--gravitacni-a-tihova-sila-p2-glyph-2-5" x="281.432647" y="84.634036"/>
+<use xlink:href="#sila--gravitacni-a-tihova-sila-p2-glyph-2-18" x="286.406909" y="84.634036"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#sila--gravitacni-a-tihova-sila-p2-glyph-2-7" x="332.326848" y="84.634036"/>
+<use xlink:href="#sila--gravitacni-a-tihova-sila-p2-glyph-2-8" x="295.246983" y="84.634036"/>
+<use xlink:href="#sila--gravitacni-a-tihova-sila-p2-glyph-2-20" x="299.170564" y="84.634036"/>
+<use xlink:href="#sila--gravitacni-a-tihova-sila-p2-glyph-2-17" x="301.934442" y="84.634036"/>
+<use xlink:href="#sila--gravitacni-a-tihova-sila-p2-glyph-2-5" x="304.69832" y="84.634036"/>
+<use xlink:href="#sila--gravitacni-a-tihova-sila-p2-glyph-2-18" x="309.672582" y="84.634036"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#sila--gravitacni-a-tihova-sila-p2-glyph-2-21" x="337.863357" y="84.634036"/>
+<use xlink:href="#sila--gravitacni-a-tihova-sila-p2-glyph-2-7" x="318.512656" y="84.634036"/>
+<use xlink:href="#sila--gravitacni-a-tihova-sila-p2-glyph-2-14" x="324.039214" y="84.634036"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#sila--gravitacni-a-tihova-sila-p2-glyph-2-22" x="342.275372" y="84.634036"/>
+<use xlink:href="#sila--gravitacni-a-tihova-sila-p2-glyph-2-7" x="332.326991" y="84.634036"/>
+<use xlink:href="#sila--gravitacni-a-tihova-sila-p2-glyph-2-21" x="337.85355" y="84.634036"/>
+<use xlink:href="#sila--gravitacni-a-tihova-sila-p2-glyph-2-22" x="342.275515" y="84.634036"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#sila--gravitacni-a-tihova-sila-p2-glyph-2-23" x="348.638265" y="84.634036"/>
-<use xlink:href="#sila--gravitacni-a-tihova-sila-p2-glyph-2-24" x="354.164824" y="84.634036"/>
-<use xlink:href="#sila--gravitacni-a-tihova-sila-p2-glyph-2-8" x="359.691382" y="84.634036"/>
-<use xlink:href="#sila--gravitacni-a-tihova-sila-p2-glyph-2-5" x="363.614962" y="84.634036"/>
-<use xlink:href="#sila--gravitacni-a-tihova-sila-p2-glyph-2-25" x="368.589224" y="84.634036"/>
-<use xlink:href="#sila--gravitacni-a-tihova-sila-p2-glyph-2-19" x="374.115783" y="84.634036"/>
+<use xlink:href="#sila--gravitacni-a-tihova-sila-p2-glyph-2-23" x="348.638409" y="84.634036"/>
+<use xlink:href="#sila--gravitacni-a-tihova-sila-p2-glyph-2-24" x="354.164967" y="84.634036"/>
+<use xlink:href="#sila--gravitacni-a-tihova-sila-p2-glyph-2-8" x="359.691525" y="84.634036"/>
+<use xlink:href="#sila--gravitacni-a-tihova-sila-p2-glyph-2-5" x="363.615106" y="84.634036"/>
+<use xlink:href="#sila--gravitacni-a-tihova-sila-p2-glyph-2-25" x="368.589368" y="84.634036"/>
+<use xlink:href="#sila--gravitacni-a-tihova-sila-p2-glyph-2-19" x="374.115926" y="84.634036"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#sila--gravitacni-a-tihova-sila-p2-glyph-2-26" x="380.193176" y="84.634036"/>
-<use xlink:href="#sila--gravitacni-a-tihova-sila-p2-glyph-2-16" x="386.272031" y="84.634036"/>
-<use xlink:href="#sila--gravitacni-a-tihova-sila-p2-glyph-2-3" x="390.693996" y="84.634036"/>
-<use xlink:href="#sila--gravitacni-a-tihova-sila-p2-glyph-2-21" x="398.984433" y="84.634036"/>
-<use xlink:href="#sila--gravitacni-a-tihova-sila-p2-glyph-2-27" x="403.406398" y="84.634036"/>
+<use xlink:href="#sila--gravitacni-a-tihova-sila-p2-glyph-2-26" x="380.19332" y="84.634036"/>
+<use xlink:href="#sila--gravitacni-a-tihova-sila-p2-glyph-2-16" x="386.272174" y="84.634036"/>
+<use xlink:href="#sila--gravitacni-a-tihova-sila-p2-glyph-2-3" x="390.69414" y="84.634036"/>
+<use xlink:href="#sila--gravitacni-a-tihova-sila-p2-glyph-2-21" x="398.984576" y="84.634036"/>
+<use xlink:href="#sila--gravitacni-a-tihova-sila-p2-glyph-2-27" x="403.406541" y="84.634036"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
 <use xlink:href="#sila--gravitacni-a-tihova-sila-p2-glyph-1-8" x="56.624131" y="99.559882"/>
@@ -3296,31 +3294,31 @@
 <use xlink:href="#sila--gravitacni-a-tihova-sila-p2-glyph-3-0" x="56.624131" y="111.50036"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#sila--gravitacni-a-tihova-sila-p2-glyph-4-0" x="68.125143" y="111.50036"/>
+<use xlink:href="#sila--gravitacni-a-tihova-sila-p2-glyph-4-0" x="68.126907" y="111.50036"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#sila--gravitacni-a-tihova-sila-p2-glyph-4-1" x="78.630879" y="111.50036"/>
-<use xlink:href="#sila--gravitacni-a-tihova-sila-p2-glyph-4-2" x="83.606128" y="111.50036"/>
+<use xlink:href="#sila--gravitacni-a-tihova-sila-p2-glyph-4-1" x="78.632642" y="111.50036"/>
+<use xlink:href="#sila--gravitacni-a-tihova-sila-p2-glyph-4-2" x="83.607891" y="111.50036"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#sila--gravitacni-a-tihova-sila-p2-glyph-2-2" x="91.894234" y="111.50036"/>
-<use xlink:href="#sila--gravitacni-a-tihova-sila-p2-glyph-2-11" x="97.144045" y="111.50036"/>
+<use xlink:href="#sila--gravitacni-a-tihova-sila-p2-glyph-2-2" x="91.896656" y="111.50036"/>
+<use xlink:href="#sila--gravitacni-a-tihova-sila-p2-glyph-2-11" x="97.146467" y="111.50036"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
 <use xlink:href="#sila--gravitacni-a-tihova-sila-p2-glyph-3-1" x="56.624131" y="123.441836"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#sila--gravitacni-a-tihova-sila-p2-glyph-4-0" x="64.491563" y="123.441836"/>
+<use xlink:href="#sila--gravitacni-a-tihova-sila-p2-glyph-4-0" x="64.494975" y="123.441836"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#sila--gravitacni-a-tihova-sila-p2-glyph-4-3" x="74.997298" y="123.441836"/>
-<use xlink:href="#sila--gravitacni-a-tihova-sila-p2-glyph-4-2" x="79.972547" y="123.441836"/>
+<use xlink:href="#sila--gravitacni-a-tihova-sila-p2-glyph-4-3" x="74.99076" y="123.441836"/>
+<use xlink:href="#sila--gravitacni-a-tihova-sila-p2-glyph-4-2" x="79.966009" y="123.441836"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#sila--gravitacni-a-tihova-sila-p2-glyph-2-28" x="88.260654" y="123.441836"/>
-<use xlink:href="#sila--gravitacni-a-tihova-sila-p2-glyph-2-29" x="95.722046" y="123.441836"/>
-<use xlink:href="#sila--gravitacni-a-tihova-sila-p2-glyph-2-2" x="100.696308" y="123.441836"/>
-<use xlink:href="#sila--gravitacni-a-tihova-sila-p2-glyph-2-11" x="105.946119" y="123.441836"/>
+<use xlink:href="#sila--gravitacni-a-tihova-sila-p2-glyph-2-28" x="88.264724" y="123.441836"/>
+<use xlink:href="#sila--gravitacni-a-tihova-sila-p2-glyph-2-29" x="95.726117" y="123.441836"/>
+<use xlink:href="#sila--gravitacni-a-tihova-sila-p2-glyph-2-2" x="100.700379" y="123.441836"/>
+<use xlink:href="#sila--gravitacni-a-tihova-sila-p2-glyph-2-11" x="105.95019" y="123.441836"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
 <use xlink:href="#sila--gravitacni-a-tihova-sila-p2-glyph-3-2" x="56.624131" y="135.382313"/>
@@ -3333,7 +3331,7 @@
 <use xlink:href="#sila--gravitacni-a-tihova-sila-p2-glyph-4-4" x="78.155854" y="135.382313"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#sila--gravitacni-a-tihova-sila-p2-glyph-2-28" x="86.170196" y="135.382313"/>
+<use xlink:href="#sila--gravitacni-a-tihova-sila-p2-glyph-2-28" x="86.167995" y="135.382313"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
 <use xlink:href="#sila--gravitacni-a-tihova-sila-p2-glyph-1-13" x="56.624131" y="150.30816"/>
@@ -3347,7 +3345,7 @@
 <use xlink:href="#sila--gravitacni-a-tihova-sila-p2-glyph-1-7" x="90.164047" y="150.30816"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#sila--gravitacni-a-tihova-sila-p2-glyph-3-2" x="106.606341" y="150.30816"/>
+<use xlink:href="#sila--gravitacni-a-tihova-sila-p2-glyph-3-2" x="106.606461" y="150.30816"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
 <use xlink:href="#sila--gravitacni-a-tihova-sila-p2-glyph-5-0" x="113.005558" y="151.800345"/>
@@ -3356,13 +3354,13 @@
 <use xlink:href="#sila--gravitacni-a-tihova-sila-p2-glyph-4-0" x="120.398566" y="150.30816"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#sila--gravitacni-a-tihova-sila-p2-glyph-3-0" x="130.901792" y="150.30816"/>
+<use xlink:href="#sila--gravitacni-a-tihova-sila-p2-glyph-3-0" x="130.904302" y="150.30816"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#sila--gravitacni-a-tihova-sila-p2-glyph-6-0" x="141.849477" y="150.30816"/>
+<use xlink:href="#sila--gravitacni-a-tihova-sila-p2-glyph-6-0" x="141.849849" y="150.30816"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#sila--gravitacni-a-tihova-sila-p2-glyph-3-1" x="146.825425" y="150.30816"/>
+<use xlink:href="#sila--gravitacni-a-tihova-sila-p2-glyph-3-1" x="146.823108" y="150.30816"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
 <use xlink:href="#sila--gravitacni-a-tihova-sila-p2-glyph-1-19" x="56.624131" y="165.234007"/>
@@ -3376,7 +3374,7 @@
 <use xlink:href="#sila--gravitacni-a-tihova-sila-p2-glyph-1-7" x="101.05464" y="165.234007"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#sila--gravitacni-a-tihova-sila-p2-glyph-3-2" x="117.495097" y="165.234007"/>
+<use xlink:href="#sila--gravitacni-a-tihova-sila-p2-glyph-3-2" x="117.497054" y="165.234007"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
 <use xlink:href="#sila--gravitacni-a-tihova-sila-p2-glyph-5-0" x="123.894314" y="166.726192"/>
@@ -3389,32 +3387,32 @@
 <use xlink:href="#sila--gravitacni-a-tihova-sila-p2-glyph-4-2" x="146.768307" y="165.234007"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#sila--gravitacni-a-tihova-sila-p2-glyph-2-2" x="155.057413" y="165.234007"/>
-<use xlink:href="#sila--gravitacni-a-tihova-sila-p2-glyph-2-11" x="160.307224" y="165.234007"/>
+<use xlink:href="#sila--gravitacni-a-tihova-sila-p2-glyph-2-2" x="155.057072" y="165.234007"/>
+<use xlink:href="#sila--gravitacni-a-tihova-sila-p2-glyph-2-11" x="160.306883" y="165.234007"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#sila--gravitacni-a-tihova-sila-p2-glyph-6-0" x="167.493288" y="165.234007"/>
+<use xlink:href="#sila--gravitacni-a-tihova-sila-p2-glyph-6-0" x="167.490155" y="165.234007"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#sila--gravitacni-a-tihova-sila-p2-glyph-4-3" x="172.468237" y="165.234007"/>
-<use xlink:href="#sila--gravitacni-a-tihova-sila-p2-glyph-4-2" x="177.443486" y="165.234007"/>
+<use xlink:href="#sila--gravitacni-a-tihova-sila-p2-glyph-4-3" x="172.463414" y="165.234007"/>
+<use xlink:href="#sila--gravitacni-a-tihova-sila-p2-glyph-4-2" x="177.438663" y="165.234007"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#sila--gravitacni-a-tihova-sila-p2-glyph-2-28" x="185.735101" y="165.234007"/>
-<use xlink:href="#sila--gravitacni-a-tihova-sila-p2-glyph-2-29" x="193.196494" y="165.234007"/>
-<use xlink:href="#sila--gravitacni-a-tihova-sila-p2-glyph-2-2" x="198.170756" y="165.234007"/>
-<use xlink:href="#sila--gravitacni-a-tihova-sila-p2-glyph-2-11" x="203.420567" y="165.234007"/>
+<use xlink:href="#sila--gravitacni-a-tihova-sila-p2-glyph-2-28" x="185.737378" y="165.234007"/>
+<use xlink:href="#sila--gravitacni-a-tihova-sila-p2-glyph-2-29" x="193.198771" y="165.234007"/>
+<use xlink:href="#sila--gravitacni-a-tihova-sila-p2-glyph-2-2" x="198.173033" y="165.234007"/>
+<use xlink:href="#sila--gravitacni-a-tihova-sila-p2-glyph-2-11" x="203.422843" y="165.234007"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#sila--gravitacni-a-tihova-sila-p2-glyph-4-0" x="211.15818" y="165.234007"/>
+<use xlink:href="#sila--gravitacni-a-tihova-sila-p2-glyph-4-0" x="211.163344" y="165.234007"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#sila--gravitacni-a-tihova-sila-p2-glyph-4-1" x="221.663916" y="165.234007"/>
-<use xlink:href="#sila--gravitacni-a-tihova-sila-p2-glyph-4-2" x="226.639165" y="165.234007"/>
-<use xlink:href="#sila--gravitacni-a-tihova-sila-p2-glyph-4-2" x="231.614414" y="165.234007"/>
+<use xlink:href="#sila--gravitacni-a-tihova-sila-p2-glyph-4-1" x="221.659129" y="165.234007"/>
+<use xlink:href="#sila--gravitacni-a-tihova-sila-p2-glyph-4-2" x="226.634378" y="165.234007"/>
+<use xlink:href="#sila--gravitacni-a-tihova-sila-p2-glyph-4-2" x="231.609627" y="165.234007"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#sila--gravitacni-a-tihova-sila-p2-glyph-2-28" x="239.904218" y="165.234007"/>
+<use xlink:href="#sila--gravitacni-a-tihova-sila-p2-glyph-2-28" x="239.908342" y="165.234007"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
 <use xlink:href="#sila--gravitacni-a-tihova-sila-p2-glyph-1-21" x="56.624131" y="180.159853"/>
@@ -3433,48 +3431,46 @@
 <use xlink:href="#sila--gravitacni-a-tihova-sila-p2-glyph-1-7" x="102.674653" y="180.159853"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#sila--gravitacni-a-tihova-sila-p2-glyph-2-26" x="109.169224" y="180.159853"/>
-<use xlink:href="#sila--gravitacni-a-tihova-sila-p2-glyph-2-16" x="115.248078" y="180.159853"/>
-<use xlink:href="#sila--gravitacni-a-tihova-sila-p2-glyph-2-3" x="119.670044" y="180.159853"/>
-<use xlink:href="#sila--gravitacni-a-tihova-sila-p2-glyph-2-21" x="127.96048" y="180.159853"/>
+<use xlink:href="#sila--gravitacni-a-tihova-sila-p2-glyph-2-26" x="109.166569" y="180.159853"/>
+<use xlink:href="#sila--gravitacni-a-tihova-sila-p2-glyph-2-16" x="115.245423" y="180.159853"/>
+<use xlink:href="#sila--gravitacni-a-tihova-sila-p2-glyph-2-3" x="119.667389" y="180.159853"/>
+<use xlink:href="#sila--gravitacni-a-tihova-sila-p2-glyph-2-21" x="127.957825" y="180.159853"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#sila--gravitacni-a-tihova-sila-p2-glyph-2-23" x="135.695961" y="180.159853"/>
-<use xlink:href="#sila--gravitacni-a-tihova-sila-p2-glyph-2-30" x="141.222519" y="180.159853"/>
-<use xlink:href="#sila--gravitacni-a-tihova-sila-p2-glyph-2-20" x="145.118545" y="180.159853"/>
-<use xlink:href="#sila--gravitacni-a-tihova-sila-p2-glyph-2-6" x="147.882423" y="180.159853"/>
-<use xlink:href="#sila--gravitacni-a-tihova-sila-p2-glyph-2-14" x="151.750894" y="180.159853"/>
-<use xlink:href="#sila--gravitacni-a-tihova-sila-p2-glyph-2-4" x="156.725156" y="180.159853"/>
+<use xlink:href="#sila--gravitacni-a-tihova-sila-p2-glyph-2-23" x="135.693306" y="180.159853"/>
+<use xlink:href="#sila--gravitacni-a-tihova-sila-p2-glyph-2-30" x="141.219864" y="180.159853"/>
+<use xlink:href="#sila--gravitacni-a-tihova-sila-p2-glyph-2-20" x="145.11589" y="180.159853"/>
+<use xlink:href="#sila--gravitacni-a-tihova-sila-p2-glyph-2-6" x="147.879768" y="180.159853"/>
+<use xlink:href="#sila--gravitacni-a-tihova-sila-p2-glyph-2-14" x="151.748239" y="180.159853"/>
+<use xlink:href="#sila--gravitacni-a-tihova-sila-p2-glyph-2-4" x="156.722501" y="180.159853"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#sila--gravitacni-a-tihova-sila-p2-glyph-2-18" x="161.9731" y="180.159853"/>
-<use xlink:href="#sila--gravitacni-a-tihova-sila-p2-glyph-2-22" x="167.499659" y="180.159853"/>
-<use xlink:href="#sila--gravitacni-a-tihova-sila-p2-glyph-2-16" x="170.539086" y="180.159853"/>
+<use xlink:href="#sila--gravitacni-a-tihova-sila-p2-glyph-2-18" x="161.980396" y="180.159853"/>
+<use xlink:href="#sila--gravitacni-a-tihova-sila-p2-glyph-2-22" x="167.506954" y="180.159853"/>
+<use xlink:href="#sila--gravitacni-a-tihova-sila-p2-glyph-2-16" x="170.546381" y="180.159853"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#sila--gravitacni-a-tihova-sila-p2-glyph-2-31" x="178.284518" y="180.159853"/>
-<use xlink:href="#sila--gravitacni-a-tihova-sila-p2-glyph-2-1" x="182.706483" y="180.159853"/>
-<use xlink:href="#sila--gravitacni-a-tihova-sila-p2-glyph-2-2" x="187.680745" y="180.159853"/>
+<use xlink:href="#sila--gravitacni-a-tihova-sila-p2-glyph-2-31" x="178.281863" y="180.159853"/>
+<use xlink:href="#sila--gravitacni-a-tihova-sila-p2-glyph-2-1" x="182.703828" y="180.159853"/>
+<use xlink:href="#sila--gravitacni-a-tihova-sila-p2-glyph-2-2" x="187.67809" y="180.159853"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#sila--gravitacni-a-tihova-sila-p2-glyph-2-14" x="192.373328" y="180.159853"/>
+<use xlink:href="#sila--gravitacni-a-tihova-sila-p2-glyph-2-14" x="192.370673" y="180.159853"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#sila--gravitacni-a-tihova-sila-p2-glyph-2-8" x="200.661105" y="180.159853"/>
-<use xlink:href="#sila--gravitacni-a-tihova-sila-p2-glyph-2-20" x="204.584686" y="180.159853"/>
-<use xlink:href="#sila--gravitacni-a-tihova-sila-p2-glyph-2-17" x="207.348564" y="180.159853"/>
-<use xlink:href="#sila--gravitacni-a-tihova-sila-p2-glyph-2-5" x="210.112443" y="180.159853"/>
-<use xlink:href="#sila--gravitacni-a-tihova-sila-p2-glyph-2-18" x="215.086704" y="180.159853"/>
+<use xlink:href="#sila--gravitacni-a-tihova-sila-p2-glyph-2-8" x="200.668401" y="180.159853"/>
+<use xlink:href="#sila--gravitacni-a-tihova-sila-p2-glyph-2-20" x="204.591982" y="180.159853"/>
+<use xlink:href="#sila--gravitacni-a-tihova-sila-p2-glyph-2-17" x="207.35586" y="180.159853"/>
+<use xlink:href="#sila--gravitacni-a-tihova-sila-p2-glyph-2-5" x="210.119738" y="180.159853"/>
+<use xlink:href="#sila--gravitacni-a-tihova-sila-p2-glyph-2-18" x="215.094" y="180.159853"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#sila--gravitacni-a-tihova-sila-p2-glyph-2-9" x="223.936729" y="180.159853"/>
-<use xlink:href="#sila--gravitacni-a-tihova-sila-p2-glyph-2-10" x="228.910991" y="180.159853"/>
+<use xlink:href="#sila--gravitacni-a-tihova-sila-p2-glyph-2-9" x="223.934074" y="180.159853"/>
+<use xlink:href="#sila--gravitacni-a-tihova-sila-p2-glyph-2-10" x="228.908336" y="180.159853"/>
+<use xlink:href="#sila--gravitacni-a-tihova-sila-p2-glyph-2-10" x="233.882597" y="180.159853"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#sila--gravitacni-a-tihova-sila-p2-glyph-2-10" x="233.875302" y="180.159853"/>
-</g>
-<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#sila--gravitacni-a-tihova-sila-p2-glyph-2-28" x="242.17303" y="180.159853"/>
-<use xlink:href="#sila--gravitacni-a-tihova-sila-p2-glyph-2-12" x="249.634423" y="180.159853"/>
+<use xlink:href="#sila--gravitacni-a-tihova-sila-p2-glyph-2-28" x="242.170375" y="180.159853"/>
+<use xlink:href="#sila--gravitacni-a-tihova-sila-p2-glyph-2-12" x="249.631768" y="180.159853"/>
 </g>
 </svg>

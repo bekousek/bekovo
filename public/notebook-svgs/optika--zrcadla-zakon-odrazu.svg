@@ -1731,9 +1731,9 @@
 <mask id="optika--zrcadla-zakon-odrazu-p1-mask-75">
 <use xlink:href="#optika--zrcadla-zakon-odrazu-p1-source-5915"/>
 </mask>
-<image id="optika--zrcadla-zakon-odrazu-p1-source-6329" x="0" y="0" width="28" height="54" xlink:href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABwAAAA2CAAAAADxUaYYAAAAAmJLR0QA/4ePzL8AAACYSURBVDiN7ZTLDkMhCAXnGP//l+miGB7qpklv0qSskCGcCCiAcTRjcKMG0x3tiHfQllOYPBZ55aheJR9KABUvaq1YYl3ITTSYqNhgkdvh4cKFXvr8nKXGH3pr50RAPuwwv6kBprmxmIzN8IMtGwC6tHN0wStsg1TeoVLV2oJt42plvwL7hjyh+Yc/D+ubbEuk09+ycj7XfAF1wyhW/i/h1wAAAABJRU5ErkJggg=="/>
+<image id="optika--zrcadla-zakon-odrazu-p1-source-6367" x="0" y="0" width="28" height="54" xlink:href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABwAAAA2CAAAAADxUaYYAAAAAmJLR0QA/4ePzL8AAACYSURBVDiN7ZTLDkMhCAXnGP//l+miGB7qpklv0qSskCGcCCiAcTRjcKMG0x3tiHfQllOYPBZ55aheJR9KABUvaq1YYl3ITTSYqNhgkdvh4cKFXvr8nKXGH3pr50RAPuwwv6kBprmxmIzN8IMtGwC6tHN0wStsg1TeoVLV2oJt42plvwL7hjyh+Yc/D+ubbEuk09+ycj7XfAF1wyhW/i/h1wAAAABJRU5ErkJggg=="/>
 <mask id="optika--zrcadla-zakon-odrazu-p1-mask-76">
-<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-source-6329"/>
+<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-source-6367"/>
 </mask>
 <image id="optika--zrcadla-zakon-odrazu-p1-source-6375" x="0" y="0" width="26" height="52" xlink:href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABoAAAA0CAAAAACxh3dUAAAAAmJLR0QA/4ePzL8AAABtSURBVDiN7dNLDoAwCATQwfT+Vx43yqfARmt0Ibv2xYGkAliR8LWhrSeJPV0KnPPuBqY8pSwnFXJQJZAeRnkfJ6wDrZt4eumVf1pPowN+ZcLlpL8y07H/SpTCJoC5l22bOBJnTDluQ2VuEQbdAY/nFFuKqqb5AAAAAElFTkSuQmCC"/>
 <mask id="optika--zrcadla-zakon-odrazu-p1-mask-77">
@@ -2183,56 +2183,58 @@
 <use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-1-10" x="134.190807" y="109.227125"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-2-0" x="140.685892" y="109.227125"/>
-<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-2-1" x="148.147285" y="109.227125"/>
-<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-2-2" x="153.673843" y="109.227125"/>
-<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-2-3" x="158.095808" y="109.227125"/>
+<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-2-0" x="140.682723" y="109.227125"/>
+<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-2-1" x="148.144115" y="109.227125"/>
+<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-2-2" x="153.670674" y="109.227125"/>
+<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-2-3" x="158.092639" y="109.227125"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-2-4" x="164.173202" y="109.227125"/>
+<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-2-4" x="164.170033" y="109.227125"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-2-5" x="169.426078" y="109.227125"/>
-<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-2-6" x="174.952636" y="109.227125"/>
-<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-2-7" x="178.848662" y="109.227125"/>
-<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-2-8" x="183.822924" y="109.227125"/>
-<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-2-9" x="188.244889" y="109.227125"/>
+<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-2-5" x="169.422909" y="109.227125"/>
+<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-2-6" x="174.949467" y="109.227125"/>
+<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-2-7" x="178.845493" y="109.227125"/>
+<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-2-8" x="183.819754" y="109.227125"/>
+<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-2-9" x="188.24172" y="109.227125"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-2-10" x="197.084963" y="109.227125"/>
-<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-2-2" x="200.12439" y="109.227125"/>
+<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-2-10" x="197.081794" y="109.227125"/>
+<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-2-2" x="200.121221" y="109.227125"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-2-11" x="207.859871" y="109.227125"/>
-<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-2-12" x="213.109682" y="109.227125"/>
-<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-2-5" x="217.531648" y="109.227125"/>
-<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-2-13" x="223.058206" y="109.227125"/>
+<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-2-11" x="207.866653" y="109.227125"/>
+<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-2-12" x="213.116464" y="109.227125"/>
+<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-2-5" x="217.538429" y="109.227125"/>
+<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-2-13" x="223.064987" y="109.227125"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-2-6" x="231.631483" y="109.227125"/>
-<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-2-4" x="235.527509" y="109.227125"/>
+<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-2-6" x="231.628314" y="109.227125"/>
+<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-2-4" x="235.52434" y="109.227125"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-2-11" x="240.223157" y="109.227125"/>
+<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-2-11" x="240.219988" y="109.227125"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-2-2" x="245.194354" y="109.227125"/>
-<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-2-14" x="249.616319" y="109.227125"/>
+<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-2-2" x="245.201135" y="109.227125"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-2-15" x="258.456393" y="109.227125"/>
-<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-2-1" x="263.982952" y="109.227125"/>
-<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-2-3" x="269.50951" y="109.227125"/>
-<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-2-9" x="272.273388" y="109.227125"/>
+<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-2-14" x="249.61315" y="109.227125"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-2-5" x="281.123412" y="109.227125"/>
-<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-2-4" x="286.649971" y="109.227125"/>
-<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-2-16" x="291.624232" y="109.227125"/>
-<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-2-7" x="297.150791" y="109.227125"/>
-<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-2-5" x="302.125052" y="109.227125"/>
-<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-2-9" x="307.651611" y="109.227125"/>
-<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-2-17" x="313.178169" y="109.227125"/>
+<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-2-15" x="258.463175" y="109.227125"/>
+<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-2-1" x="263.989733" y="109.227125"/>
+<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-2-3" x="269.516291" y="109.227125"/>
+<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-2-9" x="272.280169" y="109.227125"/>
+</g>
+<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
+<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-2-5" x="281.120243" y="109.227125"/>
+<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-2-4" x="286.646802" y="109.227125"/>
+<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-2-16" x="291.621063" y="109.227125"/>
+<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-2-7" x="297.147622" y="109.227125"/>
+<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-2-5" x="302.121883" y="109.227125"/>
+<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-2-9" x="307.648442" y="109.227125"/>
+<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-2-17" x="313.175" y="109.227125"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
 <use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-2-18" x="65.922822" y="121.167602"/>
@@ -3278,10 +3280,10 @@
 <use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-7-0" x="380.539172" y="199.596214"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-8-0" x="389.705024" y="199.596214"/>
+<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-8-0" x="389.700595" y="199.596214"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-7-0" x="400.20825" y="199.596214"/>
+<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-7-0" x="400.206331" y="199.596214"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
 <use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-9-0" x="406.610463" y="195.984606"/>
@@ -3454,273 +3456,289 @@
 <use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-12-0" x="64.585448" y="565.916679"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-2-29" x="74.535347" y="565.916679"/>
-<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-2-30" x="82.272289" y="565.916679"/>
-<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-2-6" x="87.798847" y="565.916679"/>
-<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-2-7" x="91.694873" y="565.916679"/>
-<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-2-8" x="96.669135" y="565.916679"/>
+<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-2-29" x="74.534959" y="565.916679"/>
+<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-2-30" x="82.271901" y="565.916679"/>
+<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-2-6" x="87.798459" y="565.916679"/>
+<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-2-7" x="91.694485" y="565.916679"/>
+<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-2-8" x="96.668747" y="565.916679"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-2-10" x="104.404616" y="565.916679"/>
-<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-2-2" x="107.444043" y="565.916679"/>
+<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-2-10" x="104.404228" y="565.916679"/>
+<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-2-2" x="107.443655" y="565.916679"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-1-11" x="115.183908" y="565.916679"/>
-<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-1-12" x="119.696925" y="565.916679"/>
-<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-1-13" x="124.146445" y="565.916679"/>
-<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-1-14" x="129.390266" y="565.916679"/>
-<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-1-4" x="132.886146" y="565.916679"/>
-<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-1-15" x="139.241748" y="565.916679"/>
+<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-1-11" x="115.179136" y="565.916679"/>
+<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-1-12" x="119.692153" y="565.916679"/>
+<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-1-13" x="124.141673" y="565.916679"/>
+<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-1-14" x="129.385494" y="565.916679"/>
+<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-1-4" x="132.881375" y="565.916679"/>
+<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-1-15" x="139.236976" y="565.916679"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-1-16" x="148.29661" y="565.916679"/>
+<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-1-16" x="148.301788" y="565.916679"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-1-13" x="154.016315" y="565.916679"/>
-<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-1-17" x="159.260136" y="565.916679"/>
-<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-1-2" x="162.438536" y="565.916679"/>
-<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-1-18" x="168.476657" y="565.916679"/>
+<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-1-13" x="154.021494" y="565.916679"/>
+<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-1-17" x="159.265314" y="565.916679"/>
+<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-1-2" x="162.443714" y="565.916679"/>
+<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-1-18" x="168.481836" y="565.916679"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-2-10" x="177.989522" y="565.916679"/>
-<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-2-7" x="181.028949" y="565.916679"/>
-<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-2-22" x="186.003211" y="565.916679"/>
+<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-2-10" x="177.992681" y="565.916679"/>
+<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-2-7" x="181.032108" y="565.916679"/>
+<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-2-22" x="186.00637" y="565.916679"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-2-4" x="190.974408" y="565.916679"/>
+<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-2-4" x="190.977567" y="565.916679"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-2-16" x="199.272136" y="565.916679"/>
-<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-2-31" x="204.798694" y="565.916679"/>
-<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-2-2" x="208.69472" y="565.916679"/>
-<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-2-5" x="213.116685" y="565.916679"/>
-<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-2-24" x="218.643243" y="565.916679"/>
-<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-2-28" x="226.93368" y="565.916679"/>
-</g>
-<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-2-32" x="231.345695" y="565.916679"/>
-<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-2-17" x="235.214166" y="565.916679"/>
+<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-2-16" x="199.265344" y="565.916679"/>
+<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-2-31" x="204.791903" y="565.916679"/>
+<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-2-2" x="208.687928" y="565.916679"/>
+<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-2-5" x="213.109894" y="565.916679"/>
+<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-2-24" x="218.636452" y="565.916679"/>
+<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-2-28" x="226.926888" y="565.916679"/>
+<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-2-32" x="231.348854" y="565.916679"/>
+<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-2-17" x="235.217325" y="565.916679"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
 <use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-12-0" x="64.585448" y="577.857157"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-2-33" x="74.535347" y="577.857157"/>
-<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-2-2" x="79.647383" y="577.857157"/>
+<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-2-33" x="74.534959" y="577.857157"/>
+<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-2-2" x="79.646996" y="577.857157"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-1-11" x="87.384719" y="577.857157"/>
-<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-1-12" x="91.897735" y="577.857157"/>
-<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-1-13" x="96.347256" y="577.857157"/>
-<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-1-14" x="101.591077" y="577.857157"/>
-<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-1-4" x="105.086957" y="577.857157"/>
-<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-1-15" x="111.442559" y="577.857157"/>
+<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-1-11" x="87.382477" y="577.857157"/>
+<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-1-12" x="91.895493" y="577.857157"/>
+<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-1-13" x="96.345013" y="577.857157"/>
+<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-1-14" x="101.588834" y="577.857157"/>
+<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-1-4" x="105.084715" y="577.857157"/>
+<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-1-15" x="111.440317" y="577.857157"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-1-16" x="120.49742" y="577.857157"/>
-<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-1-8" x="126.535542" y="577.857157"/>
-<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-1-5" x="131.620023" y="577.857157"/>
-<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-1-1" x="137.975625" y="577.857157"/>
-<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-1-17" x="143.536926" y="577.857157"/>
-<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-1-13" x="146.715326" y="577.857157"/>
-<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-1-4" x="151.959147" y="577.857157"/>
-<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-1-18" x="158.314749" y="577.857157"/>
+<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-1-16" x="120.495178" y="577.857157"/>
+<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-1-8" x="126.533299" y="577.857157"/>
+<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-1-5" x="131.617781" y="577.857157"/>
+<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-1-1" x="137.973383" y="577.857157"/>
+<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-1-17" x="143.534684" y="577.857157"/>
+<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-1-13" x="146.713084" y="577.857157"/>
+<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-1-4" x="151.956905" y="577.857157"/>
+<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-1-18" x="158.312507" y="577.857157"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-2-8" x="167.827881" y="577.857157"/>
-<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-2-7" x="172.249846" y="577.857157"/>
+<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-2-8" x="167.823352" y="577.857157"/>
+<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-2-7" x="172.245317" y="577.857157"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-2-8" x="180.537624" y="577.857157"/>
-<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-2-6" x="184.959589" y="577.857157"/>
-<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-2-20" x="188.855615" y="577.857157"/>
-<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-2-7" x="193.27758" y="577.857157"/>
-<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-2-5" x="198.251842" y="577.857157"/>
-<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-2-3" x="203.7784" y="577.857157"/>
-<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-2-2" x="206.542278" y="577.857157"/>
-<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-2-24" x="210.964244" y="577.857157"/>
+<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-2-8" x="180.543045" y="577.857157"/>
+<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-2-6" x="184.96501" y="577.857157"/>
+<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-2-20" x="188.861036" y="577.857157"/>
+<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-2-7" x="193.283002" y="577.857157"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-2-10" x="222.568196" y="577.857157"/>
-<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-2-7" x="225.607623" y="577.857157"/>
-<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-2-22" x="230.581885" y="577.857157"/>
+<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-2-5" x="198.247313" y="577.857157"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-2-4" x="235.553082" y="577.857157"/>
+<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-2-3" x="203.783822" y="577.857157"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-2-16" x="243.85081" y="577.857157"/>
-<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-2-31" x="249.377368" y="577.857157"/>
-<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-2-2" x="253.273394" y="577.857157"/>
-<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-2-5" x="257.695359" y="577.857157"/>
-<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-2-24" x="263.221918" y="577.857157"/>
-<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-2-28" x="271.512354" y="577.857157"/>
-<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-2-32" x="275.934319" y="577.857157"/>
+<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-2-2" x="206.537749" y="577.857157"/>
+<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-2-24" x="210.959715" y="577.857157"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-2-16" x="283.116306" y="577.857157"/>
-<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-2-31" x="288.642864" y="577.857157"/>
-<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-2-2" x="292.53889" y="577.857157"/>
-<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-2-5" x="296.960856" y="577.857157"/>
+<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-2-10" x="222.573617" y="577.857157"/>
+<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-2-7" x="225.613045" y="577.857157"/>
+<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-2-22" x="230.587306" y="577.857157"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-2-14" x="305.80093" y="577.857157"/>
-<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-2-19" x="311.327488" y="577.857157"/>
-<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-2-24" x="314.091366" y="577.857157"/>
-<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-2-17" x="322.381802" y="577.857157"/>
+<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-2-4" x="235.558503" y="577.857157"/>
+</g>
+<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
+<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-2-16" x="243.846281" y="577.857157"/>
+<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-2-31" x="249.372839" y="577.857157"/>
+<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-2-2" x="253.268865" y="577.857157"/>
+<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-2-5" x="257.69083" y="577.857157"/>
+<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-2-24" x="263.217389" y="577.857157"/>
+<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-2-28" x="271.507825" y="577.857157"/>
+<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-2-32" x="275.92979" y="577.857157"/>
+</g>
+<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
+<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-2-16" x="283.111777" y="577.857157"/>
+<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-2-31" x="288.638335" y="577.857157"/>
+<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-2-2" x="292.534361" y="577.857157"/>
+<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-2-5" x="296.956327" y="577.857157"/>
+</g>
+<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
+<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-2-14" x="305.806351" y="577.857157"/>
+<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-2-19" x="311.332909" y="577.857157"/>
+<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-2-24" x="314.096787" y="577.857157"/>
+<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-2-17" x="322.387224" y="577.857157"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
 <use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-12-0" x="64.585448" y="589.797634"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-2-33" x="74.535347" y="589.797634"/>
-<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-2-2" x="79.647383" y="589.797634"/>
+<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-2-33" x="74.534959" y="589.797634"/>
+<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-2-2" x="79.646996" y="589.797634"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-1-19" x="87.384719" y="589.797634"/>
-<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-1-20" x="93.740321" y="589.797634"/>
-<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-1-21" x="98.452212" y="589.797634"/>
-<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-1-22" x="101.630612" y="589.797634"/>
-<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-1-18" x="111.164614" y="589.797634"/>
+<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-1-19" x="87.382477" y="589.797634"/>
+<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-1-20" x="93.738079" y="589.797634"/>
+<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-1-21" x="98.44997" y="589.797634"/>
+<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-1-22" x="101.62837" y="589.797634"/>
+<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-1-18" x="111.162371" y="589.797634"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-2-23" x="117.201455" y="589.797634"/>
+<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-2-23" x="117.200493" y="589.797634"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-2-7" x="123.278848" y="589.797634"/>
-<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-2-3" x="128.25311" y="589.797634"/>
-<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-2-2" x="131.016988" y="589.797634"/>
+<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-2-7" x="123.277886" y="589.797634"/>
+<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-2-3" x="128.252148" y="589.797634"/>
+<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-2-2" x="131.016026" y="589.797634"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-2-21" x="138.75247" y="589.797634"/>
-<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-2-32" x="142.67605" y="589.797634"/>
-<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-2-6" x="146.544521" y="589.797634"/>
-<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-2-7" x="150.440547" y="589.797634"/>
-<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-2-14" x="155.414809" y="589.797634"/>
-<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-2-4" x="160.941367" y="589.797634"/>
+<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-2-21" x="138.751508" y="589.797634"/>
+<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-2-32" x="142.675088" y="589.797634"/>
+<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-2-6" x="146.543559" y="589.797634"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-2-11" x="165.646966" y="589.797634"/>
+<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-2-7" x="150.449536" y="589.797634"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-2-28" x="170.618163" y="589.797634"/>
+<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-2-14" x="155.413847" y="589.797634"/>
+<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-2-4" x="160.940405" y="589.797634"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-2-16" x="178.353644" y="589.797634"/>
-<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-2-31" x="183.880202" y="589.797634"/>
-<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-2-2" x="187.776228" y="589.797634"/>
-<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-2-11" x="192.198193" y="589.797634"/>
-<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-2-6" x="197.448004" y="589.797634"/>
-<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-2-34" x="201.34403" y="589.797634"/>
-<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-2-20" x="206.318292" y="589.797634"/>
-<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-2-2" x="210.740257" y="589.797634"/>
-<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-2-14" x="215.162223" y="589.797634"/>
-<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-2-26" x="220.688781" y="589.797634"/>
+<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-2-11" x="165.646003" y="589.797634"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-2-35" x="229.252108" y="589.797634"/>
-<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-2-16" x="233.120579" y="589.797634"/>
-<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-2-6" x="238.647137" y="589.797634"/>
-<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-2-7" x="242.543163" y="589.797634"/>
+<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-2-28" x="170.617201" y="589.797634"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-2-11" x="247.248761" y="589.797634"/>
+<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-2-16" x="178.352682" y="589.797634"/>
+<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-2-31" x="183.87924" y="589.797634"/>
+<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-2-2" x="187.775266" y="589.797634"/>
+<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-2-11" x="192.197231" y="589.797634"/>
+<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-2-6" x="197.447042" y="589.797634"/>
+<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-2-34" x="201.343068" y="589.797634"/>
+<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-2-20" x="206.31733" y="589.797634"/>
+<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-2-2" x="210.739295" y="589.797634"/>
+<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-2-14" x="215.161261" y="589.797634"/>
+<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-2-26" x="220.687819" y="589.797634"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-2-27" x="252.219958" y="589.797634"/>
+<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-2-35" x="229.251146" y="589.797634"/>
+<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-2-16" x="233.119616" y="589.797634"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-2-10" x="259.955439" y="589.797634"/>
-<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-2-2" x="262.994866" y="589.797634"/>
+<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-2-6" x="238.656125" y="589.797634"/>
+<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-2-7" x="242.552151" y="589.797634"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-2-11" x="270.730348" y="589.797634"/>
-<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-2-3" x="275.980159" y="589.797634"/>
-<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-2-2" x="278.744037" y="589.797634"/>
-<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-2-11" x="283.166002" y="589.797634"/>
+<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-2-11" x="247.247799" y="589.797634"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-2-4" x="288.14715" y="589.797634"/>
-<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-2-36" x="293.121411" y="589.797634"/>
-<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-2-17" x="296.989882" y="589.797634"/>
+<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-2-27" x="252.218996" y="589.797634"/>
+</g>
+<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
+<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-2-10" x="259.954477" y="589.797634"/>
+<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-2-2" x="262.993904" y="589.797634"/>
+</g>
+<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
+<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-2-11" x="270.729386" y="589.797634"/>
+</g>
+<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
+<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-2-3" x="275.989147" y="589.797634"/>
+</g>
+<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
+<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-2-2" x="278.743075" y="589.797634"/>
+<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-2-11" x="283.16504" y="589.797634"/>
+</g>
+<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
+<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-2-4" x="288.146188" y="589.797634"/>
+<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-2-36" x="293.120449" y="589.797634"/>
+<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-2-17" x="296.98892" y="589.797634"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
 <use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-12-0" x="64.585448" y="601.738112"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-2-33" x="74.535347" y="601.738112"/>
-<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-2-2" x="79.647383" y="601.738112"/>
+<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-2-33" x="74.534959" y="601.738112"/>
+<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-2-2" x="79.646996" y="601.738112"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-1-4" x="87.384719" y="601.738112"/>
-<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-1-13" x="93.740321" y="601.738112"/>
-<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-1-11" x="98.984142" y="601.738112"/>
-<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-1-2" x="103.497158" y="601.738112"/>
-<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-1-9" x="109.535279" y="601.738112"/>
-<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-1-12" x="115.890881" y="601.738112"/>
-<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-1-13" x="120.340401" y="601.738112"/>
-<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-1-23" x="125.584222" y="601.738112"/>
-<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-1-4" x="130.668704" y="601.738112"/>
-<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-1-18" x="137.024306" y="601.738112"/>
+<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-1-4" x="87.382477" y="601.738112"/>
+<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-1-13" x="93.738079" y="601.738112"/>
+<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-1-11" x="98.981899" y="601.738112"/>
+<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-1-2" x="103.494916" y="601.738112"/>
+<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-1-9" x="109.533037" y="601.738112"/>
+<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-1-12" x="115.888639" y="601.738112"/>
+<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-1-13" x="120.338159" y="601.738112"/>
+<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-1-23" x="125.58198" y="601.738112"/>
+<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-1-4" x="130.666461" y="601.738112"/>
+<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-1-18" x="137.022063" y="601.738112"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-2-35" x="146.535777" y="601.738112"/>
-<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-2-8" x="150.404248" y="601.738112"/>
-<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-2-5" x="154.826213" y="601.738112"/>
-<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-2-34" x="160.352771" y="601.738112"/>
-<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-2-14" x="165.327033" y="601.738112"/>
-<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-2-3" x="170.853592" y="601.738112"/>
-<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-2-25" x="173.61747" y="601.738112"/>
-<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-2-11" x="176.381348" y="601.738112"/>
-<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-2-26" x="181.631159" y="601.738112"/>
-<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-2-36" x="186.88097" y="601.738112"/>
+<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-2-35" x="146.532908" y="601.738112"/>
+<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-2-8" x="150.401379" y="601.738112"/>
+<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-2-5" x="154.823345" y="601.738112"/>
+<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-2-34" x="160.349903" y="601.738112"/>
+<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-2-14" x="165.324165" y="601.738112"/>
+<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-2-3" x="170.850723" y="601.738112"/>
+<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-2-25" x="173.614601" y="601.738112"/>
+<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-2-11" x="176.378479" y="601.738112"/>
+<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-2-26" x="181.62829" y="601.738112"/>
+<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-2-36" x="186.878101" y="601.738112"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-2-37" x="194.062956" y="601.738112"/>
+<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-2-37" x="194.070038" y="601.738112"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-2-14" x="202.360684" y="601.738112"/>
-<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-2-2" x="207.887243" y="601.738112"/>
+<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-2-14" x="202.357816" y="601.738112"/>
+<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-2-2" x="207.884374" y="601.738112"/>
+<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-2-3" x="212.306339" y="601.738112"/>
+<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-2-8" x="215.070218" y="601.738112"/>
+<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-2-2" x="219.492183" y="601.738112"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-2-3" x="212.299258" y="601.738112"/>
-<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-2-8" x="215.063136" y="601.738112"/>
-<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-2-2" x="219.485101" y="601.738112"/>
+<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-2-1" x="227.227664" y="601.738112"/>
+<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-2-4" x="232.754222" y="601.738112"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-2-1" x="227.230533" y="601.738112"/>
-<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-2-4" x="232.757091" y="601.738112"/>
+<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-2-8" x="241.042" y="601.738112"/>
+<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-2-7" x="245.463965" y="601.738112"/>
+<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-2-20" x="250.438227" y="601.738112"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-2-8" x="241.044869" y="601.738112"/>
-<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-2-7" x="245.466834" y="601.738112"/>
-<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-2-20" x="250.441096" y="601.738112"/>
+<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-2-1" x="254.581578" y="601.738112"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-2-1" x="254.584447" y="601.738112"/>
+<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-2-13" x="259.829523" y="601.738112"/>
+<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-2-32" x="265.079334" y="601.738112"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-2-13" x="259.832391" y="601.738112"/>
-<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-2-32" x="265.082202" y="601.738112"/>
-<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-2-25" x="268.950673" y="601.738112"/>
-<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-2-32" x="271.714552" y="601.738112"/>
+<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-2-25" x="268.957755" y="601.738112"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-2-14" x="278.896538" y="601.738112"/>
-<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-2-7" x="284.423096" y="601.738112"/>
+<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-2-32" x="271.711683" y="601.738112"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-2-21" x="292.720824" y="601.738112"/>
-<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-2-32" x="296.644405" y="601.738112"/>
-<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-2-19" x="300.512876" y="601.738112"/>
-<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-2-14" x="303.276754" y="601.738112"/>
-<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-2-19" x="308.803313" y="601.738112"/>
-<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-2-32" x="311.567191" y="601.738112"/>
-<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-2-22" x="315.435662" y="601.738112"/>
+<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-2-14" x="278.90362" y="601.738112"/>
+<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-2-7" x="284.430178" y="601.738112"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-2-4" x="320.406859" y="601.738112"/>
-<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-2-17" x="325.38112" y="601.738112"/>
+<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-2-21" x="292.717956" y="601.738112"/>
+<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-2-32" x="296.641537" y="601.738112"/>
+<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-2-19" x="300.510007" y="601.738112"/>
+<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-2-14" x="303.273886" y="601.738112"/>
+<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-2-19" x="308.800444" y="601.738112"/>
+<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-2-32" x="311.564322" y="601.738112"/>
+<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-2-22" x="315.432793" y="601.738112"/>
+</g>
+<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
+<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-2-4" x="320.40399" y="601.738112"/>
+<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-2-17" x="325.378252" y="601.738112"/>
 </g>
 <g fill="rgb(16.471863%, 42.74292%, 67.059326%)" fill-opacity="1">
 <use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-10-17" x="56.624131" y="630.414235"/>
@@ -4076,193 +4094,193 @@
 <use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-12-0" x="64.585448" y="741.141563"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-1-30" x="74.535347" y="741.141563"/>
+<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-1-30" x="74.534959" y="741.141563"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-1-31" x="82.229947" y="741.141563"/>
-<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-1-5" x="88.268069" y="741.141563"/>
-<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-1-9" x="94.623671" y="741.141563"/>
-<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-1-12" x="100.979272" y="741.141563"/>
-<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-1-32" x="105.428793" y="741.141563"/>
+<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-1-31" x="82.22956" y="741.141563"/>
+<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-1-5" x="88.267681" y="741.141563"/>
+<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-1-9" x="94.623283" y="741.141563"/>
+<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-1-12" x="100.978885" y="741.141563"/>
+<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-1-32" x="105.428405" y="741.141563"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-2-37" x="113.989361" y="741.141563"/>
+<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-2-37" x="113.985741" y="741.141563"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-2-16" x="122.277139" y="741.141563"/>
+<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-2-16" x="122.28347" y="741.141563"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-2-4" x="128.082311" y="741.141563"/>
-<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-2-9" x="133.056573" y="741.141563"/>
-<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-2-12" x="138.583131" y="741.141563"/>
-<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-2-25" x="143.005096" y="741.141563"/>
-<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-2-32" x="145.768975" y="741.141563"/>
-<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-2-27" x="149.637445" y="741.141563"/>
+<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-2-4" x="128.078691" y="741.141563"/>
+<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-2-9" x="133.052953" y="741.141563"/>
+<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-2-12" x="138.579511" y="741.141563"/>
+<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-2-25" x="143.001477" y="741.141563"/>
+<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-2-32" x="145.765355" y="741.141563"/>
+<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-2-27" x="149.633826" y="741.141563"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-2-10" x="157.372927" y="741.141563"/>
-<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-2-7" x="160.412354" y="741.141563"/>
-<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-2-22" x="165.386616" y="741.141563"/>
+<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-2-10" x="157.369307" y="741.141563"/>
+<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-2-7" x="160.408734" y="741.141563"/>
+<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-2-22" x="165.382996" y="741.141563"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-2-4" x="170.357813" y="741.141563"/>
+<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-2-4" x="170.364143" y="741.141563"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-2-6" x="178.655541" y="741.141563"/>
-<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-2-2" x="182.551567" y="741.141563"/>
-<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-2-40" x="186.973532" y="741.141563"/>
-<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-2-2" x="192.50009" y="741.141563"/>
-<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-2-22" x="196.922056" y="741.141563"/>
-<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-2-32" x="202.171867" y="741.141563"/>
-<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-2-4" x="206.040338" y="741.141563"/>
-<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-2-6" x="211.014599" y="741.141563"/>
+<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-2-6" x="178.651921" y="741.141563"/>
+<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-2-2" x="182.547947" y="741.141563"/>
+<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-2-40" x="186.969912" y="741.141563"/>
+<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-2-2" x="192.49647" y="741.141563"/>
+<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-2-22" x="196.918436" y="741.141563"/>
+<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-2-32" x="202.168247" y="741.141563"/>
+<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-2-4" x="206.036718" y="741.141563"/>
+<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-2-6" x="211.01098" y="741.141563"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-2-35" x="218.224141" y="741.141563"/>
-<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-2-3" x="222.092612" y="741.141563"/>
-<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-2-7" x="224.85649" y="741.141563"/>
-<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-2-24" x="229.830752" y="741.141563"/>
-<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-2-16" x="238.121188" y="741.141563"/>
+<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-2-35" x="218.220521" y="741.141563"/>
+<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-2-3" x="222.088992" y="741.141563"/>
+<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-2-7" x="224.85287" y="741.141563"/>
+<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-2-24" x="229.827132" y="741.141563"/>
+<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-2-16" x="238.117568" y="741.141563"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-2-13" x="243.369133" y="741.141563"/>
+<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-2-13" x="243.365513" y="741.141563"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-2-23" x="247.793052" y="741.141563"/>
+<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-2-23" x="247.789432" y="741.141563"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-2-30" x="253.870446" y="741.141563"/>
-<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-2-7" x="259.397004" y="741.141563"/>
-<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-2-32" x="264.371266" y="741.141563"/>
-<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-2-2" x="268.239737" y="741.141563"/>
-<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-2-6" x="272.661702" y="741.141563"/>
-<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-2-22" x="276.557728" y="741.141563"/>
+<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-2-30" x="253.866826" y="741.141563"/>
+<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-2-7" x="259.393384" y="741.141563"/>
+<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-2-32" x="264.367646" y="741.141563"/>
+<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-2-2" x="268.236117" y="741.141563"/>
+<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-2-6" x="272.658083" y="741.141563"/>
+<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-2-22" x="276.554108" y="741.141563"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-2-7" x="281.260262" y="741.141563"/>
+<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-2-7" x="281.256642" y="741.141563"/>
+<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-2-36" x="286.230904" y="741.141563"/>
+<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-2-17" x="290.099375" y="741.141563"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-2-36" x="286.224573" y="741.141563"/>
+<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-2-41" x="296.176769" y="741.141563"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-2-17" x="290.102995" y="741.141563"/>
+<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-2-13" x="302.81227" y="741.141563"/>
+<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-2-32" x="308.062081" y="741.141563"/>
+<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-2-11" x="311.930552" y="741.141563"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-2-41" x="296.180389" y="741.141563"/>
+<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-2-4" x="316.901749" y="741.141563"/>
+<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-2-31" x="321.876011" y="741.141563"/>
+<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-2-19" x="325.772037" y="741.141563"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-2-13" x="302.805939" y="741.141563"/>
-<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-2-32" x="308.05575" y="741.141563"/>
-<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-2-11" x="311.924221" y="741.141563"/>
+<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-2-15" x="331.849431" y="741.141563"/>
+<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-2-8" x="337.375989" y="741.141563"/>
+<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-2-22" x="341.797954" y="741.141563"/>
+<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-2-26" x="347.047765" y="741.141563"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-2-4" x="316.905369" y="741.141563"/>
-<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-2-31" x="321.879631" y="741.141563"/>
-<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-2-19" x="325.775657" y="741.141563"/>
+<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-2-21" x="355.621042" y="741.141563"/>
+<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-2-11" x="359.544623" y="741.141563"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-2-15" x="331.85305" y="741.141563"/>
-<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-2-8" x="337.379609" y="741.141563"/>
-<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-2-22" x="341.801574" y="741.141563"/>
-<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-2-26" x="347.051385" y="741.141563"/>
+<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-2-7" x="364.237206" y="741.141563"/>
+<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-2-8" x="369.211468" y="741.141563"/>
+<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-2-2" x="373.633434" y="741.141563"/>
+<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-2-22" x="378.055399" y="741.141563"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-2-21" x="355.614712" y="741.141563"/>
-<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-2-11" x="359.538293" y="741.141563"/>
+<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-2-16" x="386.618726" y="741.141563"/>
+<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-2-7" x="392.145284" y="741.141563"/>
+<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-2-16" x="397.119546" y="741.141563"/>
+<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-2-6" x="402.646104" y="741.141563"/>
+<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-2-21" x="406.54213" y="741.141563"/>
+<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-2-22" x="410.465711" y="741.141563"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-2-7" x="364.240826" y="741.141563"/>
-<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-2-8" x="369.215088" y="741.141563"/>
-<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-2-2" x="373.637053" y="741.141563"/>
-<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-2-22" x="378.059019" y="741.141563"/>
-</g>
-<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-2-16" x="386.622346" y="741.141563"/>
-<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-2-7" x="392.148904" y="741.141563"/>
-<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-2-16" x="397.123166" y="741.141563"/>
-<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-2-6" x="402.649724" y="741.141563"/>
-<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-2-21" x="406.54575" y="741.141563"/>
-<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-2-22" x="410.46933" y="741.141563"/>
-<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-2-42" x="415.719141" y="741.141563"/>
-<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-2-17" x="421.2457" y="741.141563"/>
+<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-2-42" x="415.725472" y="741.141563"/>
+<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-2-17" x="421.25203" y="741.141563"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
 <use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-12-0" x="64.585448" y="753.08304"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-1-30" x="74.535347" y="753.08304"/>
+<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-1-30" x="74.534959" y="753.08304"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-1-31" x="82.229947" y="753.08304"/>
-<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-1-19" x="88.268069" y="753.08304"/>
-<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-1-9" x="94.623671" y="753.08304"/>
-<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-1-2" x="100.979272" y="753.08304"/>
-<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-1-17" x="107.017394" y="753.08304"/>
-<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-1-32" x="110.195794" y="753.08304"/>
+<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-1-31" x="82.22956" y="753.08304"/>
+<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-1-19" x="88.267681" y="753.08304"/>
+<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-1-9" x="94.623283" y="753.08304"/>
+<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-1-2" x="100.978885" y="753.08304"/>
+<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-1-17" x="107.017006" y="753.08304"/>
+<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-1-32" x="110.195406" y="753.08304"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-2-37" x="118.755564" y="753.08304"/>
+<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-2-37" x="118.752742" y="753.08304"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-2-9" x="127.043342" y="753.08304"/>
-<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-2-22" x="132.5699" y="753.08304"/>
+<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-2-9" x="127.05047" y="753.08304"/>
+<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-2-22" x="132.577029" y="753.08304"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-2-7" x="137.272434" y="753.08304"/>
-<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-2-8" x="142.246696" y="753.08304"/>
-<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-2-9" x="146.668661" y="753.08304"/>
-<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-2-10" x="152.195219" y="753.08304"/>
-<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-2-2" x="155.234647" y="753.08304"/>
+<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-2-7" x="137.269612" y="753.08304"/>
+<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-2-8" x="142.243874" y="753.08304"/>
+<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-2-9" x="146.665839" y="753.08304"/>
+<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-2-10" x="152.192397" y="753.08304"/>
+<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-2-2" x="155.231824" y="753.08304"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-2-11" x="162.970128" y="753.08304"/>
+<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-2-11" x="162.967306" y="753.08304"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-2-28" x="167.941325" y="753.08304"/>
-<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-2-32" x="172.36329" y="753.08304"/>
-<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-2-38" x="176.231761" y="753.08304"/>
-<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-2-19" x="180.155342" y="753.08304"/>
+<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-2-28" x="167.948453" y="753.08304"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-13-0" x="186.23749" y="753.08304"/>
-<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-13-1" x="190.304836" y="753.08304"/>
-<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-13-2" x="195.389317" y="753.08304"/>
-<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-13-3" x="199.583655" y="753.08304"/>
-<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-13-4" x="205.176105" y="753.08304"/>
+<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-2-32" x="172.360468" y="753.08304"/>
+<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-2-38" x="176.228939" y="753.08304"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-13-5" x="213.568881" y="753.08304"/>
-<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-13-6" x="218.907346" y="753.08304"/>
-<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-13-7" x="223.991828" y="753.08304"/>
-<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-13-8" x="228.56834" y="753.08304"/>
+<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-2-19" x="180.16247" y="753.08304"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-2-23" x="231.108916" y="753.08304"/>
+<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-13-0" x="186.239864" y="753.08304"/>
+<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-13-1" x="190.30721" y="753.08304"/>
+<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-13-2" x="195.391691" y="753.08304"/>
+<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-13-3" x="199.586029" y="753.08304"/>
+<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-13-4" x="205.178479" y="753.08304"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-2-7" x="237.186309" y="753.08304"/>
-<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-2-3" x="242.160571" y="753.08304"/>
-<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-2-2" x="244.924449" y="753.08304"/>
+<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-13-5" x="213.571255" y="753.08304"/>
+<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-13-6" x="218.909721" y="753.08304"/>
+<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-13-7" x="223.994202" y="753.08304"/>
+<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-13-8" x="228.570715" y="753.08304"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-2-4" x="252.65993" y="753.08304"/>
-<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-2-30" x="257.634192" y="753.08304"/>
-<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-2-6" x="263.16075" y="753.08304"/>
-<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-2-7" x="267.056776" y="753.08304"/>
-<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-2-8" x="272.031038" y="753.08304"/>
+<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-2-23" x="231.112955" y="753.08304"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-2-10" x="279.766519" y="753.08304"/>
+<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-2-7" x="237.190349" y="753.08304"/>
+<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-2-3" x="242.164611" y="753.08304"/>
+<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-2-2" x="244.928489" y="753.08304"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-2-2" x="282.815897" y="753.08304"/>
+<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-2-4" x="252.66397" y="753.08304"/>
+<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-2-30" x="257.638232" y="753.08304"/>
+<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-2-6" x="263.16479" y="753.08304"/>
+<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-2-7" x="267.060816" y="753.08304"/>
+<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-2-8" x="272.035078" y="753.08304"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-2-24" x="290.551378" y="753.08304"/>
-<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-2-2" x="298.841815" y="753.08304"/>
-<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-2-14" x="303.26378" y="753.08304"/>
-<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-2-38" x="308.790338" y="753.08304"/>
-<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-2-19" x="312.713919" y="753.08304"/>
-<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-2-17" x="315.477797" y="753.08304"/>
+<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-2-10" x="279.770559" y="753.08304"/>
+<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-2-2" x="282.809986" y="753.08304"/>
+</g>
+<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
+<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-2-24" x="290.545468" y="753.08304"/>
+<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-2-2" x="298.835904" y="753.08304"/>
+<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-2-14" x="303.257869" y="753.08304"/>
+<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-2-38" x="308.784428" y="753.08304"/>
+<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-2-19" x="312.708008" y="753.08304"/>
+<use xlink:href="#optika--zrcadla-zakon-odrazu-p1-glyph-2-17" x="315.471886" y="753.08304"/>
 </g>
 </svg>

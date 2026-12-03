@@ -711,9 +711,9 @@
 <mask id="mechanika--prace-p1-mask-36">
 <use xlink:href="#mechanika--prace-p1-source-5038"/>
 </mask>
-<image id="mechanika--prace-p1-source-5206" x="0" y="0" width="48" height="55" xlink:href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAADAAAAA3CAAAAABvbJbjAAAAAmJLR0QA/4ePzL8AAACeSURBVEiJ7VZbDoAgDHPG+1+5/iiBtQPxkahhP7JutUzIpk3CsD1NxBhDPU4AGgneRw5CZMy0pSzlQA1wkPe1QtWeJ6ivZIEXKoAWFYXug+u/GjlHBn9gqa640DKyqMMpE0t77W2FB5JRZFZZ9MIrWxqEQRiETxOo/d2twP31rELQyUQDJwUE692jgeL/luK5LeeHVQc9UUyAre5OhBWERSNRaTA2VwAAAABJRU5ErkJggg=="/>
+<image id="mechanika--prace-p1-source-5130" x="0" y="0" width="48" height="55" xlink:href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAADAAAAA3CAAAAABvbJbjAAAAAmJLR0QA/4ePzL8AAACeSURBVEiJ7VZbDoAgDHPG+1+5/iiBtQPxkahhP7JutUzIpk3CsD1NxBhDPU4AGgneRw5CZMy0pSzlQA1wkPe1QtWeJ6ivZIEXKoAWFYXug+u/GjlHBn9gqa640DKyqMMpE0t77W2FB5JRZFZZ9MIrWxqEQRiETxOo/d2twP31rELQyUQDJwUE692jgeL/luK5LeeHVQc9UUyAre5OhBWERSNRaTA2VwAAAABJRU5ErkJggg=="/>
 <mask id="mechanika--prace-p1-mask-37">
-<use xlink:href="#mechanika--prace-p1-source-5206"/>
+<use xlink:href="#mechanika--prace-p1-source-5130"/>
 </mask>
 <image id="mechanika--prace-p1-source-5214" x="0" y="0" width="47" height="58" xlink:href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAC8AAAA6CAAAAAAFV19YAAAAAmJLR0QA/4ePzL8AAACySURBVEiJ7ZbBDoAwCEOt8f9/uR40EVhBjc542C5z+MDOsGaY9sF9xlSOhfX7OOZ7eHd+2x5j4KT+CfRAz+AH/yW/JPHjRPhelzzDwqQIvnUMHhlImCaOgreS6YPq/0AumNRvzr77QlO/sAometIK7N0PvMTbLXXuT/7tvAz+VR5/0GNNpaseCF65YVk/JnhLFHqyGxpEfcQEBv/0fojUJuFnSwk9iE90UWa046XrR/9dAb5nJXBNopVKAAAAAElFTkSuQmCC"/>
 <mask id="mechanika--prace-p1-mask-38">
@@ -1272,262 +1272,260 @@
 <use xlink:href="#mechanika--prace-p1-glyph-1-0" x="64.585448" y="101.471557"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mechanika--prace-p1-glyph-2-0" x="74.535347" y="101.471557"/>
-<use xlink:href="#mechanika--prace-p1-glyph-2-1" x="85.395579" y="101.471557"/>
-<use xlink:href="#mechanika--prace-p1-glyph-2-2" x="90.6394" y="101.471557"/>
+<use xlink:href="#mechanika--prace-p1-glyph-2-0" x="74.534959" y="101.471557"/>
+<use xlink:href="#mechanika--prace-p1-glyph-2-1" x="85.395191" y="101.471557"/>
+<use xlink:href="#mechanika--prace-p1-glyph-2-2" x="90.639012" y="101.471557"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mechanika--prace-p1-glyph-2-3" x="95.405465" y="101.471557"/>
-<use xlink:href="#mechanika--prace-p1-glyph-2-4" x="101.761067" y="101.471557"/>
-<use xlink:href="#mechanika--prace-p1-glyph-2-5" x="107.322368" y="101.471557"/>
-<use xlink:href="#mechanika--prace-p1-glyph-2-6" x="113.67797" y="101.471557"/>
-<use xlink:href="#mechanika--prace-p1-glyph-2-2" x="116.85637" y="101.471557"/>
+<use xlink:href="#mechanika--prace-p1-glyph-2-3" x="95.405077" y="101.471557"/>
+<use xlink:href="#mechanika--prace-p1-glyph-2-4" x="101.760679" y="101.471557"/>
+<use xlink:href="#mechanika--prace-p1-glyph-2-5" x="107.321981" y="101.471557"/>
+<use xlink:href="#mechanika--prace-p1-glyph-2-6" x="113.677583" y="101.471557"/>
+<use xlink:href="#mechanika--prace-p1-glyph-2-2" x="116.855982" y="101.471557"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mechanika--prace-p1-glyph-2-7" x="121.622436" y="101.471557"/>
+<use xlink:href="#mechanika--prace-p1-glyph-2-7" x="121.622048" y="101.471557"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mechanika--prace-p1-glyph-2-8" x="127.023725" y="101.471557"/>
+<use xlink:href="#mechanika--prace-p1-glyph-2-8" x="127.023337" y="101.471557"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mechanika--prace-p1-glyph-2-9" x="136.396067" y="101.471557"/>
-<use xlink:href="#mechanika--prace-p1-glyph-2-10" x="142.751669" y="101.471557"/>
-<use xlink:href="#mechanika--prace-p1-glyph-2-8" x="147.46356" y="101.471557"/>
-<use xlink:href="#mechanika--prace-p1-glyph-2-2" x="153.024861" y="101.471557"/>
-<use xlink:href="#mechanika--prace-p1-glyph-2-1" x="158.109343" y="101.471557"/>
+<use xlink:href="#mechanika--prace-p1-glyph-2-9" x="136.395679" y="101.471557"/>
+<use xlink:href="#mechanika--prace-p1-glyph-2-10" x="142.751281" y="101.471557"/>
+<use xlink:href="#mechanika--prace-p1-glyph-2-8" x="147.463172" y="101.471557"/>
+<use xlink:href="#mechanika--prace-p1-glyph-2-2" x="153.024474" y="101.471557"/>
+<use xlink:href="#mechanika--prace-p1-glyph-2-1" x="158.108955" y="101.471557"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mechanika--prace-p1-glyph-3-0" x="166.672286" y="101.471557"/>
-<use xlink:href="#mechanika--prace-p1-glyph-3-1" x="170.595867" y="101.471557"/>
+<use xlink:href="#mechanika--prace-p1-glyph-3-0" x="166.676242" y="101.471557"/>
+<use xlink:href="#mechanika--prace-p1-glyph-3-1" x="170.599823" y="101.471557"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mechanika--prace-p1-glyph-3-2" x="178.331348" y="101.471557"/>
+<use xlink:href="#mechanika--prace-p1-glyph-3-2" x="178.335304" y="101.471557"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mechanika--prace-p1-glyph-3-3" x="183.312496" y="101.471557"/>
-<use xlink:href="#mechanika--prace-p1-glyph-3-4" x="188.286757" y="101.471557"/>
-<use xlink:href="#mechanika--prace-p1-glyph-3-5" x="193.813316" y="101.471557"/>
-<use xlink:href="#mechanika--prace-p1-glyph-3-6" x="198.787577" y="101.471557"/>
+<use xlink:href="#mechanika--prace-p1-glyph-3-3" x="183.306501" y="101.471557"/>
+<use xlink:href="#mechanika--prace-p1-glyph-3-4" x="188.280763" y="101.471557"/>
+<use xlink:href="#mechanika--prace-p1-glyph-3-5" x="193.807321" y="101.471557"/>
+<use xlink:href="#mechanika--prace-p1-glyph-3-6" x="198.781583" y="101.471557"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mechanika--prace-p1-glyph-3-2" x="204.864971" y="101.471557"/>
-<use xlink:href="#mechanika--prace-p1-glyph-3-7" x="210.114782" y="101.471557"/>
-<use xlink:href="#mechanika--prace-p1-glyph-3-8" x="215.64134" y="101.471557"/>
-<use xlink:href="#mechanika--prace-p1-glyph-3-9" x="220.891151" y="101.471557"/>
+<use xlink:href="#mechanika--prace-p1-glyph-3-2" x="204.858977" y="101.471557"/>
+<use xlink:href="#mechanika--prace-p1-glyph-3-7" x="210.108788" y="101.471557"/>
+<use xlink:href="#mechanika--prace-p1-glyph-3-8" x="215.635346" y="101.471557"/>
+<use xlink:href="#mechanika--prace-p1-glyph-3-9" x="220.885157" y="101.471557"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mechanika--prace-p1-glyph-3-4" x="228.626633" y="101.471557"/>
-<use xlink:href="#mechanika--prace-p1-glyph-3-10" x="234.153191" y="101.471557"/>
+<use xlink:href="#mechanika--prace-p1-glyph-3-4" x="228.630589" y="101.471557"/>
+<use xlink:href="#mechanika--prace-p1-glyph-3-10" x="234.157147" y="101.471557"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mechanika--prace-p1-glyph-3-11" x="242.440968" y="101.471557"/>
-<use xlink:href="#mechanika--prace-p1-glyph-3-12" x="246.309439" y="101.471557"/>
-<use xlink:href="#mechanika--prace-p1-glyph-3-13" x="250.731405" y="101.471557"/>
-<use xlink:href="#mechanika--prace-p1-glyph-3-1" x="253.495283" y="101.471557"/>
-<use xlink:href="#mechanika--prace-p1-glyph-3-0" x="257.917248" y="101.471557"/>
-<use xlink:href="#mechanika--prace-p1-glyph-3-3" x="261.840829" y="101.471557"/>
+<use xlink:href="#mechanika--prace-p1-glyph-3-11" x="242.444924" y="101.471557"/>
+<use xlink:href="#mechanika--prace-p1-glyph-3-12" x="246.313395" y="101.471557"/>
+<use xlink:href="#mechanika--prace-p1-glyph-3-13" x="250.735361" y="101.471557"/>
+<use xlink:href="#mechanika--prace-p1-glyph-3-1" x="253.499239" y="101.471557"/>
+<use xlink:href="#mechanika--prace-p1-glyph-3-0" x="257.921204" y="101.471557"/>
+<use xlink:href="#mechanika--prace-p1-glyph-3-3" x="261.844785" y="101.471557"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mechanika--prace-p1-glyph-3-14" x="270.128607" y="101.471557"/>
-<use xlink:href="#mechanika--prace-p1-glyph-3-15" x="275.655165" y="101.471557"/>
-<use xlink:href="#mechanika--prace-p1-glyph-3-0" x="281.181723" y="101.471557"/>
-<use xlink:href="#mechanika--prace-p1-glyph-3-3" x="285.105304" y="101.471557"/>
-<use xlink:href="#mechanika--prace-p1-glyph-3-16" x="290.079566" y="101.471557"/>
-<use xlink:href="#mechanika--prace-p1-glyph-3-17" x="295.606124" y="101.471557"/>
+<use xlink:href="#mechanika--prace-p1-glyph-3-14" x="270.132563" y="101.471557"/>
+<use xlink:href="#mechanika--prace-p1-glyph-3-15" x="275.659121" y="101.471557"/>
+<use xlink:href="#mechanika--prace-p1-glyph-3-0" x="281.185679" y="101.471557"/>
+<use xlink:href="#mechanika--prace-p1-glyph-3-3" x="285.10926" y="101.471557"/>
+<use xlink:href="#mechanika--prace-p1-glyph-3-16" x="290.083522" y="101.471557"/>
+<use xlink:href="#mechanika--prace-p1-glyph-3-17" x="295.61008" y="101.471557"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mechanika--prace-p1-glyph-3-0" x="301.693468" y="101.471557"/>
-<use xlink:href="#mechanika--prace-p1-glyph-3-17" x="305.617049" y="101.471557"/>
-<use xlink:href="#mechanika--prace-p1-glyph-3-13" x="308.380927" y="101.471557"/>
-<use xlink:href="#mechanika--prace-p1-glyph-3-10" x="311.144805" y="101.471557"/>
+<use xlink:href="#mechanika--prace-p1-glyph-3-0" x="301.687474" y="101.471557"/>
+<use xlink:href="#mechanika--prace-p1-glyph-3-17" x="305.611055" y="101.471557"/>
+<use xlink:href="#mechanika--prace-p1-glyph-3-13" x="308.374933" y="101.471557"/>
+<use xlink:href="#mechanika--prace-p1-glyph-3-10" x="311.138811" y="101.471557"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mechanika--prace-p1-glyph-3-10" x="319.432583" y="101.471557"/>
+<use xlink:href="#mechanika--prace-p1-glyph-3-10" x="319.426588" y="101.471557"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mechanika--prace-p1-glyph-3-11" x="327.72036" y="101.471557"/>
-<use xlink:href="#mechanika--prace-p1-glyph-3-12" x="331.588831" y="101.471557"/>
-<use xlink:href="#mechanika--prace-p1-glyph-3-13" x="336.010797" y="101.471557"/>
-<use xlink:href="#mechanika--prace-p1-glyph-3-1" x="338.774675" y="101.471557"/>
-<use xlink:href="#mechanika--prace-p1-glyph-3-0" x="343.19664" y="101.471557"/>
-<use xlink:href="#mechanika--prace-p1-glyph-3-3" x="347.120221" y="101.471557"/>
+<use xlink:href="#mechanika--prace-p1-glyph-3-11" x="327.724316" y="101.471557"/>
+<use xlink:href="#mechanika--prace-p1-glyph-3-12" x="331.592787" y="101.471557"/>
+<use xlink:href="#mechanika--prace-p1-glyph-3-13" x="336.014753" y="101.471557"/>
+<use xlink:href="#mechanika--prace-p1-glyph-3-1" x="338.778631" y="101.471557"/>
+<use xlink:href="#mechanika--prace-p1-glyph-3-0" x="343.200596" y="101.471557"/>
+<use xlink:href="#mechanika--prace-p1-glyph-3-3" x="347.124177" y="101.471557"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mechanika--prace-p1-glyph-3-0" x="355.407999" y="101.471557"/>
-<use xlink:href="#mechanika--prace-p1-glyph-3-1" x="359.331579" y="101.471557"/>
+<use xlink:href="#mechanika--prace-p1-glyph-3-0" x="355.411955" y="101.471557"/>
+<use xlink:href="#mechanika--prace-p1-glyph-3-1" x="359.335535" y="101.471557"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mechanika--prace-p1-glyph-3-14" x="367.06706" y="101.471557"/>
+<use xlink:href="#mechanika--prace-p1-glyph-3-14" x="367.071017" y="101.471557"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mechanika--prace-p1-glyph-3-3" x="372.872233" y="101.471557"/>
+<use xlink:href="#mechanika--prace-p1-glyph-3-3" x="372.876189" y="101.471557"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mechanika--prace-p1-glyph-3-11" x="381.16001" y="101.471557"/>
-<use xlink:href="#mechanika--prace-p1-glyph-3-18" x="385.028481" y="101.471557"/>
-<use xlink:href="#mechanika--prace-p1-glyph-3-11" x="389.450446" y="101.471557"/>
-<use xlink:href="#mechanika--prace-p1-glyph-3-3" x="393.318917" y="101.471557"/>
+<use xlink:href="#mechanika--prace-p1-glyph-3-11" x="381.163966" y="101.471557"/>
+<use xlink:href="#mechanika--prace-p1-glyph-3-18" x="385.032437" y="101.471557"/>
+<use xlink:href="#mechanika--prace-p1-glyph-3-11" x="389.454403" y="101.471557"/>
+<use xlink:href="#mechanika--prace-p1-glyph-3-3" x="393.322874" y="101.471557"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mechanika--prace-p1-glyph-3-0" x="401.616645" y="101.471557"/>
-<use xlink:href="#mechanika--prace-p1-glyph-3-17" x="405.540226" y="101.471557"/>
-<use xlink:href="#mechanika--prace-p1-glyph-3-13" x="408.304104" y="101.471557"/>
-<use xlink:href="#mechanika--prace-p1-glyph-3-1" x="411.067983" y="101.471557"/>
+<use xlink:href="#mechanika--prace-p1-glyph-3-0" x="401.610651" y="101.471557"/>
+<use xlink:href="#mechanika--prace-p1-glyph-3-17" x="405.534232" y="101.471557"/>
+<use xlink:href="#mechanika--prace-p1-glyph-3-13" x="408.29811" y="101.471557"/>
+<use xlink:href="#mechanika--prace-p1-glyph-3-1" x="411.061988" y="101.471557"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mechanika--prace-p1-glyph-3-14" x="418.803464" y="101.471557"/>
+<use xlink:href="#mechanika--prace-p1-glyph-3-14" x="418.797469" y="101.471557"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mechanika--prace-p1-glyph-3-3" x="424.608636" y="101.471557"/>
-<use xlink:href="#mechanika--prace-p1-glyph-3-19" x="429.582898" y="101.471557"/>
-<use xlink:href="#mechanika--prace-p1-glyph-3-4" x="435.109456" y="101.471557"/>
-<use xlink:href="#mechanika--prace-p1-glyph-3-1" x="440.636014" y="101.471557"/>
-<use xlink:href="#mechanika--prace-p1-glyph-3-20" x="445.057979" y="101.471557"/>
+<use xlink:href="#mechanika--prace-p1-glyph-3-3" x="424.602641" y="101.471557"/>
+<use xlink:href="#mechanika--prace-p1-glyph-3-19" x="429.576903" y="101.471557"/>
+<use xlink:href="#mechanika--prace-p1-glyph-3-4" x="435.103461" y="101.471557"/>
+<use xlink:href="#mechanika--prace-p1-glyph-3-1" x="440.63002" y="101.471557"/>
+<use xlink:href="#mechanika--prace-p1-glyph-3-20" x="445.051985" y="101.471557"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
 <use xlink:href="#mechanika--prace-p1-glyph-1-0" x="64.585448" y="113.412035"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mechanika--prace-p1-glyph-3-21" x="74.535347" y="113.412035"/>
-<use xlink:href="#mechanika--prace-p1-glyph-3-4" x="80.614202" y="113.412035"/>
-<use xlink:href="#mechanika--prace-p1-glyph-3-10" x="86.14076" y="113.412035"/>
-<use xlink:href="#mechanika--prace-p1-glyph-3-22" x="91.115022" y="113.412035"/>
+<use xlink:href="#mechanika--prace-p1-glyph-3-21" x="74.534959" y="113.412035"/>
+<use xlink:href="#mechanika--prace-p1-glyph-3-4" x="80.613814" y="113.412035"/>
+<use xlink:href="#mechanika--prace-p1-glyph-3-10" x="86.140372" y="113.412035"/>
+<use xlink:href="#mechanika--prace-p1-glyph-3-22" x="91.114634" y="113.412035"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mechanika--prace-p1-glyph-3-2" x="95.258373" y="113.412035"/>
+<use xlink:href="#mechanika--prace-p1-glyph-3-2" x="95.257985" y="113.412035"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mechanika--prace-p1-glyph-3-10" x="99.960907" y="113.412035"/>
-<use xlink:href="#mechanika--prace-p1-glyph-3-23" x="104.935168" y="113.412035"/>
+<use xlink:href="#mechanika--prace-p1-glyph-3-10" x="99.960519" y="113.412035"/>
+<use xlink:href="#mechanika--prace-p1-glyph-3-23" x="104.934781" y="113.412035"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mechanika--prace-p1-glyph-2-11" x="111.010984" y="113.412035"/>
+<use xlink:href="#mechanika--prace-p1-glyph-2-11" x="111.012175" y="113.412035"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mechanika--prace-p1-glyph-3-24" x="126.313372" y="113.412035"/>
-<use xlink:href="#mechanika--prace-p1-glyph-3-25" x="130.181843" y="113.412035"/>
+<use xlink:href="#mechanika--prace-p1-glyph-3-24" x="126.311948" y="113.412035"/>
+<use xlink:href="#mechanika--prace-p1-glyph-3-25" x="130.180419" y="113.412035"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mechanika--prace-p1-glyph-3-10" x="137.917324" y="113.412035"/>
-<use xlink:href="#mechanika--prace-p1-glyph-3-4" x="142.891586" y="113.412035"/>
-<use xlink:href="#mechanika--prace-p1-glyph-3-26" x="148.418144" y="113.412035"/>
-<use xlink:href="#mechanika--prace-p1-glyph-3-13" x="153.392406" y="113.412035"/>
-<use xlink:href="#mechanika--prace-p1-glyph-3-27" x="156.156284" y="113.412035"/>
-<use xlink:href="#mechanika--prace-p1-glyph-3-28" x="158.920162" y="113.412035"/>
+<use xlink:href="#mechanika--prace-p1-glyph-3-10" x="137.915901" y="113.412035"/>
+<use xlink:href="#mechanika--prace-p1-glyph-3-4" x="142.890162" y="113.412035"/>
+<use xlink:href="#mechanika--prace-p1-glyph-3-26" x="148.416721" y="113.412035"/>
+<use xlink:href="#mechanika--prace-p1-glyph-3-13" x="153.390982" y="113.412035"/>
+<use xlink:href="#mechanika--prace-p1-glyph-3-27" x="156.15486" y="113.412035"/>
+<use xlink:href="#mechanika--prace-p1-glyph-3-28" x="158.918739" y="113.412035"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mechanika--prace-p1-glyph-3-2" x="163.063514" y="113.412035"/>
+<use xlink:href="#mechanika--prace-p1-glyph-3-2" x="163.06209" y="113.412035"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mechanika--prace-p1-glyph-3-18" x="168.044661" y="113.412035"/>
-<use xlink:href="#mechanika--prace-p1-glyph-3-19" x="172.466627" y="113.412035"/>
-<use xlink:href="#mechanika--prace-p1-glyph-3-3" x="177.993185" y="113.412035"/>
+<use xlink:href="#mechanika--prace-p1-glyph-3-18" x="168.043238" y="113.412035"/>
+<use xlink:href="#mechanika--prace-p1-glyph-3-19" x="172.465203" y="113.412035"/>
+<use xlink:href="#mechanika--prace-p1-glyph-3-3" x="177.991761" y="113.412035"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mechanika--prace-p1-glyph-4-0" x="186.27844" y="113.412035"/>
-<use xlink:href="#mechanika--prace-p1-glyph-4-1" x="192.888027" y="113.412035"/>
-<use xlink:href="#mechanika--prace-p1-glyph-4-2" x="197.972508" y="113.412035"/>
-<use xlink:href="#mechanika--prace-p1-glyph-4-3" x="202.166846" y="113.412035"/>
+<use xlink:href="#mechanika--prace-p1-glyph-4-0" x="186.279539" y="113.412035"/>
+<use xlink:href="#mechanika--prace-p1-glyph-4-1" x="192.889125" y="113.412035"/>
+<use xlink:href="#mechanika--prace-p1-glyph-4-2" x="197.973607" y="113.412035"/>
+<use xlink:href="#mechanika--prace-p1-glyph-4-3" x="202.167944" y="113.412035"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mechanika--prace-p1-glyph-3-29" x="207.814247" y="113.412035"/>
-<use xlink:href="#mechanika--prace-p1-glyph-3-20" x="211.682718" y="113.412035"/>
+<use xlink:href="#mechanika--prace-p1-glyph-3-29" x="207.819111" y="113.412035"/>
+<use xlink:href="#mechanika--prace-p1-glyph-3-20" x="211.687582" y="113.412035"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mechanika--prace-p1-glyph-3-30" x="217.760112" y="113.412035"/>
-<use xlink:href="#mechanika--prace-p1-glyph-3-1" x="222.872149" y="113.412035"/>
-<use xlink:href="#mechanika--prace-p1-glyph-3-7" x="227.294114" y="113.412035"/>
-<use xlink:href="#mechanika--prace-p1-glyph-3-4" x="232.820672" y="113.412035"/>
-<use xlink:href="#mechanika--prace-p1-glyph-3-3" x="238.347231" y="113.412035"/>
-<use xlink:href="#mechanika--prace-p1-glyph-3-11" x="243.321492" y="113.412035"/>
-<use xlink:href="#mechanika--prace-p1-glyph-3-2" x="247.189963" y="113.412035"/>
+<use xlink:href="#mechanika--prace-p1-glyph-3-30" x="217.764975" y="113.412035"/>
+<use xlink:href="#mechanika--prace-p1-glyph-3-1" x="222.877012" y="113.412035"/>
+<use xlink:href="#mechanika--prace-p1-glyph-3-7" x="227.298977" y="113.412035"/>
+<use xlink:href="#mechanika--prace-p1-glyph-3-4" x="232.825535" y="113.412035"/>
+<use xlink:href="#mechanika--prace-p1-glyph-3-3" x="238.352094" y="113.412035"/>
+<use xlink:href="#mechanika--prace-p1-glyph-3-11" x="243.326355" y="113.412035"/>
+<use xlink:href="#mechanika--prace-p1-glyph-3-2" x="247.194826" y="113.412035"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mechanika--prace-p1-glyph-3-10" x="251.892497" y="113.412035"/>
-<use xlink:href="#mechanika--prace-p1-glyph-3-23" x="256.866759" y="113.412035"/>
+<use xlink:href="#mechanika--prace-p1-glyph-3-10" x="251.88741" y="113.412035"/>
+<use xlink:href="#mechanika--prace-p1-glyph-3-23" x="256.861671" y="113.412035"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mechanika--prace-p1-glyph-2-12" x="262.944196" y="113.412035"/>
-<use xlink:href="#mechanika--prace-p1-glyph-2-13" x="266.440077" y="113.412035"/>
-<use xlink:href="#mechanika--prace-p1-glyph-2-14" x="272.160717" y="113.412035"/>
-<use xlink:href="#mechanika--prace-p1-glyph-2-15" x="278.516319" y="113.412035"/>
-<use xlink:href="#mechanika--prace-p1-glyph-2-1" x="281.694719" y="113.412035"/>
+<use xlink:href="#mechanika--prace-p1-glyph-2-12" x="262.939065" y="113.412035"/>
+<use xlink:href="#mechanika--prace-p1-glyph-2-13" x="266.434946" y="113.412035"/>
+<use xlink:href="#mechanika--prace-p1-glyph-2-14" x="272.155586" y="113.412035"/>
+<use xlink:href="#mechanika--prace-p1-glyph-2-15" x="278.511188" y="113.412035"/>
+<use xlink:href="#mechanika--prace-p1-glyph-2-1" x="281.689588" y="113.412035"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mechanika--prace-p1-glyph-2-16" x="290.749581" y="113.412035"/>
-<use xlink:href="#mechanika--prace-p1-glyph-2-17" x="295.199101" y="113.412035"/>
-<use xlink:href="#mechanika--prace-p1-glyph-2-18" x="301.112626" y="113.412035"/>
+<use xlink:href="#mechanika--prace-p1-glyph-2-16" x="290.7544" y="113.412035"/>
+<use xlink:href="#mechanika--prace-p1-glyph-2-17" x="295.20392" y="113.412035"/>
+<use xlink:href="#mechanika--prace-p1-glyph-2-18" x="301.117446" y="113.412035"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mechanika--prace-p1-glyph-3-20" x="305.561363" y="113.412035"/>
+<use xlink:href="#mechanika--prace-p1-glyph-3-20" x="305.557015" y="113.412035"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
 <use xlink:href="#mechanika--prace-p1-glyph-1-0" x="64.585448" y="125.353511"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mechanika--prace-p1-glyph-3-31" x="74.535347" y="125.353511"/>
+<use xlink:href="#mechanika--prace-p1-glyph-3-31" x="74.534959" y="125.353511"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mechanika--prace-p1-glyph-3-30" x="82.823125" y="125.353511"/>
+<use xlink:href="#mechanika--prace-p1-glyph-3-30" x="82.822737" y="125.353511"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mechanika--prace-p1-glyph-3-32" x="91.248677" y="125.353511"/>
+<use xlink:href="#mechanika--prace-p1-glyph-3-32" x="91.258239" y="125.353511"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mechanika--prace-p1-glyph-3-14" x="102.309085" y="125.353511"/>
-<use xlink:href="#mechanika--prace-p1-glyph-3-33" x="107.835643" y="125.353511"/>
-<use xlink:href="#mechanika--prace-p1-glyph-3-5" x="111.731669" y="125.353511"/>
-<use xlink:href="#mechanika--prace-p1-glyph-3-28" x="116.705931" y="125.353511"/>
-<use xlink:href="#mechanika--prace-p1-glyph-3-1" x="121.127896" y="125.353511"/>
+<use xlink:href="#mechanika--prace-p1-glyph-3-14" x="102.308697" y="125.353511"/>
+<use xlink:href="#mechanika--prace-p1-glyph-3-33" x="107.835255" y="125.353511"/>
+<use xlink:href="#mechanika--prace-p1-glyph-3-5" x="111.731281" y="125.353511"/>
+<use xlink:href="#mechanika--prace-p1-glyph-3-28" x="116.705543" y="125.353511"/>
+<use xlink:href="#mechanika--prace-p1-glyph-3-1" x="121.127508" y="125.353511"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mechanika--prace-p1-glyph-3-34" x="128.863377" y="125.353511"/>
-<use xlink:href="#mechanika--prace-p1-glyph-3-8" x="134.113188" y="125.353511"/>
-<use xlink:href="#mechanika--prace-p1-glyph-3-2" x="139.362999" y="125.353511"/>
+<use xlink:href="#mechanika--prace-p1-glyph-3-34" x="128.862989" y="125.353511"/>
+<use xlink:href="#mechanika--prace-p1-glyph-3-8" x="134.1128" y="125.353511"/>
+<use xlink:href="#mechanika--prace-p1-glyph-3-2" x="139.362611" y="125.353511"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mechanika--prace-p1-glyph-3-3" x="144.334196" y="125.353511"/>
-<use xlink:href="#mechanika--prace-p1-glyph-3-4" x="149.308458" y="125.353511"/>
-<use xlink:href="#mechanika--prace-p1-glyph-3-10" x="154.835016" y="125.353511"/>
-<use xlink:href="#mechanika--prace-p1-glyph-3-4" x="159.809278" y="125.353511"/>
-<use xlink:href="#mechanika--prace-p1-glyph-3-5" x="165.335836" y="125.353511"/>
+<use xlink:href="#mechanika--prace-p1-glyph-3-3" x="144.333808" y="125.353511"/>
+<use xlink:href="#mechanika--prace-p1-glyph-3-4" x="149.30807" y="125.353511"/>
+<use xlink:href="#mechanika--prace-p1-glyph-3-10" x="154.834628" y="125.353511"/>
+<use xlink:href="#mechanika--prace-p1-glyph-3-4" x="159.80889" y="125.353511"/>
+<use xlink:href="#mechanika--prace-p1-glyph-3-5" x="165.335448" y="125.353511"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mechanika--prace-p1-glyph-3-0" x="173.633564" y="125.353511"/>
-<use xlink:href="#mechanika--prace-p1-glyph-3-27" x="177.557145" y="125.353511"/>
-<use xlink:href="#mechanika--prace-p1-glyph-3-13" x="180.321023" y="125.353511"/>
-<use xlink:href="#mechanika--prace-p1-glyph-3-3" x="183.084901" y="125.353511"/>
+<use xlink:href="#mechanika--prace-p1-glyph-3-0" x="173.633177" y="125.353511"/>
+<use xlink:href="#mechanika--prace-p1-glyph-3-27" x="177.556757" y="125.353511"/>
+<use xlink:href="#mechanika--prace-p1-glyph-3-13" x="180.320635" y="125.353511"/>
+<use xlink:href="#mechanika--prace-p1-glyph-3-3" x="183.084514" y="125.353511"/>
+<use xlink:href="#mechanika--prace-p1-glyph-3-35" x="188.058775" y="125.353511"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mechanika--prace-p1-glyph-3-35" x="188.049213" y="125.353511"/>
+<use xlink:href="#mechanika--prace-p1-glyph-3-31" x="196.898849" y="125.353511"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mechanika--prace-p1-glyph-3-31" x="196.899237" y="125.353511"/>
+<use xlink:href="#mechanika--prace-p1-glyph-3-36" x="205.186627" y="125.353511"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mechanika--prace-p1-glyph-3-36" x="205.187015" y="125.353511"/>
+<use xlink:href="#mechanika--prace-p1-glyph-3-4" x="215.961535" y="125.353511"/>
+<use xlink:href="#mechanika--prace-p1-glyph-3-10" x="221.488094" y="125.353511"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mechanika--prace-p1-glyph-3-4" x="215.961923" y="125.353511"/>
-<use xlink:href="#mechanika--prace-p1-glyph-3-10" x="221.488481" y="125.353511"/>
+<use xlink:href="#mechanika--prace-p1-glyph-3-7" x="229.775871" y="125.353511"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mechanika--prace-p1-glyph-3-7" x="229.776259" y="125.353511"/>
-<use xlink:href="#mechanika--prace-p1-glyph-3-33" x="235.302817" y="125.353511"/>
+<use xlink:href="#mechanika--prace-p1-glyph-3-33" x="235.31238" y="125.353511"/>
+<use xlink:href="#mechanika--prace-p1-glyph-3-5" x="239.208406" y="125.353511"/>
+<use xlink:href="#mechanika--prace-p1-glyph-3-25" x="244.182667" y="125.353511"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mechanika--prace-p1-glyph-3-5" x="239.208793" y="125.353511"/>
+<use xlink:href="#mechanika--prace-p1-glyph-3-1" x="248.594682" y="125.353511"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mechanika--prace-p1-glyph-3-25" x="244.173105" y="125.353511"/>
-<use xlink:href="#mechanika--prace-p1-glyph-3-1" x="248.59507" y="125.353511"/>
+<use xlink:href="#mechanika--prace-p1-glyph-3-31" x="256.340114" y="125.353511"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mechanika--prace-p1-glyph-3-31" x="256.340502" y="125.353511"/>
-</g>
-<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mechanika--prace-p1-glyph-3-37" x="264.628279" y="125.353511"/>
-<use xlink:href="#mechanika--prace-p1-glyph-3-20" x="272.918716" y="125.353511"/>
+<use xlink:href="#mechanika--prace-p1-glyph-3-37" x="264.627892" y="125.353511"/>
+<use xlink:href="#mechanika--prace-p1-glyph-3-20" x="272.918328" y="125.353511"/>
 </g>
 <g fill="rgb(16.471863%, 42.74292%, 67.059326%)" fill-opacity="1">
 <use xlink:href="#mechanika--prace-p1-glyph-5-0" x="56.624131" y="152.45455"/>
@@ -1557,97 +1555,101 @@
 <use xlink:href="#mechanika--prace-p1-glyph-6-0" x="145.922523" y="193.409738"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mechanika--prace-p1-glyph-7-0" x="165.097202" y="193.409738"/>
+<use xlink:href="#mechanika--prace-p1-glyph-7-0" x="165.100152" y="193.409738"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mechanika--prace-p1-glyph-6-1" x="179.98909" y="193.409738"/>
+<use xlink:href="#mechanika--prace-p1-glyph-6-1" x="179.996344" y="193.409738"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mechanika--prace-p1-glyph-8-0" x="194.2048" y="193.409738"/>
+<use xlink:href="#mechanika--prace-p1-glyph-8-0" x="194.207621" y="193.409738"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mechanika--prace-p1-glyph-6-2" x="201.369086" y="193.409738"/>
+<use xlink:href="#mechanika--prace-p1-glyph-6-2" x="201.369142" y="193.409738"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
 <use xlink:href="#mechanika--prace-p1-glyph-1-0" x="64.585448" y="215.047421"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mechanika--prace-p1-glyph-2-11" x="74.535347" y="215.047421"/>
+<use xlink:href="#mechanika--prace-p1-glyph-2-11" x="74.534959" y="215.047421"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mechanika--prace-p1-glyph-3-38" x="89.836737" y="215.047421"/>
+<use xlink:href="#mechanika--prace-p1-glyph-3-38" x="89.834733" y="215.047421"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mechanika--prace-p1-glyph-3-14" x="98.124514" y="215.047421"/>
-<use xlink:href="#mechanika--prace-p1-glyph-3-33" x="103.651073" y="215.047421"/>
-<use xlink:href="#mechanika--prace-p1-glyph-3-5" x="107.547098" y="215.047421"/>
-<use xlink:href="#mechanika--prace-p1-glyph-3-28" x="112.52136" y="215.047421"/>
-<use xlink:href="#mechanika--prace-p1-glyph-3-1" x="116.943326" y="215.047421"/>
+<use xlink:href="#mechanika--prace-p1-glyph-3-14" x="98.122511" y="215.047421"/>
+<use xlink:href="#mechanika--prace-p1-glyph-3-33" x="103.649069" y="215.047421"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mechanika--prace-p1-glyph-3-24" x="124.678807" y="215.047421"/>
-<use xlink:href="#mechanika--prace-p1-glyph-3-30" x="128.547278" y="215.047421"/>
-<use xlink:href="#mechanika--prace-p1-glyph-3-29" x="133.659314" y="215.047421"/>
+<use xlink:href="#mechanika--prace-p1-glyph-3-5" x="107.555045" y="215.047421"/>
+<use xlink:href="#mechanika--prace-p1-glyph-3-28" x="112.529307" y="215.047421"/>
+</g>
+<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
+<use xlink:href="#mechanika--prace-p1-glyph-3-1" x="116.941322" y="215.047421"/>
+</g>
+<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
+<use xlink:href="#mechanika--prace-p1-glyph-3-24" x="124.686754" y="215.047421"/>
+<use xlink:href="#mechanika--prace-p1-glyph-3-30" x="128.555224" y="215.047421"/>
+<use xlink:href="#mechanika--prace-p1-glyph-3-29" x="133.667261" y="215.047421"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
 <use xlink:href="#mechanika--prace-p1-glyph-1-0" x="64.585448" y="226.987899"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mechanika--prace-p1-glyph-2-19" x="74.535347" y="226.987899"/>
+<use xlink:href="#mechanika--prace-p1-glyph-2-19" x="74.534959" y="226.987899"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mechanika--prace-p1-glyph-3-38" x="85.049559" y="226.987899"/>
+<use xlink:href="#mechanika--prace-p1-glyph-3-38" x="85.047497" y="226.987899"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mechanika--prace-p1-glyph-3-0" x="93.337337" y="226.987899"/>
-<use xlink:href="#mechanika--prace-p1-glyph-3-17" x="97.260917" y="226.987899"/>
-<use xlink:href="#mechanika--prace-p1-glyph-3-13" x="100.024796" y="226.987899"/>
-<use xlink:href="#mechanika--prace-p1-glyph-3-10" x="102.788674" y="226.987899"/>
+<use xlink:href="#mechanika--prace-p1-glyph-3-0" x="93.335274" y="226.987899"/>
+<use xlink:href="#mechanika--prace-p1-glyph-3-17" x="97.258855" y="226.987899"/>
+<use xlink:href="#mechanika--prace-p1-glyph-3-13" x="100.022733" y="226.987899"/>
+<use xlink:href="#mechanika--prace-p1-glyph-3-10" x="102.786611" y="226.987899"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mechanika--prace-p1-glyph-3-24" x="111.076451" y="226.987899"/>
-<use xlink:href="#mechanika--prace-p1-glyph-3-36" x="114.944922" y="226.987899"/>
-<use xlink:href="#mechanika--prace-p1-glyph-3-29" x="122.406315" y="226.987899"/>
+<use xlink:href="#mechanika--prace-p1-glyph-3-24" x="111.084339" y="226.987899"/>
+<use xlink:href="#mechanika--prace-p1-glyph-3-36" x="114.95281" y="226.987899"/>
+<use xlink:href="#mechanika--prace-p1-glyph-3-29" x="122.414203" y="226.987899"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
 <use xlink:href="#mechanika--prace-p1-glyph-1-0" x="64.585448" y="238.928376"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mechanika--prace-p1-glyph-2-20" x="74.535347" y="238.928376"/>
+<use xlink:href="#mechanika--prace-p1-glyph-2-20" x="74.534959" y="238.928376"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mechanika--prace-p1-glyph-3-38" x="82.363826" y="238.928376"/>
+<use xlink:href="#mechanika--prace-p1-glyph-3-38" x="82.361491" y="238.928376"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mechanika--prace-p1-glyph-3-7" x="90.651603" y="238.928376"/>
-<use xlink:href="#mechanika--prace-p1-glyph-3-33" x="96.178161" y="238.928376"/>
-<use xlink:href="#mechanika--prace-p1-glyph-3-5" x="100.074187" y="238.928376"/>
-<use xlink:href="#mechanika--prace-p1-glyph-3-19" x="105.048449" y="238.928376"/>
-<use xlink:href="#mechanika--prace-p1-glyph-3-10" x="110.575007" y="238.928376"/>
+<use xlink:href="#mechanika--prace-p1-glyph-3-7" x="90.649269" y="238.928376"/>
+<use xlink:href="#mechanika--prace-p1-glyph-3-33" x="96.175827" y="238.928376"/>
+<use xlink:href="#mechanika--prace-p1-glyph-3-5" x="100.071853" y="238.928376"/>
+<use xlink:href="#mechanika--prace-p1-glyph-3-19" x="105.046115" y="238.928376"/>
+<use xlink:href="#mechanika--prace-p1-glyph-3-10" x="110.572673" y="238.928376"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mechanika--prace-p1-glyph-3-34" x="118.862785" y="238.928376"/>
+<use xlink:href="#mechanika--prace-p1-glyph-3-34" x="118.870401" y="238.928376"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mechanika--prace-p1-glyph-3-1" x="123.843932" y="238.928376"/>
+<use xlink:href="#mechanika--prace-p1-glyph-3-1" x="123.841598" y="238.928376"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mechanika--prace-p1-glyph-3-0" x="131.579414" y="238.928376"/>
-<use xlink:href="#mechanika--prace-p1-glyph-3-37" x="135.502994" y="238.928376"/>
-<use xlink:href="#mechanika--prace-p1-glyph-3-12" x="143.793431" y="238.928376"/>
-<use xlink:href="#mechanika--prace-p1-glyph-3-33" x="148.215396" y="238.928376"/>
-<use xlink:href="#mechanika--prace-p1-glyph-3-35" x="152.111422" y="238.928376"/>
+<use xlink:href="#mechanika--prace-p1-glyph-3-0" x="131.577079" y="238.928376"/>
+<use xlink:href="#mechanika--prace-p1-glyph-3-37" x="135.50066" y="238.928376"/>
+<use xlink:href="#mechanika--prace-p1-glyph-3-12" x="143.791096" y="238.928376"/>
+<use xlink:href="#mechanika--prace-p1-glyph-3-33" x="148.213062" y="238.928376"/>
+<use xlink:href="#mechanika--prace-p1-glyph-3-35" x="152.109088" y="238.928376"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mechanika--prace-p1-glyph-3-0" x="160.951496" y="238.928376"/>
-<use xlink:href="#mechanika--prace-p1-glyph-3-17" x="164.875077" y="238.928376"/>
-<use xlink:href="#mechanika--prace-p1-glyph-3-13" x="167.638955" y="238.928376"/>
-<use xlink:href="#mechanika--prace-p1-glyph-3-8" x="170.402833" y="238.928376"/>
+<use xlink:href="#mechanika--prace-p1-glyph-3-0" x="160.949162" y="238.928376"/>
+<use xlink:href="#mechanika--prace-p1-glyph-3-17" x="164.872742" y="238.928376"/>
+<use xlink:href="#mechanika--prace-p1-glyph-3-13" x="167.63662" y="238.928376"/>
+<use xlink:href="#mechanika--prace-p1-glyph-3-8" x="170.400499" y="238.928376"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mechanika--prace-p1-glyph-3-24" x="178.96616" y="238.928376"/>
-<use xlink:href="#mechanika--prace-p1-glyph-3-37" x="182.834631" y="238.928376"/>
-<use xlink:href="#mechanika--prace-p1-glyph-3-29" x="191.125067" y="238.928376"/>
+<use xlink:href="#mechanika--prace-p1-glyph-3-24" x="178.973776" y="238.928376"/>
+<use xlink:href="#mechanika--prace-p1-glyph-3-37" x="182.842247" y="238.928376"/>
+<use xlink:href="#mechanika--prace-p1-glyph-3-29" x="191.132683" y="238.928376"/>
 </g>
 <path fill="none" stroke-width="0.79701" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M -0.000616779 -0.000768823 L 90.711139 -0.000768823 L 45.355261 77.104615 Z M -0.000616779 -0.000768823 " transform="matrix(0.998785, 0, 0, -0.998785, 384.336554, 239.30392)"/>
 <path fill="none" stroke-width="0.79701" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M 23.809557 38.549968 L 66.897054 38.549968 " transform="matrix(0.998785, 0, 0, -0.998785, 384.336554, 239.30392)"/>
@@ -1711,70 +1713,74 @@
 <use xlink:href="#mechanika--prace-p1-glyph-2-24" x="84.465644" y="269.352373"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mechanika--prace-p1-glyph-3-39" x="90.958373" y="269.352373"/>
+<use xlink:href="#mechanika--prace-p1-glyph-3-39" x="90.95756" y="269.352373"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mechanika--prace-p1-glyph-3-25" x="97.593874" y="269.352373"/>
-<use xlink:href="#mechanika--prace-p1-glyph-3-3" x="102.015839" y="269.352373"/>
-<use xlink:href="#mechanika--prace-p1-glyph-3-33" x="106.990101" y="269.352373"/>
-<use xlink:href="#mechanika--prace-p1-glyph-3-1" x="110.886127" y="269.352373"/>
-<use xlink:href="#mechanika--prace-p1-glyph-3-28" x="115.308092" y="269.352373"/>
+<use xlink:href="#mechanika--prace-p1-glyph-3-25" x="97.593061" y="269.352373"/>
+<use xlink:href="#mechanika--prace-p1-glyph-3-3" x="102.015026" y="269.352373"/>
+<use xlink:href="#mechanika--prace-p1-glyph-3-33" x="106.989288" y="269.352373"/>
+<use xlink:href="#mechanika--prace-p1-glyph-3-1" x="110.885314" y="269.352373"/>
+<use xlink:href="#mechanika--prace-p1-glyph-3-28" x="115.30728" y="269.352373"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mechanika--prace-p1-glyph-3-14" x="123.043574" y="269.352373"/>
-<use xlink:href="#mechanika--prace-p1-glyph-3-13" x="128.570132" y="269.352373"/>
-<use xlink:href="#mechanika--prace-p1-glyph-3-10" x="131.33401" y="269.352373"/>
-<use xlink:href="#mechanika--prace-p1-glyph-3-11" x="136.308272" y="269.352373"/>
-<use xlink:href="#mechanika--prace-p1-glyph-3-17" x="140.176743" y="269.352373"/>
-<use xlink:href="#mechanika--prace-p1-glyph-3-6" x="142.940621" y="269.352373"/>
+<use xlink:href="#mechanika--prace-p1-glyph-3-14" x="123.042761" y="269.352373"/>
+<use xlink:href="#mechanika--prace-p1-glyph-3-13" x="128.569319" y="269.352373"/>
+<use xlink:href="#mechanika--prace-p1-glyph-3-10" x="131.333197" y="269.352373"/>
+<use xlink:href="#mechanika--prace-p1-glyph-3-11" x="136.307459" y="269.352373"/>
+<use xlink:href="#mechanika--prace-p1-glyph-3-17" x="140.17593" y="269.352373"/>
+<use xlink:href="#mechanika--prace-p1-glyph-3-6" x="142.939808" y="269.352373"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mechanika--prace-p1-glyph-3-2" x="149.018015" y="269.352373"/>
-<use xlink:href="#mechanika--prace-p1-glyph-3-7" x="154.267826" y="269.352373"/>
-<use xlink:href="#mechanika--prace-p1-glyph-3-8" x="159.794384" y="269.352373"/>
-<use xlink:href="#mechanika--prace-p1-glyph-3-9" x="165.044195" y="269.352373"/>
+<use xlink:href="#mechanika--prace-p1-glyph-3-2" x="149.017202" y="269.352373"/>
+<use xlink:href="#mechanika--prace-p1-glyph-3-7" x="154.267013" y="269.352373"/>
+<use xlink:href="#mechanika--prace-p1-glyph-3-8" x="159.793571" y="269.352373"/>
+<use xlink:href="#mechanika--prace-p1-glyph-3-9" x="165.043382" y="269.352373"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mechanika--prace-p1-glyph-3-0" x="172.779676" y="269.352373"/>
-<use xlink:href="#mechanika--prace-p1-glyph-3-17" x="176.703257" y="269.352373"/>
-<use xlink:href="#mechanika--prace-p1-glyph-3-13" x="179.467135" y="269.352373"/>
-<use xlink:href="#mechanika--prace-p1-glyph-3-10" x="182.231013" y="269.352373"/>
+<use xlink:href="#mechanika--prace-p1-glyph-3-0" x="172.778863" y="269.352373"/>
+<use xlink:href="#mechanika--prace-p1-glyph-3-17" x="176.702444" y="269.352373"/>
+<use xlink:href="#mechanika--prace-p1-glyph-3-13" x="179.466322" y="269.352373"/>
+<use xlink:href="#mechanika--prace-p1-glyph-3-10" x="182.2302" y="269.352373"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mechanika--prace-p1-glyph-2-9" x="190.523277" y="269.352373"/>
-<use xlink:href="#mechanika--prace-p1-glyph-2-25" x="196.878879" y="269.352373"/>
-<use xlink:href="#mechanika--prace-p1-glyph-2-20" x="203.234481" y="269.352373"/>
-<use xlink:href="#mechanika--prace-p1-glyph-2-13" x="207.747498" y="269.352373"/>
-<use xlink:href="#mechanika--prace-p1-glyph-2-26" x="213.468138" y="269.352373"/>
-<use xlink:href="#mechanika--prace-p1-glyph-2-27" x="219.82374" y="269.352373"/>
+<use xlink:href="#mechanika--prace-p1-glyph-2-9" x="190.517978" y="269.352373"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mechanika--prace-p1-glyph-2-28" x="226.813181" y="269.352373"/>
+<use xlink:href="#mechanika--prace-p1-glyph-2-25" x="196.88353" y="269.352373"/>
+<use xlink:href="#mechanika--prace-p1-glyph-2-20" x="203.239132" y="269.352373"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mechanika--prace-p1-glyph-2-1" x="232.532886" y="269.352373"/>
+<use xlink:href="#mechanika--prace-p1-glyph-2-13" x="207.742198" y="269.352373"/>
+<use xlink:href="#mechanika--prace-p1-glyph-2-26" x="213.462839" y="269.352373"/>
+<use xlink:href="#mechanika--prace-p1-glyph-2-27" x="219.81844" y="269.352373"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mechanika--prace-p1-glyph-2-20" x="241.587747" y="269.352373"/>
-<use xlink:href="#mechanika--prace-p1-glyph-2-29" x="246.100764" y="269.352373"/>
-<use xlink:href="#mechanika--prace-p1-glyph-2-30" x="255.634766" y="269.352373"/>
-<use xlink:href="#mechanika--prace-p1-glyph-2-10" x="260.878586" y="269.352373"/>
-<use xlink:href="#mechanika--prace-p1-glyph-2-14" x="265.590478" y="269.352373"/>
+<use xlink:href="#mechanika--prace-p1-glyph-2-28" x="226.817831" y="269.352373"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mechanika--prace-p1-glyph-2-9" x="275.75712" y="269.352373"/>
+<use xlink:href="#mechanika--prace-p1-glyph-2-1" x="232.537537" y="269.352373"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mechanika--prace-p1-glyph-2-13" x="282.431138" y="269.352373"/>
-<use xlink:href="#mechanika--prace-p1-glyph-2-3" x="288.151778" y="269.352373"/>
+<use xlink:href="#mechanika--prace-p1-glyph-2-20" x="241.592398" y="269.352373"/>
+<use xlink:href="#mechanika--prace-p1-glyph-2-29" x="246.105415" y="269.352373"/>
+<use xlink:href="#mechanika--prace-p1-glyph-2-30" x="255.639416" y="269.352373"/>
+<use xlink:href="#mechanika--prace-p1-glyph-2-10" x="260.883237" y="269.352373"/>
+<use xlink:href="#mechanika--prace-p1-glyph-2-14" x="265.595128" y="269.352373"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mechanika--prace-p1-glyph-2-31" x="294.188964" y="269.352373"/>
-<use xlink:href="#mechanika--prace-p1-glyph-2-26" x="300.227086" y="269.352373"/>
-<use xlink:href="#mechanika--prace-p1-glyph-2-14" x="306.582688" y="269.352373"/>
+<use xlink:href="#mechanika--prace-p1-glyph-2-9" x="275.761771" y="269.352373"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mechanika--prace-p1-glyph-3-20" x="312.942386" y="269.352373"/>
+<use xlink:href="#mechanika--prace-p1-glyph-2-13" x="282.435789" y="269.352373"/>
+<use xlink:href="#mechanika--prace-p1-glyph-2-3" x="288.156429" y="269.352373"/>
+</g>
+<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
+<use xlink:href="#mechanika--prace-p1-glyph-2-31" x="294.193615" y="269.352373"/>
+<use xlink:href="#mechanika--prace-p1-glyph-2-26" x="300.231736" y="269.352373"/>
+<use xlink:href="#mechanika--prace-p1-glyph-2-14" x="306.587338" y="269.352373"/>
+</g>
+<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
+<use xlink:href="#mechanika--prace-p1-glyph-3-20" x="312.94294" y="269.352373"/>
 </g>
 <g fill="rgb(16.471863%, 42.74292%, 67.059326%)" fill-opacity="1">
 <use xlink:href="#mechanika--prace-p1-glyph-5-9" x="56.624131" y="292.618077"/>
@@ -1894,298 +1900,292 @@
 <use xlink:href="#mechanika--prace-p1-glyph-1-0" x="64.585448" y="434.565434"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mechanika--prace-p1-glyph-3-40" x="74.535347" y="434.565434"/>
-<use xlink:href="#mechanika--prace-p1-glyph-3-33" x="81.305471" y="434.565434"/>
-<use xlink:href="#mechanika--prace-p1-glyph-3-5" x="85.201496" y="434.565434"/>
-<use xlink:href="#mechanika--prace-p1-glyph-3-28" x="90.175758" y="434.565434"/>
-<use xlink:href="#mechanika--prace-p1-glyph-3-27" x="94.597724" y="434.565434"/>
+<use xlink:href="#mechanika--prace-p1-glyph-3-40" x="74.534959" y="434.565434"/>
+<use xlink:href="#mechanika--prace-p1-glyph-3-33" x="81.305083" y="434.565434"/>
+<use xlink:href="#mechanika--prace-p1-glyph-3-5" x="85.201109" y="434.565434"/>
+<use xlink:href="#mechanika--prace-p1-glyph-3-28" x="90.17537" y="434.565434"/>
+<use xlink:href="#mechanika--prace-p1-glyph-3-27" x="94.597336" y="434.565434"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mechanika--prace-p1-glyph-3-2" x="100.675118" y="434.565434"/>
+<use xlink:href="#mechanika--prace-p1-glyph-3-2" x="100.67473" y="434.565434"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mechanika--prace-p1-glyph-3-3" x="105.646315" y="434.565434"/>
-<use xlink:href="#mechanika--prace-p1-glyph-3-4" x="110.620576" y="434.565434"/>
-<use xlink:href="#mechanika--prace-p1-glyph-3-5" x="116.147135" y="434.565434"/>
-<use xlink:href="#mechanika--prace-p1-glyph-3-37" x="121.121396" y="434.565434"/>
-<use xlink:href="#mechanika--prace-p1-glyph-3-1" x="129.411833" y="434.565434"/>
-<use xlink:href="#mechanika--prace-p1-glyph-3-6" x="133.833798" y="434.565434"/>
+<use xlink:href="#mechanika--prace-p1-glyph-3-3" x="105.645927" y="434.565434"/>
+<use xlink:href="#mechanika--prace-p1-glyph-3-4" x="110.620189" y="434.565434"/>
+<use xlink:href="#mechanika--prace-p1-glyph-3-5" x="116.146747" y="434.565434"/>
+<use xlink:href="#mechanika--prace-p1-glyph-3-37" x="121.121009" y="434.565434"/>
+<use xlink:href="#mechanika--prace-p1-glyph-3-1" x="129.411445" y="434.565434"/>
+<use xlink:href="#mechanika--prace-p1-glyph-3-6" x="133.83341" y="434.565434"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mechanika--prace-p1-glyph-3-2" x="139.921143" y="434.565434"/>
-<use xlink:href="#mechanika--prace-p1-glyph-3-7" x="145.170953" y="434.565434"/>
-<use xlink:href="#mechanika--prace-p1-glyph-3-8" x="150.697512" y="434.565434"/>
-<use xlink:href="#mechanika--prace-p1-glyph-3-9" x="155.947323" y="434.565434"/>
+<use xlink:href="#mechanika--prace-p1-glyph-3-2" x="139.920755" y="434.565434"/>
+<use xlink:href="#mechanika--prace-p1-glyph-3-7" x="145.170566" y="434.565434"/>
+<use xlink:href="#mechanika--prace-p1-glyph-3-8" x="150.697124" y="434.565434"/>
+<use xlink:href="#mechanika--prace-p1-glyph-3-9" x="155.946935" y="434.565434"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mechanika--prace-p1-glyph-2-9" x="163.680924" y="434.565434"/>
-<use xlink:href="#mechanika--prace-p1-glyph-2-25" x="170.036526" y="434.565434"/>
-<use xlink:href="#mechanika--prace-p1-glyph-2-20" x="176.392128" y="434.565434"/>
-<use xlink:href="#mechanika--prace-p1-glyph-2-13" x="180.905144" y="434.565434"/>
-<use xlink:href="#mechanika--prace-p1-glyph-2-26" x="186.625785" y="434.565434"/>
-<use xlink:href="#mechanika--prace-p1-glyph-2-27" x="192.981387" y="434.565434"/>
-<use xlink:href="#mechanika--prace-p1-glyph-2-29" x="196.159787" y="434.565434"/>
-<use xlink:href="#mechanika--prace-p1-glyph-2-1" x="205.693789" y="434.565434"/>
+<use xlink:href="#mechanika--prace-p1-glyph-2-9" x="163.682416" y="434.565434"/>
+<use xlink:href="#mechanika--prace-p1-glyph-2-25" x="170.038018" y="434.565434"/>
+<use xlink:href="#mechanika--prace-p1-glyph-2-20" x="176.39362" y="434.565434"/>
+<use xlink:href="#mechanika--prace-p1-glyph-2-13" x="180.906636" y="434.565434"/>
+<use xlink:href="#mechanika--prace-p1-glyph-2-26" x="186.627277" y="434.565434"/>
+<use xlink:href="#mechanika--prace-p1-glyph-2-27" x="192.982879" y="434.565434"/>
+<use xlink:href="#mechanika--prace-p1-glyph-2-29" x="196.161279" y="434.565434"/>
+<use xlink:href="#mechanika--prace-p1-glyph-2-1" x="205.69528" y="434.565434"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mechanika--prace-p1-glyph-2-20" x="214.74865" y="434.565434"/>
-<use xlink:href="#mechanika--prace-p1-glyph-2-6" x="219.261667" y="434.565434"/>
-<use xlink:href="#mechanika--prace-p1-glyph-2-15" x="222.440066" y="434.565434"/>
-<use xlink:href="#mechanika--prace-p1-glyph-2-13" x="225.618466" y="434.565434"/>
-<use xlink:href="#mechanika--prace-p1-glyph-2-14" x="231.339107" y="434.565434"/>
+<use xlink:href="#mechanika--prace-p1-glyph-2-20" x="214.750142" y="434.565434"/>
+<use xlink:href="#mechanika--prace-p1-glyph-2-6" x="219.263158" y="434.565434"/>
+<use xlink:href="#mechanika--prace-p1-glyph-2-15" x="222.441558" y="434.565434"/>
+<use xlink:href="#mechanika--prace-p1-glyph-2-13" x="225.619958" y="434.565434"/>
+<use xlink:href="#mechanika--prace-p1-glyph-2-14" x="231.340599" y="434.565434"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mechanika--prace-p1-glyph-3-10" x="241.009874" y="434.565434"/>
+<use xlink:href="#mechanika--prace-p1-glyph-3-10" x="241.009716" y="434.565434"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mechanika--prace-p1-glyph-3-11" x="249.297651" y="434.565434"/>
-<use xlink:href="#mechanika--prace-p1-glyph-3-12" x="253.166122" y="434.565434"/>
-<use xlink:href="#mechanika--prace-p1-glyph-3-13" x="257.588087" y="434.565434"/>
-<use xlink:href="#mechanika--prace-p1-glyph-3-1" x="260.351966" y="434.565434"/>
-<use xlink:href="#mechanika--prace-p1-glyph-3-0" x="264.773931" y="434.565434"/>
-<use xlink:href="#mechanika--prace-p1-glyph-3-3" x="268.697512" y="434.565434"/>
+<use xlink:href="#mechanika--prace-p1-glyph-3-11" x="249.297494" y="434.565434"/>
+<use xlink:href="#mechanika--prace-p1-glyph-3-12" x="253.165965" y="434.565434"/>
+<use xlink:href="#mechanika--prace-p1-glyph-3-13" x="257.58793" y="434.565434"/>
+<use xlink:href="#mechanika--prace-p1-glyph-3-1" x="260.351808" y="434.565434"/>
+<use xlink:href="#mechanika--prace-p1-glyph-3-0" x="264.773774" y="434.565434"/>
+<use xlink:href="#mechanika--prace-p1-glyph-3-3" x="268.697355" y="434.565434"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mechanika--prace-p1-glyph-3-0" x="276.985289" y="434.565434"/>
-<use xlink:href="#mechanika--prace-p1-glyph-3-1" x="280.90887" y="434.565434"/>
+<use xlink:href="#mechanika--prace-p1-glyph-3-0" x="276.985132" y="434.565434"/>
+<use xlink:href="#mechanika--prace-p1-glyph-3-1" x="280.908713" y="434.565434"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mechanika--prace-p1-glyph-2-9" x="288.649932" y="434.565434"/>
+<use xlink:href="#mechanika--prace-p1-glyph-2-9" x="288.654145" y="434.565434"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mechanika--prace-p1-glyph-2-13" x="295.323949" y="434.565434"/>
-<use xlink:href="#mechanika--prace-p1-glyph-2-3" x="301.04459" y="434.565434"/>
+<use xlink:href="#mechanika--prace-p1-glyph-2-13" x="295.328162" y="434.565434"/>
+<use xlink:href="#mechanika--prace-p1-glyph-2-3" x="301.048803" y="434.565434"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mechanika--prace-p1-glyph-2-31" x="307.081776" y="434.565434"/>
-<use xlink:href="#mechanika--prace-p1-glyph-2-26" x="313.119897" y="434.565434"/>
-<use xlink:href="#mechanika--prace-p1-glyph-2-14" x="319.475499" y="434.565434"/>
-<use xlink:href="#mechanika--prace-p1-glyph-2-12" x="325.831101" y="434.565434"/>
-<use xlink:href="#mechanika--prace-p1-glyph-2-1" x="329.326982" y="434.565434"/>
+<use xlink:href="#mechanika--prace-p1-glyph-2-31" x="307.085989" y="434.565434"/>
+<use xlink:href="#mechanika--prace-p1-glyph-2-26" x="313.12411" y="434.565434"/>
+<use xlink:href="#mechanika--prace-p1-glyph-2-14" x="319.479712" y="434.565434"/>
+<use xlink:href="#mechanika--prace-p1-glyph-2-12" x="325.835314" y="434.565434"/>
+<use xlink:href="#mechanika--prace-p1-glyph-2-1" x="329.331194" y="434.565434"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mechanika--prace-p1-glyph-3-34" x="337.886049" y="434.565434"/>
+<use xlink:href="#mechanika--prace-p1-glyph-3-34" x="337.888531" y="434.565434"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mechanika--prace-p1-glyph-3-1" x="342.857246" y="434.565434"/>
+<use xlink:href="#mechanika--prace-p1-glyph-3-1" x="342.859728" y="434.565434"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mechanika--prace-p1-glyph-3-0" x="350.602677" y="434.565434"/>
-<use xlink:href="#mechanika--prace-p1-glyph-3-37" x="354.526258" y="434.565434"/>
-<use xlink:href="#mechanika--prace-p1-glyph-3-12" x="362.816694" y="434.565434"/>
+<use xlink:href="#mechanika--prace-p1-glyph-3-0" x="350.595209" y="434.565434"/>
+<use xlink:href="#mechanika--prace-p1-glyph-3-37" x="354.51879" y="434.565434"/>
+<use xlink:href="#mechanika--prace-p1-glyph-3-12" x="362.809226" y="434.565434"/>
+<use xlink:href="#mechanika--prace-p1-glyph-3-33" x="367.231192" y="434.565434"/>
+<use xlink:href="#mechanika--prace-p1-glyph-3-35" x="371.127218" y="434.565434"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mechanika--prace-p1-glyph-3-33" x="367.228709" y="434.565434"/>
-<use xlink:href="#mechanika--prace-p1-glyph-3-35" x="371.124735" y="434.565434"/>
+<use xlink:href="#mechanika--prace-p1-glyph-3-0" x="379.977242" y="434.565434"/>
+<use xlink:href="#mechanika--prace-p1-glyph-3-17" x="383.900823" y="434.565434"/>
+<use xlink:href="#mechanika--prace-p1-glyph-3-13" x="386.664701" y="434.565434"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mechanika--prace-p1-glyph-3-0" x="379.97476" y="434.565434"/>
-<use xlink:href="#mechanika--prace-p1-glyph-3-17" x="383.89834" y="434.565434"/>
-<use xlink:href="#mechanika--prace-p1-glyph-3-13" x="386.662219" y="434.565434"/>
-<use xlink:href="#mechanika--prace-p1-glyph-3-8" x="389.426097" y="434.565434"/>
+<use xlink:href="#mechanika--prace-p1-glyph-3-8" x="389.418629" y="434.565434"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mechanika--prace-p1-glyph-3-20" x="393.840066" y="434.565434"/>
+<use xlink:href="#mechanika--prace-p1-glyph-3-20" x="393.842548" y="434.565434"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
 <use xlink:href="#mechanika--prace-p1-glyph-1-0" x="64.585448" y="446.505912"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mechanika--prace-p1-glyph-3-40" x="74.535347" y="446.505912"/>
+<use xlink:href="#mechanika--prace-p1-glyph-3-40" x="74.534959" y="446.505912"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mechanika--prace-p1-glyph-3-3" x="81.026857" y="446.505912"/>
-<use xlink:href="#mechanika--prace-p1-glyph-3-2" x="86.001118" y="446.505912"/>
-<use xlink:href="#mechanika--prace-p1-glyph-3-35" x="91.250929" y="446.505912"/>
-<use xlink:href="#mechanika--prace-p1-glyph-3-7" x="96.777488" y="446.505912"/>
+<use xlink:href="#mechanika--prace-p1-glyph-3-3" x="81.026469" y="446.505912"/>
+<use xlink:href="#mechanika--prace-p1-glyph-3-2" x="86.000731" y="446.505912"/>
+<use xlink:href="#mechanika--prace-p1-glyph-3-35" x="91.250542" y="446.505912"/>
+<use xlink:href="#mechanika--prace-p1-glyph-3-7" x="96.7771" y="446.505912"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mechanika--prace-p1-glyph-3-41" x="105.627512" y="446.505912"/>
-<use xlink:href="#mechanika--prace-p1-glyph-3-1" x="108.666939" y="446.505912"/>
+<use xlink:href="#mechanika--prace-p1-glyph-3-41" x="105.627124" y="446.505912"/>
+<use xlink:href="#mechanika--prace-p1-glyph-3-1" x="108.666552" y="446.505912"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mechanika--prace-p1-glyph-3-7" x="116.402421" y="446.505912"/>
-<use xlink:href="#mechanika--prace-p1-glyph-3-33" x="121.928979" y="446.505912"/>
-<use xlink:href="#mechanika--prace-p1-glyph-3-5" x="125.825005" y="446.505912"/>
-<use xlink:href="#mechanika--prace-p1-glyph-3-19" x="130.799266" y="446.505912"/>
-<use xlink:href="#mechanika--prace-p1-glyph-3-10" x="136.325825" y="446.505912"/>
+<use xlink:href="#mechanika--prace-p1-glyph-3-7" x="116.402033" y="446.505912"/>
+<use xlink:href="#mechanika--prace-p1-glyph-3-33" x="121.928591" y="446.505912"/>
+<use xlink:href="#mechanika--prace-p1-glyph-3-5" x="125.824617" y="446.505912"/>
+<use xlink:href="#mechanika--prace-p1-glyph-3-19" x="130.798879" y="446.505912"/>
+<use xlink:href="#mechanika--prace-p1-glyph-3-10" x="136.325437" y="446.505912"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mechanika--prace-p1-glyph-3-4" x="144.613602" y="446.505912"/>
+<use xlink:href="#mechanika--prace-p1-glyph-3-4" x="144.613214" y="446.505912"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mechanika--prace-p1-glyph-3-35" x="149.861547" y="446.505912"/>
-<use xlink:href="#mechanika--prace-p1-glyph-3-13" x="155.388105" y="446.505912"/>
-<use xlink:href="#mechanika--prace-p1-glyph-3-3" x="158.151983" y="446.505912"/>
+<use xlink:href="#mechanika--prace-p1-glyph-3-35" x="149.861159" y="446.505912"/>
+<use xlink:href="#mechanika--prace-p1-glyph-3-13" x="155.387717" y="446.505912"/>
+<use xlink:href="#mechanika--prace-p1-glyph-3-3" x="158.151595" y="446.505912"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mechanika--prace-p1-glyph-3-34" x="162.847631" y="446.505912"/>
+<use xlink:href="#mechanika--prace-p1-glyph-3-34" x="162.847243" y="446.505912"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mechanika--prace-p1-glyph-3-5" x="167.550164" y="446.505912"/>
+<use xlink:href="#mechanika--prace-p1-glyph-3-5" x="167.549776" y="446.505912"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mechanika--prace-p1-glyph-3-24" x="175.837942" y="446.505912"/>
+<use xlink:href="#mechanika--prace-p1-glyph-3-24" x="175.837554" y="446.505912"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mechanika--prace-p1-glyph-12-0" x="179.708431" y="446.505912"/>
+<use xlink:href="#mechanika--prace-p1-glyph-12-0" x="179.706025" y="446.505912"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mechanika--prace-p1-glyph-13-0" x="187.136397" y="446.505912"/>
+<use xlink:href="#mechanika--prace-p1-glyph-13-0" x="187.137057" y="446.505912"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mechanika--prace-p1-glyph-13-1" x="197.642132" y="446.505912"/>
+<use xlink:href="#mechanika--prace-p1-glyph-13-1" x="197.642792" y="446.505912"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mechanika--prace-p1-glyph-3-29" x="202.61557" y="446.505912"/>
+<use xlink:href="#mechanika--prace-p1-glyph-3-29" x="202.618041" y="446.505912"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mechanika--prace-p1-glyph-3-38" x="209.797557" y="446.505912"/>
+<use xlink:href="#mechanika--prace-p1-glyph-3-38" x="209.800028" y="446.505912"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mechanika--prace-p1-glyph-3-14" x="218.095285" y="446.505912"/>
-<use xlink:href="#mechanika--prace-p1-glyph-3-33" x="223.621843" y="446.505912"/>
-<use xlink:href="#mechanika--prace-p1-glyph-3-5" x="227.517869" y="446.505912"/>
-<use xlink:href="#mechanika--prace-p1-glyph-3-28" x="232.492131" y="446.505912"/>
+<use xlink:href="#mechanika--prace-p1-glyph-3-14" x="218.087805" y="446.505912"/>
+<use xlink:href="#mechanika--prace-p1-glyph-3-33" x="223.614364" y="446.505912"/>
+<use xlink:href="#mechanika--prace-p1-glyph-3-5" x="227.51039" y="446.505912"/>
+<use xlink:href="#mechanika--prace-p1-glyph-3-28" x="232.484651" y="446.505912"/>
+<use xlink:href="#mechanika--prace-p1-glyph-3-1" x="236.906617" y="446.505912"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mechanika--prace-p1-glyph-3-1" x="236.904146" y="446.505912"/>
+<use xlink:href="#mechanika--prace-p1-glyph-3-41" x="244.642098" y="446.505912"/>
+<use xlink:href="#mechanika--prace-p1-glyph-3-1" x="247.681525" y="446.505912"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mechanika--prace-p1-glyph-3-41" x="244.649578" y="446.505912"/>
-<use xlink:href="#mechanika--prace-p1-glyph-3-1" x="247.689005" y="446.505912"/>
+<use xlink:href="#mechanika--prace-p1-glyph-2-5" x="255.426957" y="446.505912"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mechanika--prace-p1-glyph-2-5" x="255.423343" y="446.505912"/>
+<use xlink:href="#mechanika--prace-p1-glyph-2-14" x="261.464143" y="446.505912"/>
+<use xlink:href="#mechanika--prace-p1-glyph-2-15" x="267.819745" y="446.505912"/>
+<use xlink:href="#mechanika--prace-p1-glyph-2-13" x="270.998145" y="446.505912"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mechanika--prace-p1-glyph-2-14" x="261.460529" y="446.505912"/>
-<use xlink:href="#mechanika--prace-p1-glyph-2-15" x="267.816131" y="446.505912"/>
-<use xlink:href="#mechanika--prace-p1-glyph-2-13" x="270.994531" y="446.505912"/>
+<use xlink:href="#mechanika--prace-p1-glyph-2-28" x="276.400369" y="446.505912"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mechanika--prace-p1-glyph-2-28" x="276.396756" y="446.505912"/>
+<use xlink:href="#mechanika--prace-p1-glyph-2-8" x="281.801659" y="446.505912"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mechanika--prace-p1-glyph-2-8" x="281.798045" y="446.505912"/>
-</g>
-<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mechanika--prace-p1-glyph-3-20" x="287.3605" y="446.505912"/>
+<use xlink:href="#mechanika--prace-p1-glyph-3-20" x="287.36296" y="446.505912"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
 <use xlink:href="#mechanika--prace-p1-glyph-1-0" x="64.585448" y="458.446389"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mechanika--prace-p1-glyph-3-40" x="74.535347" y="458.446389"/>
+<use xlink:href="#mechanika--prace-p1-glyph-3-40" x="74.534959" y="458.446389"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mechanika--prace-p1-glyph-3-3" x="81.026857" y="458.446389"/>
-<use xlink:href="#mechanika--prace-p1-glyph-3-2" x="86.001118" y="458.446389"/>
-<use xlink:href="#mechanika--prace-p1-glyph-3-35" x="91.250929" y="458.446389"/>
-<use xlink:href="#mechanika--prace-p1-glyph-3-7" x="96.777488" y="458.446389"/>
+<use xlink:href="#mechanika--prace-p1-glyph-3-3" x="81.026469" y="458.446389"/>
+<use xlink:href="#mechanika--prace-p1-glyph-3-2" x="86.000731" y="458.446389"/>
+<use xlink:href="#mechanika--prace-p1-glyph-3-35" x="91.250542" y="458.446389"/>
+<use xlink:href="#mechanika--prace-p1-glyph-3-7" x="96.7771" y="458.446389"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mechanika--prace-p1-glyph-3-41" x="105.627512" y="458.446389"/>
-<use xlink:href="#mechanika--prace-p1-glyph-3-1" x="108.666939" y="458.446389"/>
+<use xlink:href="#mechanika--prace-p1-glyph-3-41" x="105.627124" y="458.446389"/>
+<use xlink:href="#mechanika--prace-p1-glyph-3-1" x="108.666552" y="458.446389"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mechanika--prace-p1-glyph-3-0" x="116.402421" y="458.446389"/>
-<use xlink:href="#mechanika--prace-p1-glyph-3-17" x="120.326001" y="458.446389"/>
-<use xlink:href="#mechanika--prace-p1-glyph-3-13" x="123.089879" y="458.446389"/>
-<use xlink:href="#mechanika--prace-p1-glyph-3-10" x="125.853758" y="458.446389"/>
+<use xlink:href="#mechanika--prace-p1-glyph-3-0" x="116.402033" y="458.446389"/>
+<use xlink:href="#mechanika--prace-p1-glyph-3-17" x="120.325614" y="458.446389"/>
+<use xlink:href="#mechanika--prace-p1-glyph-3-13" x="123.089492" y="458.446389"/>
+<use xlink:href="#mechanika--prace-p1-glyph-3-10" x="125.85337" y="458.446389"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mechanika--prace-p1-glyph-2-7" x="134.140852" y="458.446389"/>
+<use xlink:href="#mechanika--prace-p1-glyph-2-7" x="134.141147" y="458.446389"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mechanika--prace-p1-glyph-2-13" x="139.860558" y="458.446389"/>
-<use xlink:href="#mechanika--prace-p1-glyph-2-15" x="145.581198" y="458.446389"/>
-<use xlink:href="#mechanika--prace-p1-glyph-2-29" x="148.759598" y="458.446389"/>
-<use xlink:href="#mechanika--prace-p1-glyph-2-8" x="158.2936" y="458.446389"/>
+<use xlink:href="#mechanika--prace-p1-glyph-2-13" x="139.860853" y="458.446389"/>
+<use xlink:href="#mechanika--prace-p1-glyph-2-15" x="145.581493" y="458.446389"/>
+<use xlink:href="#mechanika--prace-p1-glyph-2-29" x="148.759893" y="458.446389"/>
+<use xlink:href="#mechanika--prace-p1-glyph-2-8" x="158.293895" y="458.446389"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mechanika--prace-p1-glyph-3-4" x="167.169681" y="458.446389"/>
-<use xlink:href="#mechanika--prace-p1-glyph-3-10" x="172.696239" y="458.446389"/>
+<use xlink:href="#mechanika--prace-p1-glyph-3-4" x="167.168712" y="458.446389"/>
+<use xlink:href="#mechanika--prace-p1-glyph-3-10" x="172.69527" y="458.446389"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mechanika--prace-p1-glyph-3-14" x="180.984017" y="458.446389"/>
+<use xlink:href="#mechanika--prace-p1-glyph-3-14" x="180.983048" y="458.446389"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mechanika--prace-p1-glyph-3-3" x="186.789189" y="458.446389"/>
-<use xlink:href="#mechanika--prace-p1-glyph-3-19" x="191.763451" y="458.446389"/>
+<use xlink:href="#mechanika--prace-p1-glyph-3-3" x="186.78822" y="458.446389"/>
+<use xlink:href="#mechanika--prace-p1-glyph-3-19" x="191.762482" y="458.446389"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mechanika--prace-p1-glyph-3-8" x="197.011395" y="458.446389"/>
-<use xlink:href="#mechanika--prace-p1-glyph-3-16" x="202.261206" y="458.446389"/>
+<use xlink:href="#mechanika--prace-p1-glyph-3-8" x="197.010426" y="458.446389"/>
+<use xlink:href="#mechanika--prace-p1-glyph-3-16" x="202.260237" y="458.446389"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mechanika--prace-p1-glyph-3-24" x="211.111231" y="458.446389"/>
-<use xlink:href="#mechanika--prace-p1-glyph-3-4" x="214.979702" y="458.446389"/>
-<use xlink:href="#mechanika--prace-p1-glyph-3-1" x="220.50626" y="458.446389"/>
-<use xlink:href="#mechanika--prace-p1-glyph-3-0" x="224.928225" y="458.446389"/>
-<use xlink:href="#mechanika--prace-p1-glyph-3-1" x="228.851806" y="458.446389"/>
-<use xlink:href="#mechanika--prace-p1-glyph-3-4" x="233.273771" y="458.446389"/>
-<use xlink:href="#mechanika--prace-p1-glyph-3-17" x="238.800329" y="458.446389"/>
+<use xlink:href="#mechanika--prace-p1-glyph-3-24" x="211.110262" y="458.446389"/>
+<use xlink:href="#mechanika--prace-p1-glyph-3-4" x="214.978733" y="458.446389"/>
+<use xlink:href="#mechanika--prace-p1-glyph-3-1" x="220.505291" y="458.446389"/>
+<use xlink:href="#mechanika--prace-p1-glyph-3-0" x="224.927256" y="458.446389"/>
+<use xlink:href="#mechanika--prace-p1-glyph-3-1" x="228.850837" y="458.446389"/>
+<use xlink:href="#mechanika--prace-p1-glyph-3-4" x="233.272802" y="458.446389"/>
+<use xlink:href="#mechanika--prace-p1-glyph-3-17" x="238.799361" y="458.446389"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mechanika--prace-p1-glyph-3-11" x="244.877723" y="458.446389"/>
-<use xlink:href="#mechanika--prace-p1-glyph-3-10" x="248.746194" y="458.446389"/>
-<use xlink:href="#mechanika--prace-p1-glyph-3-42" x="253.720456" y="458.446389"/>
-<use xlink:href="#mechanika--prace-p1-glyph-3-2" x="257.644037" y="458.446389"/>
-<use xlink:href="#mechanika--prace-p1-glyph-3-8" x="262.893848" y="458.446389"/>
+<use xlink:href="#mechanika--prace-p1-glyph-3-11" x="244.876754" y="458.446389"/>
+<use xlink:href="#mechanika--prace-p1-glyph-3-10" x="248.745225" y="458.446389"/>
+<use xlink:href="#mechanika--prace-p1-glyph-3-42" x="253.719487" y="458.446389"/>
+<use xlink:href="#mechanika--prace-p1-glyph-3-2" x="257.643068" y="458.446389"/>
+<use xlink:href="#mechanika--prace-p1-glyph-3-8" x="262.892879" y="458.446389"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mechanika--prace-p1-glyph-3-34" x="271.457175" y="458.446389"/>
+<use xlink:href="#mechanika--prace-p1-glyph-3-34" x="271.456206" y="458.446389"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mechanika--prace-p1-glyph-3-3" x="276.428372" y="458.446389"/>
+<use xlink:href="#mechanika--prace-p1-glyph-3-3" x="276.437353" y="458.446389"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mechanika--prace-p1-glyph-3-7" x="281.681247" y="458.446389"/>
-<use xlink:href="#mechanika--prace-p1-glyph-3-3" x="287.207806" y="458.446389"/>
-<use xlink:href="#mechanika--prace-p1-glyph-3-33" x="292.182067" y="458.446389"/>
-<use xlink:href="#mechanika--prace-p1-glyph-3-3" x="296.078093" y="458.446389"/>
+<use xlink:href="#mechanika--prace-p1-glyph-3-7" x="281.680279" y="458.446389"/>
+<use xlink:href="#mechanika--prace-p1-glyph-3-3" x="287.206837" y="458.446389"/>
+<use xlink:href="#mechanika--prace-p1-glyph-3-33" x="292.181099" y="458.446389"/>
+<use xlink:href="#mechanika--prace-p1-glyph-3-3" x="296.077124" y="458.446389"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mechanika--prace-p1-glyph-3-34" x="300.773741" y="458.446389"/>
+<use xlink:href="#mechanika--prace-p1-glyph-3-34" x="300.782723" y="458.446389"/>
+<use xlink:href="#mechanika--prace-p1-glyph-3-4" x="306.032534" y="458.446389"/>
+<use xlink:href="#mechanika--prace-p1-glyph-3-12" x="311.559092" y="458.446389"/>
+<use xlink:href="#mechanika--prace-p1-glyph-3-29" x="315.981057" y="458.446389"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mechanika--prace-p1-glyph-3-4" x="306.033503" y="458.446389"/>
-<use xlink:href="#mechanika--prace-p1-glyph-3-12" x="311.560061" y="458.446389"/>
+<use xlink:href="#mechanika--prace-p1-glyph-3-38" x="323.163044" y="458.446389"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mechanika--prace-p1-glyph-3-29" x="315.972076" y="458.446389"/>
+<use xlink:href="#mechanika--prace-p1-glyph-3-14" x="331.450822" y="458.446389"/>
+<use xlink:href="#mechanika--prace-p1-glyph-3-33" x="336.97738" y="458.446389"/>
+<use xlink:href="#mechanika--prace-p1-glyph-3-5" x="340.873406" y="458.446389"/>
+<use xlink:href="#mechanika--prace-p1-glyph-3-28" x="345.847668" y="458.446389"/>
+<use xlink:href="#mechanika--prace-p1-glyph-3-1" x="350.269633" y="458.446389"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mechanika--prace-p1-glyph-3-38" x="323.164013" y="458.446389"/>
+<use xlink:href="#mechanika--prace-p1-glyph-3-11" x="358.005114" y="458.446389"/>
+<use xlink:href="#mechanika--prace-p1-glyph-3-10" x="361.873585" y="458.446389"/>
+<use xlink:href="#mechanika--prace-p1-glyph-3-2" x="366.847847" y="458.446389"/>
+<use xlink:href="#mechanika--prace-p1-glyph-3-8" x="372.097658" y="458.446389"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mechanika--prace-p1-glyph-3-14" x="331.451791" y="458.446389"/>
-<use xlink:href="#mechanika--prace-p1-glyph-3-33" x="336.978349" y="458.446389"/>
-<use xlink:href="#mechanika--prace-p1-glyph-3-5" x="340.874375" y="458.446389"/>
-<use xlink:href="#mechanika--prace-p1-glyph-3-28" x="345.848636" y="458.446389"/>
-<use xlink:href="#mechanika--prace-p1-glyph-3-1" x="350.270602" y="458.446389"/>
+<use xlink:href="#mechanika--prace-p1-glyph-3-4" x="380.670935" y="458.446389"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mechanika--prace-p1-glyph-3-11" x="358.006083" y="458.446389"/>
-<use xlink:href="#mechanika--prace-p1-glyph-3-10" x="361.874554" y="458.446389"/>
-<use xlink:href="#mechanika--prace-p1-glyph-3-2" x="366.848816" y="458.446389"/>
-<use xlink:href="#mechanika--prace-p1-glyph-3-8" x="372.098627" y="458.446389"/>
+<use xlink:href="#mechanika--prace-p1-glyph-3-35" x="385.918879" y="458.446389"/>
+<use xlink:href="#mechanika--prace-p1-glyph-3-13" x="391.445438" y="458.446389"/>
+<use xlink:href="#mechanika--prace-p1-glyph-3-3" x="394.209316" y="458.446389"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mechanika--prace-p1-glyph-3-4" x="380.671904" y="458.446389"/>
+<use xlink:href="#mechanika--prace-p1-glyph-3-34" x="398.904963" y="458.446389"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mechanika--prace-p1-glyph-3-35" x="385.919848" y="458.446389"/>
-<use xlink:href="#mechanika--prace-p1-glyph-3-13" x="391.446406" y="458.446389"/>
-<use xlink:href="#mechanika--prace-p1-glyph-3-3" x="394.210285" y="458.446389"/>
-</g>
-<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mechanika--prace-p1-glyph-3-34" x="398.905932" y="458.446389"/>
-</g>
-<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mechanika--prace-p1-glyph-3-5" x="403.598515" y="458.446389"/>
-<use xlink:href="#mechanika--prace-p1-glyph-3-20" x="408.572777" y="458.446389"/>
+<use xlink:href="#mechanika--prace-p1-glyph-3-5" x="403.607497" y="458.446389"/>
+<use xlink:href="#mechanika--prace-p1-glyph-3-20" x="408.581759" y="458.446389"/>
 </g>
 <g fill="rgb(16.471863%, 42.74292%, 67.059326%)" fill-opacity="1">
 <use xlink:href="#mechanika--prace-p1-glyph-5-15" x="56.624131" y="486.977688"/>
@@ -2429,85 +2429,87 @@
 <use xlink:href="#mechanika--prace-p1-glyph-2-24" x="103.000333" y="630.66493"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mechanika--prace-p1-glyph-3-45" x="109.493829" y="630.66493"/>
-<use xlink:href="#mechanika--prace-p1-glyph-3-5" x="115.572684" y="630.66493"/>
-<use xlink:href="#mechanika--prace-p1-glyph-3-2" x="120.546945" y="630.66493"/>
+<use xlink:href="#mechanika--prace-p1-glyph-3-45" x="109.492248" y="630.66493"/>
+<use xlink:href="#mechanika--prace-p1-glyph-3-5" x="115.571103" y="630.66493"/>
+<use xlink:href="#mechanika--prace-p1-glyph-3-2" x="120.545365" y="630.66493"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mechanika--prace-p1-glyph-3-25" x="129.110272" y="630.66493"/>
-<use xlink:href="#mechanika--prace-p1-glyph-3-34" x="133.532238" y="630.66493"/>
+<use xlink:href="#mechanika--prace-p1-glyph-3-25" x="129.118642" y="630.66493"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mechanika--prace-p1-glyph-3-1" x="138.513385" y="630.66493"/>
-<use xlink:href="#mechanika--prace-p1-glyph-3-7" x="142.93535" y="630.66493"/>
-<use xlink:href="#mechanika--prace-p1-glyph-3-4" x="148.461909" y="630.66493"/>
-<use xlink:href="#mechanika--prace-p1-glyph-3-1" x="153.988467" y="630.66493"/>
+<use xlink:href="#mechanika--prace-p1-glyph-3-34" x="133.530657" y="630.66493"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mechanika--prace-p1-glyph-3-2" x="161.723948" y="630.66493"/>
-<use xlink:href="#mechanika--prace-p1-glyph-3-4" x="166.973759" y="630.66493"/>
-<use xlink:href="#mechanika--prace-p1-glyph-3-27" x="172.500317" y="630.66493"/>
-<use xlink:href="#mechanika--prace-p1-glyph-3-19" x="175.264195" y="630.66493"/>
+<use xlink:href="#mechanika--prace-p1-glyph-3-1" x="138.511805" y="630.66493"/>
+<use xlink:href="#mechanika--prace-p1-glyph-3-7" x="142.93377" y="630.66493"/>
+<use xlink:href="#mechanika--prace-p1-glyph-3-4" x="148.460328" y="630.66493"/>
+<use xlink:href="#mechanika--prace-p1-glyph-3-1" x="153.986886" y="630.66493"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mechanika--prace-p1-glyph-3-35" x="180.51214" y="630.66493"/>
+<use xlink:href="#mechanika--prace-p1-glyph-3-2" x="161.722368" y="630.66493"/>
+<use xlink:href="#mechanika--prace-p1-glyph-3-4" x="166.972179" y="630.66493"/>
+<use xlink:href="#mechanika--prace-p1-glyph-3-27" x="172.498737" y="630.66493"/>
+<use xlink:href="#mechanika--prace-p1-glyph-3-19" x="175.262615" y="630.66493"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mechanika--prace-p1-glyph-3-24" x="189.352214" y="630.66493"/>
-<use xlink:href="#mechanika--prace-p1-glyph-3-31" x="193.220685" y="630.66493"/>
+<use xlink:href="#mechanika--prace-p1-glyph-3-35" x="180.510559" y="630.66493"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mechanika--prace-p1-glyph-3-2" x="201.518413" y="630.66493"/>
-<use xlink:href="#mechanika--prace-p1-glyph-3-26" x="206.768224" y="630.66493"/>
-<use xlink:href="#mechanika--prace-p1-glyph-3-29" x="211.742485" y="630.66493"/>
+<use xlink:href="#mechanika--prace-p1-glyph-3-24" x="189.350633" y="630.66493"/>
+<use xlink:href="#mechanika--prace-p1-glyph-3-31" x="193.219104" y="630.66493"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mechanika--prace-p1-glyph-3-3" x="218.924472" y="630.66493"/>
+<use xlink:href="#mechanika--prace-p1-glyph-3-2" x="201.516832" y="630.66493"/>
+<use xlink:href="#mechanika--prace-p1-glyph-3-26" x="206.766643" y="630.66493"/>
+<use xlink:href="#mechanika--prace-p1-glyph-3-29" x="211.740905" y="630.66493"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mechanika--prace-p1-glyph-3-46" x="227.21225" y="630.66493"/>
+<use xlink:href="#mechanika--prace-p1-glyph-3-3" x="218.922892" y="630.66493"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mechanika--prace-p1-glyph-3-37" x="235.500027" y="630.66493"/>
+<use xlink:href="#mechanika--prace-p1-glyph-3-46" x="227.210669" y="630.66493"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mechanika--prace-p1-glyph-3-34" x="247.11393" y="630.66493"/>
-<use xlink:href="#mechanika--prace-p1-glyph-3-25" x="252.363741" y="630.66493"/>
-<use xlink:href="#mechanika--prace-p1-glyph-3-19" x="256.785706" y="630.66493"/>
+<use xlink:href="#mechanika--prace-p1-glyph-3-37" x="235.508397" y="630.66493"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mechanika--prace-p1-glyph-3-15" x="262.03365" y="630.66493"/>
-<use xlink:href="#mechanika--prace-p1-glyph-3-33" x="267.560209" y="630.66493"/>
-<use xlink:href="#mechanika--prace-p1-glyph-3-35" x="271.456235" y="630.66493"/>
-<use xlink:href="#mechanika--prace-p1-glyph-3-20" x="276.982793" y="630.66493"/>
+<use xlink:href="#mechanika--prace-p1-glyph-3-34" x="247.112349" y="630.66493"/>
+<use xlink:href="#mechanika--prace-p1-glyph-3-25" x="252.36216" y="630.66493"/>
+<use xlink:href="#mechanika--prace-p1-glyph-3-19" x="256.784126" y="630.66493"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mechanika--prace-p1-glyph-3-30" x="283.060187" y="630.66493"/>
-<use xlink:href="#mechanika--prace-p1-glyph-3-10" x="288.172223" y="630.66493"/>
-<use xlink:href="#mechanika--prace-p1-glyph-3-2" x="293.146485" y="630.66493"/>
+<use xlink:href="#mechanika--prace-p1-glyph-3-15" x="262.03207" y="630.66493"/>
+<use xlink:href="#mechanika--prace-p1-glyph-3-33" x="267.558628" y="630.66493"/>
+<use xlink:href="#mechanika--prace-p1-glyph-3-35" x="271.454654" y="630.66493"/>
+<use xlink:href="#mechanika--prace-p1-glyph-3-20" x="276.981212" y="630.66493"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mechanika--prace-p1-glyph-3-3" x="298.117682" y="630.66493"/>
-<use xlink:href="#mechanika--prace-p1-glyph-3-35" x="303.091944" y="630.66493"/>
+<use xlink:href="#mechanika--prace-p1-glyph-3-30" x="283.058606" y="630.66493"/>
+<use xlink:href="#mechanika--prace-p1-glyph-3-10" x="288.170643" y="630.66493"/>
+<use xlink:href="#mechanika--prace-p1-glyph-3-2" x="293.144904" y="630.66493"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mechanika--prace-p1-glyph-3-14" x="311.941968" y="630.66493"/>
-<use xlink:href="#mechanika--prace-p1-glyph-3-33" x="317.468526" y="630.66493"/>
-<use xlink:href="#mechanika--prace-p1-glyph-3-5" x="321.364552" y="630.66493"/>
-<use xlink:href="#mechanika--prace-p1-glyph-3-28" x="326.338814" y="630.66493"/>
-<use xlink:href="#mechanika--prace-p1-glyph-3-27" x="330.760779" y="630.66493"/>
+<use xlink:href="#mechanika--prace-p1-glyph-3-3" x="298.126052" y="630.66493"/>
+<use xlink:href="#mechanika--prace-p1-glyph-3-35" x="303.100314" y="630.66493"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mechanika--prace-p1-glyph-3-34" x="336.838173" y="630.66493"/>
-<use xlink:href="#mechanika--prace-p1-glyph-3-8" x="342.087984" y="630.66493"/>
-<use xlink:href="#mechanika--prace-p1-glyph-3-2" x="347.337795" y="630.66493"/>
+<use xlink:href="#mechanika--prace-p1-glyph-3-14" x="311.940388" y="630.66493"/>
+<use xlink:href="#mechanika--prace-p1-glyph-3-33" x="317.466946" y="630.66493"/>
+<use xlink:href="#mechanika--prace-p1-glyph-3-5" x="321.362972" y="630.66493"/>
+<use xlink:href="#mechanika--prace-p1-glyph-3-28" x="326.337234" y="630.66493"/>
+<use xlink:href="#mechanika--prace-p1-glyph-3-27" x="330.759199" y="630.66493"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mechanika--prace-p1-glyph-3-3" x="352.308992" y="630.66493"/>
-<use xlink:href="#mechanika--prace-p1-glyph-3-4" x="357.283254" y="630.66493"/>
-<use xlink:href="#mechanika--prace-p1-glyph-3-10" x="362.809812" y="630.66493"/>
-<use xlink:href="#mechanika--prace-p1-glyph-3-13" x="367.784074" y="630.66493"/>
-<use xlink:href="#mechanika--prace-p1-glyph-3-47" x="370.547952" y="630.66493"/>
+<use xlink:href="#mechanika--prace-p1-glyph-3-34" x="336.836593" y="630.66493"/>
+<use xlink:href="#mechanika--prace-p1-glyph-3-8" x="342.086404" y="630.66493"/>
+<use xlink:href="#mechanika--prace-p1-glyph-3-2" x="347.336215" y="630.66493"/>
+</g>
+<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
+<use xlink:href="#mechanika--prace-p1-glyph-3-3" x="352.307412" y="630.66493"/>
+<use xlink:href="#mechanika--prace-p1-glyph-3-4" x="357.281674" y="630.66493"/>
+<use xlink:href="#mechanika--prace-p1-glyph-3-10" x="362.808232" y="630.66493"/>
+<use xlink:href="#mechanika--prace-p1-glyph-3-13" x="367.782494" y="630.66493"/>
+<use xlink:href="#mechanika--prace-p1-glyph-3-47" x="370.546372" y="630.66493"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
 <use xlink:href="#mechanika--prace-p1-glyph-2-34" x="56.624131" y="645.446951"/>
@@ -2521,52 +2523,52 @@
 <use xlink:href="#mechanika--prace-p1-glyph-12-1" x="56.624131" y="657.387429"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mechanika--prace-p1-glyph-13-0" x="68.125143" y="657.387429"/>
+<use xlink:href="#mechanika--prace-p1-glyph-13-0" x="68.126907" y="657.387429"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mechanika--prace-p1-glyph-13-2" x="78.630879" y="657.387429"/>
+<use xlink:href="#mechanika--prace-p1-glyph-13-2" x="78.632642" y="657.387429"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mechanika--prace-p1-glyph-3-2" x="86.919285" y="657.387429"/>
-<use xlink:href="#mechanika--prace-p1-glyph-3-26" x="92.169096" y="657.387429"/>
+<use xlink:href="#mechanika--prace-p1-glyph-3-2" x="86.921407" y="657.387429"/>
+<use xlink:href="#mechanika--prace-p1-glyph-3-26" x="92.171218" y="657.387429"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
 <use xlink:href="#mechanika--prace-p1-glyph-12-0" x="56.624131" y="669.327906"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mechanika--prace-p1-glyph-13-0" x="64.052097" y="669.327906"/>
+<use xlink:href="#mechanika--prace-p1-glyph-13-0" x="64.055163" y="669.327906"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mechanika--prace-p1-glyph-13-3" x="74.557833" y="669.327906"/>
+<use xlink:href="#mechanika--prace-p1-glyph-13-3" x="74.550948" y="669.327906"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mechanika--prace-p1-glyph-3-37" x="82.847238" y="669.327906"/>
+<use xlink:href="#mechanika--prace-p1-glyph-3-37" x="82.849663" y="669.327906"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
 <use xlink:href="#mechanika--prace-p1-glyph-12-2" x="56.624131" y="681.268384"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mechanika--prace-p1-glyph-13-0" x="64.491563" y="681.268384"/>
+<use xlink:href="#mechanika--prace-p1-glyph-13-0" x="64.494975" y="681.268384"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mechanika--prace-p1-glyph-13-2" x="74.997298" y="681.268384"/>
-<use xlink:href="#mechanika--prace-p1-glyph-13-1" x="79.972547" y="681.268384"/>
+<use xlink:href="#mechanika--prace-p1-glyph-13-2" x="74.99076" y="681.268384"/>
+<use xlink:href="#mechanika--prace-p1-glyph-13-1" x="79.966009" y="681.268384"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mechanika--prace-p1-glyph-3-36" x="88.260654" y="681.268384"/>
-<use xlink:href="#mechanika--prace-p1-glyph-3-48" x="95.722046" y="681.268384"/>
-<use xlink:href="#mechanika--prace-p1-glyph-3-2" x="100.696308" y="681.268384"/>
-<use xlink:href="#mechanika--prace-p1-glyph-3-26" x="105.946119" y="681.268384"/>
+<use xlink:href="#mechanika--prace-p1-glyph-3-36" x="88.264724" y="681.268384"/>
+<use xlink:href="#mechanika--prace-p1-glyph-3-48" x="95.726117" y="681.268384"/>
+<use xlink:href="#mechanika--prace-p1-glyph-3-2" x="100.700379" y="681.268384"/>
+<use xlink:href="#mechanika--prace-p1-glyph-3-26" x="105.95019" y="681.268384"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
 <use xlink:href="#mechanika--prace-p1-glyph-12-3" x="56.624131" y="693.208861"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mechanika--prace-p1-glyph-13-0" x="70.167659" y="693.208861"/>
-<use xlink:href="#mechanika--prace-p1-glyph-13-4" x="77.907156" y="693.208861"/>
+<use xlink:href="#mechanika--prace-p1-glyph-13-0" x="70.170739" y="693.208861"/>
+<use xlink:href="#mechanika--prace-p1-glyph-13-4" x="77.910236" y="693.208861"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mechanika--prace-p1-glyph-3-30" x="85.922497" y="693.208861"/>
+<use xlink:href="#mechanika--prace-p1-glyph-3-30" x="85.922377" y="693.208861"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
 <use xlink:href="#mechanika--prace-p1-glyph-2-36" x="56.624131" y="707.990883"/>
@@ -2580,37 +2582,37 @@
 <use xlink:href="#mechanika--prace-p1-glyph-2-24" x="90.164047" y="707.990883"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mechanika--prace-p1-glyph-12-4" x="106.606341" y="707.990883"/>
+<use xlink:href="#mechanika--prace-p1-glyph-12-4" x="106.606461" y="707.990883"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mechanika--prace-p1-glyph-13-0" x="117.151515" y="707.990883"/>
+<use xlink:href="#mechanika--prace-p1-glyph-13-0" x="117.154984" y="707.990883"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mechanika--prace-p1-glyph-12-1" x="127.654741" y="707.990883"/>
+<use xlink:href="#mechanika--prace-p1-glyph-12-1" x="127.650769" y="707.990883"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mechanika--prace-p1-glyph-14-0" x="138.602426" y="707.990883"/>
+<use xlink:href="#mechanika--prace-p1-glyph-14-0" x="138.606267" y="707.990883"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mechanika--prace-p1-glyph-12-2" x="143.577375" y="707.990883"/>
+<use xlink:href="#mechanika--prace-p1-glyph-12-2" x="143.579525" y="707.990883"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mechanika--prace-p1-glyph-3-6" x="148.681168" y="707.990883"/>
+<use xlink:href="#mechanika--prace-p1-glyph-3-6" x="148.684131" y="707.990883"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mechanika--prace-p1-glyph-12-3" x="164.708674" y="707.990883"/>
+<use xlink:href="#mechanika--prace-p1-glyph-12-3" x="164.712022" y="707.990883"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mechanika--prace-p1-glyph-13-0" x="178.252202" y="707.990883"/>
+<use xlink:href="#mechanika--prace-p1-glyph-13-0" x="178.24868" y="707.990883"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mechanika--prace-p1-glyph-12-4" x="188.755428" y="707.990883"/>
+<use xlink:href="#mechanika--prace-p1-glyph-12-4" x="188.754415" y="707.990883"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mechanika--prace-p1-glyph-14-0" x="198.747275" y="707.990883"/>
+<use xlink:href="#mechanika--prace-p1-glyph-14-0" x="198.74571" y="707.990883"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mechanika--prace-p1-glyph-12-0" x="203.722224" y="707.990883"/>
+<use xlink:href="#mechanika--prace-p1-glyph-12-0" x="203.718969" y="707.990883"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
 <use xlink:href="#mechanika--prace-p1-glyph-2-39" x="56.624131" y="722.771905"/>
@@ -2627,69 +2629,69 @@
 <use xlink:href="#mechanika--prace-p1-glyph-12-4" x="56.624131" y="734.712383"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mechanika--prace-p1-glyph-13-0" x="67.169306" y="734.712383"/>
+<use xlink:href="#mechanika--prace-p1-glyph-13-0" x="67.172654" y="734.712383"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mechanika--prace-p1-glyph-13-2" x="77.675041" y="734.712383"/>
+<use xlink:href="#mechanika--prace-p1-glyph-13-2" x="77.668439" y="734.712383"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mechanika--prace-p1-glyph-3-2" x="85.963448" y="734.712383"/>
-<use xlink:href="#mechanika--prace-p1-glyph-3-26" x="91.213259" y="734.712383"/>
+<use xlink:href="#mechanika--prace-p1-glyph-3-2" x="85.967154" y="734.712383"/>
+<use xlink:href="#mechanika--prace-p1-glyph-3-26" x="91.216965" y="734.712383"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mechanika--prace-p1-glyph-14-0" x="98.399323" y="734.712383"/>
+<use xlink:href="#mechanika--prace-p1-glyph-14-0" x="98.400238" y="734.712383"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mechanika--prace-p1-glyph-13-2" x="103.374272" y="734.712383"/>
-<use xlink:href="#mechanika--prace-p1-glyph-13-1" x="108.349521" y="734.712383"/>
+<use xlink:href="#mechanika--prace-p1-glyph-13-2" x="103.373496" y="734.712383"/>
+<use xlink:href="#mechanika--prace-p1-glyph-13-1" x="108.348745" y="734.712383"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mechanika--prace-p1-glyph-3-36" x="116.641136" y="734.712383"/>
-<use xlink:href="#mechanika--prace-p1-glyph-3-48" x="124.102529" y="734.712383"/>
-<use xlink:href="#mechanika--prace-p1-glyph-3-2" x="129.076791" y="734.712383"/>
-<use xlink:href="#mechanika--prace-p1-glyph-3-26" x="134.326602" y="734.712383"/>
+<use xlink:href="#mechanika--prace-p1-glyph-3-36" x="116.63751" y="734.712383"/>
+<use xlink:href="#mechanika--prace-p1-glyph-3-48" x="124.098903" y="734.712383"/>
+<use xlink:href="#mechanika--prace-p1-glyph-3-2" x="129.073164" y="734.712383"/>
+<use xlink:href="#mechanika--prace-p1-glyph-3-26" x="134.322975" y="734.712383"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mechanika--prace-p1-glyph-13-0" x="142.064215" y="734.712383"/>
+<use xlink:href="#mechanika--prace-p1-glyph-13-0" x="142.063476" y="734.712383"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mechanika--prace-p1-glyph-13-2" x="152.569951" y="734.712383"/>
-<use xlink:href="#mechanika--prace-p1-glyph-13-1" x="157.5452" y="734.712383"/>
+<use xlink:href="#mechanika--prace-p1-glyph-13-2" x="152.569211" y="734.712383"/>
+<use xlink:href="#mechanika--prace-p1-glyph-13-1" x="157.54446" y="734.712383"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mechanika--prace-p1-glyph-3-36" x="165.834305" y="734.712383"/>
+<use xlink:href="#mechanika--prace-p1-glyph-3-36" x="165.833225" y="734.712383"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
 <use xlink:href="#mechanika--prace-p1-glyph-12-3" x="56.624131" y="746.65286"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mechanika--prace-p1-glyph-13-0" x="70.167659" y="746.65286"/>
+<use xlink:href="#mechanika--prace-p1-glyph-13-0" x="70.170739" y="746.65286"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mechanika--prace-p1-glyph-13-2" x="80.673395" y="746.65286"/>
-<use xlink:href="#mechanika--prace-p1-glyph-13-1" x="85.648644" y="746.65286"/>
+<use xlink:href="#mechanika--prace-p1-glyph-13-2" x="80.666524" y="746.65286"/>
+<use xlink:href="#mechanika--prace-p1-glyph-13-1" x="85.641773" y="746.65286"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mechanika--prace-p1-glyph-3-36" x="93.937749" y="746.65286"/>
+<use xlink:href="#mechanika--prace-p1-glyph-3-36" x="93.940488" y="746.65286"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mechanika--prace-p1-glyph-14-0" x="103.609985" y="746.65286"/>
+<use xlink:href="#mechanika--prace-p1-glyph-14-0" x="103.610891" y="746.65286"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mechanika--prace-p1-glyph-13-3" x="108.584934" y="746.65286"/>
+<use xlink:href="#mechanika--prace-p1-glyph-13-3" x="108.58415" y="746.65286"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mechanika--prace-p1-glyph-3-37" x="116.876849" y="746.65286"/>
+<use xlink:href="#mechanika--prace-p1-glyph-3-37" x="116.872915" y="746.65286"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mechanika--prace-p1-glyph-13-0" x="127.930406" y="746.65286"/>
+<use xlink:href="#mechanika--prace-p1-glyph-13-0" x="127.929589" y="746.65286"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mechanika--prace-p1-glyph-13-3" x="138.436141" y="746.65286"/>
-<use xlink:href="#mechanika--prace-p1-glyph-13-1" x="143.41139" y="746.65286"/>
+<use xlink:href="#mechanika--prace-p1-glyph-13-3" x="138.435325" y="746.65286"/>
+<use xlink:href="#mechanika--prace-p1-glyph-13-1" x="143.410574" y="746.65286"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mechanika--prace-p1-glyph-3-30" x="151.700495" y="746.65286"/>
+<use xlink:href="#mechanika--prace-p1-glyph-3-30" x="151.699339" y="746.65286"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
 <use xlink:href="#mechanika--prace-p1-glyph-2-40" x="56.624131" y="761.433883"/>
@@ -2708,35 +2710,35 @@
 <use xlink:href="#mechanika--prace-p1-glyph-2-24" x="102.674653" y="761.433883"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mechanika--prace-p1-glyph-3-45" x="109.169224" y="761.433883"/>
-<use xlink:href="#mechanika--prace-p1-glyph-3-5" x="115.248078" y="761.433883"/>
-<use xlink:href="#mechanika--prace-p1-glyph-3-2" x="120.22234" y="761.433883"/>
+<use xlink:href="#mechanika--prace-p1-glyph-3-45" x="109.166569" y="761.433883"/>
+<use xlink:href="#mechanika--prace-p1-glyph-3-5" x="115.245423" y="761.433883"/>
+<use xlink:href="#mechanika--prace-p1-glyph-3-2" x="120.219685" y="761.433883"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mechanika--prace-p1-glyph-3-34" x="128.785667" y="761.433883"/>
-<use xlink:href="#mechanika--prace-p1-glyph-3-8" x="134.035478" y="761.433883"/>
-<use xlink:href="#mechanika--prace-p1-glyph-3-2" x="139.285289" y="761.433883"/>
+<use xlink:href="#mechanika--prace-p1-glyph-3-34" x="128.792962" y="761.433883"/>
+<use xlink:href="#mechanika--prace-p1-glyph-3-8" x="134.042773" y="761.433883"/>
+<use xlink:href="#mechanika--prace-p1-glyph-3-2" x="139.292584" y="761.433883"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mechanika--prace-p1-glyph-3-3" x="144.266436" y="761.433883"/>
-<use xlink:href="#mechanika--prace-p1-glyph-3-4" x="149.240698" y="761.433883"/>
-<use xlink:href="#mechanika--prace-p1-glyph-3-10" x="154.767256" y="761.433883"/>
-<use xlink:href="#mechanika--prace-p1-glyph-3-13" x="159.741518" y="761.433883"/>
+<use xlink:href="#mechanika--prace-p1-glyph-3-3" x="144.263781" y="761.433883"/>
+<use xlink:href="#mechanika--prace-p1-glyph-3-4" x="149.238043" y="761.433883"/>
+<use xlink:href="#mechanika--prace-p1-glyph-3-10" x="154.764601" y="761.433883"/>
+<use xlink:href="#mechanika--prace-p1-glyph-3-13" x="159.738863" y="761.433883"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mechanika--prace-p1-glyph-3-14" x="165.818912" y="761.433883"/>
-<use xlink:href="#mechanika--prace-p1-glyph-3-33" x="171.34547" y="761.433883"/>
-<use xlink:href="#mechanika--prace-p1-glyph-3-5" x="175.241496" y="761.433883"/>
-<use xlink:href="#mechanika--prace-p1-glyph-3-28" x="180.215758" y="761.433883"/>
-<use xlink:href="#mechanika--prace-p1-glyph-3-27" x="184.637723" y="761.433883"/>
+<use xlink:href="#mechanika--prace-p1-glyph-3-14" x="165.816257" y="761.433883"/>
+<use xlink:href="#mechanika--prace-p1-glyph-3-33" x="171.342815" y="761.433883"/>
+<use xlink:href="#mechanika--prace-p1-glyph-3-5" x="175.238841" y="761.433883"/>
+<use xlink:href="#mechanika--prace-p1-glyph-3-28" x="180.213103" y="761.433883"/>
+<use xlink:href="#mechanika--prace-p1-glyph-3-27" x="184.635068" y="761.433883"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mechanika--prace-p1-glyph-3-46" x="190.715117" y="761.433883"/>
-<use xlink:href="#mechanika--prace-p1-glyph-3-43" x="195.689379" y="761.433883"/>
+<use xlink:href="#mechanika--prace-p1-glyph-3-46" x="190.712462" y="761.433883"/>
+<use xlink:href="#mechanika--prace-p1-glyph-3-43" x="195.686724" y="761.433883"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mechanika--prace-p1-glyph-3-30" x="203.977157" y="761.433883"/>
-<use xlink:href="#mechanika--prace-p1-glyph-3-20" x="209.089193" y="761.433883"/>
+<use xlink:href="#mechanika--prace-p1-glyph-3-30" x="203.984452" y="761.433883"/>
+<use xlink:href="#mechanika--prace-p1-glyph-3-20" x="209.096488" y="761.433883"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
 <use xlink:href="#mechanika--prace-p1-glyph-2-21" x="56.624131" y="784.699586"/>
@@ -2752,99 +2754,99 @@
 <use xlink:href="#mechanika--prace-p1-glyph-2-24" x="103.000333" y="784.699586"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mechanika--prace-p1-glyph-3-49" x="109.493829" y="784.699586"/>
+<use xlink:href="#mechanika--prace-p1-glyph-3-49" x="109.492248" y="784.699586"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mechanika--prace-p1-glyph-3-10" x="115.852583" y="784.699586"/>
-<use xlink:href="#mechanika--prace-p1-glyph-3-9" x="120.826845" y="784.699586"/>
-<use xlink:href="#mechanika--prace-p1-glyph-3-1" x="125.24881" y="784.699586"/>
-<use xlink:href="#mechanika--prace-p1-glyph-3-4" x="129.670776" y="784.699586"/>
-<use xlink:href="#mechanika--prace-p1-glyph-3-17" x="135.197334" y="784.699586"/>
-<use xlink:href="#mechanika--prace-p1-glyph-3-37" x="137.961212" y="784.699586"/>
+<use xlink:href="#mechanika--prace-p1-glyph-3-10" x="115.851003" y="784.699586"/>
+<use xlink:href="#mechanika--prace-p1-glyph-3-9" x="120.825264" y="784.699586"/>
+<use xlink:href="#mechanika--prace-p1-glyph-3-1" x="125.24723" y="784.699586"/>
+<use xlink:href="#mechanika--prace-p1-glyph-3-4" x="129.669195" y="784.699586"/>
+<use xlink:href="#mechanika--prace-p1-glyph-3-17" x="135.195753" y="784.699586"/>
+<use xlink:href="#mechanika--prace-p1-glyph-3-37" x="137.959632" y="784.699586"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mechanika--prace-p1-glyph-3-34" x="149.565164" y="784.699586"/>
+<use xlink:href="#mechanika--prace-p1-glyph-3-34" x="149.563584" y="784.699586"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mechanika--prace-p1-glyph-3-3" x="154.536361" y="784.699586"/>
-<use xlink:href="#mechanika--prace-p1-glyph-3-25" x="159.510623" y="784.699586"/>
-<use xlink:href="#mechanika--prace-p1-glyph-3-17" x="163.932588" y="784.699586"/>
-<use xlink:href="#mechanika--prace-p1-glyph-3-2" x="166.696466" y="784.699586"/>
-<use xlink:href="#mechanika--prace-p1-glyph-3-35" x="171.946277" y="784.699586"/>
+<use xlink:href="#mechanika--prace-p1-glyph-3-3" x="154.534781" y="784.699586"/>
+<use xlink:href="#mechanika--prace-p1-glyph-3-25" x="159.509042" y="784.699586"/>
+<use xlink:href="#mechanika--prace-p1-glyph-3-17" x="163.931008" y="784.699586"/>
+<use xlink:href="#mechanika--prace-p1-glyph-3-2" x="166.694886" y="784.699586"/>
+<use xlink:href="#mechanika--prace-p1-glyph-3-35" x="171.944697" y="784.699586"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mechanika--prace-p1-glyph-3-0" x="180.786351" y="784.699586"/>
-<use xlink:href="#mechanika--prace-p1-glyph-3-27" x="184.709932" y="784.699586"/>
-<use xlink:href="#mechanika--prace-p1-glyph-3-13" x="187.47381" y="784.699586"/>
-<use xlink:href="#mechanika--prace-p1-glyph-3-3" x="190.237688" y="784.699586"/>
-<use xlink:href="#mechanika--prace-p1-glyph-3-35" x="195.21195" y="784.699586"/>
+<use xlink:href="#mechanika--prace-p1-glyph-3-0" x="180.784771" y="784.699586"/>
+<use xlink:href="#mechanika--prace-p1-glyph-3-27" x="184.708352" y="784.699586"/>
+<use xlink:href="#mechanika--prace-p1-glyph-3-13" x="187.47223" y="784.699586"/>
+<use xlink:href="#mechanika--prace-p1-glyph-3-3" x="190.236108" y="784.699586"/>
+<use xlink:href="#mechanika--prace-p1-glyph-3-35" x="195.21037" y="784.699586"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mechanika--prace-p1-glyph-3-50" x="204.052024" y="784.699586"/>
-<use xlink:href="#mechanika--prace-p1-glyph-3-43" x="209.026286" y="784.699586"/>
+<use xlink:href="#mechanika--prace-p1-glyph-3-50" x="204.060394" y="784.699586"/>
+<use xlink:href="#mechanika--prace-p1-glyph-3-43" x="209.034656" y="784.699586"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mechanika--prace-p1-glyph-3-36" x="217.324014" y="784.699586"/>
+<use xlink:href="#mechanika--prace-p1-glyph-3-36" x="217.322434" y="784.699586"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mechanika--prace-p1-glyph-3-14" x="228.098923" y="784.699586"/>
+<use xlink:href="#mechanika--prace-p1-glyph-3-14" x="228.097342" y="784.699586"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mechanika--prace-p1-glyph-3-3" x="233.904095" y="784.699586"/>
+<use xlink:href="#mechanika--prace-p1-glyph-3-3" x="233.902514" y="784.699586"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mechanika--prace-p1-glyph-3-7" x="242.191872" y="784.699586"/>
-<use xlink:href="#mechanika--prace-p1-glyph-3-33" x="247.71843" y="784.699586"/>
-<use xlink:href="#mechanika--prace-p1-glyph-3-5" x="251.614456" y="784.699586"/>
-<use xlink:href="#mechanika--prace-p1-glyph-3-25" x="256.588718" y="784.699586"/>
-<use xlink:href="#mechanika--prace-p1-glyph-3-1" x="261.010684" y="784.699586"/>
+<use xlink:href="#mechanika--prace-p1-glyph-3-7" x="242.190292" y="784.699586"/>
+<use xlink:href="#mechanika--prace-p1-glyph-3-33" x="247.71685" y="784.699586"/>
+<use xlink:href="#mechanika--prace-p1-glyph-3-5" x="251.612876" y="784.699586"/>
+<use xlink:href="#mechanika--prace-p1-glyph-3-25" x="256.587138" y="784.699586"/>
+<use xlink:href="#mechanika--prace-p1-glyph-3-1" x="261.009103" y="784.699586"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mechanika--prace-p1-glyph-3-51" x="268.746165" y="784.699586"/>
+<use xlink:href="#mechanika--prace-p1-glyph-3-51" x="268.744584" y="784.699586"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mechanika--prace-p1-glyph-3-37" x="277.033942" y="784.699586"/>
-<use xlink:href="#mechanika--prace-p1-glyph-3-20" x="285.324379" y="784.699586"/>
+<use xlink:href="#mechanika--prace-p1-glyph-3-37" x="277.032362" y="784.699586"/>
+<use xlink:href="#mechanika--prace-p1-glyph-3-20" x="285.322798" y="784.699586"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mechanika--prace-p1-glyph-3-30" x="291.401772" y="784.699586"/>
-<use xlink:href="#mechanika--prace-p1-glyph-3-10" x="296.513809" y="784.699586"/>
-<use xlink:href="#mechanika--prace-p1-glyph-3-2" x="301.488071" y="784.699586"/>
+<use xlink:href="#mechanika--prace-p1-glyph-3-30" x="291.410142" y="784.699586"/>
+<use xlink:href="#mechanika--prace-p1-glyph-3-10" x="296.522179" y="784.699586"/>
+<use xlink:href="#mechanika--prace-p1-glyph-3-2" x="301.496441" y="784.699586"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mechanika--prace-p1-glyph-3-5" x="306.190604" y="784.699586"/>
+<use xlink:href="#mechanika--prace-p1-glyph-3-5" x="306.189024" y="784.699586"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mechanika--prace-p1-glyph-3-16" x="314.478382" y="784.699586"/>
+<use xlink:href="#mechanika--prace-p1-glyph-3-16" x="314.476801" y="784.699586"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mechanika--prace-p1-glyph-3-8" x="319.726326" y="784.699586"/>
+<use xlink:href="#mechanika--prace-p1-glyph-3-8" x="319.734696" y="784.699586"/>
+<use xlink:href="#mechanika--prace-p1-glyph-3-13" x="324.984507" y="784.699586"/>
+<use xlink:href="#mechanika--prace-p1-glyph-3-10" x="327.748385" y="784.699586"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mechanika--prace-p1-glyph-3-13" x="324.986088" y="784.699586"/>
+<use xlink:href="#mechanika--prace-p1-glyph-3-34" x="336.036163" y="784.699586"/>
+<use xlink:href="#mechanika--prace-p1-glyph-3-8" x="341.285974" y="784.699586"/>
+<use xlink:href="#mechanika--prace-p1-glyph-3-2" x="346.535785" y="784.699586"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mechanika--prace-p1-glyph-3-10" x="327.740015" y="784.699586"/>
+<use xlink:href="#mechanika--prace-p1-glyph-3-3" x="351.506982" y="784.699586"/>
+<use xlink:href="#mechanika--prace-p1-glyph-3-4" x="356.481244" y="784.699586"/>
+<use xlink:href="#mechanika--prace-p1-glyph-3-10" x="362.007802" y="784.699586"/>
+<use xlink:href="#mechanika--prace-p1-glyph-3-4" x="366.982064" y="784.699586"/>
+<use xlink:href="#mechanika--prace-p1-glyph-3-5" x="372.508622" y="784.699586"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mechanika--prace-p1-glyph-3-34" x="336.037743" y="784.699586"/>
-<use xlink:href="#mechanika--prace-p1-glyph-3-8" x="341.287554" y="784.699586"/>
-<use xlink:href="#mechanika--prace-p1-glyph-3-2" x="346.537365" y="784.699586"/>
+<use xlink:href="#mechanika--prace-p1-glyph-3-14" x="380.796399" y="784.699586"/>
+<use xlink:href="#mechanika--prace-p1-glyph-3-33" x="386.322958" y="784.699586"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mechanika--prace-p1-glyph-3-3" x="351.508562" y="784.699586"/>
-<use xlink:href="#mechanika--prace-p1-glyph-3-4" x="356.482824" y="784.699586"/>
-<use xlink:href="#mechanika--prace-p1-glyph-3-10" x="362.009382" y="784.699586"/>
-<use xlink:href="#mechanika--prace-p1-glyph-3-4" x="366.983644" y="784.699586"/>
-<use xlink:href="#mechanika--prace-p1-glyph-3-5" x="372.510202" y="784.699586"/>
+<use xlink:href="#mechanika--prace-p1-glyph-3-5" x="390.228934" y="784.699586"/>
+<use xlink:href="#mechanika--prace-p1-glyph-3-28" x="395.203196" y="784.699586"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mechanika--prace-p1-glyph-3-14" x="380.79798" y="784.699586"/>
-<use xlink:href="#mechanika--prace-p1-glyph-3-33" x="386.324538" y="784.699586"/>
-<use xlink:href="#mechanika--prace-p1-glyph-3-5" x="390.220564" y="784.699586"/>
-<use xlink:href="#mechanika--prace-p1-glyph-3-28" x="395.194826" y="784.699586"/>
-<use xlink:href="#mechanika--prace-p1-glyph-3-1" x="399.616791" y="784.699586"/>
-<use xlink:href="#mechanika--prace-p1-glyph-3-47" x="404.038757" y="784.699586"/>
+<use xlink:href="#mechanika--prace-p1-glyph-3-1" x="399.615211" y="784.699586"/>
+<use xlink:href="#mechanika--prace-p1-glyph-3-47" x="404.037176" y="784.699586"/>
 </g>
 </svg>
 
@@ -3234,9 +3236,9 @@
 <mask id="mechanika--prace-p2-mask-33">
 <use xlink:href="#mechanika--prace-p2-source-1343"/>
 </mask>
-<image id="mechanika--prace-p2-source-1465" x="0" y="0" width="39" height="37" xlink:href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACcAAAAlCAAAAADkAK/iAAAAAmJLR0QA/4ePzL8AAACUSURBVDiNtVTREoAgDIr+/5/XQ6ljuDI996SMA9mtYEcolAN1zkhLapQHcgA3rcHwQKAVHNVXCF4f8j7J3jTOxDHQ/uVtnhK4AJNztuxWef0kEN5HORlJYu4yvS/WOTFPk6DLey0SoSRGvYW9724X8bwR287lcEmC3J7vV42j7aKvjjD5BQg+m+MRFHj3/G5jRUf1LuOkG0M+/U8iAAAAAElFTkSuQmCC"/>
+<image id="mechanika--prace-p2-source-1389" x="0" y="0" width="39" height="37" xlink:href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACcAAAAlCAAAAADkAK/iAAAAAmJLR0QA/4ePzL8AAACUSURBVDiNtVTREoAgDIr+/5/XQ6ljuDI996SMA9mtYEcolAN1zkhLapQHcgA3rcHwQKAVHNVXCF4f8j7J3jTOxDHQ/uVtnhK4AJNztuxWef0kEN5HORlJYu4yvS/WOTFPk6DLey0SoSRGvYW9724X8bwR287lcEmC3J7vV42j7aKvjjD5BQg+m+MRFHj3/G5jRUf1LuOkG0M+/U8iAAAAAElFTkSuQmCC"/>
 <mask id="mechanika--prace-p2-mask-34">
-<use xlink:href="#mechanika--prace-p2-source-1465"/>
+<use xlink:href="#mechanika--prace-p2-source-1389"/>
 </mask>
 <image id="mechanika--prace-p2-source-1473" x="0" y="0" width="39" height="53" xlink:href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACcAAAA1CAAAAADn1q15AAAAAmJLR0QA/4ePzL8AAADUSURBVEiJpVXLEsQgCCM7/f9fZi9beaZ1kUsdyCSmKkAlBe5FqHwyjMQuDkEBsaiWhk8k2C8P0y0Axw+/v0DbxasPdDhOeOP6HerK//X/nGbgNbrxuTEnhqtOnOzAR3Hi6Q7un6ZvxWUnILiniBzOicbSyTtSqecScSDrqY/lRHPhrB/U29U/7Zqf+vC9YsI31xXtske6jcj5+3jn63rXrm6V3dft4krnSfuV5nLfgZMubeRlf2Tk5LnAJtPuPIK7Ru2Fsu3o6jwcJvByHObn9ANK5As+uCtcdLx9NgAAAABJRU5ErkJggg=="/>
 <mask id="mechanika--prace-p2-mask-35">
@@ -3375,36 +3377,36 @@
 <use xlink:href="#mechanika--prace-p2-glyph-1-0" x="56.624131" y="78.971922"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mechanika--prace-p2-glyph-2-0" x="67.168307" y="78.971922"/>
+<use xlink:href="#mechanika--prace-p2-glyph-2-0" x="67.172654" y="78.971922"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mechanika--prace-p2-glyph-2-1" x="77.674043" y="78.971922"/>
-<use xlink:href="#mechanika--prace-p2-glyph-2-2" x="82.649291" y="78.971922"/>
+<use xlink:href="#mechanika--prace-p2-glyph-2-1" x="77.668439" y="78.971922"/>
+<use xlink:href="#mechanika--prace-p2-glyph-2-2" x="82.643688" y="78.971922"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mechanika--prace-p2-glyph-3-0" x="90.938397" y="78.971922"/>
+<use xlink:href="#mechanika--prace-p2-glyph-3-0" x="90.942403" y="78.971922"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
 <use xlink:href="#mechanika--prace-p2-glyph-1-1" x="56.624131" y="90.9124"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mechanika--prace-p2-glyph-2-0" x="64.052097" y="90.9124"/>
+<use xlink:href="#mechanika--prace-p2-glyph-2-0" x="64.055163" y="90.9124"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mechanika--prace-p2-glyph-2-3" x="74.557833" y="90.9124"/>
+<use xlink:href="#mechanika--prace-p2-glyph-2-3" x="74.550948" y="90.9124"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mechanika--prace-p2-glyph-3-1" x="82.847238" y="90.9124"/>
+<use xlink:href="#mechanika--prace-p2-glyph-3-1" x="82.849663" y="90.9124"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
 <use xlink:href="#mechanika--prace-p2-glyph-1-2" x="56.624131" y="102.852877"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mechanika--prace-p2-glyph-2-0" x="70.167659" y="102.852877"/>
-<use xlink:href="#mechanika--prace-p2-glyph-2-4" x="77.907156" y="102.852877"/>
+<use xlink:href="#mechanika--prace-p2-glyph-2-0" x="70.170739" y="102.852877"/>
+<use xlink:href="#mechanika--prace-p2-glyph-2-4" x="77.910236" y="102.852877"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mechanika--prace-p2-glyph-3-2" x="85.922497" y="102.852877"/>
+<use xlink:href="#mechanika--prace-p2-glyph-3-2" x="85.922377" y="102.852877"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
 <use xlink:href="#mechanika--prace-p2-glyph-0-6" x="56.624131" y="117.778724"/>
@@ -3418,19 +3420,19 @@
 <use xlink:href="#mechanika--prace-p2-glyph-0-5" x="90.164047" y="117.778724"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mechanika--prace-p2-glyph-1-2" x="106.606341" y="117.778724"/>
+<use xlink:href="#mechanika--prace-p2-glyph-1-2" x="106.606461" y="117.778724"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mechanika--prace-p2-glyph-2-0" x="120.149869" y="117.778724"/>
+<use xlink:href="#mechanika--prace-p2-glyph-2-0" x="120.153068" y="117.778724"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mechanika--prace-p2-glyph-1-0" x="130.653094" y="117.778724"/>
+<use xlink:href="#mechanika--prace-p2-glyph-1-0" x="130.648854" y="117.778724"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mechanika--prace-p2-glyph-4-0" x="140.644942" y="117.778724"/>
+<use xlink:href="#mechanika--prace-p2-glyph-4-0" x="140.650099" y="117.778724"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mechanika--prace-p2-glyph-1-1" x="145.62089" y="117.778724"/>
+<use xlink:href="#mechanika--prace-p2-glyph-1-1" x="145.623358" y="117.778724"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
 <use xlink:href="#mechanika--prace-p2-glyph-0-12" x="56.624131" y="132.70457"/>
@@ -3444,37 +3446,37 @@
 <use xlink:href="#mechanika--prace-p2-glyph-0-5" x="101.05464" y="132.70457"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mechanika--prace-p2-glyph-1-2" x="117.495097" y="132.70457"/>
+<use xlink:href="#mechanika--prace-p2-glyph-1-2" x="117.497054" y="132.70457"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mechanika--prace-p2-glyph-2-0" x="131.039624" y="132.70457"/>
+<use xlink:href="#mechanika--prace-p2-glyph-2-0" x="131.043661" y="132.70457"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mechanika--prace-p2-glyph-2-1" x="141.54536" y="132.70457"/>
-<use xlink:href="#mechanika--prace-p2-glyph-2-2" x="146.520608" y="132.70457"/>
+<use xlink:href="#mechanika--prace-p2-glyph-2-1" x="141.539446" y="132.70457"/>
+<use xlink:href="#mechanika--prace-p2-glyph-2-2" x="146.514695" y="132.70457"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mechanika--prace-p2-glyph-3-0" x="154.808715" y="132.70457"/>
+<use xlink:href="#mechanika--prace-p2-glyph-3-0" x="154.813411" y="132.70457"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mechanika--prace-p2-glyph-4-0" x="164.480951" y="132.70457"/>
+<use xlink:href="#mechanika--prace-p2-glyph-4-0" x="164.483814" y="132.70457"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mechanika--prace-p2-glyph-2-3" x="169.456899" y="132.70457"/>
+<use xlink:href="#mechanika--prace-p2-glyph-2-3" x="169.457073" y="132.70457"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mechanika--prace-p2-glyph-3-1" x="177.747816" y="132.70457"/>
+<use xlink:href="#mechanika--prace-p2-glyph-3-1" x="177.745837" y="132.70457"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mechanika--prace-p2-glyph-2-0" x="188.802371" y="132.70457"/>
+<use xlink:href="#mechanika--prace-p2-glyph-2-0" x="188.802512" y="132.70457"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mechanika--prace-p2-glyph-2-5" x="199.308106" y="132.70457"/>
-<use xlink:href="#mechanika--prace-p2-glyph-2-2" x="204.283355" y="132.70457"/>
-<use xlink:href="#mechanika--prace-p2-glyph-2-2" x="209.258604" y="132.70457"/>
+<use xlink:href="#mechanika--prace-p2-glyph-2-5" x="199.308247" y="132.70457"/>
+<use xlink:href="#mechanika--prace-p2-glyph-2-2" x="204.283496" y="132.70457"/>
+<use xlink:href="#mechanika--prace-p2-glyph-2-2" x="209.258745" y="132.70457"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mechanika--prace-p2-glyph-3-2" x="217.54741" y="132.70457"/>
+<use xlink:href="#mechanika--prace-p2-glyph-3-2" x="217.54751" y="132.70457"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
 <use xlink:href="#mechanika--prace-p2-glyph-0-16" x="56.624131" y="147.630417"/>
@@ -3493,43 +3495,45 @@
 <use xlink:href="#mechanika--prace-p2-glyph-0-5" x="102.674653" y="147.630417"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mechanika--prace-p2-glyph-3-3" x="109.169224" y="147.630417"/>
-<use xlink:href="#mechanika--prace-p2-glyph-3-4" x="115.939347" y="147.630417"/>
-<use xlink:href="#mechanika--prace-p2-glyph-3-5" x="119.835373" y="147.630417"/>
-<use xlink:href="#mechanika--prace-p2-glyph-3-6" x="124.809635" y="147.630417"/>
-<use xlink:href="#mechanika--prace-p2-glyph-3-7" x="129.2316" y="147.630417"/>
+<use xlink:href="#mechanika--prace-p2-glyph-3-3" x="109.166569" y="147.630417"/>
+<use xlink:href="#mechanika--prace-p2-glyph-3-4" x="115.936692" y="147.630417"/>
+<use xlink:href="#mechanika--prace-p2-glyph-3-5" x="119.832718" y="147.630417"/>
+<use xlink:href="#mechanika--prace-p2-glyph-3-6" x="124.80698" y="147.630417"/>
+<use xlink:href="#mechanika--prace-p2-glyph-3-7" x="129.228945" y="147.630417"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mechanika--prace-p2-glyph-3-8" x="136.967082" y="147.630417"/>
-<use xlink:href="#mechanika--prace-p2-glyph-3-9" x="142.216893" y="147.630417"/>
-<use xlink:href="#mechanika--prace-p2-glyph-3-10" x="147.466704" y="147.630417"/>
+<use xlink:href="#mechanika--prace-p2-glyph-3-8" x="136.964427" y="147.630417"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mechanika--prace-p2-glyph-3-11" x="152.447851" y="147.630417"/>
-<use xlink:href="#mechanika--prace-p2-glyph-3-12" x="157.422113" y="147.630417"/>
-<use xlink:href="#mechanika--prace-p2-glyph-3-13" x="162.948671" y="147.630417"/>
-<use xlink:href="#mechanika--prace-p2-glyph-3-12" x="167.922933" y="147.630417"/>
-<use xlink:href="#mechanika--prace-p2-glyph-3-5" x="173.449491" y="147.630417"/>
+<use xlink:href="#mechanika--prace-p2-glyph-3-9" x="142.224188" y="147.630417"/>
+<use xlink:href="#mechanika--prace-p2-glyph-3-10" x="147.473999" y="147.630417"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mechanika--prace-p2-glyph-3-14" x="181.737269" y="147.630417"/>
-<use xlink:href="#mechanika--prace-p2-glyph-3-15" x="185.660849" y="147.630417"/>
-<use xlink:href="#mechanika--prace-p2-glyph-3-16" x="188.424728" y="147.630417"/>
-<use xlink:href="#mechanika--prace-p2-glyph-3-11" x="191.188606" y="147.630417"/>
-<use xlink:href="#mechanika--prace-p2-glyph-3-17" x="196.162868" y="147.630417"/>
+<use xlink:href="#mechanika--prace-p2-glyph-3-11" x="152.445196" y="147.630417"/>
+<use xlink:href="#mechanika--prace-p2-glyph-3-12" x="157.419458" y="147.630417"/>
+<use xlink:href="#mechanika--prace-p2-glyph-3-13" x="162.946016" y="147.630417"/>
+<use xlink:href="#mechanika--prace-p2-glyph-3-12" x="167.920278" y="147.630417"/>
+<use xlink:href="#mechanika--prace-p2-glyph-3-5" x="173.446836" y="147.630417"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mechanika--prace-p2-glyph-3-18" x="205.002942" y="147.630417"/>
-<use xlink:href="#mechanika--prace-p2-glyph-3-7" x="208.042369" y="147.630417"/>
+<use xlink:href="#mechanika--prace-p2-glyph-3-14" x="181.734614" y="147.630417"/>
+<use xlink:href="#mechanika--prace-p2-glyph-3-15" x="185.658194" y="147.630417"/>
+<use xlink:href="#mechanika--prace-p2-glyph-3-16" x="188.422073" y="147.630417"/>
+<use xlink:href="#mechanika--prace-p2-glyph-3-11" x="191.185951" y="147.630417"/>
+<use xlink:href="#mechanika--prace-p2-glyph-3-17" x="196.160212" y="147.630417"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mechanika--prace-p2-glyph-3-19" x="215.77785" y="147.630417"/>
-<use xlink:href="#mechanika--prace-p2-glyph-3-20" x="220.752112" y="147.630417"/>
-<use xlink:href="#mechanika--prace-p2-glyph-3-20" x="225.726374" y="147.630417"/>
+<use xlink:href="#mechanika--prace-p2-glyph-3-18" x="205.000286" y="147.630417"/>
+<use xlink:href="#mechanika--prace-p2-glyph-3-7" x="208.039714" y="147.630417"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mechanika--prace-p2-glyph-3-2" x="234.014151" y="147.630417"/>
-<use xlink:href="#mechanika--prace-p2-glyph-3-21" x="239.126188" y="147.630417"/>
+<use xlink:href="#mechanika--prace-p2-glyph-3-19" x="215.775195" y="147.630417"/>
+<use xlink:href="#mechanika--prace-p2-glyph-3-20" x="220.749457" y="147.630417"/>
+<use xlink:href="#mechanika--prace-p2-glyph-3-20" x="225.723718" y="147.630417"/>
+</g>
+<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
+<use xlink:href="#mechanika--prace-p2-glyph-3-2" x="234.021447" y="147.630417"/>
+<use xlink:href="#mechanika--prace-p2-glyph-3-21" x="239.133483" y="147.630417"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
 <use xlink:href="#mechanika--prace-p2-glyph-0-21" x="56.624131" y="170.89612"/>
@@ -3545,100 +3549,100 @@
 <use xlink:href="#mechanika--prace-p2-glyph-0-5" x="103.000333" y="170.89612"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mechanika--prace-p2-glyph-3-22" x="109.493829" y="170.89612"/>
-<use xlink:href="#mechanika--prace-p2-glyph-3-5" x="115.572684" y="170.89612"/>
-<use xlink:href="#mechanika--prace-p2-glyph-3-10" x="120.546945" y="170.89612"/>
+<use xlink:href="#mechanika--prace-p2-glyph-3-22" x="109.492248" y="170.89612"/>
+<use xlink:href="#mechanika--prace-p2-glyph-3-5" x="115.571103" y="170.89612"/>
+<use xlink:href="#mechanika--prace-p2-glyph-3-10" x="120.545365" y="170.89612"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mechanika--prace-p2-glyph-3-23" x="129.110272" y="170.89612"/>
-<use xlink:href="#mechanika--prace-p2-glyph-3-19" x="132.978743" y="170.89612"/>
-<use xlink:href="#mechanika--prace-p2-glyph-3-20" x="137.953005" y="170.89612"/>
+<use xlink:href="#mechanika--prace-p2-glyph-3-23" x="129.118642" y="170.89612"/>
+<use xlink:href="#mechanika--prace-p2-glyph-3-19" x="132.987113" y="170.89612"/>
+<use xlink:href="#mechanika--prace-p2-glyph-3-20" x="137.961375" y="170.89612"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mechanika--prace-p2-glyph-3-10" x="146.250733" y="170.89612"/>
-<use xlink:href="#mechanika--prace-p2-glyph-3-24" x="151.500544" y="170.89612"/>
-<use xlink:href="#mechanika--prace-p2-glyph-3-25" x="156.474806" y="170.89612"/>
+<use xlink:href="#mechanika--prace-p2-glyph-3-10" x="146.249152" y="170.89612"/>
+<use xlink:href="#mechanika--prace-p2-glyph-3-24" x="151.498963" y="170.89612"/>
+<use xlink:href="#mechanika--prace-p2-glyph-3-25" x="156.473225" y="170.89612"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mechanika--prace-p2-glyph-3-8" x="163.656792" y="170.89612"/>
-<use xlink:href="#mechanika--prace-p2-glyph-3-9" x="168.906603" y="170.89612"/>
-<use xlink:href="#mechanika--prace-p2-glyph-3-26" x="174.156414" y="170.89612"/>
+<use xlink:href="#mechanika--prace-p2-glyph-3-8" x="163.655212" y="170.89612"/>
+<use xlink:href="#mechanika--prace-p2-glyph-3-9" x="168.905023" y="170.89612"/>
+<use xlink:href="#mechanika--prace-p2-glyph-3-26" x="174.154834" y="170.89612"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mechanika--prace-p2-glyph-3-27" x="179.961587" y="170.89612"/>
-<use xlink:href="#mechanika--prace-p2-glyph-3-28" x="184.383552" y="170.89612"/>
-<use xlink:href="#mechanika--prace-p2-glyph-3-12" x="189.91011" y="170.89612"/>
-<use xlink:href="#mechanika--prace-p2-glyph-3-7" x="195.436668" y="170.89612"/>
+<use xlink:href="#mechanika--prace-p2-glyph-3-27" x="179.960006" y="170.89612"/>
+<use xlink:href="#mechanika--prace-p2-glyph-3-28" x="184.381971" y="170.89612"/>
+<use xlink:href="#mechanika--prace-p2-glyph-3-12" x="189.90853" y="170.89612"/>
+<use xlink:href="#mechanika--prace-p2-glyph-3-7" x="195.435088" y="170.89612"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mechanika--prace-p2-glyph-3-29" x="203.172149" y="170.89612"/>
-<use xlink:href="#mechanika--prace-p2-glyph-3-11" x="208.698708" y="170.89612"/>
+<use xlink:href="#mechanika--prace-p2-glyph-3-29" x="203.170569" y="170.89612"/>
+<use xlink:href="#mechanika--prace-p2-glyph-3-11" x="208.697127" y="170.89612"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mechanika--prace-p2-glyph-3-29" x="216.986485" y="170.89612"/>
-<use xlink:href="#mechanika--prace-p2-glyph-3-4" x="222.513043" y="170.89612"/>
-<use xlink:href="#mechanika--prace-p2-glyph-3-17" x="226.409069" y="170.89612"/>
-<use xlink:href="#mechanika--prace-p2-glyph-3-28" x="231.935628" y="170.89612"/>
-<use xlink:href="#mechanika--prace-p2-glyph-3-30" x="237.462186" y="170.89612"/>
-<use xlink:href="#mechanika--prace-p2-glyph-3-28" x="241.884151" y="170.89612"/>
-<use xlink:href="#mechanika--prace-p2-glyph-3-11" x="247.410709" y="170.89612"/>
+<use xlink:href="#mechanika--prace-p2-glyph-3-29" x="216.984905" y="170.89612"/>
+<use xlink:href="#mechanika--prace-p2-glyph-3-4" x="222.511463" y="170.89612"/>
+<use xlink:href="#mechanika--prace-p2-glyph-3-17" x="226.407489" y="170.89612"/>
+<use xlink:href="#mechanika--prace-p2-glyph-3-28" x="231.934047" y="170.89612"/>
+<use xlink:href="#mechanika--prace-p2-glyph-3-30" x="237.460605" y="170.89612"/>
+<use xlink:href="#mechanika--prace-p2-glyph-3-28" x="241.882571" y="170.89612"/>
+<use xlink:href="#mechanika--prace-p2-glyph-3-11" x="247.409129" y="170.89612"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mechanika--prace-p2-glyph-3-31" x="255.708437" y="170.89612"/>
-<use xlink:href="#mechanika--prace-p2-glyph-3-13" x="261.234996" y="170.89612"/>
-<use xlink:href="#mechanika--prace-p2-glyph-3-32" x="266.209257" y="170.89612"/>
-<use xlink:href="#mechanika--prace-p2-glyph-3-4" x="270.077728" y="170.89612"/>
-<use xlink:href="#mechanika--prace-p2-glyph-3-13" x="273.973754" y="170.89612"/>
+<use xlink:href="#mechanika--prace-p2-glyph-3-31" x="255.706857" y="170.89612"/>
+<use xlink:href="#mechanika--prace-p2-glyph-3-13" x="261.233415" y="170.89612"/>
+<use xlink:href="#mechanika--prace-p2-glyph-3-32" x="266.207677" y="170.89612"/>
+<use xlink:href="#mechanika--prace-p2-glyph-3-4" x="270.076148" y="170.89612"/>
+<use xlink:href="#mechanika--prace-p2-glyph-3-13" x="273.972174" y="170.89612"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mechanika--prace-p2-glyph-3-23" x="282.261532" y="170.89612"/>
-<use xlink:href="#mechanika--prace-p2-glyph-3-33" x="286.130003" y="170.89612"/>
+<use xlink:href="#mechanika--prace-p2-glyph-3-23" x="282.259951" y="170.89612"/>
+<use xlink:href="#mechanika--prace-p2-glyph-3-33" x="286.128422" y="170.89612"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mechanika--prace-p2-glyph-3-1" x="294.41778" y="170.89612"/>
-<use xlink:href="#mechanika--prace-p2-glyph-3-25" x="302.708217" y="170.89612"/>
-<use xlink:href="#mechanika--prace-p2-glyph-3-21" x="306.576688" y="170.89612"/>
+<use xlink:href="#mechanika--prace-p2-glyph-3-1" x="294.4162" y="170.89612"/>
+<use xlink:href="#mechanika--prace-p2-glyph-3-25" x="302.706636" y="170.89612"/>
+<use xlink:href="#mechanika--prace-p2-glyph-3-21" x="306.575107" y="170.89612"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mechanika--prace-p2-glyph-3-2" x="312.654081" y="170.89612"/>
-<use xlink:href="#mechanika--prace-p2-glyph-3-13" x="317.766118" y="170.89612"/>
-<use xlink:href="#mechanika--prace-p2-glyph-3-10" x="322.74038" y="170.89612"/>
+<use xlink:href="#mechanika--prace-p2-glyph-3-2" x="312.652501" y="170.89612"/>
+<use xlink:href="#mechanika--prace-p2-glyph-3-13" x="317.764537" y="170.89612"/>
+<use xlink:href="#mechanika--prace-p2-glyph-3-10" x="322.738799" y="170.89612"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mechanika--prace-p2-glyph-3-11" x="327.721527" y="170.89612"/>
-<use xlink:href="#mechanika--prace-p2-glyph-3-17" x="332.695789" y="170.89612"/>
+<use xlink:href="#mechanika--prace-p2-glyph-3-11" x="327.719947" y="170.89612"/>
+<use xlink:href="#mechanika--prace-p2-glyph-3-17" x="332.694209" y="170.89612"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mechanika--prace-p2-glyph-3-31" x="341.535863" y="170.89612"/>
-<use xlink:href="#mechanika--prace-p2-glyph-3-4" x="347.062421" y="170.89612"/>
-<use xlink:href="#mechanika--prace-p2-glyph-3-5" x="350.958447" y="170.89612"/>
-<use xlink:href="#mechanika--prace-p2-glyph-3-6" x="355.932709" y="170.89612"/>
-<use xlink:href="#mechanika--prace-p2-glyph-3-15" x="360.354674" y="170.89612"/>
+<use xlink:href="#mechanika--prace-p2-glyph-3-31" x="341.534282" y="170.89612"/>
+<use xlink:href="#mechanika--prace-p2-glyph-3-4" x="347.060841" y="170.89612"/>
+<use xlink:href="#mechanika--prace-p2-glyph-3-5" x="350.956867" y="170.89612"/>
+<use xlink:href="#mechanika--prace-p2-glyph-3-6" x="355.931128" y="170.89612"/>
+<use xlink:href="#mechanika--prace-p2-glyph-3-15" x="360.353094" y="170.89612"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mechanika--prace-p2-glyph-3-8" x="366.432068" y="170.89612"/>
-<use xlink:href="#mechanika--prace-p2-glyph-3-9" x="371.681879" y="170.89612"/>
-<use xlink:href="#mechanika--prace-p2-glyph-3-10" x="376.93169" y="170.89612"/>
+<use xlink:href="#mechanika--prace-p2-glyph-3-8" x="366.430488" y="170.89612"/>
+<use xlink:href="#mechanika--prace-p2-glyph-3-9" x="371.680299" y="170.89612"/>
+<use xlink:href="#mechanika--prace-p2-glyph-3-10" x="376.93011" y="170.89612"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mechanika--prace-p2-glyph-3-11" x="381.902887" y="170.89612"/>
-<use xlink:href="#mechanika--prace-p2-glyph-3-12" x="386.877149" y="170.89612"/>
-<use xlink:href="#mechanika--prace-p2-glyph-3-13" x="392.403707" y="170.89612"/>
-<use xlink:href="#mechanika--prace-p2-glyph-3-16" x="397.377969" y="170.89612"/>
+<use xlink:href="#mechanika--prace-p2-glyph-3-11" x="381.911257" y="170.89612"/>
+<use xlink:href="#mechanika--prace-p2-glyph-3-12" x="386.885519" y="170.89612"/>
+<use xlink:href="#mechanika--prace-p2-glyph-3-13" x="392.412077" y="170.89612"/>
+<use xlink:href="#mechanika--prace-p2-glyph-3-16" x="397.386339" y="170.89612"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mechanika--prace-p2-glyph-3-31" x="403.465313" y="170.89612"/>
-<use xlink:href="#mechanika--prace-p2-glyph-3-4" x="408.991872" y="170.89612"/>
-<use xlink:href="#mechanika--prace-p2-glyph-3-11" x="412.887897" y="170.89612"/>
-<use xlink:href="#mechanika--prace-p2-glyph-3-32" x="417.862159" y="170.89612"/>
-<use xlink:href="#mechanika--prace-p2-glyph-3-15" x="421.73063" y="170.89612"/>
+<use xlink:href="#mechanika--prace-p2-glyph-3-31" x="403.463733" y="170.89612"/>
+<use xlink:href="#mechanika--prace-p2-glyph-3-4" x="408.990291" y="170.89612"/>
+<use xlink:href="#mechanika--prace-p2-glyph-3-11" x="412.886317" y="170.89612"/>
+<use xlink:href="#mechanika--prace-p2-glyph-3-32" x="417.860579" y="170.89612"/>
+<use xlink:href="#mechanika--prace-p2-glyph-3-15" x="421.72905" y="170.89612"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mechanika--prace-p2-glyph-3-32" x="427.808024" y="170.89612"/>
-<use xlink:href="#mechanika--prace-p2-glyph-3-34" x="431.676495" y="170.89612"/>
-<use xlink:href="#mechanika--prace-p2-glyph-3-35" x="434.440373" y="170.89612"/>
-<use xlink:href="#mechanika--prace-p2-glyph-3-7" x="438.862339" y="170.89612"/>
-<use xlink:href="#mechanika--prace-p2-glyph-3-36" x="443.284304" y="170.89612"/>
+<use xlink:href="#mechanika--prace-p2-glyph-3-32" x="427.806444" y="170.89612"/>
+<use xlink:href="#mechanika--prace-p2-glyph-3-34" x="431.674915" y="170.89612"/>
+<use xlink:href="#mechanika--prace-p2-glyph-3-35" x="434.438793" y="170.89612"/>
+<use xlink:href="#mechanika--prace-p2-glyph-3-7" x="438.860758" y="170.89612"/>
+<use xlink:href="#mechanika--prace-p2-glyph-3-36" x="443.282723" y="170.89612"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
 <use xlink:href="#mechanika--prace-p2-glyph-0-0" x="56.624131" y="185.821967"/>
@@ -3652,53 +3656,53 @@
 <use xlink:href="#mechanika--prace-p2-glyph-1-3" x="56.624131" y="197.762444"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mechanika--prace-p2-glyph-2-0" x="68.125143" y="197.762444"/>
+<use xlink:href="#mechanika--prace-p2-glyph-2-0" x="68.126907" y="197.762444"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mechanika--prace-p2-glyph-2-5" x="78.630879" y="197.762444"/>
-<use xlink:href="#mechanika--prace-p2-glyph-2-2" x="83.606128" y="197.762444"/>
+<use xlink:href="#mechanika--prace-p2-glyph-2-5" x="78.632642" y="197.762444"/>
+<use xlink:href="#mechanika--prace-p2-glyph-2-2" x="83.607891" y="197.762444"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mechanika--prace-p2-glyph-3-10" x="91.894234" y="197.762444"/>
-<use xlink:href="#mechanika--prace-p2-glyph-3-24" x="97.144045" y="197.762444"/>
+<use xlink:href="#mechanika--prace-p2-glyph-3-10" x="91.896656" y="197.762444"/>
+<use xlink:href="#mechanika--prace-p2-glyph-3-24" x="97.146467" y="197.762444"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
 <use xlink:href="#mechanika--prace-p2-glyph-1-1" x="56.624131" y="209.702922"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mechanika--prace-p2-glyph-2-0" x="64.052097" y="209.702922"/>
+<use xlink:href="#mechanika--prace-p2-glyph-2-0" x="64.055163" y="209.702922"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mechanika--prace-p2-glyph-2-6" x="74.557833" y="209.702922"/>
+<use xlink:href="#mechanika--prace-p2-glyph-2-6" x="74.550948" y="209.702922"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mechanika--prace-p2-glyph-3-1" x="82.847238" y="209.702922"/>
+<use xlink:href="#mechanika--prace-p2-glyph-3-1" x="82.849663" y="209.702922"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
 <use xlink:href="#mechanika--prace-p2-glyph-1-4" x="56.624131" y="221.643399"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mechanika--prace-p2-glyph-2-0" x="64.491563" y="221.643399"/>
+<use xlink:href="#mechanika--prace-p2-glyph-2-0" x="64.494975" y="221.643399"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mechanika--prace-p2-glyph-2-7" x="74.997298" y="221.643399"/>
-<use xlink:href="#mechanika--prace-p2-glyph-2-2" x="79.972547" y="221.643399"/>
+<use xlink:href="#mechanika--prace-p2-glyph-2-7" x="74.99076" y="221.643399"/>
+<use xlink:href="#mechanika--prace-p2-glyph-2-2" x="79.966009" y="221.643399"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mechanika--prace-p2-glyph-3-0" x="88.260654" y="221.643399"/>
-<use xlink:href="#mechanika--prace-p2-glyph-3-37" x="95.722046" y="221.643399"/>
-<use xlink:href="#mechanika--prace-p2-glyph-3-10" x="100.696308" y="221.643399"/>
-<use xlink:href="#mechanika--prace-p2-glyph-3-24" x="105.946119" y="221.643399"/>
+<use xlink:href="#mechanika--prace-p2-glyph-3-0" x="88.264724" y="221.643399"/>
+<use xlink:href="#mechanika--prace-p2-glyph-3-37" x="95.726117" y="221.643399"/>
+<use xlink:href="#mechanika--prace-p2-glyph-3-10" x="100.700379" y="221.643399"/>
+<use xlink:href="#mechanika--prace-p2-glyph-3-24" x="105.95019" y="221.643399"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
 <use xlink:href="#mechanika--prace-p2-glyph-1-2" x="56.624131" y="233.584875"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mechanika--prace-p2-glyph-2-0" x="70.167659" y="233.584875"/>
-<use xlink:href="#mechanika--prace-p2-glyph-2-4" x="77.907156" y="233.584875"/>
+<use xlink:href="#mechanika--prace-p2-glyph-2-0" x="70.170739" y="233.584875"/>
+<use xlink:href="#mechanika--prace-p2-glyph-2-4" x="77.910236" y="233.584875"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mechanika--prace-p2-glyph-3-2" x="85.922497" y="233.584875"/>
+<use xlink:href="#mechanika--prace-p2-glyph-3-2" x="85.922377" y="233.584875"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
 <use xlink:href="#mechanika--prace-p2-glyph-0-6" x="56.624131" y="248.510722"/>
@@ -3712,37 +3716,37 @@
 <use xlink:href="#mechanika--prace-p2-glyph-0-5" x="90.164047" y="248.510722"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mechanika--prace-p2-glyph-1-0" x="106.606341" y="248.510722"/>
+<use xlink:href="#mechanika--prace-p2-glyph-1-0" x="106.606461" y="248.510722"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mechanika--prace-p2-glyph-2-0" x="117.151515" y="248.510722"/>
+<use xlink:href="#mechanika--prace-p2-glyph-2-0" x="117.154984" y="248.510722"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mechanika--prace-p2-glyph-1-3" x="127.654741" y="248.510722"/>
+<use xlink:href="#mechanika--prace-p2-glyph-1-3" x="127.650769" y="248.510722"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mechanika--prace-p2-glyph-4-0" x="138.602426" y="248.510722"/>
+<use xlink:href="#mechanika--prace-p2-glyph-4-0" x="138.606267" y="248.510722"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mechanika--prace-p2-glyph-1-4" x="143.577375" y="248.510722"/>
+<use xlink:href="#mechanika--prace-p2-glyph-1-4" x="143.579525" y="248.510722"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mechanika--prace-p2-glyph-3-38" x="148.681168" y="248.510722"/>
+<use xlink:href="#mechanika--prace-p2-glyph-3-38" x="148.684131" y="248.510722"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mechanika--prace-p2-glyph-1-2" x="164.708674" y="248.510722"/>
+<use xlink:href="#mechanika--prace-p2-glyph-1-2" x="164.712022" y="248.510722"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mechanika--prace-p2-glyph-2-0" x="178.252202" y="248.510722"/>
+<use xlink:href="#mechanika--prace-p2-glyph-2-0" x="178.24868" y="248.510722"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mechanika--prace-p2-glyph-1-0" x="188.755428" y="248.510722"/>
+<use xlink:href="#mechanika--prace-p2-glyph-1-0" x="188.754415" y="248.510722"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mechanika--prace-p2-glyph-4-0" x="198.747275" y="248.510722"/>
+<use xlink:href="#mechanika--prace-p2-glyph-4-0" x="198.74571" y="248.510722"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mechanika--prace-p2-glyph-1-1" x="203.722224" y="248.510722"/>
+<use xlink:href="#mechanika--prace-p2-glyph-1-1" x="203.718969" y="248.510722"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
 <use xlink:href="#mechanika--prace-p2-glyph-0-12" x="56.624131" y="263.43557"/>
@@ -3759,92 +3763,92 @@
 <use xlink:href="#mechanika--prace-p2-glyph-1-0" x="56.624131" y="275.377046"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mechanika--prace-p2-glyph-2-0" x="67.169306" y="275.377046"/>
+<use xlink:href="#mechanika--prace-p2-glyph-2-0" x="67.172654" y="275.377046"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mechanika--prace-p2-glyph-2-5" x="77.675041" y="275.377046"/>
-<use xlink:href="#mechanika--prace-p2-glyph-2-2" x="82.65029" y="275.377046"/>
+<use xlink:href="#mechanika--prace-p2-glyph-2-5" x="77.668439" y="275.377046"/>
+<use xlink:href="#mechanika--prace-p2-glyph-2-2" x="82.643688" y="275.377046"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mechanika--prace-p2-glyph-3-10" x="90.938397" y="275.377046"/>
-<use xlink:href="#mechanika--prace-p2-glyph-3-24" x="96.188208" y="275.377046"/>
+<use xlink:href="#mechanika--prace-p2-glyph-3-10" x="90.942403" y="275.377046"/>
+<use xlink:href="#mechanika--prace-p2-glyph-3-24" x="96.192214" y="275.377046"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mechanika--prace-p2-glyph-4-0" x="103.374272" y="275.377046"/>
+<use xlink:href="#mechanika--prace-p2-glyph-4-0" x="103.375486" y="275.377046"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mechanika--prace-p2-glyph-2-7" x="108.349221" y="275.377046"/>
-<use xlink:href="#mechanika--prace-p2-glyph-2-2" x="113.32447" y="275.377046"/>
+<use xlink:href="#mechanika--prace-p2-glyph-2-7" x="108.348745" y="275.377046"/>
+<use xlink:href="#mechanika--prace-p2-glyph-2-2" x="113.323994" y="275.377046"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mechanika--prace-p2-glyph-3-0" x="121.616085" y="275.377046"/>
-<use xlink:href="#mechanika--prace-p2-glyph-3-37" x="129.077478" y="275.377046"/>
-<use xlink:href="#mechanika--prace-p2-glyph-3-10" x="134.05174" y="275.377046"/>
-<use xlink:href="#mechanika--prace-p2-glyph-3-24" x="139.301551" y="275.377046"/>
+<use xlink:href="#mechanika--prace-p2-glyph-3-0" x="121.612759" y="275.377046"/>
+<use xlink:href="#mechanika--prace-p2-glyph-3-37" x="129.074151" y="275.377046"/>
+<use xlink:href="#mechanika--prace-p2-glyph-3-10" x="134.048413" y="275.377046"/>
+<use xlink:href="#mechanika--prace-p2-glyph-3-24" x="139.298224" y="275.377046"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mechanika--prace-p2-glyph-2-0" x="147.040163" y="275.377046"/>
+<use xlink:href="#mechanika--prace-p2-glyph-2-0" x="147.038724" y="275.377046"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mechanika--prace-p2-glyph-2-5" x="157.545899" y="275.377046"/>
-<use xlink:href="#mechanika--prace-p2-glyph-2-2" x="162.521148" y="275.377046"/>
-<use xlink:href="#mechanika--prace-p2-glyph-2-2" x="167.496397" y="275.377046"/>
+<use xlink:href="#mechanika--prace-p2-glyph-2-5" x="157.54446" y="275.377046"/>
+<use xlink:href="#mechanika--prace-p2-glyph-2-2" x="162.519709" y="275.377046"/>
+<use xlink:href="#mechanika--prace-p2-glyph-2-2" x="167.494958" y="275.377046"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mechanika--prace-p2-glyph-3-0" x="175.785203" y="275.377046"/>
+<use xlink:href="#mechanika--prace-p2-glyph-3-0" x="175.783722" y="275.377046"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
 <use xlink:href="#mechanika--prace-p2-glyph-1-2" x="56.624131" y="287.317523"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mechanika--prace-p2-glyph-2-0" x="70.167659" y="287.317523"/>
+<use xlink:href="#mechanika--prace-p2-glyph-2-0" x="70.170739" y="287.317523"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mechanika--prace-p2-glyph-2-5" x="80.673395" y="287.317523"/>
-<use xlink:href="#mechanika--prace-p2-glyph-2-2" x="85.648644" y="287.317523"/>
-<use xlink:href="#mechanika--prace-p2-glyph-2-2" x="90.623892" y="287.317523"/>
+<use xlink:href="#mechanika--prace-p2-glyph-2-5" x="80.666524" y="287.317523"/>
+<use xlink:href="#mechanika--prace-p2-glyph-2-2" x="85.641773" y="287.317523"/>
+<use xlink:href="#mechanika--prace-p2-glyph-2-2" x="90.617022" y="287.317523"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mechanika--prace-p2-glyph-3-0" x="98.912698" y="287.317523"/>
+<use xlink:href="#mechanika--prace-p2-glyph-3-0" x="98.915737" y="287.317523"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mechanika--prace-p2-glyph-4-0" x="108.584934" y="287.317523"/>
+<use xlink:href="#mechanika--prace-p2-glyph-4-0" x="108.58614" y="287.317523"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mechanika--prace-p2-glyph-2-6" x="113.560882" y="287.317523"/>
+<use xlink:href="#mechanika--prace-p2-glyph-2-6" x="113.559399" y="287.317523"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mechanika--prace-p2-glyph-3-1" x="121.851799" y="287.317523"/>
+<use xlink:href="#mechanika--prace-p2-glyph-3-1" x="121.848164" y="287.317523"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mechanika--prace-p2-glyph-2-0" x="132.906354" y="287.317523"/>
+<use xlink:href="#mechanika--prace-p2-glyph-2-0" x="132.904838" y="287.317523"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mechanika--prace-p2-glyph-2-8" x="143.412089" y="287.317523"/>
+<use xlink:href="#mechanika--prace-p2-glyph-2-8" x="143.410574" y="287.317523"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mechanika--prace-p2-glyph-2-5" x="150.039121" y="287.317523"/>
-<use xlink:href="#mechanika--prace-p2-glyph-2-2" x="155.01437" y="287.317523"/>
-<use xlink:href="#mechanika--prace-p2-glyph-2-2" x="159.989618" y="287.317523"/>
+<use xlink:href="#mechanika--prace-p2-glyph-2-5" x="150.047556" y="287.317523"/>
+<use xlink:href="#mechanika--prace-p2-glyph-2-2" x="155.022805" y="287.317523"/>
+<use xlink:href="#mechanika--prace-p2-glyph-2-2" x="159.998054" y="287.317523"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mechanika--prace-p2-glyph-3-2" x="168.284325" y="287.317523"/>
+<use xlink:href="#mechanika--prace-p2-glyph-3-2" x="168.286818" y="287.317523"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mechanika--prace-p2-glyph-2-0" x="176.713074" y="287.317523"/>
+<use xlink:href="#mechanika--prace-p2-glyph-2-0" x="176.712371" y="287.317523"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mechanika--prace-p2-glyph-2-8" x="187.21881" y="287.317523"/>
+<use xlink:href="#mechanika--prace-p2-glyph-2-8" x="187.218106" y="287.317523"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mechanika--prace-p2-glyph-1-5" x="192.191249" y="287.317523"/>
+<use xlink:href="#mechanika--prace-p2-glyph-1-5" x="192.193355" y="287.317523"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mechanika--prace-p2-glyph-2-5" x="194.955886" y="287.317523"/>
+<use xlink:href="#mechanika--prace-p2-glyph-2-5" x="194.957603" y="287.317523"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mechanika--prace-p2-glyph-3-10" x="203.246803" y="287.317523"/>
-<use xlink:href="#mechanika--prace-p2-glyph-3-2" x="208.496614" y="287.317523"/>
+<use xlink:href="#mechanika--prace-p2-glyph-3-10" x="203.246368" y="287.317523"/>
+<use xlink:href="#mechanika--prace-p2-glyph-3-2" x="208.496179" y="287.317523"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
 <use xlink:href="#mechanika--prace-p2-glyph-0-16" x="56.624131" y="302.24337"/>
@@ -3863,36 +3867,36 @@
 <use xlink:href="#mechanika--prace-p2-glyph-0-5" x="102.674653" y="302.24337"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mechanika--prace-p2-glyph-3-22" x="109.169224" y="302.24337"/>
-<use xlink:href="#mechanika--prace-p2-glyph-3-5" x="115.248078" y="302.24337"/>
-<use xlink:href="#mechanika--prace-p2-glyph-3-10" x="120.22234" y="302.24337"/>
+<use xlink:href="#mechanika--prace-p2-glyph-3-22" x="109.166569" y="302.24337"/>
+<use xlink:href="#mechanika--prace-p2-glyph-3-5" x="115.245423" y="302.24337"/>
+<use xlink:href="#mechanika--prace-p2-glyph-3-10" x="120.219685" y="302.24337"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mechanika--prace-p2-glyph-3-8" x="128.785667" y="302.24337"/>
-<use xlink:href="#mechanika--prace-p2-glyph-3-9" x="134.035478" y="302.24337"/>
-<use xlink:href="#mechanika--prace-p2-glyph-3-10" x="139.285289" y="302.24337"/>
+<use xlink:href="#mechanika--prace-p2-glyph-3-8" x="128.792962" y="302.24337"/>
+<use xlink:href="#mechanika--prace-p2-glyph-3-9" x="134.042773" y="302.24337"/>
+<use xlink:href="#mechanika--prace-p2-glyph-3-10" x="139.292584" y="302.24337"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mechanika--prace-p2-glyph-3-11" x="144.266436" y="302.24337"/>
-<use xlink:href="#mechanika--prace-p2-glyph-3-12" x="149.240698" y="302.24337"/>
-<use xlink:href="#mechanika--prace-p2-glyph-3-13" x="154.767256" y="302.24337"/>
-<use xlink:href="#mechanika--prace-p2-glyph-3-16" x="159.741518" y="302.24337"/>
+<use xlink:href="#mechanika--prace-p2-glyph-3-11" x="144.263781" y="302.24337"/>
+<use xlink:href="#mechanika--prace-p2-glyph-3-12" x="149.238043" y="302.24337"/>
+<use xlink:href="#mechanika--prace-p2-glyph-3-13" x="154.764601" y="302.24337"/>
+<use xlink:href="#mechanika--prace-p2-glyph-3-16" x="159.738863" y="302.24337"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mechanika--prace-p2-glyph-3-31" x="165.818912" y="302.24337"/>
-<use xlink:href="#mechanika--prace-p2-glyph-3-4" x="171.34547" y="302.24337"/>
-<use xlink:href="#mechanika--prace-p2-glyph-3-5" x="175.241496" y="302.24337"/>
-<use xlink:href="#mechanika--prace-p2-glyph-3-6" x="180.215758" y="302.24337"/>
-<use xlink:href="#mechanika--prace-p2-glyph-3-15" x="184.637723" y="302.24337"/>
+<use xlink:href="#mechanika--prace-p2-glyph-3-31" x="165.816257" y="302.24337"/>
+<use xlink:href="#mechanika--prace-p2-glyph-3-4" x="171.342815" y="302.24337"/>
+<use xlink:href="#mechanika--prace-p2-glyph-3-5" x="175.238841" y="302.24337"/>
+<use xlink:href="#mechanika--prace-p2-glyph-3-6" x="180.213103" y="302.24337"/>
+<use xlink:href="#mechanika--prace-p2-glyph-3-15" x="184.635068" y="302.24337"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mechanika--prace-p2-glyph-3-39" x="190.715117" y="302.24337"/>
-<use xlink:href="#mechanika--prace-p2-glyph-3-38" x="195.689379" y="302.24337"/>
-<use xlink:href="#mechanika--prace-p2-glyph-3-19" x="198.453257" y="302.24337"/>
+<use xlink:href="#mechanika--prace-p2-glyph-3-39" x="190.712462" y="302.24337"/>
+<use xlink:href="#mechanika--prace-p2-glyph-3-38" x="195.686724" y="302.24337"/>
+<use xlink:href="#mechanika--prace-p2-glyph-3-19" x="198.450602" y="302.24337"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#mechanika--prace-p2-glyph-3-10" x="206.741035" y="302.24337"/>
-<use xlink:href="#mechanika--prace-p2-glyph-3-2" x="211.990846" y="302.24337"/>
-<use xlink:href="#mechanika--prace-p2-glyph-3-21" x="217.102882" y="302.24337"/>
+<use xlink:href="#mechanika--prace-p2-glyph-3-10" x="206.74833" y="302.24337"/>
+<use xlink:href="#mechanika--prace-p2-glyph-3-2" x="211.998141" y="302.24337"/>
+<use xlink:href="#mechanika--prace-p2-glyph-3-21" x="217.110178" y="302.24337"/>
 </g>
 </svg>
