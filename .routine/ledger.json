@@ -1,5 +1,5 @@
 {
-  "lastPicked": "2026-11-28",
+  "lastPicked": "2026-11-29",
   "history": [
     {
       "date": "2026-05-08",
@@ -692,6 +692,12 @@
       "subtopic": "vlastnosti-latek--pevne-latky",
       "result": "pr-pending",
       "items": 7
+    },
+    {
+      "date": "2026-11-29",
+      "subtopic": "akustika--zdroje-zvuku",
+      "result": "pr-pending",
+      "items": 6
     }
   ],
   "skipUntil": {},
