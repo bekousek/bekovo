@@ -129,7 +129,11 @@
     "2026-11-22-optika--faze-mesice-zatmeni",
     "2026-11-23-plyny-7--atmosfera",
     "2026-11-25-sila--silomer",
-    "2026-11-26-skupenstvi-latek--zmeny-skupenstvi-latek"
+    "2026-11-26-skupenstvi-latek--zmeny-skupenstvi-latek",
+    "2026-11-28-vlastnosti-latek--pevne-latky",
+    "2026-11-29-akustika--zdroje-zvuku",
+    "2026-11-30-astronomie--vznik-a-zanik-hvezd",
+    "2026-12-04-elektrostatika--ionty"
   ],
   "history": [
     {
@@ -1314,6 +1318,42 @@
       "prUrl": "https://github.com/bekousek/bekovo/pull/230",
       "merged": true,
       "processedAt": "2026-11-27T13:17:11.446Z",
+      "driveFileId": ""
+    },
+    {
+      "manifestId": "2026-11-28-vlastnosti-latek--pevne-latky",
+      "subtopic": "vlastnosti-latek--pevne-latky",
+      "branch": "routine/nightly-2026-11-28-vlastnosti-latek--pevne-latky",
+      "prUrl": "https://github.com/bekousek/bekovo/pull/234",
+      "merged": true,
+      "processedAt": "2026-12-04T13:20:04.500Z",
+      "driveFileId": ""
+    },
+    {
+      "manifestId": "2026-11-29-akustika--zdroje-zvuku",
+      "subtopic": "akustika--zdroje-zvuku",
+      "branch": "routine/nightly-2026-11-29-akustika--zdroje-zvuku",
+      "prUrl": "https://github.com/bekousek/bekovo/pull/235",
+      "merged": true,
+      "processedAt": "2026-12-04T13:20:41.060Z",
+      "driveFileId": ""
+    },
+    {
+      "manifestId": "2026-11-30-astronomie--vznik-a-zanik-hvezd",
+      "subtopic": "astronomie--vznik-a-zanik-hvezd",
+      "branch": "routine/nightly-2026-11-30-astronomie--vznik-a-zanik-hvezd",
+      "prUrl": "https://github.com/bekousek/bekovo/pull/236",
+      "merged": true,
+      "processedAt": "2026-12-04T13:21:17.395Z",
+      "driveFileId": ""
+    },
+    {
+      "manifestId": "2026-12-04-elektrostatika--ionty",
+      "subtopic": "elektrostatika--ionty",
+      "branch": "routine/nightly-2026-12-04-elektrostatika--ionty",
+      "prUrl": "https://github.com/bekousek/bekovo/pull/237",
+      "merged": true,
+      "processedAt": "2026-12-04T13:21:53.464Z",
       "driveFileId": ""
     }
   ]

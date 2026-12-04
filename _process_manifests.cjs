@@ -265,7 +265,9 @@ for (const m of MANIFESTS) {
   for (let attempt = 1; attempt <= 2; attempt++) {
     try {
       console.log(`Build attempt ${attempt}...`);
-      run('npm run build', { timeout: 180000 });
+      // public/notebook-svgs grew substantially after the image overhaul (PR #233);
+      // the build now exceeds Node's default ~4GB old-space heap and OOMs.
+      run('npm run build', { timeout: 180000, env: { ...process.env, NODE_OPTIONS: '--max-old-space-size=8192' } });
       buildOk = true;
       console.log('Build OK');
       break;
