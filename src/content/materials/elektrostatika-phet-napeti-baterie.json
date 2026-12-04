@@ -1,0 +1,9 @@
+{
+  "id": "elektrostatika-phet-napeti-baterie",
+  "subtopicId": "ionty",
+  "topicId": "elektrostatika",
+  "title": "Napětí baterie — interaktivní simulace PhET",
+  "type": "applet",
+  "description": "Simulace PhET zobrazuje baterii zevnitř jako sadu nábojů, které se pohybují mezi póly. Žáci mění napětí baterie a sledují, jak se to projeví na pohybu nábojů a na svorkovém napětí — doplňuje téma iontů a galvanických článků.",
+  "url": "https://phet.colorado.edu/cs/simulations/battery-voltage"
+}

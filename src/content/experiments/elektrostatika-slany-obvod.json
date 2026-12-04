@@ -1,0 +1,23 @@
+{
+  "id": "elektrostatika-slany-obvod",
+  "subtopicId": "ionty",
+  "topicId": "elektrostatika",
+  "title": "Slaný obvod — papírový okruh s roztokem soli",
+  "type": "qualitative",
+  "description": "Žákovský pokus: na tvrdý papír se tekutým lepidlem nakreslí obvod, hodně se posype solí a po zaschnutí se propojí kapkou tekutého potravinářského barviva mezi knoflíkovou baterií a LED diodou. Dioda se rozsvítí, protože rozpuštěná sůl obsahuje volné ionty Na⁺ a Cl⁻, které umožňují průchod proudu podél nakreslené cesty. Ukazuje žákům, že vodivost nezajišťuje jen kov, ale i vodný roztok s ionty.",
+  "materials": [
+    "tvrdý papír A4",
+    "tekuté lepidlo",
+    "kuchyňská sůl",
+    "tekuté potravinářské barvivo",
+    "2 kancelářské svorky",
+    "izolepa",
+    "LED dioda",
+    "knoflíková baterie 3 V"
+  ],
+  "procedure": "Lepidlem nakreslete na papír obvod, hodně posolte a necháte zaschnout. Přebytečnou sůl smeťte, poté obvod \"uzavřete\" kapkou barviva a připojte baterii s LED přes svorky. Dioda se rozsvítí, jakmile roztok soli propojí obvod.",
+  "source": {
+    "label": "VIDA! Brno",
+    "url": "https://vida.cz/blog/slany-obvod"
+  }
+}
