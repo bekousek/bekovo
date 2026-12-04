@@ -1,5 +1,5 @@
 {
-  "lastPicked": "2026-11-29",
+  "lastPicked": "2026-11-30",
   "history": [
     {
       "date": "2026-05-08",
@@ -698,6 +698,12 @@
       "subtopic": "akustika--zdroje-zvuku",
       "result": "pr-pending",
       "items": 6
+    },
+    {
+      "date": "2026-11-30",
+      "subtopic": "astronomie--vznik-a-zanik-hvezd",
+      "result": "pr-pending",
+      "items": 4
     }
   ],
   "skipUntil": {},

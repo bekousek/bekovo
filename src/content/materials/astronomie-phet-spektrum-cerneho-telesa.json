@@ -1,0 +1,9 @@
+{
+  "id": "astronomie-phet-spektrum-cerneho-telesa",
+  "subtopicId": "vznik-a-zanik-hvezd",
+  "topicId": "astronomie",
+  "title": "Spektrum černého tělesa – barva a teplota hvězd (PhET)",
+  "type": "applet",
+  "description": "Česky lokalizovaná interaktivní simulace PhET: žáci mění teplotu zářícího tělesa a sledují, jak se mění barva a spektrum záření, s přednastavenými hodnotami pro reálné hvězdy (Slunce, Sirius, Betelgeuse). Propojuje barvu a teplotu hvězdy s jejím vývojovým stádiem v HR diagramu.",
+  "url": "https://phet.colorado.edu/cs/simulations/blackbody-spectrum"
+}
