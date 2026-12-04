@@ -1,0 +1,20 @@
+{
+  "id": "akustika-papirovy-reproduktor",
+  "subtopicId": "zdroje-zvuku",
+  "topicId": "akustika",
+  "title": "Papírový reproduktor",
+  "type": "qualitative",
+  "description": "Žákovský pokus (ve dvojicích nebo skupinách). Žáci si z papíru, cívky izolovaného drátu a silného magnetu vyrobí vlastní reproduktor a připojí ho ke zvukovému výstupu mobilu nebo přehrávače. Elektrický signál procházející cívkou v magnetickém poli vyvolává kmitání cívky, která je spojena s papírovou membránou — ta se rozkmitá a vzniká zvuk. Pokus přímo demonstruje princip reproduktoru jako zdroje zvuku a propojuje elektromagnetismus s akustikou.",
+  "materials": [
+    "tužší papír na membránu (např. kornout)",
+    "smaltovaný drát na cívku",
+    "silný neodymový magnet",
+    "zdroj zvukového signálu (mobil, přehrávač)",
+    "lepicí páska"
+  ],
+  "procedure": "Namotejte cívku z izolovaného drátu a přilepte ji na papírovou membránu. Magnet umístěte do středu cívky tak, aby se cívka mohla volně pohybovat kolem něj. Cívku připojte na výstup zvukového zařízení (např. jack sluchátek) a přehrajte zvuk nebo hudbu.",
+  "source": {
+    "label": "VIDA! Pokusy do školy",
+    "url": "https://vida.cz/blog/papirovy-reproduktor"
+  }
+}

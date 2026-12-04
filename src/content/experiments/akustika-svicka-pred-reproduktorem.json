@@ -1,0 +1,18 @@
+{
+  "id": "akustika-svicka-pred-reproduktorem",
+  "subtopicId": "zdroje-zvuku",
+  "topicId": "akustika",
+  "title": "Akustický tlak — svíčka před reproduktorem",
+  "type": "qualitative",
+  "description": "Demonstrační pokus (provádí učitel kvůli otevřenému plameni). Před reproduktor rozhlasu nebo bedny se zapnutou hudbou či mluveným slovem se postaví hořící svíčka tak, aby plamínek byl v úrovni membrány reproduktoru. Plamen se rozkmitá v rytmu zvuku, zejména u basových tónů, což žákům viditelně ukáže, že kmitající membrána reproduktoru vytváří ve vzduchu tlakové vlny přenášející energii — tedy jak reproduktor jako zdroj zvuku působí na okolní vzduch.",
+  "materials": [
+    "rádio nebo reproduktorová bedna",
+    "svíčka",
+    "zápalky"
+  ],
+  "procedure": "Rádio naladíme na stanici s dobrým signálem nebo přehrajeme hudbu z mobilu přes reproduktor. Před reproduktor postavíme zapálenou svíčku do úrovně membrány a hlasitost zvýšíme. Sledujeme chvění plamínku v rytmu zvuku — výraznější je u basového reproduktoru.",
+  "source": {
+    "label": "ZŠ Letohrad — Domácí pokusy z fyziky",
+    "url": "https://www.zsletohrad.cz/eu/fyzika/pokus4.htm"
+  }
+}
