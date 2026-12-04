@@ -1,0 +1,22 @@
+{
+  "id": "elektrostatika-ovocna-zeleninova-baterie",
+  "subtopicId": "ionty",
+  "topicId": "elektrostatika",
+  "title": "Ovocná a zeleninová baterie — měření napětí galvanického článku",
+  "type": "measurement",
+  "description": "Žákovský pokus: do jablka, brambory a citronu se postupně zasunou dva pozinkované (nebo ocelové) hřebíky a voltmetrem se změří napětí mezi nimi; poté se jeden hřebík nahradí měděným a měření se zopakuje. Žáci porovnávají, jak napětí závisí na druhu potraviny a na kombinaci kovů, a diskutují, kde bylo napětí nejvyšší a proč — potravina totiž funguje jako elektrolyt s volně pohyblivými ionty, díky kterým článek vůbec funguje.",
+  "materials": [
+    "jablko",
+    "brambora",
+    "citron",
+    "2 pozinkované nebo ocelové hřebíky",
+    "1 měděný hřebík",
+    "voltmetr",
+    "vodiče se svorkami"
+  ],
+  "procedure": "Do vybrané potraviny zasuňte dva hřebíky ze stejného kovu a změřte napětí voltmetrem. Poté jeden hřebík nahraďte měděným a měření zopakujte. Postup opakujte pro všechny tři potraviny a porovnejte výsledky.",
+  "source": {
+    "label": "ZŠ Letohrad",
+    "url": "https://www.zsletohrad.cz/eu/chemie/pokus61.htm"
+  }
+}
