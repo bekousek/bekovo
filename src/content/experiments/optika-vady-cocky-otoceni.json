@@ -1,0 +1,19 @@
+{
+  "id": "optika-vady-cocky-otoceni",
+  "subtopicId": "cocky-zakon-lomu",
+  "topicId": "optika",
+  "title": "Vady čoček při otočení ploskovypuklé spojky",
+  "type": "qualitative",
+  "description": "Demonstrační pokus: ploskovypuklou spojnou čočku promítáme na stínítko (např. obraz okna nebo vlákna žárovky) a porovnáváme ostrost a barevné lemování obrazu podle toho, kterou stranou (rovinnou/vypuklou) je čočka natočená ke zdroji. Žáci tak na vlastní oči uvidí otvorovou (sférickou) a barevnou vadu zobrazení, které se u „ideální“ tenké čočky v učebnici nezmiňují.",
+  "materials": [
+    "ploskovypuklá spojná čočka",
+    "stínítko (bílý papír)",
+    "zdroj světla (žárovka/LED se žhaveným vláknem nebo bodový zdroj)",
+    "stojan nebo lavice"
+  ],
+  "procedure": "Čočku umístíme mezi zdroj a stínítko, najdeme ostrou polohu obrazu. Poté čočku otočíme o 180° (prohodíme rovinnou a vypuklou stranu směrem ke zdroji) a znovu hledáme nejostřejší obraz – žáci popisují rozdíl v ostrosti a barevných okrajích.",
+  "source": {
+    "label": "VNUF 2010",
+    "url": "http://vnuf.cz/sbornik/prispevky/15-05-Dvorak.html"
+  }
+}

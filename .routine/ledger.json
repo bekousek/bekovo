@@ -1,5 +1,5 @@
 {
-  "lastPicked": "2026-12-04",
+  "lastPicked": "2026-12-11",
   "history": [
     {
       "date": "2026-05-08",
@@ -734,6 +734,12 @@
       "subtopic": "elektrostatika--ionty",
       "result": "pr-pending",
       "items": 5
+    },
+    {
+      "date": "2026-12-11",
+      "subtopic": "optika--cocky-zakon-lomu",
+      "result": "pr-pending",
+      "items": 11
     }
   ],
   "skipUntil": {},
