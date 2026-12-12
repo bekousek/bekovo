@@ -188,10 +188,10 @@
 <rect x="-3.5" y="-5.7" width="42" height="68.4" mask="url(#tepelne-motory--proudovy-raketovy-motor-p1-mask-61)" transform="matrix(0.119804, 0, 0, 0.119804, 0.359412, -6.58922)"/>
 </g>
 <g id="tepelne-motory--proudovy-raketovy-motor-p1-glyph-2-49">
-<rect x="-3.1" y="-8.3" width="37.2" height="99.6" mask="url(#tepelne-motory--proudovy-raketovy-motor-p1-mask-62)" transform="matrix(0.119804, 0, 0, 0.119804, 0.59902, -7.427848)"/>
+<rect x="-3.5" y="-5.7" width="42" height="68.4" mask="url(#tepelne-motory--proudovy-raketovy-motor-p1-mask-62)" transform="matrix(0.119804, 0, 0, 0.119804, 0.359412, -6.58922)"/>
 </g>
 <g id="tepelne-motory--proudovy-raketovy-motor-p1-glyph-2-50">
-<rect x="-6.9" y="-5.7" width="82.8" height="68.4" mask="url(#tepelne-motory--proudovy-raketovy-motor-p1-mask-63)" transform="matrix(0.119804, 0, 0, 0.119804, 0.359412, -6.828828)"/>
+<rect x="-3.1" y="-8.3" width="37.2" height="99.6" mask="url(#tepelne-motory--proudovy-raketovy-motor-p1-mask-63)" transform="matrix(0.119804, 0, 0, 0.119804, 0.59902, -7.427848)"/>
 </g>
 <g id="tepelne-motory--proudovy-raketovy-motor-p1-glyph-3-0">
 <rect x="-6.8" y="-5.7" width="81.6" height="68.4" mask="url(#tepelne-motory--proudovy-raketovy-motor-p1-mask-64)" transform="matrix(0.119804, 0, 0, 0.119804, 0.359412, -6.828828)"/>
@@ -2542,15 +2542,15 @@
 <mask id="tepelne-motory--proudovy-raketovy-motor-p1-mask-60">
 <use xlink:href="#tepelne-motory--proudovy-raketovy-motor-p1-source-8675"/>
 </mask>
-<image id="tepelne-motory--proudovy-raketovy-motor-p1-source-8721" x="0" y="0" width="35" height="57" xlink:href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACMAAAA5CAAAAACZ/814AAAAAmJLR0QA/4ePzL8AAACVSURBVEiJ7VVbDoAwCKPe/874YbLx3DAh0UT5kdWmdBoApIKvBxQIT3AvYBgwqUo4P0GAyoUAkFAkdHi37hbTI0IChs46kMpMvKJz5IaHWFFnG7A/x9QhInTVauOsvw4REb/O88/5JidsLBWP9FfUQjw4O9Po9LMuVpyZnTM8FpoYLOApqhYn+Z09WNqnRj/ey5Km0RP7xCZfthZ5EgAAAABJRU5ErkJggg=="/>
+<image id="tepelne-motory--proudovy-raketovy-motor-p1-source-8759" x="0" y="0" width="35" height="57" xlink:href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACMAAAA5CAAAAACZ/814AAAAAmJLR0QA/4ePzL8AAADZSURBVEiJzVVBEsQgCDOM//+ye+iqRIJjpz3USxUDhBIVhUa7PiAjIiBsQCNoC4yAX6EI43QlEITfajFJJfrKgt2+xTLCMJmJs5kGLHE0G0/rKE7ChnOlY7TgjPOnMO1jfIrlshldeo8Pn557cZrH5Kz/A9OFsS63zd2VEQgj0nkHCyk7ZPrJm6Jds7ZiOLyPi0p2fR4rrfSvetjTG9rAO/rBmTZqX24UYt1jcyvqthTq35O6wluwhyT3PAt8nIv0QRzaoJrWYzIFp1/EOY0/EGLeUoTUfOjcD/9yNGsvalr1AAAAAElFTkSuQmCC"/>
 <mask id="tepelne-motory--proudovy-raketovy-motor-p1-mask-61">
-<use xlink:href="#tepelne-motory--proudovy-raketovy-motor-p1-source-8721"/>
+<use xlink:href="#tepelne-motory--proudovy-raketovy-motor-p1-source-8759"/>
 </mask>
-<image id="tepelne-motory--proudovy-raketovy-motor-p1-source-8767" x="0" y="0" width="31" height="83" xlink:href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAB8AAABTCAAAAABCX4PyAAAAAmJLR0QA/4ePzL8AAADjSURBVEiJnZZJEsMgDAQl/v/nycGJA0iaEfja1W3KC8KNXbBBuZlzXfmu+oxDcDNnHKpvLtdPOAR/nt11H+r+z6u57UPd//vmL/sQ/P2wcv7qpe+CUx+CT5/9TR+Cz3/VRR+CLz/teR+Cr3tC4Kue+S449SH4vmMd9vd89F1w6od88Pf99qgf87sftvOZJ/rmx2lwsL4sv/rJsOn30/ziZ7Os3c/zs5+Oym6/yE9+PokH1/9+Mch76yvzr1+dE1r9Ov/zy2NIp0/yX78+5TT6LP/45BA1uG6D63p9PG9DHPFU/wMn4B6kaLxL7wAAAABJRU5ErkJggg=="/>
+<image id="tepelne-motory--proudovy-raketovy-motor-p1-source-8767" x="0" y="0" width="35" height="57" xlink:href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACMAAAA5CAAAAACZ/814AAAAAmJLR0QA/4ePzL8AAACVSURBVEiJ7VVbDoAwCKPe/874YbLx3DAh0UT5kdWmdBoApIKvBxQIT3AvYBgwqUo4P0GAyoUAkFAkdHi37hbTI0IChs46kMpMvKJz5IaHWFFnG7A/x9QhInTVauOsvw4REb/O88/5JidsLBWP9FfUQjw4O9Po9LMuVpyZnTM8FpoYLOApqhYn+Z09WNqnRj/ey5Km0RP7xCZfthZ5EgAAAABJRU5ErkJggg=="/>
 <mask id="tepelne-motory--proudovy-raketovy-motor-p1-mask-62">
 <use xlink:href="#tepelne-motory--proudovy-raketovy-motor-p1-source-8767"/>
 </mask>
-<image id="tepelne-motory--proudovy-raketovy-motor-p1-source-8813" x="0" y="0" width="69" height="57" xlink:href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAEUAAAA5CAAAAABFBrlPAAAAAmJLR0QA/4ePzL8AAADISURBVEiJ1ZdLCoAwDESNeP8rx5XB1MmH0kiahQWx43vjQkp86KEjMeOmM3ogE/JNmZqL8ghgSLOQ3InzWMp71jVG75QkDH+/43qWRSkpJSDU1yijhIRqjEIYiNK43VAJC1UZuTAGSut2XSVLqLmRrWQKFRoZMDZK93YNJUeo1AjAeCj92wVKrtAORqOSL1RtpGAClC3aVUqRUL2RwIQom7T7UgrPTB2NGP0MSS1xCstlakhvH1/LGEU2PLSmB0wxcH/5RpQ7YN+2LjJyNLJhTAAAAABJRU5ErkJggg=="/>
+<image id="tepelne-motory--proudovy-raketovy-motor-p1-source-8813" x="0" y="0" width="31" height="83" xlink:href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAB8AAABTCAAAAABCX4PyAAAAAmJLR0QA/4ePzL8AAADjSURBVEiJnZZJEsMgDAQl/v/nycGJA0iaEfja1W3KC8KNXbBBuZlzXfmu+oxDcDNnHKpvLtdPOAR/nt11H+r+z6u57UPd//vmL/sQ/P2wcv7qpe+CUx+CT5/9TR+Cz3/VRR+CLz/teR+Cr3tC4Kue+S449SH4vmMd9vd89F1w6od88Pf99qgf87sftvOZJ/rmx2lwsL4sv/rJsOn30/ziZ7Os3c/zs5+Oym6/yE9+PokH1/9+Mch76yvzr1+dE1r9Ov/zy2NIp0/yX78+5TT6LP/45BA1uG6D63p9PG9DHPFU/wMn4B6kaLxL7wAAAABJRU5ErkJggg=="/>
 <mask id="tepelne-motory--proudovy-raketovy-motor-p1-mask-63">
 <use xlink:href="#tepelne-motory--proudovy-raketovy-motor-p1-source-8813"/>
 </mask>
@@ -4767,330 +4767,356 @@
 <use xlink:href="#tepelne-motory--proudovy-raketovy-motor-p1-glyph-4-14" x="104.171974" y="695.390208"/>
 <use xlink:href="#tepelne-motory--proudovy-raketovy-motor-p1-glyph-4-16" x="112.926121" y="695.390208"/>
 </g>
-<path fill="none" stroke-width="0.398" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M 0.00191417 -0.00126425 L 346.195896 -0.00126425 " transform="matrix(0.998785, 0, 0, -0.998785, 124.388713, 711.065144)"/>
-<path fill="none" stroke-width="0.398" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M 0.00137522 0.00186794 L 0.00137522 15.540275 " transform="matrix(0.998785, 0, 0, -0.998785, 124.58847, 726.787022)"/>
-<path fill-rule="nonzero" fill="rgb(79.116821%, 85.68573%, 91.764832%)" fill-opacity="1" d="M 124.789062 726.785156 L 220.597656 726.785156 L 220.597656 711.265625 L 124.789062 711.265625 Z M 124.789062 726.785156 "/>
-<path fill="none" stroke-width="0.398" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M 0.00141755 0.00186794 L 0.00141755 15.540275 " transform="matrix(0.998785, 0, 0, -0.998785, 220.795459, 726.787022)"/>
-<path fill-rule="nonzero" fill="rgb(79.116821%, 85.68573%, 91.764832%)" fill-opacity="1" d="M 220.996094 726.785156 L 351.597656 726.785156 L 351.597656 711.265625 L 220.996094 711.265625 Z M 220.996094 726.785156 "/>
+<path fill="none" stroke-width="0.398" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M 0.00136905 -0.00126425 L 413.206441 -0.00126425 " transform="matrix(0.998785, 0, 0, -0.998785, 90.924414, 711.065144)"/>
+<path fill="none" stroke-width="0.398" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M 0.000830102 0.00186794 L 0.000830102 15.540275 " transform="matrix(0.998785, 0, 0, -0.998785, 91.124171, 726.787022)"/>
+<path fill-rule="nonzero" fill="rgb(79.116821%, 85.68573%, 91.764832%)" fill-opacity="1" d="M 91.324219 726.785156 L 187.132812 726.785156 L 187.132812 711.265625 L 91.324219 711.265625 Z M 91.324219 726.785156 "/>
+<path fill="none" stroke-width="0.398" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M 0.000872437 0.00186794 L 0.000872437 15.540275 " transform="matrix(0.998785, 0, 0, -0.998785, 187.33116, 726.787022)"/>
+<path fill-rule="nonzero" fill="rgb(79.116821%, 85.68573%, 91.764832%)" fill-opacity="1" d="M 187.53125 726.785156 L 385.0625 726.785156 L 385.0625 711.265625 L 187.53125 711.265625 Z M 187.53125 726.785156 "/>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#tepelne-motory--proudovy-raketovy-motor-p1-glyph-3-34" x="228.955535" y="722.130685"/>
-<use xlink:href="#tepelne-motory--proudovy-raketovy-motor-p1-glyph-3-24" x="236.776339" y="722.130685"/>
-<use xlink:href="#tepelne-motory--proudovy-raketovy-motor-p1-glyph-3-4" x="241.48823" y="722.130685"/>
-<use xlink:href="#tepelne-motory--proudovy-raketovy-motor-p1-glyph-3-14" x="247.208871" y="722.130685"/>
-<use xlink:href="#tepelne-motory--proudovy-raketovy-motor-p1-glyph-3-13" x="253.564473" y="722.130685"/>
-<use xlink:href="#tepelne-motory--proudovy-raketovy-motor-p1-glyph-3-4" x="259.920075" y="722.130685"/>
+<use xlink:href="#tepelne-motory--proudovy-raketovy-motor-p1-glyph-3-34" x="195.491235" y="722.130685"/>
+<use xlink:href="#tepelne-motory--proudovy-raketovy-motor-p1-glyph-3-24" x="203.31204" y="722.130685"/>
+<use xlink:href="#tepelne-motory--proudovy-raketovy-motor-p1-glyph-3-4" x="208.023931" y="722.130685"/>
+<use xlink:href="#tepelne-motory--proudovy-raketovy-motor-p1-glyph-3-14" x="213.744572" y="722.130685"/>
+<use xlink:href="#tepelne-motory--proudovy-raketovy-motor-p1-glyph-3-13" x="220.100174" y="722.130685"/>
+<use xlink:href="#tepelne-motory--proudovy-raketovy-motor-p1-glyph-3-4" x="226.455775" y="722.130685"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#tepelne-motory--proudovy-raketovy-motor-p1-glyph-3-6" x="265.322299" y="722.130685"/>
-<use xlink:href="#tepelne-motory--proudovy-raketovy-motor-p1-glyph-3-35" x="271.360421" y="722.130685"/>
+<use xlink:href="#tepelne-motory--proudovy-raketovy-motor-p1-glyph-3-6" x="231.858" y="722.130685"/>
+<use xlink:href="#tepelne-motory--proudovy-raketovy-motor-p1-glyph-3-35" x="237.896121" y="722.130685"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#tepelne-motory--proudovy-raketovy-motor-p1-glyph-3-23" x="281.209583" y="722.130685"/>
-<use xlink:href="#tepelne-motory--proudovy-raketovy-motor-p1-glyph-3-4" x="290.743584" y="722.130685"/>
-<use xlink:href="#tepelne-motory--proudovy-raketovy-motor-p1-glyph-3-3" x="296.464225" y="722.130685"/>
-<use xlink:href="#tepelne-motory--proudovy-raketovy-motor-p1-glyph-3-4" x="300.913745" y="722.130685"/>
-<use xlink:href="#tepelne-motory--proudovy-raketovy-motor-p1-glyph-3-24" x="306.634386" y="722.130685"/>
+<use xlink:href="#tepelne-motory--proudovy-raketovy-motor-p1-glyph-3-23" x="247.745283" y="722.130685"/>
+<use xlink:href="#tepelne-motory--proudovy-raketovy-motor-p1-glyph-3-4" x="257.279285" y="722.130685"/>
+<use xlink:href="#tepelne-motory--proudovy-raketovy-motor-p1-glyph-3-3" x="262.999926" y="722.130685"/>
+<use xlink:href="#tepelne-motory--proudovy-raketovy-motor-p1-glyph-3-4" x="267.449446" y="722.130685"/>
+<use xlink:href="#tepelne-motory--proudovy-raketovy-motor-p1-glyph-3-24" x="273.170087" y="722.130685"/>
 </g>
-<path fill="none" stroke-width="0.398" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M 0.00174533 0.00186794 L 0.00174533 15.540275 " transform="matrix(0.998785, 0, 0, -0.998785, 351.795132, 726.787022)"/>
-<path fill-rule="nonzero" fill="rgb(79.116821%, 85.68573%, 91.764832%)" fill-opacity="1" d="M 351.992188 726.785156 L 469.765625 726.785156 L 469.765625 711.265625 L 351.992188 711.265625 Z M 351.992188 726.785156 "/>
+<path fill="none" stroke-width="0.398" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M -0.00162056 0.00186794 L -0.00162056 15.540275 " transform="matrix(0.998785, 0, 0, -0.998785, 385.259431, 726.787022)"/>
+<path fill-rule="nonzero" fill="rgb(79.116821%, 85.68573%, 91.764832%)" fill-opacity="1" d="M 385.457031 726.785156 L 503.230469 726.785156 L 503.230469 711.265625 L 385.457031 711.265625 Z M 385.457031 726.785156 "/>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#tepelne-motory--proudovy-raketovy-motor-p1-glyph-3-36" x="359.954208" y="722.130685"/>
-<use xlink:href="#tepelne-motory--proudovy-raketovy-motor-p1-glyph-3-7" x="368.53457" y="722.130685"/>
-<use xlink:href="#tepelne-motory--proudovy-raketovy-motor-p1-glyph-3-12" x="374.095872" y="722.130685"/>
-</g>
-<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#tepelne-motory--proudovy-raketovy-motor-p1-glyph-3-1" x="379.815577" y="722.130685"/>
-<use xlink:href="#tepelne-motory--proudovy-raketovy-motor-p1-glyph-3-3" x="385.059398" y="722.130685"/>
-<use xlink:href="#tepelne-motory--proudovy-raketovy-motor-p1-glyph-3-4" x="389.508918" y="722.130685"/>
+<use xlink:href="#tepelne-motory--proudovy-raketovy-motor-p1-glyph-3-36" x="393.418508" y="722.130685"/>
+<use xlink:href="#tepelne-motory--proudovy-raketovy-motor-p1-glyph-3-7" x="401.99887" y="722.130685"/>
+<use xlink:href="#tepelne-motory--proudovy-raketovy-motor-p1-glyph-3-12" x="407.560171" y="722.130685"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#tepelne-motory--proudovy-raketovy-motor-p1-glyph-3-6" x="394.911143" y="722.130685"/>
-<use xlink:href="#tepelne-motory--proudovy-raketovy-motor-p1-glyph-3-35" x="400.949264" y="722.130685"/>
+<use xlink:href="#tepelne-motory--proudovy-raketovy-motor-p1-glyph-3-1" x="413.279876" y="722.130685"/>
+<use xlink:href="#tepelne-motory--proudovy-raketovy-motor-p1-glyph-3-3" x="418.523697" y="722.130685"/>
+<use xlink:href="#tepelne-motory--proudovy-raketovy-motor-p1-glyph-3-4" x="422.973217" y="722.130685"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#tepelne-motory--proudovy-raketovy-motor-p1-glyph-3-23" x="410.798426" y="722.130685"/>
-<use xlink:href="#tepelne-motory--proudovy-raketovy-motor-p1-glyph-3-4" x="420.332428" y="722.130685"/>
-<use xlink:href="#tepelne-motory--proudovy-raketovy-motor-p1-glyph-3-3" x="426.053069" y="722.130685"/>
-<use xlink:href="#tepelne-motory--proudovy-raketovy-motor-p1-glyph-3-4" x="430.502589" y="722.130685"/>
-<use xlink:href="#tepelne-motory--proudovy-raketovy-motor-p1-glyph-3-24" x="436.22323" y="722.130685"/>
-</g>
-<path fill="none" stroke-width="0.398" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M 0.00043499 0.00186794 L 0.00043499 15.540275 " transform="matrix(0.998785, 0, 0, -0.998785, 469.964409, 726.787022)"/>
-<path fill="none" stroke-width="0.398" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M 0.00191417 -0.00150411 L 346.195896 -0.00150411 " transform="matrix(0.998785, 0, 0, -0.998785, 124.388713, 726.986779)"/>
-<path fill="none" stroke-width="0.398" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M 0.00137522 0.00162808 L 0.00137522 15.543946 " transform="matrix(0.998785, 0, 0, -0.998785, 124.58847, 742.708657)"/>
-<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#tepelne-motory--proudovy-raketovy-motor-p1-glyph-2-8" x="132.747547" y="738.051322"/>
+<use xlink:href="#tepelne-motory--proudovy-raketovy-motor-p1-glyph-3-6" x="428.375442" y="722.130685"/>
+<use xlink:href="#tepelne-motory--proudovy-raketovy-motor-p1-glyph-3-35" x="434.413563" y="722.130685"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#tepelne-motory--proudovy-raketovy-motor-p1-glyph-2-4" x="138.552719" y="738.051322"/>
-<use xlink:href="#tepelne-motory--proudovy-raketovy-motor-p1-glyph-2-5" x="143.526981" y="738.051322"/>
-<use xlink:href="#tepelne-motory--proudovy-raketovy-motor-p1-glyph-2-25" x="147.395452" y="738.051322"/>
-<use xlink:href="#tepelne-motory--proudovy-raketovy-motor-p1-glyph-2-17" x="151.291478" y="738.051322"/>
-<use xlink:href="#tepelne-motory--proudovy-raketovy-motor-p1-glyph-2-1" x="155.713443" y="738.051322"/>
-<use xlink:href="#tepelne-motory--proudovy-raketovy-motor-p1-glyph-2-10" x="161.240001" y="738.051322"/>
-<use xlink:href="#tepelne-motory--proudovy-raketovy-motor-p1-glyph-2-11" x="166.766559" y="738.051322"/>
-<use xlink:href="#tepelne-motory--proudovy-raketovy-motor-p1-glyph-2-17" x="169.805987" y="738.051322"/>
+<use xlink:href="#tepelne-motory--proudovy-raketovy-motor-p1-glyph-3-23" x="444.262725" y="722.130685"/>
+<use xlink:href="#tepelne-motory--proudovy-raketovy-motor-p1-glyph-3-4" x="453.796727" y="722.130685"/>
+<use xlink:href="#tepelne-motory--proudovy-raketovy-motor-p1-glyph-3-3" x="459.517368" y="722.130685"/>
+<use xlink:href="#tepelne-motory--proudovy-raketovy-motor-p1-glyph-3-4" x="463.966888" y="722.130685"/>
+<use xlink:href="#tepelne-motory--proudovy-raketovy-motor-p1-glyph-3-24" x="469.687529" y="722.130685"/>
+</g>
+<path fill="none" stroke-width="0.398" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M 0.000980107 0.00186794 L 0.000980107 15.540275 " transform="matrix(0.998785, 0, 0, -0.998785, 503.428709, 726.787022)"/>
+<path fill="none" stroke-width="0.398" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M 0.00136905 -0.00150411 L 413.206441 -0.00150411 " transform="matrix(0.998785, 0, 0, -0.998785, 90.924414, 726.986779)"/>
+<path fill="none" stroke-width="0.398" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M 0.000830102 0.00162808 L 0.000830102 15.543946 " transform="matrix(0.998785, 0, 0, -0.998785, 91.124171, 742.708657)"/>
+<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
+<use xlink:href="#tepelne-motory--proudovy-raketovy-motor-p1-glyph-2-8" x="99.283247" y="738.051322"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#tepelne-motory--proudovy-raketovy-motor-p1-glyph-2-23" x="177.541468" y="738.051322"/>
-<use xlink:href="#tepelne-motory--proudovy-raketovy-motor-p1-glyph-2-30" x="182.791279" y="738.051322"/>
-<use xlink:href="#tepelne-motory--proudovy-raketovy-motor-p1-glyph-2-22" x="187.213244" y="738.051322"/>
-<use xlink:href="#tepelne-motory--proudovy-raketovy-motor-p1-glyph-2-10" x="192.739802" y="738.051322"/>
-<use xlink:href="#tepelne-motory--proudovy-raketovy-motor-p1-glyph-2-9" x="198.266361" y="738.051322"/>
+<use xlink:href="#tepelne-motory--proudovy-raketovy-motor-p1-glyph-2-4" x="105.08842" y="738.051322"/>
+<use xlink:href="#tepelne-motory--proudovy-raketovy-motor-p1-glyph-2-5" x="110.062681" y="738.051322"/>
+<use xlink:href="#tepelne-motory--proudovy-raketovy-motor-p1-glyph-2-25" x="113.931152" y="738.051322"/>
+<use xlink:href="#tepelne-motory--proudovy-raketovy-motor-p1-glyph-2-17" x="117.827178" y="738.051322"/>
+<use xlink:href="#tepelne-motory--proudovy-raketovy-motor-p1-glyph-2-1" x="122.249144" y="738.051322"/>
+<use xlink:href="#tepelne-motory--proudovy-raketovy-motor-p1-glyph-2-10" x="127.775702" y="738.051322"/>
+<use xlink:href="#tepelne-motory--proudovy-raketovy-motor-p1-glyph-2-11" x="133.30226" y="738.051322"/>
+<use xlink:href="#tepelne-motory--proudovy-raketovy-motor-p1-glyph-2-17" x="136.341687" y="738.051322"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#tepelne-motory--proudovy-raketovy-motor-p1-glyph-2-27" x="202.409712" y="738.051322"/>
-<use xlink:href="#tepelne-motory--proudovy-raketovy-motor-p1-glyph-2-47" x="207.93627" y="738.051322"/>
-</g>
-<path fill="none" stroke-width="0.398" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M 0.00141755 0.00162808 L 0.00141755 15.543946 " transform="matrix(0.998785, 0, 0, -0.998785, 220.795459, 742.708657)"/>
-<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#tepelne-motory--proudovy-raketovy-motor-p1-glyph-3-7" x="228.955535" y="738.051322"/>
-<use xlink:href="#tepelne-motory--proudovy-raketovy-motor-p1-glyph-3-5" x="234.516836" y="738.051322"/>
-<use xlink:href="#tepelne-motory--proudovy-raketovy-motor-p1-glyph-3-4" x="240.872438" y="738.051322"/>
+<use xlink:href="#tepelne-motory--proudovy-raketovy-motor-p1-glyph-2-23" x="144.077169" y="738.051322"/>
+<use xlink:href="#tepelne-motory--proudovy-raketovy-motor-p1-glyph-2-30" x="149.32698" y="738.051322"/>
+<use xlink:href="#tepelne-motory--proudovy-raketovy-motor-p1-glyph-2-22" x="153.748945" y="738.051322"/>
+<use xlink:href="#tepelne-motory--proudovy-raketovy-motor-p1-glyph-2-10" x="159.275503" y="738.051322"/>
+<use xlink:href="#tepelne-motory--proudovy-raketovy-motor-p1-glyph-2-9" x="164.802061" y="738.051322"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#tepelne-motory--proudovy-raketovy-motor-p1-glyph-2-15" x="249.906594" y="738.051322"/>
-<use xlink:href="#tepelne-motory--proudovy-raketovy-motor-p1-glyph-2-16" x="253.775065" y="738.051322"/>
-<use xlink:href="#tepelne-motory--proudovy-raketovy-motor-p1-glyph-2-7" x="259.024876" y="738.051322"/>
-<use xlink:href="#tepelne-motory--proudovy-raketovy-motor-p1-glyph-2-24" x="264.274687" y="738.051322"/>
-<use xlink:href="#tepelne-motory--proudovy-raketovy-motor-p1-glyph-2-21" x="268.198268" y="738.051322"/>
-<use xlink:href="#tepelne-motory--proudovy-raketovy-motor-p1-glyph-2-12" x="270.962146" y="738.051322"/>
-<use xlink:href="#tepelne-motory--proudovy-raketovy-motor-p1-glyph-2-16" x="273.726024" y="738.051322"/>
+<use xlink:href="#tepelne-motory--proudovy-raketovy-motor-p1-glyph-2-27" x="168.945413" y="738.051322"/>
+<use xlink:href="#tepelne-motory--proudovy-raketovy-motor-p1-glyph-2-47" x="174.471971" y="738.051322"/>
+</g>
+<path fill="none" stroke-width="0.398" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M 0.000872437 0.00162808 L 0.000872437 15.543946 " transform="matrix(0.998785, 0, 0, -0.998785, 187.33116, 742.708657)"/>
+<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
+<use xlink:href="#tepelne-motory--proudovy-raketovy-motor-p1-glyph-3-7" x="195.491235" y="738.051322"/>
+<use xlink:href="#tepelne-motory--proudovy-raketovy-motor-p1-glyph-3-5" x="201.052537" y="738.051322"/>
+<use xlink:href="#tepelne-motory--proudovy-raketovy-motor-p1-glyph-3-4" x="207.408138" y="738.051322"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#tepelne-motory--proudovy-raketovy-motor-p1-glyph-2-30" x="282.299301" y="738.051322"/>
+<use xlink:href="#tepelne-motory--proudovy-raketovy-motor-p1-glyph-2-15" x="216.442295" y="738.051322"/>
+<use xlink:href="#tepelne-motory--proudovy-raketovy-motor-p1-glyph-2-16" x="220.310766" y="738.051322"/>
+<use xlink:href="#tepelne-motory--proudovy-raketovy-motor-p1-glyph-2-7" x="225.560577" y="738.051322"/>
+<use xlink:href="#tepelne-motory--proudovy-raketovy-motor-p1-glyph-2-24" x="230.810388" y="738.051322"/>
+<use xlink:href="#tepelne-motory--proudovy-raketovy-motor-p1-glyph-2-21" x="234.733969" y="738.051322"/>
+<use xlink:href="#tepelne-motory--proudovy-raketovy-motor-p1-glyph-2-12" x="237.497847" y="738.051322"/>
+<use xlink:href="#tepelne-motory--proudovy-raketovy-motor-p1-glyph-2-16" x="240.261725" y="738.051322"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#tepelne-motory--proudovy-raketovy-motor-p1-glyph-2-2" x="290.034783" y="738.051322"/>
-<use xlink:href="#tepelne-motory--proudovy-raketovy-motor-p1-glyph-2-5" x="295.009044" y="738.051322"/>
-<use xlink:href="#tepelne-motory--proudovy-raketovy-motor-p1-glyph-2-3" x="298.877515" y="738.051322"/>
-<use xlink:href="#tepelne-motory--proudovy-raketovy-motor-p1-glyph-2-4" x="307.167952" y="738.051322"/>
-<use xlink:href="#tepelne-motory--proudovy-raketovy-motor-p1-glyph-2-24" x="312.142213" y="738.051322"/>
-<use xlink:href="#tepelne-motory--proudovy-raketovy-motor-p1-glyph-2-42" x="316.065794" y="738.051322"/>
-<use xlink:href="#tepelne-motory--proudovy-raketovy-motor-p1-glyph-2-38" x="319.105222" y="738.051322"/>
-<use xlink:href="#tepelne-motory--proudovy-raketovy-motor-p1-glyph-2-6" x="323.527187" y="738.051322"/>
-<use xlink:href="#tepelne-motory--proudovy-raketovy-motor-p1-glyph-2-7" x="327.423213" y="738.051322"/>
-<use xlink:href="#tepelne-motory--proudovy-raketovy-motor-p1-glyph-2-18" x="332.673024" y="738.051322"/>
-</g>
-<path fill="none" stroke-width="0.398" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M 0.00174533 0.00162808 L 0.00174533 15.543946 " transform="matrix(0.998785, 0, 0, -0.998785, 351.795132, 742.708657)"/>
-<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#tepelne-motory--proudovy-raketovy-motor-p1-glyph-3-5" x="359.954208" y="738.051322"/>
-<use xlink:href="#tepelne-motory--proudovy-raketovy-motor-p1-glyph-3-1" x="366.30981" y="738.051322"/>
+<use xlink:href="#tepelne-motory--proudovy-raketovy-motor-p1-glyph-2-30" x="248.835002" y="738.051322"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#tepelne-motory--proudovy-raketovy-motor-p1-glyph-2-15" x="374.867147" y="738.051322"/>
-<use xlink:href="#tepelne-motory--proudovy-raketovy-motor-p1-glyph-2-13" x="378.735618" y="738.051322"/>
-<use xlink:href="#tepelne-motory--proudovy-raketovy-motor-p1-glyph-2-17" x="384.262176" y="738.051322"/>
-<use xlink:href="#tepelne-motory--proudovy-raketovy-motor-p1-glyph-2-24" x="388.684141" y="738.051322"/>
-<use xlink:href="#tepelne-motory--proudovy-raketovy-motor-p1-glyph-2-17" x="392.607722" y="738.051322"/>
+<use xlink:href="#tepelne-motory--proudovy-raketovy-motor-p1-glyph-2-2" x="256.570483" y="738.051322"/>
+<use xlink:href="#tepelne-motory--proudovy-raketovy-motor-p1-glyph-2-5" x="261.544745" y="738.051322"/>
+<use xlink:href="#tepelne-motory--proudovy-raketovy-motor-p1-glyph-2-3" x="265.413216" y="738.051322"/>
+<use xlink:href="#tepelne-motory--proudovy-raketovy-motor-p1-glyph-2-4" x="273.703652" y="738.051322"/>
+<use xlink:href="#tepelne-motory--proudovy-raketovy-motor-p1-glyph-2-24" x="278.677914" y="738.051322"/>
+<use xlink:href="#tepelne-motory--proudovy-raketovy-motor-p1-glyph-2-42" x="282.601495" y="738.051322"/>
+<use xlink:href="#tepelne-motory--proudovy-raketovy-motor-p1-glyph-2-38" x="285.640922" y="738.051322"/>
+<use xlink:href="#tepelne-motory--proudovy-raketovy-motor-p1-glyph-2-6" x="290.062888" y="738.051322"/>
+<use xlink:href="#tepelne-motory--proudovy-raketovy-motor-p1-glyph-2-7" x="293.958913" y="738.051322"/>
+<use xlink:href="#tepelne-motory--proudovy-raketovy-motor-p1-glyph-2-18" x="299.208724" y="738.051322"/>
+</g>
+<path fill="none" stroke-width="0.398" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M -0.00162056 0.00162808 L -0.00162056 15.543946 " transform="matrix(0.998785, 0, 0, -0.998785, 385.259431, 742.708657)"/>
+<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
+<use xlink:href="#tepelne-motory--proudovy-raketovy-motor-p1-glyph-3-5" x="393.418508" y="738.051322"/>
+<use xlink:href="#tepelne-motory--proudovy-raketovy-motor-p1-glyph-3-1" x="399.77411" y="738.051322"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#tepelne-motory--proudovy-raketovy-motor-p1-glyph-2-23" x="400.343203" y="738.051322"/>
-<use xlink:href="#tepelne-motory--proudovy-raketovy-motor-p1-glyph-2-21" x="405.593014" y="738.051322"/>
-<use xlink:href="#tepelne-motory--proudovy-raketovy-motor-p1-glyph-2-2" x="408.356892" y="738.051322"/>
-<use xlink:href="#tepelne-motory--proudovy-raketovy-motor-p1-glyph-2-24" x="413.331154" y="738.051322"/>
-<use xlink:href="#tepelne-motory--proudovy-raketovy-motor-p1-glyph-2-5" x="417.254735" y="738.051322"/>
-<use xlink:href="#tepelne-motory--proudovy-raketovy-motor-p1-glyph-2-13" x="421.123206" y="738.051322"/>
+<use xlink:href="#tepelne-motory--proudovy-raketovy-motor-p1-glyph-2-15" x="408.331446" y="738.051322"/>
+<use xlink:href="#tepelne-motory--proudovy-raketovy-motor-p1-glyph-2-13" x="412.199917" y="738.051322"/>
+<use xlink:href="#tepelne-motory--proudovy-raketovy-motor-p1-glyph-2-17" x="417.726475" y="738.051322"/>
+<use xlink:href="#tepelne-motory--proudovy-raketovy-motor-p1-glyph-2-24" x="422.148441" y="738.051322"/>
+<use xlink:href="#tepelne-motory--proudovy-raketovy-motor-p1-glyph-2-17" x="426.072021" y="738.051322"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#tepelne-motory--proudovy-raketovy-motor-p1-glyph-2-12" x="426.659715" y="738.051322"/>
+<use xlink:href="#tepelne-motory--proudovy-raketovy-motor-p1-glyph-2-23" x="433.807503" y="738.051322"/>
+<use xlink:href="#tepelne-motory--proudovy-raketovy-motor-p1-glyph-2-21" x="439.057314" y="738.051322"/>
+<use xlink:href="#tepelne-motory--proudovy-raketovy-motor-p1-glyph-2-2" x="441.821192" y="738.051322"/>
+<use xlink:href="#tepelne-motory--proudovy-raketovy-motor-p1-glyph-2-24" x="446.795453" y="738.051322"/>
+<use xlink:href="#tepelne-motory--proudovy-raketovy-motor-p1-glyph-2-5" x="450.719034" y="738.051322"/>
+<use xlink:href="#tepelne-motory--proudovy-raketovy-motor-p1-glyph-2-13" x="454.587505" y="738.051322"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#tepelne-motory--proudovy-raketovy-motor-p1-glyph-2-16" x="432.737108" y="738.051322"/>
-<use xlink:href="#tepelne-motory--proudovy-raketovy-motor-p1-glyph-2-7" x="437.986919" y="738.051322"/>
-<use xlink:href="#tepelne-motory--proudovy-raketovy-motor-p1-glyph-2-24" x="443.23673" y="738.051322"/>
-<use xlink:href="#tepelne-motory--proudovy-raketovy-motor-p1-glyph-2-21" x="447.160311" y="738.051322"/>
-<use xlink:href="#tepelne-motory--proudovy-raketovy-motor-p1-glyph-2-12" x="449.924189" y="738.051322"/>
-<use xlink:href="#tepelne-motory--proudovy-raketovy-motor-p1-glyph-2-16" x="452.688067" y="738.051322"/>
-<use xlink:href="#tepelne-motory--proudovy-raketovy-motor-p1-glyph-2-18" x="457.937878" y="738.051322"/>
-</g>
-<path fill="none" stroke-width="0.398" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M 0.00043499 0.00162808 L 0.00043499 15.543946 " transform="matrix(0.998785, 0, 0, -0.998785, 469.964409, 742.708657)"/>
-<path fill="none" stroke-width="0.398" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M 0.00137522 0.000310312 L 0.00137522 15.542628 " transform="matrix(0.998785, 0, 0, -0.998785, 124.58847, 758.230779)"/>
-<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#tepelne-motory--proudovy-raketovy-motor-p1-glyph-2-42" x="132.747547" y="753.574442"/>
-<use xlink:href="#tepelne-motory--proudovy-raketovy-motor-p1-glyph-2-10" x="135.786974" y="753.574442"/>
-<use xlink:href="#tepelne-motory--proudovy-raketovy-motor-p1-glyph-2-13" x="141.313532" y="753.574442"/>
-<use xlink:href="#tepelne-motory--proudovy-raketovy-motor-p1-glyph-2-41" x="146.840091" y="753.574442"/>
-<use xlink:href="#tepelne-motory--proudovy-raketovy-motor-p1-glyph-2-10" x="151.814352" y="753.574442"/>
-<use xlink:href="#tepelne-motory--proudovy-raketovy-motor-p1-glyph-2-11" x="157.340911" y="753.574442"/>
-<use xlink:href="#tepelne-motory--proudovy-raketovy-motor-p1-glyph-2-17" x="160.380338" y="753.574442"/>
+<use xlink:href="#tepelne-motory--proudovy-raketovy-motor-p1-glyph-2-12" x="460.124014" y="738.051322"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#tepelne-motory--proudovy-raketovy-motor-p1-glyph-2-23" x="168.115819" y="753.574442"/>
+<use xlink:href="#tepelne-motory--proudovy-raketovy-motor-p1-glyph-2-16" x="466.201408" y="738.051322"/>
+<use xlink:href="#tepelne-motory--proudovy-raketovy-motor-p1-glyph-2-7" x="471.451219" y="738.051322"/>
+<use xlink:href="#tepelne-motory--proudovy-raketovy-motor-p1-glyph-2-24" x="476.70103" y="738.051322"/>
+<use xlink:href="#tepelne-motory--proudovy-raketovy-motor-p1-glyph-2-21" x="480.624611" y="738.051322"/>
+<use xlink:href="#tepelne-motory--proudovy-raketovy-motor-p1-glyph-2-12" x="483.388489" y="738.051322"/>
+<use xlink:href="#tepelne-motory--proudovy-raketovy-motor-p1-glyph-2-16" x="486.152367" y="738.051322"/>
+<use xlink:href="#tepelne-motory--proudovy-raketovy-motor-p1-glyph-2-18" x="491.402178" y="738.051322"/>
+</g>
+<path fill="none" stroke-width="0.398" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M 0.000980107 0.00162808 L 0.000980107 15.543946 " transform="matrix(0.998785, 0, 0, -0.998785, 503.428709, 742.708657)"/>
+<path fill="none" stroke-width="0.398" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M 0.000830102 0.000310312 L 0.000830102 15.542628 " transform="matrix(0.998785, 0, 0, -0.998785, 91.124171, 758.230779)"/>
+<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
+<use xlink:href="#tepelne-motory--proudovy-raketovy-motor-p1-glyph-2-42" x="99.283247" y="753.574442"/>
+<use xlink:href="#tepelne-motory--proudovy-raketovy-motor-p1-glyph-2-10" x="102.322675" y="753.574442"/>
+<use xlink:href="#tepelne-motory--proudovy-raketovy-motor-p1-glyph-2-13" x="107.849233" y="753.574442"/>
+<use xlink:href="#tepelne-motory--proudovy-raketovy-motor-p1-glyph-2-41" x="113.375791" y="753.574442"/>
+<use xlink:href="#tepelne-motory--proudovy-raketovy-motor-p1-glyph-2-10" x="118.350053" y="753.574442"/>
+<use xlink:href="#tepelne-motory--proudovy-raketovy-motor-p1-glyph-2-11" x="123.876611" y="753.574442"/>
+<use xlink:href="#tepelne-motory--proudovy-raketovy-motor-p1-glyph-2-17" x="126.916039" y="753.574442"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#tepelne-motory--proudovy-raketovy-motor-p1-glyph-2-17" x="173.096967" y="753.574442"/>
+<use xlink:href="#tepelne-motory--proudovy-raketovy-motor-p1-glyph-2-23" x="134.65152" y="753.574442"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#tepelne-motory--proudovy-raketovy-motor-p1-glyph-2-23" x="180.832448" y="753.574442"/>
+<use xlink:href="#tepelne-motory--proudovy-raketovy-motor-p1-glyph-2-17" x="139.632667" y="753.574442"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#tepelne-motory--proudovy-raketovy-motor-p1-glyph-2-2" x="185.525031" y="753.574442"/>
-<use xlink:href="#tepelne-motory--proudovy-raketovy-motor-p1-glyph-2-16" x="190.499293" y="753.574442"/>
-<use xlink:href="#tepelne-motory--proudovy-raketovy-motor-p1-glyph-2-10" x="195.749104" y="753.574442"/>
-<use xlink:href="#tepelne-motory--proudovy-raketovy-motor-p1-glyph-2-10" x="201.275662" y="753.574442"/>
-<use xlink:href="#tepelne-motory--proudovy-raketovy-motor-p1-glyph-2-47" x="206.80222" y="753.574442"/>
-</g>
-<path fill="none" stroke-width="0.398" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M 0.00141755 0.000310312 L 0.00141755 15.542628 " transform="matrix(0.998785, 0, 0, -0.998785, 220.795459, 758.230779)"/>
-<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#tepelne-motory--proudovy-raketovy-motor-p1-glyph-2-13" x="228.955535" y="753.574442"/>
-<use xlink:href="#tepelne-motory--proudovy-raketovy-motor-p1-glyph-2-17" x="234.482093" y="753.574442"/>
-</g>
-<path fill="none" stroke-width="0.398" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M 0.00174533 0.000310312 L 0.00174533 15.542628 " transform="matrix(0.998785, 0, 0, -0.998785, 351.795132, 758.230779)"/>
-<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#tepelne-motory--proudovy-raketovy-motor-p1-glyph-2-2" x="359.954208" y="753.574442"/>
-<use xlink:href="#tepelne-motory--proudovy-raketovy-motor-p1-glyph-2-13" x="364.92847" y="753.574442"/>
-<use xlink:href="#tepelne-motory--proudovy-raketovy-motor-p1-glyph-2-4" x="370.455028" y="753.574442"/>
-</g>
-<path fill="none" stroke-width="0.398" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M 0.00043499 0.000310312 L 0.00043499 15.542628 " transform="matrix(0.998785, 0, 0, -0.998785, 469.964409, 758.230779)"/>
-<path fill="none" stroke-width="0.398" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M 0.00137522 -0.00000745369 L 0.00137522 15.54231 " transform="matrix(0.998785, 0, 0, -0.998785, 124.58847, 773.753899)"/>
-<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#tepelne-motory--proudovy-raketovy-motor-p1-glyph-2-27" x="132.747547" y="769.097562"/>
-<use xlink:href="#tepelne-motory--proudovy-raketovy-motor-p1-glyph-2-21" x="138.274105" y="769.097562"/>
-<use xlink:href="#tepelne-motory--proudovy-raketovy-motor-p1-glyph-2-2" x="141.037983" y="769.097562"/>
+<use xlink:href="#tepelne-motory--proudovy-raketovy-motor-p1-glyph-2-23" x="147.368148" y="753.574442"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#tepelne-motory--proudovy-raketovy-motor-p1-glyph-2-23" x="145.733631" y="769.097562"/>
-<use xlink:href="#tepelne-motory--proudovy-raketovy-motor-p1-glyph-2-13" x="150.983442" y="769.097562"/>
-<use xlink:href="#tepelne-motory--proudovy-raketovy-motor-p1-glyph-2-12" x="156.51" y="769.097562"/>
+<use xlink:href="#tepelne-motory--proudovy-raketovy-motor-p1-glyph-2-2" x="152.060732" y="753.574442"/>
+<use xlink:href="#tepelne-motory--proudovy-raketovy-motor-p1-glyph-2-16" x="157.034993" y="753.574442"/>
+<use xlink:href="#tepelne-motory--proudovy-raketovy-motor-p1-glyph-2-10" x="162.284804" y="753.574442"/>
+<use xlink:href="#tepelne-motory--proudovy-raketovy-motor-p1-glyph-2-10" x="167.811363" y="753.574442"/>
+<use xlink:href="#tepelne-motory--proudovy-raketovy-motor-p1-glyph-2-47" x="173.337921" y="753.574442"/>
+</g>
+<path fill="none" stroke-width="0.398" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M 0.000872437 0.000310312 L 0.000872437 15.542628 " transform="matrix(0.998785, 0, 0, -0.998785, 187.33116, 758.230779)"/>
+<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
+<use xlink:href="#tepelne-motory--proudovy-raketovy-motor-p1-glyph-2-13" x="195.491235" y="753.574442"/>
+<use xlink:href="#tepelne-motory--proudovy-raketovy-motor-p1-glyph-2-17" x="201.017793" y="753.574442"/>
+</g>
+<path fill="none" stroke-width="0.398" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M -0.00162056 0.000310312 L -0.00162056 15.542628 " transform="matrix(0.998785, 0, 0, -0.998785, 385.259431, 758.230779)"/>
+<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
+<use xlink:href="#tepelne-motory--proudovy-raketovy-motor-p1-glyph-2-2" x="393.418508" y="753.574442"/>
+<use xlink:href="#tepelne-motory--proudovy-raketovy-motor-p1-glyph-2-13" x="398.392769" y="753.574442"/>
+<use xlink:href="#tepelne-motory--proudovy-raketovy-motor-p1-glyph-2-4" x="403.919328" y="753.574442"/>
+</g>
+<path fill="none" stroke-width="0.398" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M 0.000980107 0.000310312 L 0.000980107 15.542628 " transform="matrix(0.998785, 0, 0, -0.998785, 503.428709, 758.230779)"/>
+<path fill="none" stroke-width="0.398" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M 0.000830102 -0.00000745369 L 0.000830102 15.54231 " transform="matrix(0.998785, 0, 0, -0.998785, 91.124171, 773.753899)"/>
+<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
+<use xlink:href="#tepelne-motory--proudovy-raketovy-motor-p1-glyph-2-27" x="99.283247" y="769.097562"/>
+<use xlink:href="#tepelne-motory--proudovy-raketovy-motor-p1-glyph-2-21" x="104.809806" y="769.097562"/>
+<use xlink:href="#tepelne-motory--proudovy-raketovy-motor-p1-glyph-2-2" x="107.573684" y="769.097562"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#tepelne-motory--proudovy-raketovy-motor-p1-glyph-2-8" x="162.587394" y="769.097562"/>
+<use xlink:href="#tepelne-motory--proudovy-raketovy-motor-p1-glyph-2-23" x="112.269332" y="769.097562"/>
+<use xlink:href="#tepelne-motory--proudovy-raketovy-motor-p1-glyph-2-13" x="117.519143" y="769.097562"/>
+<use xlink:href="#tepelne-motory--proudovy-raketovy-motor-p1-glyph-2-12" x="123.045701" y="769.097562"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#tepelne-motory--proudovy-raketovy-motor-p1-glyph-2-4" x="168.392566" y="769.097562"/>
-<use xlink:href="#tepelne-motory--proudovy-raketovy-motor-p1-glyph-2-10" x="173.366828" y="769.097562"/>
-<use xlink:href="#tepelne-motory--proudovy-raketovy-motor-p1-glyph-2-28" x="178.893386" y="769.097562"/>
-<use xlink:href="#tepelne-motory--proudovy-raketovy-motor-p1-glyph-2-14" x="183.315352" y="769.097562"/>
-<use xlink:href="#tepelne-motory--proudovy-raketovy-motor-p1-glyph-2-5" x="186.07923" y="769.097562"/>
-<use xlink:href="#tepelne-motory--proudovy-raketovy-motor-p1-glyph-2-12" x="189.947701" y="769.097562"/>
-</g>
-<path fill="none" stroke-width="0.398" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M 0.00141755 -0.00000745369 L 0.00141755 15.54231 " transform="matrix(0.998785, 0, 0, -0.998785, 220.795459, 773.753899)"/>
-<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#tepelne-motory--proudovy-raketovy-motor-p1-glyph-2-21" x="228.955535" y="769.097562"/>
-<use xlink:href="#tepelne-motory--proudovy-raketovy-motor-p1-glyph-2-17" x="231.719413" y="769.097562"/>
-<use xlink:href="#tepelne-motory--proudovy-raketovy-motor-p1-glyph-2-5" x="236.141378" y="769.097562"/>
-<use xlink:href="#tepelne-motory--proudovy-raketovy-motor-p1-glyph-2-2" x="240.009849" y="769.097562"/>
-<use xlink:href="#tepelne-motory--proudovy-raketovy-motor-p1-glyph-2-22" x="244.984111" y="769.097562"/>
-<use xlink:href="#tepelne-motory--proudovy-raketovy-motor-p1-glyph-2-21" x="250.510669" y="769.097562"/>
-<use xlink:href="#tepelne-motory--proudovy-raketovy-motor-p1-glyph-2-2" x="253.274547" y="769.097562"/>
-</g>
-<path fill="none" stroke-width="0.398" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M 0.00174533 -0.00000745369 L 0.00174533 15.54231 " transform="matrix(0.998785, 0, 0, -0.998785, 351.795132, 773.753899)"/>
-<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#tepelne-motory--proudovy-raketovy-motor-p1-glyph-2-6" x="359.954208" y="769.097562"/>
-<use xlink:href="#tepelne-motory--proudovy-raketovy-motor-p1-glyph-2-2" x="363.850234" y="769.097562"/>
-<use xlink:href="#tepelne-motory--proudovy-raketovy-motor-p1-glyph-2-16" x="368.824496" y="769.097562"/>
+<use xlink:href="#tepelne-motory--proudovy-raketovy-motor-p1-glyph-2-8" x="129.123095" y="769.097562"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#tepelne-motory--proudovy-raketovy-motor-p1-glyph-2-17" x="373.795693" y="769.097562"/>
-<use xlink:href="#tepelne-motory--proudovy-raketovy-motor-p1-glyph-2-5" x="378.217658" y="769.097562"/>
+<use xlink:href="#tepelne-motory--proudovy-raketovy-motor-p1-glyph-2-4" x="134.928267" y="769.097562"/>
+<use xlink:href="#tepelne-motory--proudovy-raketovy-motor-p1-glyph-2-10" x="139.902529" y="769.097562"/>
+<use xlink:href="#tepelne-motory--proudovy-raketovy-motor-p1-glyph-2-28" x="145.429087" y="769.097562"/>
+<use xlink:href="#tepelne-motory--proudovy-raketovy-motor-p1-glyph-2-14" x="149.851052" y="769.097562"/>
+<use xlink:href="#tepelne-motory--proudovy-raketovy-motor-p1-glyph-2-5" x="152.61493" y="769.097562"/>
+<use xlink:href="#tepelne-motory--proudovy-raketovy-motor-p1-glyph-2-12" x="156.483401" y="769.097562"/>
+</g>
+<path fill="none" stroke-width="0.398" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M 0.000872437 -0.00000745369 L 0.000872437 15.54231 " transform="matrix(0.998785, 0, 0, -0.998785, 187.33116, 773.753899)"/>
+<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
+<use xlink:href="#tepelne-motory--proudovy-raketovy-motor-p1-glyph-2-21" x="195.491235" y="769.097562"/>
+<use xlink:href="#tepelne-motory--proudovy-raketovy-motor-p1-glyph-2-17" x="198.255113" y="769.097562"/>
+<use xlink:href="#tepelne-motory--proudovy-raketovy-motor-p1-glyph-2-5" x="202.677079" y="769.097562"/>
+<use xlink:href="#tepelne-motory--proudovy-raketovy-motor-p1-glyph-2-2" x="206.54555" y="769.097562"/>
+<use xlink:href="#tepelne-motory--proudovy-raketovy-motor-p1-glyph-2-22" x="211.519812" y="769.097562"/>
+<use xlink:href="#tepelne-motory--proudovy-raketovy-motor-p1-glyph-2-21" x="217.04637" y="769.097562"/>
+<use xlink:href="#tepelne-motory--proudovy-raketovy-motor-p1-glyph-2-2" x="219.810248" y="769.097562"/>
+</g>
+<path fill="none" stroke-width="0.398" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M -0.00162056 -0.00000745369 L -0.00162056 15.54231 " transform="matrix(0.998785, 0, 0, -0.998785, 385.259431, 773.753899)"/>
+<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
+<use xlink:href="#tepelne-motory--proudovy-raketovy-motor-p1-glyph-2-6" x="393.418508" y="769.097562"/>
+<use xlink:href="#tepelne-motory--proudovy-raketovy-motor-p1-glyph-2-2" x="397.314534" y="769.097562"/>
+<use xlink:href="#tepelne-motory--proudovy-raketovy-motor-p1-glyph-2-16" x="402.288795" y="769.097562"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#tepelne-motory--proudovy-raketovy-motor-p1-glyph-2-7" x="381.807515" y="769.097562"/>
+<use xlink:href="#tepelne-motory--proudovy-raketovy-motor-p1-glyph-2-17" x="407.259992" y="769.097562"/>
+<use xlink:href="#tepelne-motory--proudovy-raketovy-motor-p1-glyph-2-5" x="411.681958" y="769.097562"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#tepelne-motory--proudovy-raketovy-motor-p1-glyph-2-26" x="386.231435" y="769.097562"/>
+<use xlink:href="#tepelne-motory--proudovy-raketovy-motor-p1-glyph-2-7" x="415.271815" y="769.097562"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#tepelne-motory--proudovy-raketovy-motor-p1-glyph-2-16" x="392.308829" y="769.097562"/>
+<use xlink:href="#tepelne-motory--proudovy-raketovy-motor-p1-glyph-2-26" x="419.695734" y="769.097562"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#tepelne-motory--proudovy-raketovy-motor-p1-glyph-2-4" x="397.289977" y="769.097562"/>
-<use xlink:href="#tepelne-motory--proudovy-raketovy-motor-p1-glyph-2-24" x="402.264238" y="769.097562"/>
-<use xlink:href="#tepelne-motory--proudovy-raketovy-motor-p1-glyph-2-3" x="406.187819" y="769.097562"/>
-<use xlink:href="#tepelne-motory--proudovy-raketovy-motor-p1-glyph-2-14" x="414.478256" y="769.097562"/>
-<use xlink:href="#tepelne-motory--proudovy-raketovy-motor-p1-glyph-2-9" x="417.242134" y="769.097562"/>
+<use xlink:href="#tepelne-motory--proudovy-raketovy-motor-p1-glyph-2-16" x="425.773128" y="769.097562"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#tepelne-motory--proudovy-raketovy-motor-p1-glyph-2-16" x="421.385485" y="769.097562"/>
+<use xlink:href="#tepelne-motory--proudovy-raketovy-motor-p1-glyph-2-4" x="430.754276" y="769.097562"/>
+<use xlink:href="#tepelne-motory--proudovy-raketovy-motor-p1-glyph-2-24" x="435.728538" y="769.097562"/>
+<use xlink:href="#tepelne-motory--proudovy-raketovy-motor-p1-glyph-2-3" x="439.652118" y="769.097562"/>
+<use xlink:href="#tepelne-motory--proudovy-raketovy-motor-p1-glyph-2-14" x="447.942555" y="769.097562"/>
+<use xlink:href="#tepelne-motory--proudovy-raketovy-motor-p1-glyph-2-9" x="450.706433" y="769.097562"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#tepelne-motory--proudovy-raketovy-motor-p1-glyph-2-38" x="426.356682" y="769.097562"/>
+<use xlink:href="#tepelne-motory--proudovy-raketovy-motor-p1-glyph-2-16" x="454.849784" y="769.097562"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#tepelne-motory--proudovy-raketovy-motor-p1-glyph-2-21" x="434.092163" y="769.097562"/>
-<use xlink:href="#tepelne-motory--proudovy-raketovy-motor-p1-glyph-2-4" x="436.856041" y="769.097562"/>
+<use xlink:href="#tepelne-motory--proudovy-raketovy-motor-p1-glyph-2-38" x="459.820981" y="769.097562"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#tepelne-motory--proudovy-raketovy-motor-p1-glyph-2-22" x="442.108917" y="769.097562"/>
-<use xlink:href="#tepelne-motory--proudovy-raketovy-motor-p1-glyph-2-34" x="447.635475" y="769.097562"/>
-</g>
-<path fill="none" stroke-width="0.398" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M 0.00043499 -0.00000745369 L 0.00043499 15.54231 " transform="matrix(0.998785, 0, 0, -0.998785, 469.964409, 773.753899)"/>
-<path fill="none" stroke-width="0.398" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M 0.00137522 -0.000325219 L 0.00137522 15.541993 " transform="matrix(0.998785, 0, 0, -0.998785, 124.58847, 789.277019)"/>
-<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#tepelne-motory--proudovy-raketovy-motor-p1-glyph-2-6" x="132.747547" y="784.619683"/>
-<use xlink:href="#tepelne-motory--proudovy-raketovy-motor-p1-glyph-2-7" x="136.643573" y="784.619683"/>
-<use xlink:href="#tepelne-motory--proudovy-raketovy-motor-p1-glyph-2-9" x="141.893384" y="784.619683"/>
+<use xlink:href="#tepelne-motory--proudovy-raketovy-motor-p1-glyph-2-21" x="467.556463" y="769.097562"/>
+<use xlink:href="#tepelne-motory--proudovy-raketovy-motor-p1-glyph-2-4" x="470.320341" y="769.097562"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#tepelne-motory--proudovy-raketovy-motor-p1-glyph-2-27" x="146.036735" y="784.619683"/>
-<use xlink:href="#tepelne-motory--proudovy-raketovy-motor-p1-glyph-2-21" x="151.563293" y="784.619683"/>
-<use xlink:href="#tepelne-motory--proudovy-raketovy-motor-p1-glyph-2-4" x="154.327171" y="784.619683"/>
-<use xlink:href="#tepelne-motory--proudovy-raketovy-motor-p1-glyph-2-24" x="159.301433" y="784.619683"/>
-<use xlink:href="#tepelne-motory--proudovy-raketovy-motor-p1-glyph-2-5" x="163.225014" y="784.619683"/>
+<use xlink:href="#tepelne-motory--proudovy-raketovy-motor-p1-glyph-2-22" x="475.573216" y="769.097562"/>
+<use xlink:href="#tepelne-motory--proudovy-raketovy-motor-p1-glyph-2-34" x="481.099775" y="769.097562"/>
 </g>
-<path fill="none" stroke-width="0.398" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M 0.00141755 -0.000325219 L 0.00141755 15.541993 " transform="matrix(0.998785, 0, 0, -0.998785, 220.795459, 789.277019)"/>
+<path fill="none" stroke-width="0.398" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M 0.000980107 -0.00000745369 L 0.000980107 15.54231 " transform="matrix(0.998785, 0, 0, -0.998785, 503.428709, 773.753899)"/>
+<path fill="none" stroke-width="0.398" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M 0.000830102 -0.000325219 L 0.000830102 15.541993 " transform="matrix(0.998785, 0, 0, -0.998785, 91.124171, 789.277019)"/>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#tepelne-motory--proudovy-raketovy-motor-p1-glyph-2-2" x="228.955535" y="784.619683"/>
-<use xlink:href="#tepelne-motory--proudovy-raketovy-motor-p1-glyph-2-28" x="233.929796" y="784.619683"/>
-</g>
-<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#tepelne-motory--proudovy-raketovy-motor-p1-glyph-2-31" x="241.665277" y="784.619683"/>
+<use xlink:href="#tepelne-motory--proudovy-raketovy-motor-p1-glyph-2-6" x="99.283247" y="784.619683"/>
+<use xlink:href="#tepelne-motory--proudovy-raketovy-motor-p1-glyph-2-7" x="103.179273" y="784.619683"/>
+<use xlink:href="#tepelne-motory--proudovy-raketovy-motor-p1-glyph-2-9" x="108.429084" y="784.619683"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#tepelne-motory--proudovy-raketovy-motor-p1-glyph-2-48" x="248.301272" y="784.619683"/>
-<use xlink:href="#tepelne-motory--proudovy-raketovy-motor-p1-glyph-2-48" x="253.275534" y="784.619683"/>
-<use xlink:href="#tepelne-motory--proudovy-raketovy-motor-p1-glyph-2-48" x="258.249796" y="784.619683"/>
+<use xlink:href="#tepelne-motory--proudovy-raketovy-motor-p1-glyph-2-27" x="112.572436" y="784.619683"/>
+<use xlink:href="#tepelne-motory--proudovy-raketovy-motor-p1-glyph-2-21" x="118.098994" y="784.619683"/>
+<use xlink:href="#tepelne-motory--proudovy-raketovy-motor-p1-glyph-2-4" x="120.862872" y="784.619683"/>
+<use xlink:href="#tepelne-motory--proudovy-raketovy-motor-p1-glyph-2-24" x="125.837134" y="784.619683"/>
+<use xlink:href="#tepelne-motory--proudovy-raketovy-motor-p1-glyph-2-5" x="129.760715" y="784.619683"/>
+</g>
+<path fill="none" stroke-width="0.398" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M 0.000872437 -0.000325219 L 0.000872437 15.541993 " transform="matrix(0.998785, 0, 0, -0.998785, 187.33116, 789.277019)"/>
+<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
+<use xlink:href="#tepelne-motory--proudovy-raketovy-motor-p1-glyph-2-21" x="195.491235" y="784.619683"/>
+<use xlink:href="#tepelne-motory--proudovy-raketovy-motor-p1-glyph-2-17" x="198.255113" y="784.619683"/>
+<use xlink:href="#tepelne-motory--proudovy-raketovy-motor-p1-glyph-2-5" x="202.677079" y="784.619683"/>
+<use xlink:href="#tepelne-motory--proudovy-raketovy-motor-p1-glyph-2-2" x="206.54555" y="784.619683"/>
+<use xlink:href="#tepelne-motory--proudovy-raketovy-motor-p1-glyph-2-22" x="211.519812" y="784.619683"/>
+<use xlink:href="#tepelne-motory--proudovy-raketovy-motor-p1-glyph-2-21" x="217.04637" y="784.619683"/>
+<use xlink:href="#tepelne-motory--proudovy-raketovy-motor-p1-glyph-2-2" x="219.810248" y="784.619683"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#tepelne-motory--proudovy-raketovy-motor-p1-glyph-2-16" x="266.537574" y="784.619683"/>
-<use xlink:href="#tepelne-motory--proudovy-raketovy-motor-p1-glyph-2-3" x="271.787385" y="784.619683"/>
-<use xlink:href="#tepelne-motory--proudovy-raketovy-motor-p1-glyph-2-49" x="280.077821" y="784.619683"/>
-<use xlink:href="#tepelne-motory--proudovy-raketovy-motor-p1-glyph-2-27" x="285.052083" y="784.619683"/>
+<use xlink:href="#tepelne-motory--proudovy-raketovy-motor-p1-glyph-2-48" x="228.098025" y="784.619683"/>
+<use xlink:href="#tepelne-motory--proudovy-raketovy-motor-p1-glyph-2-49" x="233.072287" y="784.619683"/>
+<use xlink:href="#tepelne-motory--proudovy-raketovy-motor-p1-glyph-2-49" x="238.046549" y="784.619683"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#tepelne-motory--proudovy-raketovy-motor-p1-glyph-2-15" x="293.892157" y="784.619683"/>
-<use xlink:href="#tepelne-motory--proudovy-raketovy-motor-p1-glyph-2-50" x="297.760628" y="784.619683"/>
-<use xlink:href="#tepelne-motory--proudovy-raketovy-motor-p1-glyph-2-2" x="306.880108" y="784.619683"/>
-<use xlink:href="#tepelne-motory--proudovy-raketovy-motor-p1-glyph-2-9" x="311.854369" y="784.619683"/>
+<use xlink:href="#tepelne-motory--proudovy-raketovy-motor-p1-glyph-2-16" x="246.334327" y="784.619683"/>
+<use xlink:href="#tepelne-motory--proudovy-raketovy-motor-p1-glyph-2-3" x="251.584138" y="784.619683"/>
+<use xlink:href="#tepelne-motory--proudovy-raketovy-motor-p1-glyph-2-50" x="259.874574" y="784.619683"/>
+<use xlink:href="#tepelne-motory--proudovy-raketovy-motor-p1-glyph-2-27" x="264.848836" y="784.619683"/>
+<use xlink:href="#tepelne-motory--proudovy-raketovy-motor-p1-glyph-2-26" x="270.375394" y="784.619683"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#tepelne-motory--proudovy-raketovy-motor-p1-glyph-2-27" x="315.997721" y="784.619683"/>
+<use xlink:href="#tepelne-motory--proudovy-raketovy-motor-p1-glyph-2-24" x="276.452788" y="784.619683"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#tepelne-motory--proudovy-raketovy-motor-p1-glyph-2-33" x="324.847745" y="784.619683"/>
-<use xlink:href="#tepelne-motory--proudovy-raketovy-motor-p1-glyph-2-32" x="329.822007" y="784.619683"/>
-<use xlink:href="#tepelne-motory--proudovy-raketovy-motor-p1-glyph-2-36" x="334.796269" y="784.619683"/>
-<use xlink:href="#tepelne-motory--proudovy-raketovy-motor-p1-glyph-2-18" x="339.770531" y="784.619683"/>
-</g>
-<path fill="none" stroke-width="0.398" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M 0.00174533 -0.000325219 L 0.00174533 15.541993 " transform="matrix(0.998785, 0, 0, -0.998785, 351.795132, 789.277019)"/>
-<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#tepelne-motory--proudovy-raketovy-motor-p1-glyph-2-22" x="359.954208" y="784.619683"/>
-<use xlink:href="#tepelne-motory--proudovy-raketovy-motor-p1-glyph-2-17" x="365.480767" y="784.619683"/>
-<use xlink:href="#tepelne-motory--proudovy-raketovy-motor-p1-glyph-2-24" x="369.902732" y="784.619683"/>
-<use xlink:href="#tepelne-motory--proudovy-raketovy-motor-p1-glyph-2-12" x="373.826313" y="784.619683"/>
-<use xlink:href="#tepelne-motory--proudovy-raketovy-motor-p1-glyph-2-5" x="376.590191" y="784.619683"/>
-<use xlink:href="#tepelne-motory--proudovy-raketovy-motor-p1-glyph-2-16" x="380.458662" y="784.619683"/>
-<use xlink:href="#tepelne-motory--proudovy-raketovy-motor-p1-glyph-2-7" x="385.708473" y="784.619683"/>
+<use xlink:href="#tepelne-motory--proudovy-raketovy-motor-p1-glyph-2-5" x="280.386319" y="784.619683"/>
+<use xlink:href="#tepelne-motory--proudovy-raketovy-motor-p1-glyph-2-12" x="284.25479" y="784.619683"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#tepelne-motory--proudovy-raketovy-motor-p1-glyph-2-5" x="394.2718" y="784.619683"/>
-<use xlink:href="#tepelne-motory--proudovy-raketovy-motor-p1-glyph-2-14" x="398.140271" y="784.619683"/>
-<use xlink:href="#tepelne-motory--proudovy-raketovy-motor-p1-glyph-2-24" x="400.904149" y="784.619683"/>
-<use xlink:href="#tepelne-motory--proudovy-raketovy-motor-p1-glyph-2-12" x="404.827729" y="784.619683"/>
-<use xlink:href="#tepelne-motory--proudovy-raketovy-motor-p1-glyph-2-9" x="407.591608" y="784.619683"/>
+<use xlink:href="#tepelne-motory--proudovy-raketovy-motor-p1-glyph-2-27" x="287.008718" y="784.619683"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#tepelne-motory--proudovy-raketovy-motor-p1-glyph-2-16" x="415.327089" y="784.619683"/>
+<use xlink:href="#tepelne-motory--proudovy-raketovy-motor-p1-glyph-2-2" x="292.545226" y="784.619683"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#tepelne-motory--proudovy-raketovy-motor-p1-glyph-2-3" x="420.58685" y="784.619683"/>
-<use xlink:href="#tepelne-motory--proudovy-raketovy-motor-p1-glyph-2-49" x="428.877287" y="784.619683"/>
+<use xlink:href="#tepelne-motory--proudovy-raketovy-motor-p1-glyph-2-35" x="297.509538" y="784.619683"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#tepelne-motory--proudovy-raketovy-motor-p1-glyph-2-27" x="433.841598" y="784.619683"/>
+<use xlink:href="#tepelne-motory--proudovy-raketovy-motor-p1-glyph-2-16" x="301.66284" y="784.619683"/>
+<use xlink:href="#tepelne-motory--proudovy-raketovy-motor-p1-glyph-2-7" x="306.912651" y="784.619683"/>
 </g>
-<path fill="none" stroke-width="0.398" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M 0.00043499 -0.000325219 L 0.00043499 15.541993 " transform="matrix(0.998785, 0, 0, -0.998785, 469.964409, 789.277019)"/>
-<path fill="none" stroke-width="0.398" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M 0.00191417 -0.000786267 L 346.195896 -0.000786267 " transform="matrix(0.998785, 0, 0, -0.998785, 124.388713, 789.475777)"/>
+<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
+<use xlink:href="#tepelne-motory--proudovy-raketovy-motor-p1-glyph-2-2" x="315.475977" y="784.619683"/>
+<use xlink:href="#tepelne-motory--proudovy-raketovy-motor-p1-glyph-2-28" x="320.450239" y="784.619683"/>
+</g>
+<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
+<use xlink:href="#tepelne-motory--proudovy-raketovy-motor-p1-glyph-2-36" x="328.18572" y="784.619683"/>
+</g>
+<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
+<use xlink:href="#tepelne-motory--proudovy-raketovy-motor-p1-glyph-2-49" x="334.821715" y="784.619683"/>
+<use xlink:href="#tepelne-motory--proudovy-raketovy-motor-p1-glyph-2-49" x="339.795977" y="784.619683"/>
+<use xlink:href="#tepelne-motory--proudovy-raketovy-motor-p1-glyph-2-49" x="344.770239" y="784.619683"/>
+</g>
+<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
+<use xlink:href="#tepelne-motory--proudovy-raketovy-motor-p1-glyph-2-16" x="353.058016" y="784.619683"/>
+<use xlink:href="#tepelne-motory--proudovy-raketovy-motor-p1-glyph-2-3" x="358.307827" y="784.619683"/>
+<use xlink:href="#tepelne-motory--proudovy-raketovy-motor-p1-glyph-2-50" x="366.598264" y="784.619683"/>
+<use xlink:href="#tepelne-motory--proudovy-raketovy-motor-p1-glyph-2-27" x="371.572526" y="784.619683"/>
+</g>
+<path fill="none" stroke-width="0.398" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M -0.00162056 -0.000325219 L -0.00162056 15.541993 " transform="matrix(0.998785, 0, 0, -0.998785, 385.259431, 789.277019)"/>
+<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
+<use xlink:href="#tepelne-motory--proudovy-raketovy-motor-p1-glyph-2-22" x="393.418508" y="784.619683"/>
+<use xlink:href="#tepelne-motory--proudovy-raketovy-motor-p1-glyph-2-17" x="398.945066" y="784.619683"/>
+<use xlink:href="#tepelne-motory--proudovy-raketovy-motor-p1-glyph-2-24" x="403.367031" y="784.619683"/>
+<use xlink:href="#tepelne-motory--proudovy-raketovy-motor-p1-glyph-2-12" x="407.290612" y="784.619683"/>
+<use xlink:href="#tepelne-motory--proudovy-raketovy-motor-p1-glyph-2-5" x="410.05449" y="784.619683"/>
+<use xlink:href="#tepelne-motory--proudovy-raketovy-motor-p1-glyph-2-16" x="413.922961" y="784.619683"/>
+<use xlink:href="#tepelne-motory--proudovy-raketovy-motor-p1-glyph-2-7" x="419.172772" y="784.619683"/>
+</g>
+<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
+<use xlink:href="#tepelne-motory--proudovy-raketovy-motor-p1-glyph-2-5" x="427.736099" y="784.619683"/>
+<use xlink:href="#tepelne-motory--proudovy-raketovy-motor-p1-glyph-2-14" x="431.60457" y="784.619683"/>
+<use xlink:href="#tepelne-motory--proudovy-raketovy-motor-p1-glyph-2-24" x="434.368448" y="784.619683"/>
+<use xlink:href="#tepelne-motory--proudovy-raketovy-motor-p1-glyph-2-12" x="438.292029" y="784.619683"/>
+<use xlink:href="#tepelne-motory--proudovy-raketovy-motor-p1-glyph-2-9" x="441.055907" y="784.619683"/>
+</g>
+<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
+<use xlink:href="#tepelne-motory--proudovy-raketovy-motor-p1-glyph-2-16" x="448.791388" y="784.619683"/>
+</g>
+<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
+<use xlink:href="#tepelne-motory--proudovy-raketovy-motor-p1-glyph-2-3" x="454.051149" y="784.619683"/>
+<use xlink:href="#tepelne-motory--proudovy-raketovy-motor-p1-glyph-2-50" x="462.341586" y="784.619683"/>
+</g>
+<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
+<use xlink:href="#tepelne-motory--proudovy-raketovy-motor-p1-glyph-2-27" x="467.305897" y="784.619683"/>
+</g>
+<path fill="none" stroke-width="0.398" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M 0.000980107 -0.000325219 L 0.000980107 15.541993 " transform="matrix(0.998785, 0, 0, -0.998785, 503.428709, 789.277019)"/>
+<path fill="none" stroke-width="0.398" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M 0.00136905 -0.000786267 L 413.206441 -0.000786267 " transform="matrix(0.998785, 0, 0, -0.998785, 90.924414, 789.475777)"/>
 </svg>
 
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 595.276 841.89">
@@ -5250,40 +5276,64 @@
 <rect x="-3.1" y="-3.6" width="37.2" height="43.2" mask="url(#tepelne-motory--proudovy-raketovy-motor-p2-mask-50)" transform="matrix(0.119804, 0, 0, 0.119804, 0.239608, -4.312944)"/>
 </g>
 <g id="tepelne-motory--proudovy-raketovy-motor-p2-glyph-2-40">
-<rect x="-4" y="-5.9" width="48" height="70.8" mask="url(#tepelne-motory--proudovy-raketovy-motor-p2-mask-51)" transform="matrix(0.119804, 0, 0, 0.119804, 0.359412, -6.948632)"/>
+<rect x="-4.9" y="-5.7" width="58.8" height="68.4" mask="url(#tepelne-motory--proudovy-raketovy-motor-p2-mask-51)" transform="matrix(0.119804, 0, 0, 0.119804, 0.239608, -6.828828)"/>
 </g>
 <g id="tepelne-motory--proudovy-raketovy-motor-p2-glyph-2-41">
-<rect x="-4.1" y="-5.8" width="49.2" height="69.6" mask="url(#tepelne-motory--proudovy-raketovy-motor-p2-mask-52)" transform="matrix(0.119804, 0, 0, 0.119804, 0.239608, -6.948632)"/>
+<rect x="-4" y="-5.9" width="48" height="70.8" mask="url(#tepelne-motory--proudovy-raketovy-motor-p2-mask-52)" transform="matrix(0.119804, 0, 0, 0.119804, 0.359412, -6.948632)"/>
+</g>
+<g id="tepelne-motory--proudovy-raketovy-motor-p2-glyph-2-42">
+<rect x="-4.1" y="-5.8" width="49.2" height="69.6" mask="url(#tepelne-motory--proudovy-raketovy-motor-p2-mask-53)" transform="matrix(0.119804, 0, 0, 0.119804, 0.239608, -6.948632)"/>
+</g>
+<g id="tepelne-motory--proudovy-raketovy-motor-p2-glyph-2-43">
+<rect x="-5.3" y="-5.7" width="63.6" height="68.4" mask="url(#tepelne-motory--proudovy-raketovy-motor-p2-mask-54)" transform="matrix(0.119804, 0, 0, 0.119804, 0.359412, -6.828828)"/>
+</g>
+<g id="tepelne-motory--proudovy-raketovy-motor-p2-glyph-2-44">
+<rect x="-4.9" y="-6.1" width="58.8" height="73.2" mask="url(#tepelne-motory--proudovy-raketovy-motor-p2-mask-55)" transform="matrix(0.119804, 0, 0, 0.119804, 0.59902, -7.068436)"/>
+</g>
+<g id="tepelne-motory--proudovy-raketovy-motor-p2-glyph-2-45">
+<rect x="-2.6" y="-5.5" width="31.2" height="66" mask="url(#tepelne-motory--proudovy-raketovy-motor-p2-mask-56)" transform="matrix(0.119804, 0, 0, 0.119804, 0.359412, -6.469416)"/>
+</g>
+<g id="tepelne-motory--proudovy-raketovy-motor-p2-glyph-2-46">
+<rect x="-2.8" y="-5.5" width="33.6" height="66" mask="url(#tepelne-motory--proudovy-raketovy-motor-p2-mask-57)" transform="matrix(0.119804, 0, 0, 0.119804, 0.838628, -6.58922)"/>
+</g>
+<g id="tepelne-motory--proudovy-raketovy-motor-p2-glyph-2-47">
+<rect x="-3.3" y="-5.5" width="39.6" height="66" mask="url(#tepelne-motory--proudovy-raketovy-motor-p2-mask-58)" transform="matrix(0.119804, 0, 0, 0.119804, 0.479216, -6.58922)"/>
+</g>
+<g id="tepelne-motory--proudovy-raketovy-motor-p2-glyph-2-48">
+<rect x="-3.5" y="-5.7" width="42" height="68.4" mask="url(#tepelne-motory--proudovy-raketovy-motor-p2-mask-59)" transform="matrix(0.119804, 0, 0, 0.119804, 0.359412, -6.58922)"/>
+</g>
+<g id="tepelne-motory--proudovy-raketovy-motor-p2-glyph-2-49">
+<rect x="-3.1" y="-8.3" width="37.2" height="99.6" mask="url(#tepelne-motory--proudovy-raketovy-motor-p2-mask-60)" transform="matrix(0.119804, 0, 0, 0.119804, 0.59902, -7.427848)"/>
 </g>
 <g id="tepelne-motory--proudovy-raketovy-motor-p2-glyph-3-0">
-<rect x="-3.9" y="-5.5" width="46.8" height="66" mask="url(#tepelne-motory--proudovy-raketovy-motor-p2-mask-53)" transform="matrix(0.119804, 0, 0, 0.119804, 0.479216, -6.469416)"/>
+<rect x="-3.9" y="-5.5" width="46.8" height="66" mask="url(#tepelne-motory--proudovy-raketovy-motor-p2-mask-61)" transform="matrix(0.119804, 0, 0, 0.119804, 0.479216, -6.469416)"/>
 </g>
 <g id="tepelne-motory--proudovy-raketovy-motor-p2-glyph-3-1">
-<rect x="-3.9" y="-5.5" width="46.8" height="66" mask="url(#tepelne-motory--proudovy-raketovy-motor-p2-mask-54)" transform="matrix(0.119804, 0, 0, 0.119804, 0.479216, -6.469416)"/>
+<rect x="-3.9" y="-5.5" width="46.8" height="66" mask="url(#tepelne-motory--proudovy-raketovy-motor-p2-mask-62)" transform="matrix(0.119804, 0, 0, 0.119804, 0.479216, -6.469416)"/>
 </g>
 <g id="tepelne-motory--proudovy-raketovy-motor-p2-glyph-3-2">
-<rect x="-6.9" y="-6.7" width="82.8" height="80.4" mask="url(#tepelne-motory--proudovy-raketovy-motor-p2-mask-55)" transform="matrix(0.119804, 0, 0, 0.119804, 0.59902, -7.427848)"/>
+<rect x="-6.9" y="-6.7" width="82.8" height="80.4" mask="url(#tepelne-motory--proudovy-raketovy-motor-p2-mask-63)" transform="matrix(0.119804, 0, 0, 0.119804, 0.59902, -7.427848)"/>
 </g>
 <g id="tepelne-motory--proudovy-raketovy-motor-p2-glyph-3-3">
-<rect x="-4.8" y="-5.8" width="57.6" height="69.6" mask="url(#tepelne-motory--proudovy-raketovy-motor-p2-mask-56)" transform="matrix(0.119804, 0, 0, 0.119804, 0.359412, -6.948632)"/>
+<rect x="-4.8" y="-5.8" width="57.6" height="69.6" mask="url(#tepelne-motory--proudovy-raketovy-motor-p2-mask-64)" transform="matrix(0.119804, 0, 0, 0.119804, 0.359412, -6.948632)"/>
 </g>
 <g id="tepelne-motory--proudovy-raketovy-motor-p2-glyph-3-4">
-<rect x="-7.6" y="-3.7" width="91.2" height="44.4" mask="url(#tepelne-motory--proudovy-raketovy-motor-p2-mask-57)" transform="matrix(0.119804, 0, 0, 0.119804, 0.359412, -4.432748)"/>
+<rect x="-7.6" y="-3.7" width="91.2" height="44.4" mask="url(#tepelne-motory--proudovy-raketovy-motor-p2-mask-65)" transform="matrix(0.119804, 0, 0, 0.119804, 0.359412, -4.432748)"/>
 </g>
 <g id="tepelne-motory--proudovy-raketovy-motor-p2-glyph-3-5">
-<rect x="-4.1" y="-3.7" width="49.2" height="44.4" mask="url(#tepelne-motory--proudovy-raketovy-motor-p2-mask-58)" transform="matrix(0.119804, 0, 0, 0.119804, 0.359412, -4.432748)"/>
+<rect x="-4.1" y="-3.7" width="49.2" height="44.4" mask="url(#tepelne-motory--proudovy-raketovy-motor-p2-mask-66)" transform="matrix(0.119804, 0, 0, 0.119804, 0.359412, -4.432748)"/>
 </g>
 <g id="tepelne-motory--proudovy-raketovy-motor-p2-glyph-3-6">
-<rect x="-2.9" y="-5.3" width="34.8" height="63.6" mask="url(#tepelne-motory--proudovy-raketovy-motor-p2-mask-59)" transform="matrix(0.119804, 0, 0, 0.119804, 0.239608, -6.349612)"/>
+<rect x="-2.9" y="-5.3" width="34.8" height="63.6" mask="url(#tepelne-motory--proudovy-raketovy-motor-p2-mask-67)" transform="matrix(0.119804, 0, 0, 0.119804, 0.239608, -6.349612)"/>
 </g>
 <g id="tepelne-motory--proudovy-raketovy-motor-p2-glyph-3-7">
-<rect x="-4.8" y="-3.7" width="57.6" height="44.4" mask="url(#tepelne-motory--proudovy-raketovy-motor-p2-mask-60)" transform="matrix(0.119804, 0, 0, 0.119804, 0.359412, -4.432748)"/>
+<rect x="-4.8" y="-3.7" width="57.6" height="44.4" mask="url(#tepelne-motory--proudovy-raketovy-motor-p2-mask-68)" transform="matrix(0.119804, 0, 0, 0.119804, 0.359412, -4.432748)"/>
 </g>
 <g id="tepelne-motory--proudovy-raketovy-motor-p2-glyph-3-8">
-<rect x="-3.1" y="-3.7" width="37.2" height="44.4" mask="url(#tepelne-motory--proudovy-raketovy-motor-p2-mask-61)" transform="matrix(0.119804, 0, 0, 0.119804, 0.359412, -4.432748)"/>
+<rect x="-3.1" y="-3.7" width="37.2" height="44.4" mask="url(#tepelne-motory--proudovy-raketovy-motor-p2-mask-69)" transform="matrix(0.119804, 0, 0, 0.119804, 0.359412, -4.432748)"/>
 </g>
 <g id="tepelne-motory--proudovy-raketovy-motor-p2-glyph-3-9">
-<rect x="-2.1" y="-5.9" width="25.2" height="70.8" mask="url(#tepelne-motory--proudovy-raketovy-motor-p2-mask-62)" transform="matrix(0.119804, 0, 0, 0.119804, 0.359412, -7.068436)"/>
+<rect x="-2.1" y="-5.9" width="25.2" height="70.8" mask="url(#tepelne-motory--proudovy-raketovy-motor-p2-mask-70)" transform="matrix(0.119804, 0, 0, 0.119804, 0.359412, -7.068436)"/>
 </g>
 </g>
 <image id="tepelne-motory--proudovy-raketovy-motor-p2-source-90" x="0" y="0" width="66" height="82" xlink:href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAEIAAABSCAAAAADF6V2vAAAAAmJLR0QA/4ePzL8AAAF0SURBVFiF3ZhLDsMgDESN1ftfOV1USQj+zThZRGVVufA8AxEYhohscqcNvTVcRET+BvEJ/xlu1Ez9CBD+8KCng8jGe+tvEKkAx4adTtzC0VudGC5CLIIkDIvgXOzd1YZgEeew7fxJEfb+/Q/8yKg2BIo4GqoitNE3MmlWJ4aImFpTxZwQQ6QbNIRI5nJCUN/2tTOiojhnAERuo7Uiq+caUR6X5TRWNhpGbM4KAZz63X2GUAFkzBFQ8cIfXqQKKF+GAGuwxAhmgzISZYsRcCkZGkFtPFKuRWxcBKwiWbkAwZTlcHVJqyAIPoK7XXh8ykZWgyOETcQ1wl6SLIK0gaxIedIYBH/XWxG0jdoIsD2rF+TaFdGwUV11ofLpgujdvGdEx8aqgiRsBtF9QEhUoKXoiaBF7AN0DdAiYiN4KahrgG8aEIh6NDDCVLTqiyAIPwRt4zLANUIRRD0RFGG+s4MiDOCRtxzURthv3HsjFBkveaB7B+ILSllAp3v6xtgAAAAASUVORK5CYII="/>
@@ -5490,52 +5540,84 @@
 <mask id="tepelne-motory--proudovy-raketovy-motor-p2-mask-50">
 <use xlink:href="#tepelne-motory--proudovy-raketovy-motor-p2-source-2821"/>
 </mask>
-<image id="tepelne-motory--proudovy-raketovy-motor-p2-source-2867" x="0" y="0" width="40" height="59" xlink:href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACgAAAA7CAAAAAAs15eEAAAAAmJLR0QA/4ePzL8AAAC6SURBVEiJ7ZbNEsMgCIR3Hd//lekhbSor+JPJpZ1wUvyyYERGYmAGACAAoI6Q1spI8RLIfMkcMgD9Zu7P8QEfsDO5M+9iDaq09tQxUrYKxs/YhKTjvosGgO237OU0kfbOBJwmWTJO51s/PBYUT4kaUqaYCCq4JrhfPbPIKIuRf+Iq/Bc4PTtRnJ7kRo6LsXd2fXYRNRNwPXQiaR0YkzJNm5Sd3ezwEzFpAJ2o74htACIBA38G6sPE5fMCgmcpbyM8k68AAAAASUVORK5CYII="/>
+<image id="tepelne-motory--proudovy-raketovy-motor-p2-source-2905" x="0" y="0" width="49" height="57" xlink:href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAADEAAAA5CAAAAAC6pJytAAAAAmJLR0QA/4ePzL8AAACOSURBVEiJ7ZbRCsAgCEW9Y///y+5pZrpQH4qN5UuFHE5BXQJTVDDLmDBUklDMPWHfGjRgOwbwraOwIU4TBCgkRUhxnlAbqzko71CSeQ4pXuD4L4F5jvaqpjnUw605QERn0ZBz9FkSOiSvYEYKsrHFWOocXeo54iET+3rl3d3EJjbxOSL8w3lilIVDcMU5LkWbFXZ/fBOYAAAAAElFTkSuQmCC"/>
 <mask id="tepelne-motory--proudovy-raketovy-motor-p2-mask-51">
-<use xlink:href="#tepelne-motory--proudovy-raketovy-motor-p2-source-2867"/>
+<use xlink:href="#tepelne-motory--proudovy-raketovy-motor-p2-source-2905"/>
 </mask>
-<image id="tepelne-motory--proudovy-raketovy-motor-p2-source-2913" x="0" y="0" width="41" height="58" xlink:href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACkAAAA6CAAAAAAISS8fAAAAAmJLR0QA/4ePzL8AAACDSURBVEiJ7ZbBDsAgCEOL8f9/ubtsCzBkbIk3elJ4kZogUQAAIABAkGgyy2qNKviBFOBy+eLzTBZutMNnk03mmlEw7OyApFpJQvI+i5b1PgmI6NpckNTmLDrWoNOogr66BDuGZCJLZqNhe4f0XGqyyc2knVLuyZmwPP825sPxp3qdPADq2hV45oaIawAAAABJRU5ErkJggg=="/>
+<image id="tepelne-motory--proudovy-raketovy-motor-p2-source-2913" x="0" y="0" width="40" height="59" xlink:href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACgAAAA7CAAAAAAs15eEAAAAAmJLR0QA/4ePzL8AAAC6SURBVEiJ7ZbNEsMgCIR3Hd//lekhbSor+JPJpZ1wUvyyYERGYmAGACAAoI6Q1spI8RLIfMkcMgD9Zu7P8QEfsDO5M+9iDaq09tQxUrYKxs/YhKTjvosGgO237OU0kfbOBJwmWTJO51s/PBYUT4kaUqaYCCq4JrhfPbPIKIuRf+Iq/Bc4PTtRnJ7kRo6LsXd2fXYRNRNwPXQiaR0YkzJNm5Sd3ezwEzFpAJ2o74htACIBA38G6sPE5fMCgmcpbyM8k68AAAAASUVORK5CYII="/>
 <mask id="tepelne-motory--proudovy-raketovy-motor-p2-mask-52">
 <use xlink:href="#tepelne-motory--proudovy-raketovy-motor-p2-source-2913"/>
 </mask>
-<image id="tepelne-motory--proudovy-raketovy-motor-p2-source-1663" x="0" y="0" width="39" height="55" xlink:href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACcAAAA3CAAAAACqHgxyAAAAAmJLR0QA/4ePzL8AAADVSURBVEiJzZZLDsMwCEQB5f5XpruGGQ+USpFarxzzzMfGEDcY+Z45ClxCp8xbCqXOlOO36+VbA4HeYAxGhxEfTQTsQQxnVkf0IlAYjdUv9N0jl5yZxc7sUl/u7f6Gyz/3z6LPJbip5/0bknilDxMpPpWEok9apj3dO2fVocXJZo46VCQpOOWQ5mDd+fs696SKX5yzPKan86A6TAYhrFonpxICdbID/dk4fOSOPN2o6zlKSeBEN6oi7nkmesrFCxqT96YaFL2j0ymczs3choe4+Y8QGf0C/w01Wf2Eek8AAAAASUVORK5CYII="/>
+<image id="tepelne-motory--proudovy-raketovy-motor-p2-source-2959" x="0" y="0" width="41" height="58" xlink:href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACkAAAA6CAAAAAAISS8fAAAAAmJLR0QA/4ePzL8AAACDSURBVEiJ7ZbBDsAgCEOL8f9/ubtsCzBkbIk3elJ4kZogUQAAIABAkGgyy2qNKviBFOBy+eLzTBZutMNnk03mmlEw7OyApFpJQvI+i5b1PgmI6NpckNTmLDrWoNOogr66BDuGZCJLZqNhe4f0XGqyyc2knVLuyZmwPP825sPxp3qdPADq2hV45oaIawAAAABJRU5ErkJggg=="/>
 <mask id="tepelne-motory--proudovy-raketovy-motor-p2-mask-53">
+<use xlink:href="#tepelne-motory--proudovy-raketovy-motor-p2-source-2959"/>
+</mask>
+<image id="tepelne-motory--proudovy-raketovy-motor-p2-source-3005" x="0" y="0" width="53" height="57" xlink:href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAADUAAAA5CAAAAACzTzzXAAAAAmJLR0QA/4ePzL8AAAB5SURBVEiJ7dbRCsAgCEDRq+z/f9k9NFgbRrOBEOijeLKk2ASMYAgaJQCL6ugb32Fe9pG0N+krxEkL6qNRSKPqrThjTX1HV23m5JXYBlt19g4XVPjGA6bRYYDsMI3RoQYv5VevUqVKlSpVakflfwttUuH/ts46ZJ7rBLNzDXZFkO2vAAAAAElFTkSuQmCC"/>
+<mask id="tepelne-motory--proudovy-raketovy-motor-p2-mask-54">
+<use xlink:href="#tepelne-motory--proudovy-raketovy-motor-p2-source-3005"/>
+</mask>
+<image id="tepelne-motory--proudovy-raketovy-motor-p2-source-3051" x="0" y="0" width="49" height="61" xlink:href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAADEAAAA9CAAAAAAhNd67AAAAAmJLR0QA/4ePzL8AAADvSURBVEiJ7VY7FgQhCDPe/85socMTBA1TbDVUisSE+WjQ4hAdweXhS225x4jfISi3mACxq5FlJptKBXjxIyPbUlyvasZypwAN4aqk9et2y/oZEHDcAFrR7ZQIJJQ5CZbxBTDL+rkmU0VSjMI6R69QKIIPDAT/KjwHJ6r1GgXePqu3CLKNhuBPYTnY+BAfgkCwH6AGomP+EPKnzquNLBzkodL533XuWu4DvXl3QKgqhN4fJZJqH5gIksQ4GeaeEnO2cy9l3lEGctC1+5CLM3kMH2wux6hD5D3ck6V9oqbuXtRYnlTAFgiHOQjp5Kxuxg/W3DxaAu1MrgAAAABJRU5ErkJggg=="/>
+<mask id="tepelne-motory--proudovy-raketovy-motor-p2-mask-55">
+<use xlink:href="#tepelne-motory--proudovy-raketovy-motor-p2-source-3051"/>
+</mask>
+<image id="tepelne-motory--proudovy-raketovy-motor-p2-source-3097" x="0" y="0" width="26" height="55" xlink:href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABoAAAA3CAAAAAA3EwX6AAAAAmJLR0QA/4ePzL8AAADWSURBVDiNrZRBEsQgCARnrPz/y+whICBgLpuqJGoLCI5C0D4CLLRMADyAgA0ACAEOpiPUOcwm1Dcx7zD6ji37xrjbAeOa0lAOkUbOlcU0QrMmGNhQz389O66kAQFTNXy6QFEtLxSd+Vjuq2ZqnTUvbaVlJrbm4nQOr4gb9U4/HbZmzGXNAQUDZKl6bJZAQaIDC5o/YSNsY0Ubzup53KxmKjPa4mA9/8baynNGMNTsiO/yaHVDg96+HBYzAcCLbFqH7+HpFGX34fsPh8zvQ2n0odrwyp+uf//YPkLdEJ41AAAAAElFTkSuQmCC"/>
+<mask id="tepelne-motory--proudovy-raketovy-motor-p2-mask-56">
+<use xlink:href="#tepelne-motory--proudovy-raketovy-motor-p2-source-3097"/>
+</mask>
+<image id="tepelne-motory--proudovy-raketovy-motor-p2-source-3143" x="0" y="0" width="28" height="55" xlink:href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABwAAAA3CAAAAAA6DXW9AAAAAmJLR0QA/4ePzL8AAABKSURBVDiN7dSxCgAgCATQO/H/f9m2sNQIWhp08x6ok8RaBnA2EsyVHAxak8MgADQLi4OKscx2ck9uxzY2NjZ+je67WciYPtrnnQMMhQlxu7kI3AAAAABJRU5ErkJggg=="/>
+<mask id="tepelne-motory--proudovy-raketovy-motor-p2-mask-57">
+<use xlink:href="#tepelne-motory--proudovy-raketovy-motor-p2-source-3143"/>
+</mask>
+<image id="tepelne-motory--proudovy-raketovy-motor-p2-source-3227" x="0" y="0" width="33" height="55" xlink:href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACEAAAA3CAAAAACnAHw1AAAAAmJLR0QA/4ePzL8AAADOSURBVDiNvZRLDsMwCEQZlPtf2d2k4TtQqVVZxAp+gnGIB+Li3Ct8EmU759Hu+x04AAmGPU/qHfSgASKijfqoDiKnAKGK9oALJXnro1VEiut0ZwnV2ll4rZoTJZjSvxPpN6hxz7bZp5/hc+IBvj8LKGFDWGqAEm6Ocw0IO+0xoCc8MHVBWJoSw0gjQG9b9Q8KFKIAcjVKMbx11686S+6LDSj2VZXrDIifC/MIzMCxGtRl3rdhsCHdAFNKf7bH11lAF0BEN0CwABBdKvzG6V4++TJYUGfL6gAAAABJRU5ErkJggg=="/>
+<mask id="tepelne-motory--proudovy-raketovy-motor-p2-mask-58">
+<use xlink:href="#tepelne-motory--proudovy-raketovy-motor-p2-source-3227"/>
+</mask>
+<image id="tepelne-motory--proudovy-raketovy-motor-p2-source-3235" x="0" y="0" width="35" height="57" xlink:href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACMAAAA5CAAAAACZ/814AAAAAmJLR0QA/4ePzL8AAAD7SURBVEiJrVVRFsMwCBLvf+fso1sqCtnr3vrTVAloohZBz7peICMmYDigEeQCQ6AkUSBTF30jB3qhEBGRDlK+U+TRybKE6IiyGwRRWpp7Xxp/fZ5gnN5jLUG0OuZwSEXLhgTy0knuS+SYl1y3vBYL1vpZw17LhYtz21bxSUyAa67V/JDkpYp2rBuT0DqgPE/03He2/gzrkU2U6NMBuu/dRPbGdEgHfTC9BwsKqSFkSFeiqOcsaUjv1F+7308NisLjBsvb8Ye5IfrrJ54bc8rtuovvPDbv2Ar3nLdSkW26CBpTYwXiapUh1AsYiMskf3xtk50bxfd4JpgB+wIUjEVUUixZJQAAAABJRU5ErkJggg=="/>
+<mask id="tepelne-motory--proudovy-raketovy-motor-p2-mask-59">
+<use xlink:href="#tepelne-motory--proudovy-raketovy-motor-p2-source-3235"/>
+</mask>
+<image id="tepelne-motory--proudovy-raketovy-motor-p2-source-3281" x="0" y="0" width="31" height="83" xlink:href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAB8AAABTCAAAAABCX4PyAAAAAmJLR0QA/4ePzL8AAADjSURBVEiJnZZJEsMgDAQl/v/nycGJA0iaEfja1W3KC8KNXbBBuZlzXfmu+oxDcDNnHKpvLtdPOAR/nt11H+r+z6u57UPd//vmL/sQ/P2wcv7qpe+CUx+CT5/9TR+Cz3/VRR+CLz/teR+Cr3tC4Kue+S449SH4vmMd9vd89F1w6od88Pf99qgf87sftvOZJ/rmx2lwsL4sv/rJsOn30/ziZ7Os3c/zs5+Oym6/yE9+PokH1/9+Mch76yvzr1+dE1r9Ov/zy2NIp0/yX78+5TT6LP/45BA1uG6D63p9PG9DHPFU/wMn4B6kaLxL7wAAAABJRU5ErkJggg=="/>
+<mask id="tepelne-motory--proudovy-raketovy-motor-p2-mask-60">
+<use xlink:href="#tepelne-motory--proudovy-raketovy-motor-p2-source-3281"/>
+</mask>
+<image id="tepelne-motory--proudovy-raketovy-motor-p2-source-1663" x="0" y="0" width="39" height="55" xlink:href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACcAAAA3CAAAAACqHgxyAAAAAmJLR0QA/4ePzL8AAADVSURBVEiJzZZLDsMwCEQB5f5XpruGGQ+USpFarxzzzMfGEDcY+Z45ClxCp8xbCqXOlOO36+VbA4HeYAxGhxEfTQTsQQxnVkf0IlAYjdUv9N0jl5yZxc7sUl/u7f6Gyz/3z6LPJbip5/0bknilDxMpPpWEok9apj3dO2fVocXJZo46VCQpOOWQ5mDd+fs696SKX5yzPKan86A6TAYhrFonpxICdbID/dk4fOSOPN2o6zlKSeBEN6oi7nkmesrFCxqT96YaFL2j0ymczs3choe4+Y8QGf0C/w01Wf2Eek8AAAAASUVORK5CYII="/>
+<mask id="tepelne-motory--proudovy-raketovy-motor-p2-mask-61">
 <use xlink:href="#tepelne-motory--proudovy-raketovy-motor-p2-source-1663"/>
 </mask>
 <image id="tepelne-motory--proudovy-raketovy-motor-p2-source-1671" x="0" y="0" width="39" height="55" xlink:href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACcAAAA3CAAAAACqHgxyAAAAAmJLR0QA/4ePzL8AAACXSURBVEiJ7ZbBDoAwCEPp/v+f58EYBUosiUYP46LCE9gWizBv87iB94MxJIiacmEkDLQ8Apbeg7skLLpQYcGJEvPuYZoNK3Yk5FXzoT4qF+n0p3F3q9gbeL6uyCntmc3P+lvc4t7gkghQw+/XkdWMmNe1+Mlfnxv93RdGS58rhXbekcI8VW++yfNSnr/yPGck/T9g5U/bAClTIl94KGE3AAAAAElFTkSuQmCC"/>
-<mask id="tepelne-motory--proudovy-raketovy-motor-p2-mask-54">
+<mask id="tepelne-motory--proudovy-raketovy-motor-p2-mask-62">
 <use xlink:href="#tepelne-motory--proudovy-raketovy-motor-p2-source-1671"/>
 </mask>
 <image id="tepelne-motory--proudovy-raketovy-motor-p2-source-1717" x="0" y="0" width="69" height="67" xlink:href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAEUAAABDCAAAAADvv5foAAAAAmJLR0QA/4ePzL8AAAGmSURBVFiFnZjbtsMgCETFlf//Zc9DTxJlZriEl7aCWyQiNDZeWb8PGyVZm6VtgwMGY8hraMgocdZhZgfEQB9CToobyzk+gu/qGCPJAb0RCB1C5aa91Hr3BIMRhAxj6J+xLTfhfJC7+UVH/Qr+IHjzeEcGAKNP8CLL3A7Ya74G31bsi4EL4e8pXeHCT2STIo51j6KC2KLIzOjGhUJaFJ3rDUpwYdQp+nhKipzC75ypr7RTE16A1R3Ft+h0diFEyqT8N4UPkbuv7SirCrIG+PszLC2TqH0QkqAMf4HR2lhoAgp1ulBy856hUrdx0c6ZpcsS4UFh1T6nkC0e00t9ioTcupiCEH4mQgoGxR3zu7mL8iiFPJ95Nqa5vUKKDgrwNKUCucclJUhkg+9JXIrdvKKU0ucxDusRy0svpn3Jb7dTKKX3F0f60oRQSiuyitKHEEo3ssKXvitI+bAfpHyCeEoUFI5ezJdPrthJ+bYf50sRsuD7FFomCm87Jc9BVP3PgeiW3zHsM3yPWesw/L9S17+UIysqbPkhh9X+eJ9SxkDngW8DUtBj/wc3uXN/HoOQkQAAAABJRU5ErkJggg=="/>
-<mask id="tepelne-motory--proudovy-raketovy-motor-p2-mask-55">
+<mask id="tepelne-motory--proudovy-raketovy-motor-p2-mask-63">
 <use xlink:href="#tepelne-motory--proudovy-raketovy-motor-p2-source-1717"/>
 </mask>
 <image id="tepelne-motory--proudovy-raketovy-motor-p2-source-1991" x="0" y="0" width="48" height="58" xlink:href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAADAAAAA6CAAAAADT8oU9AAAAAmJLR0QA/4ePzL8AAACQSURBVEiJ7dbLEoAgCAVQaPz/X74tMk1Byey1gE2NciInZWKKgXhl6keAkVDHMpj/AtjWiHrAqmBlCTAQDhx8BkJzJp2Rcu83AMr7g1GB6CTIRAPIL5IodqEsGkTEcZ6LUR2AumdcgCpfUO076M9HE/R7zg1bw2hq8xXO9daZCg4cOPgTYP0nkUlp+tcqPA9WJfUSfXM7UfwAAAAASUVORK5CYII="/>
-<mask id="tepelne-motory--proudovy-raketovy-motor-p2-mask-56">
+<mask id="tepelne-motory--proudovy-raketovy-motor-p2-mask-64">
 <use xlink:href="#tepelne-motory--proudovy-raketovy-motor-p2-source-1991"/>
 </mask>
 <image id="tepelne-motory--proudovy-raketovy-motor-p2-source-1999" x="0" y="0" width="76" height="37" xlink:href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAEwAAAAlCAAAAADNB1BlAAAAAmJLR0QA/4ePzL8AAACHSURBVEiJ7ZbBDoAgDEM74///8jyoidvKJCgJh+1C0sJr4YTgGj0XgROM9mKJ2n2325Bzi8OcmKQYHIMpxQpyC8Aeg7Qdllg8xBzotgAAm+npw5PKbMSHhANdljyaMX4S3RoCG58IGy82udmHYrPfrGAFK1jBCrYwLP4+Thmgv6fcWveav8IOywMfTIJP04kAAAAASUVORK5CYII="/>
-<mask id="tepelne-motory--proudovy-raketovy-motor-p2-mask-57">
+<mask id="tepelne-motory--proudovy-raketovy-motor-p2-mask-65">
 <use xlink:href="#tepelne-motory--proudovy-raketovy-motor-p2-source-1999"/>
 </mask>
 <image id="tepelne-motory--proudovy-raketovy-motor-p2-source-2007" x="0" y="0" width="41" height="37" xlink:href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACkAAAAlCAAAAAD6yZ9RAAAAAmJLR0QA/4ePzL8AAACESURBVDiN5ZTBDoAwCEMp///P82QchRow2UlOszwLMwgsxnqOiBkILGehMQKQQNTPUs8aJMgqNEg6XsCYcU7KcPl52Hz3TMWD4i1LszXrs0v2iputI9X/TOaxqANn+uyVR/DMw7IrXo16ZTnoc/a/D3bIYC/tt+R3b+HD/qxZlEemKXUBisEgPOugSGkAAAAASUVORK5CYII="/>
-<mask id="tepelne-motory--proudovy-raketovy-motor-p2-mask-58">
+<mask id="tepelne-motory--proudovy-raketovy-motor-p2-mask-66">
 <use xlink:href="#tepelne-motory--proudovy-raketovy-motor-p2-source-2007"/>
 </mask>
 <image id="tepelne-motory--proudovy-raketovy-motor-p2-source-2015" x="0" y="0" width="29" height="53" xlink:href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAB0AAAA1CAAAAACYB7+IAAAAAmJLR0QA/4ePzL8AAABvSURBVDiN7ZPBDsAgCEPLwv//cnfAZODAuMOmh3EyvNaSKAJXBCC+cWBU31Cuyb3HTnsT60UzOHlzaoUOmD1nzbRCD6aqc0P0dv/qp6uoloSv5m5H6ajEbiupvIymuGe0g/RyeJVfSPYwrqsTWP8E8toTYXFZ7R8AAAAASUVORK5CYII="/>
-<mask id="tepelne-motory--proudovy-raketovy-motor-p2-mask-59">
+<mask id="tepelne-motory--proudovy-raketovy-motor-p2-mask-67">
 <use xlink:href="#tepelne-motory--proudovy-raketovy-motor-p2-source-2015"/>
 </mask>
 <image id="tepelne-motory--proudovy-raketovy-motor-p2-source-2023" x="0" y="0" width="48" height="37" xlink:href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAADAAAAAlCAAAAAAhcjVzAAAAAmJLR0QA/4ePzL8AAAB2SURBVDiN7ZXBDoAgDEM7wv//cj0oKN2cicHEA70Qmr11u4DhEPfDIMbVAgAjxrtUO6YiEL3RkQjg2bSjbESJ6810loZW0xkI3XNQkUZa71Ad6b4/YyCfJwZyeSAPmJDwEDBjhwUsYAE/AvR/aDaCR/9dwvfABmbpElDHOwV7AAAAAElFTkSuQmCC"/>
-<mask id="tepelne-motory--proudovy-raketovy-motor-p2-mask-60">
+<mask id="tepelne-motory--proudovy-raketovy-motor-p2-mask-68">
 <use xlink:href="#tepelne-motory--proudovy-raketovy-motor-p2-source-2023"/>
 </mask>
 <image id="tepelne-motory--proudovy-raketovy-motor-p2-source-2031" x="0" y="0" width="31" height="37" xlink:href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAB8AAAAlCAAAAACfJG0uAAAAAmJLR0QA/4ePzL8AAACiSURBVDiNjVRbDsAgCKNm97+y+5g8pTo/FkhLRWgGsTMtguZYYcCUMj8iWtSFHofR3CTQDBKPlYwW9nRU7UIYtLdUvx8knKpoPSPAgK3FgvckNMJIcXszLrhRcGhdP4f1XvfP/FNwxkB8azeKfaqXgRYOZk9SBvMHIn7w2D9/cQFav1SoP2euJ+N1/ULQNPmvLgu9PyP70bDy4PoqW39AIiIv5HEpNelH4EoAAAAASUVORK5CYII="/>
-<mask id="tepelne-motory--proudovy-raketovy-motor-p2-mask-61">
+<mask id="tepelne-motory--proudovy-raketovy-motor-p2-mask-69">
 <use xlink:href="#tepelne-motory--proudovy-raketovy-motor-p2-source-2031"/>
 </mask>
 <image id="tepelne-motory--proudovy-raketovy-motor-p2-source-2039" x="0" y="0" width="21" height="59" xlink:href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABUAAAA7CAAAAACx2p4MAAAAAmJLR0QA/4ePzL8AAABWSURBVDiNY2SAgP8MDAwMjFAOlPEflQuh4IIwYSYGbIARVSlUMXa1lIuS6jIcfmNAD4fhAeDe+Y8swIIaP1BApbjAiAwmVJdQzbZR0ZEqyogt+VLBXAAbcwtcUnwcwAAAAABJRU5ErkJggg=="/>
-<mask id="tepelne-motory--proudovy-raketovy-motor-p2-mask-62">
+<mask id="tepelne-motory--proudovy-raketovy-motor-p2-mask-70">
 <use xlink:href="#tepelne-motory--proudovy-raketovy-motor-p2-source-2039"/>
 </mask>
 </defs>
@@ -5821,101 +5903,110 @@
 <use xlink:href="#tepelne-motory--proudovy-raketovy-motor-p2-glyph-1-0" x="64.585448" y="124.436626"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#tepelne-motory--proudovy-raketovy-motor-p2-glyph-2-24" x="74.534959" y="124.436626"/>
-<use xlink:href="#tepelne-motory--proudovy-raketovy-motor-p2-glyph-2-7" x="80.061517" y="124.436626"/>
-<use xlink:href="#tepelne-motory--proudovy-raketovy-motor-p2-glyph-2-18" x="85.035779" y="124.436626"/>
-<use xlink:href="#tepelne-motory--proudovy-raketovy-motor-p2-glyph-2-40" x="90.562337" y="124.436626"/>
-<use xlink:href="#tepelne-motory--proudovy-raketovy-motor-p2-glyph-2-33" x="96.088896" y="124.436626"/>
-<use xlink:href="#tepelne-motory--proudovy-raketovy-motor-p2-glyph-2-19" x="101.063157" y="124.436626"/>
-<use xlink:href="#tepelne-motory--proudovy-raketovy-motor-p2-glyph-2-18" x="105.485123" y="124.436626"/>
-<use xlink:href="#tepelne-motory--proudovy-raketovy-motor-p2-glyph-2-12" x="111.011681" y="124.436626"/>
+<use xlink:href="#tepelne-motory--proudovy-raketovy-motor-p2-glyph-2-40" x="74.534959" y="124.436626"/>
+<use xlink:href="#tepelne-motory--proudovy-raketovy-motor-p2-glyph-2-13" x="81.305083" y="124.436626"/>
+<use xlink:href="#tepelne-motory--proudovy-raketovy-motor-p2-glyph-2-7" x="85.201109" y="124.436626"/>
+<use xlink:href="#tepelne-motory--proudovy-raketovy-motor-p2-glyph-2-10" x="90.17537" y="124.436626"/>
+<use xlink:href="#tepelne-motory--proudovy-raketovy-motor-p2-glyph-2-41" x="95.701929" y="124.436626"/>
+<use xlink:href="#tepelne-motory--proudovy-raketovy-motor-p2-glyph-2-7" x="101.228487" y="124.436626"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#tepelne-motory--proudovy-raketovy-motor-p2-glyph-2-9" x="117.089075" y="124.436626"/>
-<use xlink:href="#tepelne-motory--proudovy-raketovy-motor-p2-glyph-2-1" x="122.615633" y="124.436626"/>
-<use xlink:href="#tepelne-motory--proudovy-raketovy-motor-p2-glyph-2-20" x="127.589895" y="124.436626"/>
-<use xlink:href="#tepelne-motory--proudovy-raketovy-motor-p2-glyph-2-7" x="130.353773" y="124.436626"/>
-<use xlink:href="#tepelne-motory--proudovy-raketovy-motor-p2-glyph-2-18" x="135.328035" y="124.436626"/>
+<use xlink:href="#tepelne-motory--proudovy-raketovy-motor-p2-glyph-2-14" x="105.924135" y="124.436626"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#tepelne-motory--proudovy-raketovy-motor-p2-glyph-2-5" x="140.575979" y="124.436626"/>
+<use xlink:href="#tepelne-motory--proudovy-raketovy-motor-p2-glyph-2-16" x="110.905282" y="124.436626"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#tepelne-motory--proudovy-raketovy-motor-p2-glyph-2-32" x="144.999899" y="124.436626"/>
+<use xlink:href="#tepelne-motory--proudovy-raketovy-motor-p2-glyph-2-17" x="118.640763" y="124.436626"/>
+<use xlink:href="#tepelne-motory--proudovy-raketovy-motor-p2-glyph-2-7" x="126.9312" y="124.436626"/>
+<use xlink:href="#tepelne-motory--proudovy-raketovy-motor-p2-glyph-2-4" x="131.905462" y="124.436626"/>
+<use xlink:href="#tepelne-motory--proudovy-raketovy-motor-p2-glyph-2-7" x="135.773933" y="124.436626"/>
+<use xlink:href="#tepelne-motory--proudovy-raketovy-motor-p2-glyph-2-13" x="140.748194" y="124.436626"/>
+<use xlink:href="#tepelne-motory--proudovy-raketovy-motor-p2-glyph-2-5" x="144.64422" y="124.436626"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#tepelne-motory--proudovy-raketovy-motor-p2-glyph-2-14" x="151.077293" y="124.436626"/>
-<use xlink:href="#tepelne-motory--proudovy-raketovy-motor-p2-glyph-2-39" x="156.327104" y="124.436626"/>
-<use xlink:href="#tepelne-motory--proudovy-raketovy-motor-p2-glyph-2-40" x="160.749069" y="124.436626"/>
-<use xlink:href="#tepelne-motory--proudovy-raketovy-motor-p2-glyph-2-10" x="166.275627" y="124.436626"/>
-<use xlink:href="#tepelne-motory--proudovy-raketovy-motor-p2-glyph-2-29" x="171.802185" y="124.436626"/>
+<use xlink:href="#tepelne-motory--proudovy-raketovy-motor-p2-glyph-2-6" x="153.207547" y="124.436626"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#tepelne-motory--proudovy-raketovy-motor-p2-glyph-2-41" x="175.945537" y="124.436626"/>
+<use xlink:href="#tepelne-motory--proudovy-raketovy-motor-p2-glyph-2-7" x="159.012719" y="124.436626"/>
+<use xlink:href="#tepelne-motory--proudovy-raketovy-motor-p2-glyph-2-42" x="163.986981" y="124.436626"/>
+<use xlink:href="#tepelne-motory--proudovy-raketovy-motor-p2-glyph-2-33" x="169.513539" y="124.436626"/>
+<use xlink:href="#tepelne-motory--proudovy-raketovy-motor-p2-glyph-2-18" x="174.487801" y="124.436626"/>
+<use xlink:href="#tepelne-motory--proudovy-raketovy-motor-p2-glyph-2-28" x="180.014359" y="124.436626"/>
+<use xlink:href="#tepelne-motory--proudovy-raketovy-motor-p2-glyph-2-11" x="184.436324" y="124.436626"/>
+<use xlink:href="#tepelne-motory--proudovy-raketovy-motor-p2-glyph-2-12" x="187.475752" y="124.436626"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#tepelne-motory--proudovy-raketovy-motor-p2-glyph-2-7" x="181.482046" y="124.436626"/>
+<use xlink:href="#tepelne-motory--proudovy-raketovy-motor-p2-glyph-2-21" x="193.553146" y="124.436626"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#tepelne-motory--proudovy-raketovy-motor-p2-glyph-2-20" x="186.446357" y="124.436626"/>
-<use xlink:href="#tepelne-motory--proudovy-raketovy-motor-p2-glyph-2-7" x="189.210235" y="124.436626"/>
+<use xlink:href="#tepelne-motory--proudovy-raketovy-motor-p2-glyph-2-43" x="199.63054" y="124.436626"/>
+<use xlink:href="#tepelne-motory--proudovy-raketovy-motor-p2-glyph-2-42" x="206.815185" y="124.436626"/>
+<use xlink:href="#tepelne-motory--proudovy-raketovy-motor-p2-glyph-2-13" x="212.341743" y="124.436626"/>
+<use xlink:href="#tepelne-motory--proudovy-raketovy-motor-p2-glyph-2-10" x="216.237769" y="124.436626"/>
+<use xlink:href="#tepelne-motory--proudovy-raketovy-motor-p2-glyph-2-15" x="221.764327" y="124.436626"/>
+<use xlink:href="#tepelne-motory--proudovy-raketovy-motor-p2-glyph-2-4" x="225.687908" y="124.436626"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#tepelne-motory--proudovy-raketovy-motor-p2-glyph-2-40" x="194.463111" y="124.436626"/>
-<use xlink:href="#tepelne-motory--proudovy-raketovy-motor-p2-glyph-2-21" x="199.989669" y="124.436626"/>
+<use xlink:href="#tepelne-motory--proudovy-raketovy-motor-p2-glyph-2-24" x="232.879845" y="124.436626"/>
+<use xlink:href="#tepelne-motory--proudovy-raketovy-motor-p2-glyph-2-24" x="238.406404" y="124.436626"/>
+<use xlink:href="#tepelne-motory--proudovy-raketovy-motor-p2-glyph-2-44" x="243.932962" y="124.436626"/>
+<use xlink:href="#tepelne-motory--proudovy-raketovy-motor-p2-glyph-2-32" x="251.117607" y="124.436626"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#tepelne-motory--proudovy-raketovy-motor-p2-glyph-2-17" x="206.067063" y="124.436626"/>
-<use xlink:href="#tepelne-motory--proudovy-raketovy-motor-p2-glyph-2-1" x="214.357499" y="124.436626"/>
+<use xlink:href="#tepelne-motory--proudovy-raketovy-motor-p2-glyph-2-6" x="257.195001" y="124.436626"/>
+<use xlink:href="#tepelne-motory--proudovy-raketovy-motor-p2-glyph-2-13" x="262.721559" y="124.436626"/>
+<use xlink:href="#tepelne-motory--proudovy-raketovy-motor-p2-glyph-2-14" x="266.617585" y="124.436626"/>
+<use xlink:href="#tepelne-motory--proudovy-raketovy-motor-p2-glyph-2-18" x="271.867396" y="124.436626"/>
+<use xlink:href="#tepelne-motory--proudovy-raketovy-motor-p2-glyph-2-12" x="277.393954" y="124.436626"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#tepelne-motory--proudovy-raketovy-motor-p2-glyph-2-11" x="219.888989" y="124.436626"/>
-<use xlink:href="#tepelne-motory--proudovy-raketovy-motor-p2-glyph-2-12" x="222.928416" y="124.436626"/>
+<use xlink:href="#tepelne-motory--proudovy-raketovy-motor-p2-glyph-2-1" x="283.471348" y="124.436626"/>
+<use xlink:href="#tepelne-motory--proudovy-raketovy-motor-p2-glyph-2-10" x="288.44561" y="124.436626"/>
+<use xlink:href="#tepelne-motory--proudovy-raketovy-motor-p2-glyph-2-4" x="293.972168" y="124.436626"/>
+<use xlink:href="#tepelne-motory--proudovy-raketovy-motor-p2-glyph-2-7" x="297.840639" y="124.436626"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#tepelne-motory--proudovy-raketovy-motor-p2-glyph-2-18" x="229.00581" y="124.436626"/>
-<use xlink:href="#tepelne-motory--proudovy-raketovy-motor-p2-glyph-2-1" x="234.532368" y="124.436626"/>
+<use xlink:href="#tepelne-motory--proudovy-raketovy-motor-p2-glyph-2-13" x="306.128417" y="124.436626"/>
+<use xlink:href="#tepelne-motory--proudovy-raketovy-motor-p2-glyph-2-5" x="310.024443" y="124.436626"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#tepelne-motory--proudovy-raketovy-motor-p2-glyph-2-6" x="242.820146" y="124.436626"/>
+<use xlink:href="#tepelne-motory--proudovy-raketovy-motor-p2-glyph-2-29" x="315.284204" y="124.436626"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#tepelne-motory--proudovy-raketovy-motor-p2-glyph-2-7" x="248.625318" y="124.436626"/>
-<use xlink:href="#tepelne-motory--proudovy-raketovy-motor-p2-glyph-2-41" x="253.59958" y="124.436626"/>
-<use xlink:href="#tepelne-motory--proudovy-raketovy-motor-p2-glyph-2-7" x="259.126138" y="124.436626"/>
-<use xlink:href="#tepelne-motory--proudovy-raketovy-motor-p2-glyph-2-18" x="264.1004" y="124.436626"/>
+<use xlink:href="#tepelne-motory--proudovy-raketovy-motor-p2-glyph-2-42" x="319.427556" y="124.436626"/>
+<use xlink:href="#tepelne-motory--proudovy-raketovy-motor-p2-glyph-2-20" x="324.954114" y="124.436626"/>
+<use xlink:href="#tepelne-motory--proudovy-raketovy-motor-p2-glyph-2-3" x="327.717992" y="124.436626"/>
+<use xlink:href="#tepelne-motory--proudovy-raketovy-motor-p2-glyph-2-11" x="332.139957" y="124.436626"/>
+<use xlink:href="#tepelne-motory--proudovy-raketovy-motor-p2-glyph-2-45" x="335.179385" y="124.436626"/>
+<use xlink:href="#tepelne-motory--proudovy-raketovy-motor-p2-glyph-2-12" x="339.102965" y="124.436626"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#tepelne-motory--proudovy-raketovy-motor-p2-glyph-2-4" x="272.940474" y="124.436626"/>
-<use xlink:href="#tepelne-motory--proudovy-raketovy-motor-p2-glyph-2-1" x="276.808945" y="124.436626"/>
-<use xlink:href="#tepelne-motory--proudovy-raketovy-motor-p2-glyph-2-2" x="281.783206" y="124.436626"/>
+<use xlink:href="#tepelne-motory--proudovy-raketovy-motor-p2-glyph-2-18" x="345.180359" y="124.436626"/>
+<use xlink:href="#tepelne-motory--proudovy-raketovy-motor-p2-glyph-2-3" x="350.706917" y="124.436626"/>
+<use xlink:href="#tepelne-motory--proudovy-raketovy-motor-p2-glyph-2-19" x="355.128883" y="124.436626"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#tepelne-motory--proudovy-raketovy-motor-p2-glyph-2-16" x="286.764354" y="124.436626"/>
+<use xlink:href="#tepelne-motory--proudovy-raketovy-motor-p2-glyph-2-39" x="362.864364" y="124.436626"/>
+<use xlink:href="#tepelne-motory--proudovy-raketovy-motor-p2-glyph-2-14" x="367.286329" y="124.436626"/>
+<use xlink:href="#tepelne-motory--proudovy-raketovy-motor-p2-glyph-2-10" x="372.53614" y="124.436626"/>
+<use xlink:href="#tepelne-motory--proudovy-raketovy-motor-p2-glyph-2-2" x="378.062699" y="124.436626"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#tepelne-motory--proudovy-raketovy-motor-p2-glyph-2-6" x="294.499835" y="124.436626"/>
-<use xlink:href="#tepelne-motory--proudovy-raketovy-motor-p2-glyph-2-13" x="300.026393" y="124.436626"/>
-<use xlink:href="#tepelne-motory--proudovy-raketovy-motor-p2-glyph-2-7" x="303.922419" y="124.436626"/>
-<use xlink:href="#tepelne-motory--proudovy-raketovy-motor-p2-glyph-2-10" x="308.896681" y="124.436626"/>
-<use xlink:href="#tepelne-motory--proudovy-raketovy-motor-p2-glyph-2-40" x="314.423239" y="124.436626"/>
-<use xlink:href="#tepelne-motory--proudovy-raketovy-motor-p2-glyph-2-7" x="319.949797" y="124.436626"/>
+<use xlink:href="#tepelne-motory--proudovy-raketovy-motor-p2-glyph-2-26" x="386.626025" y="124.436626"/>
+<use xlink:href="#tepelne-motory--proudovy-raketovy-motor-p2-glyph-2-46" x="390.494496" y="124.436626"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#tepelne-motory--proudovy-raketovy-motor-p2-glyph-2-14" x="324.645445" y="124.436626"/>
+<use xlink:href="#tepelne-motory--proudovy-raketovy-motor-p2-glyph-2-47" x="397.130491" y="124.436626"/>
+<use xlink:href="#tepelne-motory--proudovy-raketovy-motor-p2-glyph-2-47" x="402.104753" y="124.436626"/>
+<use xlink:href="#tepelne-motory--proudovy-raketovy-motor-p2-glyph-2-48" x="407.079015" y="124.436626"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#tepelne-motory--proudovy-raketovy-motor-p2-glyph-2-16" x="329.616642" y="124.436626"/>
-</g>
-<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#tepelne-motory--proudovy-raketovy-motor-p2-glyph-2-17" x="337.362074" y="124.436626"/>
-<use xlink:href="#tepelne-motory--proudovy-raketovy-motor-p2-glyph-2-7" x="345.65251" y="124.436626"/>
-<use xlink:href="#tepelne-motory--proudovy-raketovy-motor-p2-glyph-2-4" x="350.626772" y="124.436626"/>
-<use xlink:href="#tepelne-motory--proudovy-raketovy-motor-p2-glyph-2-7" x="354.495243" y="124.436626"/>
-<use xlink:href="#tepelne-motory--proudovy-raketovy-motor-p2-glyph-2-13" x="359.469505" y="124.436626"/>
-<use xlink:href="#tepelne-motory--proudovy-raketovy-motor-p2-glyph-2-5" x="363.365531" y="124.436626"/>
-</g>
-<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#tepelne-motory--proudovy-raketovy-motor-p2-glyph-2-23" x="367.7795" y="124.436626"/>
+<use xlink:href="#tepelne-motory--proudovy-raketovy-motor-p2-glyph-2-2" x="415.366792" y="124.436626"/>
+<use xlink:href="#tepelne-motory--proudovy-raketovy-motor-p2-glyph-2-17" x="420.616603" y="124.436626"/>
+<use xlink:href="#tepelne-motory--proudovy-raketovy-motor-p2-glyph-2-49" x="428.90704" y="124.436626"/>
+<use xlink:href="#tepelne-motory--proudovy-raketovy-motor-p2-glyph-2-42" x="433.881302" y="124.436626"/>
+<use xlink:href="#tepelne-motory--proudovy-raketovy-motor-p2-glyph-2-30" x="439.40786" y="124.436626"/>
+<use xlink:href="#tepelne-motory--proudovy-raketovy-motor-p2-glyph-2-23" x="443.276331" y="124.436626"/>
 </g>
 </svg>
