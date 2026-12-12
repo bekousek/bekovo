@@ -1,0 +1,19 @@
+{
+  "id": "plyny-vejce-v-lahvi",
+  "subtopicId": "atmosfera",
+  "topicId": "plyny-7",
+  "title": "Vejce vtažené do láhve",
+  "type": "qualitative",
+  "description": "Demonstrační pokus (provádí učitel kvůli otevřenému ohni, žáci jen sledují a pak pokus vysvětlují). Do láhve od mléka s hrdlem o něco menším než oloupané vařené vejce se vhodí hořící proužek papíru a hrdlo se hned uzavře vejcem špičkou dolů. Po dohoření plamínku je vejce vtaženo do láhve – vzduch uvnitř se ohřátím rozepnul a částečně unikl kolem vejce, po vychladnutí v láhvi klesl tlak a venkovní atmosférický tlak vejce vtáhl dovnitř.",
+  "materials": [
+    "láhev od mléka (hrdlo o něco menší než vejce)",
+    "vařené a oloupané vejce",
+    "proužek papíru",
+    "zápalky"
+  ],
+  "procedure": "Do láhve se vhodí zapálený proužek papíru, okamžitě se na hrdlo položí vejce špičkou dolů a čeká se, až plamínek v láhvi dohoří. Horký vzduch při hoření částečně unikne kolem vejce, po dohoření vzduch v láhvi vychladne, tlak uvnitř klesne a vejce je vtaženo dovnitř.",
+  "source": {
+    "label": "VNUF 1996",
+    "url": "http://vnuf.cz/sbornik/prispevky/01-05-Brockmeyerova-Fenclova.html"
+  }
+}

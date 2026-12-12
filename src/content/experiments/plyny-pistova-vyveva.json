@@ -1,0 +1,18 @@
+{
+  "id": "plyny-pistova-vyveva",
+  "subtopicId": "atmosfera",
+  "topicId": "plyny-7",
+  "title": "Jednoduchá a levná pístová vývěva",
+  "type": "qualitative",
+  "description": "Demonstrační pokus, který si po ukázce mohou vyzkoušet i žáci (dózu si podávají a sami vyvěvují). Místo drahé katalogové vývěvy se použije běžná plastová dóza na potraviny s pístovým víkem. Opakovaným tahem za píst se v dóze snižuje tlak vzduchu, což se projeví nafouknutím balonku vloženého uvnitř a tím, že víko po několika tazích nelze rukou sejmout – malá obdoba Magdeburských polokoulí, kdy sejmutí víka brání vnější atmosférický tlak.",
+  "materials": [
+    "plastová vzduchová dóza na potraviny s pístovým víkem a držadlem",
+    "malý nafouknutý balonek",
+    "barometr (nepovinně)"
+  ],
+  "procedure": "Do dózy se vloží nafouknutý malý balonek, víko se uzavře a několikrát se zatáhne za píst. Žáci sledují, jak se balonek v podtlaku zvětšuje a jak postupně přibývá síla potřebná k sejmutí víka.",
+  "source": {
+    "label": "VNUF 2010",
+    "url": "http://vnuf.cz/sbornik/prispevky/15-27-Ryska.html"
+  }
+}

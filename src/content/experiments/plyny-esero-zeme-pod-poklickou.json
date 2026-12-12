@@ -1,0 +1,19 @@
+{
+  "id": "plyny-esero-zeme-pod-poklickou",
+  "subtopicId": "atmosfera",
+  "topicId": "plyny-7",
+  "title": "Země pod pokličkou – model skleníkového jevu",
+  "type": "qualitative",
+  "description": "Žákovský pokus, ve kterém žáci sestaví jednoduchý model simulující skleníkový jev a měří teplotu vzduchu uvnitř a vně modelu. Na pokus navazuje diskuse o tom, jak skleníkové plyny v atmosféře ovlivňují ohřívání vzduchu a jak lidská činnost zvyšuje jejich množství.",
+  "materials": [
+    "dvě průhledné nádoby nebo sklenice",
+    "teploměr",
+    "fólie nebo víčko simulující atmosféru",
+    "zdroj světla (lampa nebo slunce)"
+  ],
+  "procedure": "Žáci porovnávají teplotu vzduchu v otevřené nádobě a v nádobě zakryté fólií (simulující atmosféru) při stejném osvětlení. Po uplynutí daného času odečtou a porovnají teploty a diskutují, proč je v zakryté nádobě tepleji.",
+  "source": {
+    "label": "ESERO ČR",
+    "url": "https://www.eserocz.cz/materialy-pro-vyuku/zem%C4%9B-pod-pokli%C4%8Dkou"
+  }
+}
