@@ -1,5 +1,5 @@
 {
-  "lastPicked": "2026-12-04",
+  "lastPicked": "2026-11-28",
   "history": [
     {
       "date": "2026-05-08",
@@ -710,6 +710,12 @@
       "subtopic": "elektrostatika--ionty",
       "result": "pr-pending",
       "items": 5
+    },
+    {
+      "date": "2026-11-28",
+      "subtopic": "vlastnosti-latek--pevne-latky",
+      "result": "pr-pending",
+      "items": 7
     }
   ],
   "skipUntil": {},
