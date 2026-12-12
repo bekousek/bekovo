@@ -265,7 +265,10 @@ for (const m of MANIFESTS) {
   for (let attempt = 1; attempt <= 2; attempt++) {
     try {
       console.log(`Build attempt ${attempt}...`);
-      run('npm run build', { timeout: 180000 });
+      // Default V8 old-space (~4GB) is too small for this site's static build
+      // (1875+ pages) and OOMs even with zero new content (confirmed on clean
+      // main) — bump the heap for this child process only, nothing persisted.
+      run('npm run build', { timeout: 180000, env: { ...process.env, NODE_OPTIONS: '--max-old-space-size=8192' } });
       buildOk = true;
       console.log('Build OK');
       break;
