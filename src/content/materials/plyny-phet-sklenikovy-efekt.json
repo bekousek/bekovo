@@ -1,0 +1,9 @@
+{
+  "id": "plyny-phet-sklenikovy-efekt",
+  "subtopicId": "atmosfera",
+  "topicId": "plyny-7",
+  "title": "Skleníkový efekt – PhET simulace",
+  "type": "applet",
+  "description": "Simulace vzduchového obalu Země, ve které žák sleduje, jak sluneční záření prochází atmosférou a jak plyny v atmosféře (např. CO2) zadržují teplo. Posuvníkem lze měnit koncentraci skleníkových plynů a sledovat dopad na teplotu Země.",
+  "url": "https://phet.colorado.edu/cs/simulations/greenhouse-effect"
+}
