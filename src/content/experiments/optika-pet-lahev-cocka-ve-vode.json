@@ -1,0 +1,18 @@
+{
+  "id": "optika-pet-lahev-cocka-ve-vode",
+  "subtopicId": "cocky-zakon-lomu",
+  "topicId": "optika",
+  "title": "PET láhev jako čočka – spojka i rozptylka podle prostředí",
+  "type": "qualitative",
+  "description": "Demonstrační pokus s kulatou PET lahví od limonády naplněnou vodou: na vzduchu funguje jako spojka (lze jí i zapálit sirku na přímém slunci – dělá jen učitel, nikdy ne žáci přímo na slunci). Druhý krok je překvapivější: prázdnou kulatou PET láhev ponoříme do akvária s vodou – protože vzduch uvnitř má nižší index lomu než okolní voda, láhev se nyní chová jako rozptylka (opačně než na vzduchu!). Při ponoření jen do poloviny láhev láme světlo jen tou částí, která je nad hladinou.",
+  "materials": [
+    "kulatá PET láhev od limonády (0,33 l)",
+    "voda",
+    "akvárium nebo větší nádoba s vodou"
+  ],
+  "procedure": "1) Naplněnou vodou láhev na vzduchu použijeme k promítnutí obrazu vzdáleného okna – spojka. 2) Prázdnou láhev ponoříme celou do akvária s vodou a sledujeme, že nyní rozptyluje paprsky jako rozptylka – princip zakreslíme na tabuli. 3) Ponoříme láhev jen po polovinu a pozorujeme, že se chová jako spojka pouze v části nad hladinou.",
+  "source": {
+    "label": "Fyzikální šuplík (Václav Piskač)",
+    "url": "https://fyzikalnisuplik.websnadno.cz/2016/pet_koule.pdf"
+  }
+}

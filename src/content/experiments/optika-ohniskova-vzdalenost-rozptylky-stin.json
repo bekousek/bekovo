@@ -1,0 +1,19 @@
+{
+  "id": "optika-ohniskova-vzdalenost-rozptylky-stin",
+  "subtopicId": "cocky-zakon-lomu",
+  "topicId": "optika",
+  "title": "Měření ohniskové vzdálenosti rozptylky stínovou metodou",
+  "type": "measurement",
+  "description": "Žákovský pokus: rovnoběžný svazek světla (sluneční paprsky nebo vzdálený bodový zdroj) prochází rozptylkou na stínítko. Za čočkou vznikne na stínítku stín čočky obklopený světlejším kruhem. Z poměru průměru tohoto kruhu, průměru čočky a vzdálenosti stínítka od čočky žáci jednoduchým poměrem (podobnost trojúhelníků) odvodí ohniskovou vzdálenost rozptylky – bez nutnosti znát vzorec pro tenkou čočku.",
+  "materials": [
+    "rozptylná čočka",
+    "bílé stínítko/papír",
+    "sluneční světlo nebo vzdálený bodový zdroj",
+    "pravítko/metr"
+  ],
+  "procedure": "Čočku postavíme kolmo ke slunečním paprskům, za ní v různých vzdálenostech držíme stínítko a měříme průměr světlého kruhu kolem stínu čočky. Vzdálenost, při které je průměr kruhu dvojnásobkem průměru čočky, odpovídá ohniskové vzdálenosti rozptylky.",
+  "source": {
+    "label": "VNUF 2010",
+    "url": "http://vnuf.cz/sbornik/prispevky/15-05-Dvorak.html"
+  }
+}
