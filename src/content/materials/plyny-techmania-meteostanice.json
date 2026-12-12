@@ -1,0 +1,9 @@
+{
+  "id": "plyny-techmania-meteostanice",
+  "subtopicId": "atmosfera",
+  "topicId": "plyny-7",
+  "title": "Počasí u nás – živá meteostanice (Techmania)",
+  "type": "applet",
+  "description": "Interaktivní stránka Techmania Science Center zobrazující v reálném čase data z meteostanice v Plzni – aktuální teplotu, atmosférický tlak a jeho tendenci, vlhkost vzduchu, srážky i rychlost a směr větru. Data se aktualizují každou minutu, takže žáci mohou propojit teoretické učivo o tlaku vzduchu s reálným měřením.",
+  "url": "https://techmania.cz/prakticke-informace/meteostanice/"
+}

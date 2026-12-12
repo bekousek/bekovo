@@ -1,0 +1,9 @@
+{
+  "id": "plyny-phet-pod-tlakem",
+  "subtopicId": "atmosfera",
+  "topicId": "plyny-7",
+  "title": "Pod tlakem – PhET simulace",
+  "type": "applet",
+  "description": "Interaktivní simulace, kde žák staví nádrž s vodou a zkoumá, jak se tlak v kapalině skládá z atmosférického tlaku nad hladinou a tlaku samotné kapaliny v hloubce. Lze zapnout nebo vypnout atmosféru i měnit gravitaci (jiné planety) a sledovat, jak se tlak v kPa, atm nebo psi mění.",
+  "url": "https://phet.colorado.edu/cs/simulations/under-pressure"
+}
