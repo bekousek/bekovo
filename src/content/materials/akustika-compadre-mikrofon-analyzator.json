@@ -1,0 +1,9 @@
+{
+  "id": "akustika-compadre-mikrofon-analyzator",
+  "subtopicId": "zdroje-zvuku",
+  "topicId": "akustika",
+  "title": "Microphone Sound Analyzer — analýza zvuku z mikrofonu (ComPADRE)",
+  "type": "applet",
+  "description": "Webová aplikace běžící přímo v prohlížeči (bez instalace, funguje i na mobilu) zachytává zvuk z mikrofonu a v reálném čase zobrazuje jeho amplitudu a frekvenční spektrum. Žáci mohou nahrávat vlastní zdroje zvuku — hlas, hudební nástroj, ladičku — a sledovat, jak se liší jejich frekvenční obsah. Rozhraní je anglické, ale ovládání je jednoduché (graf + tlačítko nahrávání), takže jazyková bariéra učivu nevadí.",
+  "url": "https://www.compadre.org/osp/pwa/soundanalyzer/"
+}
