@@ -135,7 +135,11 @@
     "2026-11-30-astronomie--vznik-a-zanik-hvezd",
     "2026-12-04-elektrostatika--ionty",
     "2026-12-11-optika--cocky-zakon-lomu",
-    "2026-12-12-plyny-7--atmosfera"
+    "2026-12-12-plyny-7--atmosfera",
+    "2026-12-15-skupenstvi-latek--zmeny-skupenstvi-latek",
+    "2026-12-16-tepelne-motory--spalovaci-motory",
+    "2026-12-17-vlastnosti-latek--kapaliny",
+    "2026-12-18-akustika--zdroje-zvuku"
   ],
   "history": [
     {
@@ -1410,6 +1414,42 @@
       "prUrl": "https://github.com/bekousek/bekovo/pull/246",
       "merged": true,
       "processedAt": "2026-12-12T16:01:03.909Z",
+      "driveFileId": ""
+    },
+    {
+      "manifestId": "2026-12-15-skupenstvi-latek--zmeny-skupenstvi-latek",
+      "subtopic": "skupenstvi-latek--zmeny-skupenstvi-latek",
+      "branch": "routine/nightly-2026-12-15-skupenstvi-latek--zmeny-skupenstvi-latek",
+      "prUrl": "https://github.com/bekousek/bekovo/pull/248",
+      "merged": true,
+      "processedAt": "2026-12-18T13:15:29.208Z",
+      "driveFileId": ""
+    },
+    {
+      "manifestId": "2026-12-16-tepelne-motory--spalovaci-motory",
+      "subtopic": "tepelne-motory--spalovaci-motory",
+      "branch": "routine/nightly-2026-12-16-tepelne-motory--spalovaci-motory",
+      "prUrl": "https://github.com/bekousek/bekovo/pull/249",
+      "merged": true,
+      "processedAt": "2026-12-18T13:15:53.584Z",
+      "driveFileId": ""
+    },
+    {
+      "manifestId": "2026-12-17-vlastnosti-latek--kapaliny",
+      "subtopic": "vlastnosti-latek--kapaliny",
+      "branch": "routine/nightly-2026-12-17-vlastnosti-latek--kapaliny",
+      "prUrl": "https://github.com/bekousek/bekovo/pull/250",
+      "merged": true,
+      "processedAt": "2026-12-18T13:16:17.856Z",
+      "driveFileId": ""
+    },
+    {
+      "manifestId": "2026-12-18-akustika--zdroje-zvuku",
+      "subtopic": "akustika--zdroje-zvuku",
+      "branch": "routine/nightly-2026-12-18-akustika--zdroje-zvuku",
+      "prUrl": "https://github.com/bekousek/bekovo/pull/251",
+      "merged": true,
+      "processedAt": "2026-12-18T13:16:41.390Z",
       "driveFileId": ""
     }
   ]
