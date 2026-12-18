@@ -1,0 +1,18 @@
+{
+  "id": "vlastnosti-plovani-uzka-nadoba",
+  "subtopicId": "kapaliny",
+  "topicId": "vlastnosti-latek",
+  "title": "Plování tělesa v úzké nádobě s malým množstvím kapaliny",
+  "type": "qualitative",
+  "description": "Demonstrační pokus. Do úzké válcové nádoby s vodou učitel zasune válec o něco méně hustý než voda a jen nepatrně užší než nádoba. Hladina rychle stoupne a válec začne plavat, i když se zdá, že vytlačil jen velmi málo vody. Pokus vede k diskusi o tom, jak vztlaková síla souvisí s objemem ponořené (nikoli celkové) části plovoucího tělesa — ukazuje, že i v malém množství kapaliny těleso „normálně“ plave.",
+  "materials": [
+    "úzká válcová nádoba (např. zkumavka nebo válec)",
+    "plastový nebo dřevěný válec o něco méně hustý než voda, těsně padnoucí do nádoby",
+    "voda"
+  ],
+  "procedure": "1) Nádobu naplň vodou. 2) Pomalu zasunuj válec dovnitř a sleduj stoupání hladiny. 3) Pusť válec — zůstane plavat částečně ponořený. 4) Diskutuj, proč vztlaková síla nezávisí na tom, kolik vody je v nádobě celkem, ale na objemu ponořené části tělesa.",
+  "source": {
+    "label": "VNUF",
+    "url": "https://vnuf.cz/sbornik/prispevky/09-21-Patc.html"
+  }
+}
