@@ -1,0 +1,18 @@
+{
+  "id": "akustika-doppleruv-jev-mobil-na-provazku",
+  "subtopicId": "zdroje-zvuku",
+  "topicId": "akustika",
+  "title": "Dopplerův jev — mobil na provázku",
+  "type": "qualitative",
+  "description": "Demonstrační pokus (předvádí učitel kvůli bezpečnosti okolí). V mobilním telefonu spustíme nahraný nebo generovaný tón o frekvenci přibližně 500–1000 Hz, telefon pevně přivážeme na konec provázku dlouhého 2–3 m a na volném prostranství (venku nebo ve třídě s odklizenými lavicemi) jím roztočíme nad hlavou. Žáci stojící v bezpečné vzdálenosti kolem slyší, že se výška tónu pravidelně mění, přestože se frekvence zdroje vůbec nemění — telefon se totiž střídavě přibližuje a vzdaluje od každého posluchače, což je právě Dopplerův jev.",
+  "materials": [
+    "mobilní telefon s nahraným nebo generovaným tónem 500–1000 Hz",
+    "pevný provázek dlouhý 2–3 m",
+    "volné prostranství (třída s odklizenými lavicemi nebo venkovní prostor)"
+  ],
+  "procedure": "Do telefonu nahrajeme nebo z aplikace spustíme čistý tón 500–1000 Hz, telefon pevně přivážeme k provázku a roztočíme nad hlavou v bezpečné vzdálenosti od ostatních. Žáci okolo poslouchají a popisují kolísání výšky tónu; společně rozebereme, že příčinou není zrychlování telefonu, ale změna frekvence vnímané vlny při přibližování a vzdalování zdroje (Dopplerův jev).",
+  "source": {
+    "label": "VNUF",
+    "url": "https://vnuf.cz/sbornik/prispevky/17-17-Jerje.html"
+  }
+}

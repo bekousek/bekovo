@@ -1,0 +1,18 @@
+{
+  "id": "akustika-zvonek-pod-vyvevou",
+  "subtopicId": "zdroje-zvuku",
+  "topicId": "akustika",
+  "title": "Zvonek pod vývěvou — zvuk se nešíří ve vakuu",
+  "type": "qualitative",
+  "description": "Demonstrační pokus (provádí učitel se školní vývěvou). Pod skleněný recipient umístíme zapojený elektrický zvonek, který nepřetržitě zvoní. Recipient napojíme na vývěvu a postupně z něj odčerpáváme vzduch — tlak klesá z atmosférického (≈100 kPa) až na ≈8 kPa. Kladívko zvonku kmitá pořád stejně rychle, ale zvuk je čím dál tišší, protože řídnoucí vzduch stále hůře přenáší kmity. Po vpuštění vzduchu zpět hlasitost opět stoupá. Pokus přímo ukazuje, že zvuk je mechanické vlnění vázané na látkové prostředí a ve vakuu se nešíří.",
+  "materials": [
+    "elektrický zvonek se zdrojem a vodiči",
+    "skleněný recipient (zvon)",
+    "vývěva (vakuová pumpa) s manometrem"
+  ],
+  "procedure": "Zvonek zapojíme a necháme znít při běžném atmosférickém tlaku pod recipientem. Zapneme vývěvu a sledujeme na manometru klesající tlak — současně posloucháme, jak zvuk zvonku slábne, zatímco kladívko viditelně bije stejně rychle dál. Po vypnutí vývěvy necháme vzduch pomalu zpět pod recipient a sledujeme, jak hlasitost znovu narůstá.",
+  "source": {
+    "label": "fyzweb.cz",
+    "url": "http://fyzweb.cz/materialy/videopokusy/POKUSY/VYVEVASEZVONKEM/POPIS.HTM"
+  }
+}
