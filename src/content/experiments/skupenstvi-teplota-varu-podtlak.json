@@ -1,0 +1,19 @@
+{
+  "id": "skupenstvi-teplota-varu-podtlak",
+  "subtopicId": "zmeny-skupenstvi-latek",
+  "topicId": "skupenstvi-latek",
+  "title": "Závislost teploty varu vody na tlaku",
+  "type": "qualitative",
+  "description": "Demonstrační pokus – učitel nalije horkou převařenou vodu do průhledné vakuové nádoby a odčerpává z ní vzduch. Žáci pozorují, že voda se rozvaří znovu, přestože už nemá 100 °C – snížením tlaku nad hladinou klesá i teplota varu. Jednodušší alternativou je injekční stříkačka naplněná vodou, kdy odtažením pístu vznikne podtlak a voda se „rozvaří“ při pokojové teplotě.",
+  "materials": [
+    "průhledná vakuová nádoba na potraviny s pumpičkou",
+    "rychlovarná konvice",
+    "volitelně digitální barometr",
+    "alternativa: injekční stříkačka naplněná z poloviny vodou"
+  ],
+  "procedure": "Převařit vodu v konvici, nechat ji přestat vřít, nalít zhruba do poloviny vakuové nádoby. Odčerpat vzduch a sledovat, jak voda začne znovu vřít při nižším tlaku. U alternativy se stříkačkou stačí odtáhnout píst a sledovat bublinky.",
+  "source": {
+    "label": "Sbírka fyzikálních pokusů KDF MFF UK",
+    "url": "http://fyzikalnipokusy.cz/1671/zavislost-teploty-varu-vody-na-tlaku"
+  }
+}

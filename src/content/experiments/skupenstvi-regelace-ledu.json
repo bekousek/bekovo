@@ -1,0 +1,20 @@
+{
+  "id": "skupenstvi-regelace-ledu",
+  "subtopicId": "zmeny-skupenstvi-latek",
+  "topicId": "skupenstvi-latek",
+  "title": "Regelace ledu",
+  "type": "qualitative",
+  "description": "Demonstrační pokus (předvádí učitel, žáci mohou pomáhat se zavěšováním závaží). Přes kus ledu je položena kovová struna se zavěšeným závažím 6–7 kg. Tlak struny lokálně sníží teplotu tání ledu, takže led pod strunou taje a struna pomalu propadá dolů, zatímco voda nad strunou znovu zamrzá – uvolňuje se skupenské teplo tuhnutí. Led tak po celou dobu zůstává vcelku, přestože jím struna prošla skrz naskrz. Pokus ukazuje, že teplota tání ledu závisí na tlaku.",
+  "materials": [
+    "PET láhev s vodou",
+    "nůž",
+    "kovová kytarová struna (např. E1) nebo kevlarové vlákno",
+    "kbelík",
+    "závaží 6–7 kg"
+  ],
+  "procedure": "Zmrazit vodu v PET láhvi (ne zcela plné), led vyříznout a položit přes mezeru cca 10 cm mezi dvěma stoly na ručník. Přes led přehodit strunu zakončenou zavěšeným kbelíkem se závažím a sledovat, jak struna led postupně „prořízne“, aniž by se rozpadl.",
+  "source": {
+    "label": "Sbírka fyzikálních pokusů KDF MFF UK",
+    "url": "http://fyzikalnipokusy.cz/2027/regelace-ledu"
+  }
+}

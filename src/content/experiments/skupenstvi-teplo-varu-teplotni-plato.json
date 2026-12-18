@@ -1,0 +1,19 @@
+{
+  "id": "skupenstvi-teplo-varu-teplotni-plato",
+  "subtopicId": "zmeny-skupenstvi-latek",
+  "topicId": "skupenstvi-latek",
+  "title": "Skupenské teplo varu (kvalitativně)",
+  "type": "qualitative",
+  "description": "Demonstrační pokus s počítačem připojeným teploměrem (termočlánkem) – na hrot čidla ulpí kapka vody, která se vloží do plamene svíčky. Graf teploty ukáže, že teplota kapky nejprve roste, ale jakmile se voda začne vypařovat, teplota se na chvíli ustálí (teplotní plató), než se kapka zcela odpaří – to dokládá, že na vypaření je potřeba dodat skupenské teplo varu, které samo o sobě teplotu nezvyšuje.",
+  "materials": [
+    "teploměr/termočlánek připojený k počítači",
+    "svíčka",
+    "zápalky",
+    "nádoba s vodou"
+  ],
+  "procedure": "Namočit hrot čidla do vody tak, aby na něm ulpěla kapka, spustit měření a vložit čidlo s kapkou do plamene svíčky; měření ukončit, jakmile se kapka odpaří, a společně okomentovat průběh grafu teploty v čase.",
+  "source": {
+    "label": "Sbírka fyzikálních pokusů KDF MFF UK",
+    "url": "http://fyzikalnipokusy.cz/2190/skupenske-teplo-varu-(kvalitativne)"
+  }
+}

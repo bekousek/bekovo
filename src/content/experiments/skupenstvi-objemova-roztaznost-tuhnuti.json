@@ -1,0 +1,19 @@
+{
+  "id": "skupenstvi-objemova-roztaznost-tuhnuti",
+  "subtopicId": "zmeny-skupenstvi-latek",
+  "topicId": "skupenstvi-latek",
+  "title": "Objemová roztažnost vody při tuhnutí (měření stříkačkou)",
+  "type": "measurement",
+  "description": "Žákovský pokus (lze zadat i jako domácí měření) – do injekční stříkačky o objemu 20 ml se natáhne 15 ml vody, výstup se nechá otevřený a stříkačka se na 24 hodin vloží do mrazáku. Po zmrznutí žáci odečtou nový objem ledu na stupnici a spočítají, o kolik procent se objem vody zvětšil při přeměně na led (zhruba o 8–9 %) – ukazuje anomální chování vody při tuhnutí, které se u většiny jiných látek neobjevuje. Jednodušší (nekvantitativní) variantou je zmrazit vodu v PET lahvi se zavřeným víčkem a pozorovat její deformaci.",
+  "materials": [
+    "injekční stříkačka 20 ml",
+    "voda",
+    "mrazák",
+    "alternativa: PET láhev s víčkem"
+  ],
+  "procedure": "Natáhnout do stříkačky 15 ml vody, nechat výstup otevřený, vložit do mrazáku na 24 hodin, poté odečíst nový objem ledu a vypočítat procentuální nárůst objemu oproti výchozím 15 ml.",
+  "source": {
+    "label": "VNUF 2005",
+    "url": "http://vnuf.cz/sbornik/prispevky/10-01-Piskac.html"
+  }
+}
