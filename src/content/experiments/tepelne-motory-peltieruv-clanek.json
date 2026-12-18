@@ -1,0 +1,20 @@
+{
+  "id": "tepelne-motory-peltieruv-clanek",
+  "subtopicId": "spalovaci-motory",
+  "topicId": "tepelne-motory",
+  "title": "Tepelný stroj s Peltierovým článkem",
+  "type": "qualitative",
+  "description": "Demonstrační pokus (předvádí učitel, případně žáci ve skupině pod dohledem): Peltierův článek funguje obousměrně. Po připojení na zdroj proudu jedna jeho strana chladne a druhá se ohřívá (režim tepelného čerpadla). Naopak při zahřátí jedné strany a chlazení druhé vzniká na článku napětí, které roztočí připojený malý elektromotorek — to ukazuje přeměnu tepelného rozdílu na mechanickou práci, princip analogický tepelným motorům. Prohozením zahřívané strany se obrátí směr otáčení motorku.",
+  "materials": [
+    "Peltierův článek (cca 30×30×4 mm)",
+    "zdroj napětí (baterie) pro režim tepelného čerpadla",
+    "malý stejnosměrný elektromotorek jako zátěž",
+    "zdroj tepla (teplá voda nebo ruka)",
+    "zdroj chladu (led nebo studená voda)"
+  ],
+  "procedure": "1) V režimu tepelného čerpadla připojte článek na zdroj proudu — jedna strana chladne, druhá se ohřívá. 2) V režimu tepelného stroje zahřejte jednu stranu článku a druhou chlaďte, připojte malý motorek — roztočí se. 3) Prohoďte, která strana je zahřívaná — směr otáčení motorku se obrátí.",
+  "source": {
+    "label": "VNUF 2005",
+    "url": "http://vnuf.cz/sbornik/prispevky/10-25-Polak.html"
+  }
+}
