@@ -1,0 +1,21 @@
+{
+  "id": "skupenstvi-anomalie-vosk-led",
+  "subtopicId": "zmeny-skupenstvi-latek",
+  "topicId": "skupenstvi-latek",
+  "title": "Anomálie tuhnutí: vosk klesá, led plave",
+  "type": "qualitative",
+  "description": "Demonstrační pokus (s horkým voskem pracuje učitel) – kousek ledu vložený do vody plave, zatímco kousek ztuhlého barveného vosku vhozený do rozpuštěného bílého vosku klesne ke dnu. Pokus na kontrastu ukazuje, že led je výjimkou: u většiny látek je pevné skupenství hustší než kapalné (proto klesá), ale u vody je tomu naopak – led je méně hustý než kapalná voda, a proto plave.",
+  "materials": [
+    "led",
+    "voda",
+    "vosk (bílý a barevný)",
+    "sklenice",
+    "zdroj tepla na rozehřátí vosku ve vodní lázni",
+    "zkumavka"
+  ],
+  "procedure": "Rozehřát vosk v nádobě postavené v horké vodě, nalít do zkumavky a nechat ztuhnout (všimnout si propadlého povrchu – vosk se smršťuje). Do roztaveného vosku vhodit kousek ztuhlého barveného vosku (klesne ke dnu) a pro srovnání vložit kousek ledu do vody (plave).",
+  "source": {
+    "label": "VNUF 2005",
+    "url": "http://vnuf.cz/sbornik/prispevky/10-01-Piskac.html"
+  }
+}
