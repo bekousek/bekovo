@@ -1,0 +1,19 @@
+{
+  "id": "vlastnosti-rozpinani-vody-mrznutim",
+  "subtopicId": "kapaliny",
+  "topicId": "vlastnosti-latek",
+  "title": "Rozpínání vody při mrznutí — pokus se stříkačkou",
+  "type": "measurement",
+  "description": "Žákovský pokus (lze zadat i jako domácí). Do 20ml plastové injekční stříkačky se nasaje 15 ml vody, otvor se utěsní a stříkačka se vloží do mrazáku. Po zmrznutí led vytlačí píst přibližně na 16 ml, což ukazuje nárůst objemu asi o 7–8 % při přechodu vody v led — na rozdíl od většiny látek, které při tuhnutí naopak zmenšují objem. Žáci před a po měří objem a spočítají procentuální nárůst.",
+  "materials": [
+    "plastová injekční stříkačka (20 ml)",
+    "voda",
+    "mrazák",
+    "volitelně: svíčkový vosk a zkumavka pro kontrastní pokus"
+  ],
+  "procedure": "1) Nasaj do stříkačky 15 ml vody a ucpi hrot (např. kouskem plastelíny nebo zalep). 2) Zaznamenej počáteční objem. 3) Vlož do mrazáku na několik hodin až den. 4) Po zmrznutí odečti novou polohu pístu a objem. 5) Spočítej procentuální nárůst objemu a diskutuj, proč voda při mrznutí objemově roste (anomálie vody) a co to znamená pro praskání lahví a trubek v mrazu.",
+  "source": {
+    "label": "VNUF",
+    "url": "https://vnuf.cz/sbornik/prispevky/10-01-Piskac.html"
+  }
+}

@@ -1,5 +1,5 @@
 {
-  "lastPicked": "2026-12-16",
+  "lastPicked": "2026-12-17",
   "history": [
     {
       "date": "2026-05-08",
@@ -758,6 +758,12 @@
       "subtopic": "tepelne-motory--spalovaci-motory",
       "result": "pr-pending",
       "items": 2
+    },
+    {
+      "date": "2026-12-17",
+      "subtopic": "vlastnosti-latek--kapaliny",
+      "result": "pr-pending",
+      "items": 12
     }
   ],
   "skipUntil": {},
