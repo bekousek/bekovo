@@ -1,0 +1,21 @@
+{
+  "id": "kapaliny-pascaluv-svicen",
+  "subtopicId": "pascaluv-zakon",
+  "topicId": "kapaliny-7",
+  "title": "Pascalův svícen",
+  "type": "qualitative",
+  "description": "Demonstrační pokus – kvůli náročnější instalaci jej připravuje a předvádí učitel. Plastová láhev naplněná vodou je uzavřená velkou injekční stříkačkou (20 ml) propojenou hadičkami se šesti malými stříkačkami (2 ml) upevněnými na destičce z plexiskla. Po stlačení pístu velké stříkačky vystoupají písty všech šesti malých stříkaček do stejné výšky – efektní vizuální demonstrace, že tlak vyvolaný na hladinu kapaliny v uzavřené nádobě se podle Pascalova zákona přenáší stejně do všech míst kapaliny.",
+  "materials": [
+    "plastová láhev",
+    "akvarijní hadičky",
+    "těsnicí kroužky",
+    "velká injekční stříkačka (20 ml)",
+    "6 malých injekčních stříkaček (2 ml)",
+    "deska z plexiskla"
+  ],
+  "procedure": "Do víčka plastové láhve se vyvrtají otvory pro hadičky. Velká stříkačka (20 ml) se připojí k láhvi, malé stříkačky (2 ml) se upevní na destičku z plexiskla a propojí hadičkami s vodou v láhvi (bez vzduchových bublin). Stlačením pístu velké stříkačky se sleduje, jak se písty všech malých stříkaček zvednou současně a do stejné výšky. Následuje diskuse: proč se tlak v uzavřené kapalině přenáší rovnoměrně do všech míst (Pascalův zákon), proč výška výstupu nezávisí na poloze konkrétní malé stříkačky.",
+  "source": {
+    "label": "VNUF 2008",
+    "url": "https://vnuf.cz/sbornik/prispevky/13-11-Jindra.html"
+  }
+}

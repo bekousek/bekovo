@@ -1,0 +1,21 @@
+{
+  "id": "kapaliny-hydraulicky-lis-louskacek",
+  "subtopicId": "pascaluv-zakon",
+  "topicId": "kapaliny-7",
+  "title": "Hydraulický lis – louskáček na ořechy",
+  "type": "qualitative",
+  "description": "Žákovský pokus (žáci pracují ve dvojicích), autoři jej uvádějí přímo pro 7. ročník ZŠ. Dvě injekční stříkačky různého průměru (2,5 ml a 20 ml) propojené hadičkou a naplněné vodou bez vzduchových bublin slouží jako jednoduchý hydraulický lis: na píst větší stříkačky se položí vlašský ořech s měkkou skořápkou a zajistí svorkou, stlačením menšího pístu žáci vyvinou na ořech dostatečnou sílu k rozdrcení skořápky. Demonstruje vztah p₁ = p₂ a F₁/S₁ = F₂/S₂ – kolikrát je plocha velkého pístu větší, tolikrát je na něm větší síla.",
+  "materials": [
+    "injekční stříkačka 2,5 ml",
+    "injekční stříkačka 20 ml",
+    "spojovací hadička",
+    "2 chemické stojany (nebo jiné uchycení)",
+    "vlašské ořechy s měkkou skořápkou",
+    "svorka"
+  ],
+  "procedure": "Obě stříkačky se propojí hadičkou a naplní vodou tak, aby v systému nezůstaly vzduchové bubliny. Stříkačky se svisle upevní do stojanů. Na píst velké stříkačky (20 ml) se položí ořech a zajistí svorkou, aby nesklouzl. Žáci tlačí na píst malé stříkačky (2,5 ml) a sledují, jak se velký píst pomalu, ale velkou silou posouvá a nakonec rozdrtí skořápku ořechu. Následuje diskuse a výpočet: proč malá síla na malém pístu stačí k rozdrcení ořechu velkým pístem (přenos tlaku kapalinou, zesílení síly úměrně poměru ploch pístů); třecí síly v pístech se zanedbávají, proto jde o kvalitativní ilustraci principu, ne o přesné měření.",
+  "source": {
+    "label": "VNUF 1996",
+    "url": "https://vnuf.cz/sbornik/prispevky/01-12-Macek.html"
+  }
+}
