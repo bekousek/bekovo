@@ -1,0 +1,9 @@
+{
+  "id": "elektrina-falstad-usmernovac",
+  "subtopicId": "polovodice",
+  "topicId": "elektrina",
+  "title": "Falstad – Dvoucestný usměrňovač (Full-Wave Rectifier)",
+  "type": "applet",
+  "description": "Interaktivní simulátor elektrického obvodu (CircuitJS) v reálném čase animuje průchod proudu čtyřmi diodami v můstkovém usměrňovači a výsledný usměrněný signál. Rozhraní je anglicky, ale animace proudu je vizuálně intuitivní a slouží jako doplněk k českému Grätzovu zapojení.",
+  "url": "https://www.falstad.com/circuit/e-fullrect.html"
+}

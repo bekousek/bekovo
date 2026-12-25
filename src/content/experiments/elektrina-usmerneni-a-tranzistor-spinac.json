@@ -1,0 +1,21 @@
+{
+  "id": "elektrina-usmerneni-a-tranzistor-spinac",
+  "subtopicId": "polovodice",
+  "topicId": "elektrina",
+  "title": "Usměrnění střídavého proudu diodou a tranzistor jako spínač",
+  "type": "qualitative",
+  "description": "Demonstrační pokus (předvádí učitel s nízkofrekvenčním generátorem a dvěma ručkovými měřidly s nulou uprostřed stupnice): nejprve žáci vidí čistě střídavý proud v sériovém obvodu s rezistorem – ručička kmitá na obě strany. Po zapojení diody (jednocestné usměrnění) prochází proud jen v jedné půlperiodě, teprve od napětí asi 0,5 V. Při zapojení do můstku (dvoucestné usměrnění) ukazatel ukazuje proud stále jedním směrem i při střídavém zdroji. Nakonec se na tranzistoru demonstruje, že kolektorovým obvodem teče proud jen tehdy, je-li napětí U_BE kolem 0,5–0,6 V a má správnou polaritu – tranzistor se tak chová jako elektronicky řízený spínač.",
+  "materials": [
+    "nízkofrekvenční signálový generátor (od cca 0,1 Hz)",
+    "dvě ručková měřidla s nulou uprostřed stupnice",
+    "usměrňovací dioda",
+    "tranzistor",
+    "rezistory (cca 500 Ω a 5 kΩ)",
+    "spojovací vodiče"
+  ],
+  "procedure": "1) Sestavit sériový obvod rezistor–generátor–měřidlo a pozorovat kmitání ručičky při střídavém napětí. 2) Přidat diodu (jednocestné usměrnění) a sledovat, že proud teče jen v jedné půlperiodě. 3) Zapojit diody do můstku (dvoucestné usměrnění) a sledovat jednosměrný výchyl ampérmetru. 4) Nahradit diodu tranzistorem s bázovým rezistorem a ukázat, že spíná jen při správné polaritě a dostatečném U_BE.",
+  "source": {
+    "label": "VNUF 1996",
+    "url": "http://vnuf.cz/sbornik/prispevky/01-24-Svoboda.html"
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "id": "elektrina-led-indikator-polarity",
+  "subtopicId": "polovodice",
+  "topicId": "elektrina",
+  "title": "LED jako indikátor směru a velikosti proudu",
+  "type": "qualitative",
+  "description": "Žákovský i demonstrační pokus: LED dioda (na rozdíl od žárovky) svítí jen při jedné polaritě napětí, a proto se dá použít místo drahého galvanometru s nulou uprostřed stupnice. Zapojením dvou LED různých barev proti sobě paralelně do obvodu žáci uvidí, která svítí při jakém směru proudu – využije se to např. při nabíjení a vybíjení kondenzátoru (při nabíjení svítí jedna LED, při vybíjení druhá). Navazující demonstrace ukazuje, že zahřátím usměrňovací diody v obvodu střídavého napětí (teplým vzduchem z fénu) dioda ztrácí svou usměrňovací schopnost a rozsvítí se i druhá LED – je vidět, že vlastnosti PN přechodu závisí na teplotě.",
+  "materials": [
+    "2× LED (různé barvy)",
+    "kondenzátor",
+    "rezistory",
+    "usměrňovací dioda",
+    "zdroj střídavého napětí",
+    "fén (zdroj tepla)",
+    "spojovací vodiče"
+  ],
+  "procedure": "1) Zapojit dvě LED opačné polarity paralelně k nabíjecímu/vybíjecímu obvodu kondenzátoru a sledovat, která svítí při nabíjení a která při vybíjení. 2) Do obvodu se střídavým napětím zapojit usměrňovací diodu a jednu LED; diodu opatrně ohřát fénem a sledovat, že se rozsvítí i druhá LED – dioda přestala usměrňovat.",
+  "source": {
+    "label": "VNUF 1998",
+    "url": "http://vnuf.cz/sbornik/prispevky/03-17-Tokar.html"
+  }
+}
