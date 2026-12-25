@@ -1,0 +1,20 @@
+{
+  "id": "elektrina-fotorezistor-regulace-proudu",
+  "subtopicId": "polovodice",
+  "topicId": "elektrina",
+  "title": "Fotorezistor v obvodu s LED – regulace proudu osvětlením",
+  "type": "qualitative",
+  "description": "Demonstrační pokus (předvádí učitel): fotorezistor se zapojí do série s multimetrem (jako ampérmetr) a zdrojem 4,5 V, na fotorezistor svítí lampička. Žáci sledují, jak se při přibližování a oddalování lampičky mění proud v obvodu – s klesajícím osvětlením roste odpor fotorezistoru a proud klesá. Pokus vysvětluje princip automatických spínačů osvětlení nebo regulace jasu displejů.",
+  "materials": [
+    "multimetr",
+    "fotorezistor v držáku",
+    "zdroj napětí 4,5 V",
+    "lampička",
+    "spojovací vodiče a krokosvorky"
+  ],
+  "procedure": "1) Sériově zapojit fotorezistor a multimetr (ampérmetr, rozsah 200 mA) ke zdroji. 2) Zapnout lampičku směřující na fotorezistor. 3) Lampičku postupně přibližovat a oddalovat a sledovat hodnoty proudu.",
+  "source": {
+    "label": "Sbírka fyzikálních pokusů KDF MFF UK",
+    "url": "http://fyzikalnipokusy.cz/4305/regulace-proudu-pomoci-fotorezistoru"
+  }
+}

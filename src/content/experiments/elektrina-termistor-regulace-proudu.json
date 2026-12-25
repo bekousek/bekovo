@@ -1,0 +1,21 @@
+{
+  "id": "elektrina-termistor-regulace-proudu",
+  "subtopicId": "polovodice",
+  "topicId": "elektrina",
+  "title": "Termistor NTC v obvodu s LED – regulace proudu teplotou",
+  "type": "qualitative",
+  "description": "Demonstrační pokus (předvádí učitel): termistor NTC se zapojí do série s LED a multimetrem na baterii 4,5 V. Při střídavém ponořování termistoru do teplé a studené vody žáci sledují, jak se mění proud (a jas LED) – ohřátím odpor termistoru klesá a proud roste, ochlazením naopak. Pokus ukazuje, že odpor polovodičové součástky závisí na teplotě, bez nutnosti zabíhat do pásové teorie.",
+  "materials": [
+    "multimetr",
+    "NTC termistor",
+    "baterie 4,5 V",
+    "LED",
+    "nádoby s teplou a studenou vodou",
+    "spojovací vodiče a krokosvorky"
+  ],
+  "procedure": "1) Sestavit sériový obvod termistor–LED–multimetr ke zdroji 4,5 V. 2) Multimetr nastavit na měření stejnosměrného proudu (rozsah 200 mA). 3) Termistor střídavě ponořovat do teplé a studené vody a sledovat změnu proudu a jasu LED.",
+  "source": {
+    "label": "Sbírka fyzikálních pokusů KDF MFF UK",
+    "url": "http://fyzikalnipokusy.cz/4309/regulace-proudu-pomoci-termistoru"
+  }
+}

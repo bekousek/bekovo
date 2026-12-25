@@ -1,0 +1,19 @@
+{
+  "id": "elektrina-solarni-panel-pokryti",
+  "subtopicId": "polovodice",
+  "topicId": "elektrina",
+  "title": "Vyrobí polovina solárního panelu polovinu elektřiny?",
+  "type": "measurement",
+  "description": "Demonstrační pokus se solárním panelem, při kterém žáci porovnávají elektrický výkon celého panelu a panelu částečně zakrytého/zmenšeného na polovinu. Pokus ukazuje, že polovodičový fotovoltaický článek nereaguje na zastínění přímo úměrně – souvisí to se zapojením jednotlivých článků v panelu. K dispozici je pracovní list pro žáky i verze pro učitele s řešením.",
+  "materials": [
+    "solární panel (fotovoltaický článek)",
+    "multimetr nebo ampérmetr/voltmetr",
+    "zdroj světla nebo sluneční svit",
+    "pracovní list"
+  ],
+  "procedure": "Žáci změří elektrický výkon (proud/napětí) celého osvětleného solárního panelu, poté část panelu zakryjí přibližně na polovinu a měření zopakují. Porovnají naměřený výkon s očekáváním (poloviční?) a diskutují, proč výsledek neodpovídá přímé úměrnosti.",
+  "source": {
+    "label": "Svět energie (ČEZ)",
+    "url": "https://www.svetenergie.cz/cs/videopokusy/vyrobi-polovina-solarniho-panelu-polovinu-elektriny"
+  }
+}
