@@ -1,0 +1,9 @@
+{
+  "id": "elektricke-obvody-zkrat-phet-ohmuv-zakon",
+  "subtopicId": "zkrat",
+  "topicId": "elektricke-obvody",
+  "title": "Ohmův zákon — interaktivní simulace (PhET, česky)",
+  "type": "applet",
+  "description": "Simulace, ve které žák mění napětí a odpor a sleduje, jak se podle Ohmova zákona mění proud. Vysvětluje, proč zkrat (odpor blízký nule) vede k nebezpečně velkému proudu.",
+  "url": "https://phet.colorado.edu/cs/simulations/ohms-law"
+}

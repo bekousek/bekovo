@@ -1,0 +1,9 @@
+{
+  "id": "elektricke-obvody-zkrat-vascak-uir",
+  "subtopicId": "zkrat",
+  "topicId": "elektricke-obvody",
+  "title": "Napětí, proud a odpor — animace (Vaščák, česky)",
+  "type": "applet",
+  "description": "Interaktivní animace vztahu mezi napětím, proudem a odporem v obvodu. Pomáhá pochopit, proč při zkratu (odpor blízký nule) prudce vzroste proud v obvodu.",
+  "url": "https://www.vascak.cz/data/android/physicsatschool/template.php?s=ele_uir&l=cz"
+}
