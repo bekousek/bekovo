@@ -1,5 +1,5 @@
 {
-  "lastPicked": "2026-12-22",
+  "lastPicked": "2026-12-23",
   "history": [
     {
       "date": "2026-05-08",
@@ -788,6 +788,12 @@
       "subtopic": "elektrina--polovodice",
       "result": "pr-pending",
       "items": 15
+    },
+    {
+      "date": "2026-12-23",
+      "subtopic": "elektrostatika--ionty",
+      "result": "pr-pending",
+      "items": 5
     }
   ],
   "skipUntil": {},
