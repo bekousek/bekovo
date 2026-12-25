@@ -1,0 +1,24 @@
+{
+  "id": "energie-elektrarna-na-kliku",
+  "subtopicId": "ucinnost",
+  "topicId": "energie",
+  "title": "Elektrárna na kliku — výroba a měření účinnosti",
+  "type": "measurement",
+  "description": "ŽÁKOVSKÝ pokus (skupinová stavba): žáci si ve skupinách sestaví jednoduchou ruční elektrárnu (dynamo) z vyřazeného gramofonového talíře, permanentních magnetů a navinutých cívek, poháněnou klikou. Po roztočení změří voltmetrem napětí (kolem 20 V) a porovnají svícení LED diody se zapojeným kondenzátorem i bez něj. Z výkonu vložené mechanické práce a výkonu na zátěži (hodnoty žákům sdělí učitel nebo je žáci odhadnou ze zadání) spočítají poměr — účinnost přeměny mechanické energie na elektrickou (přibližně 40 %) — a diskutují, kam se zbylá energie ztrácí (teplo ve vinutí, tření, rozptyl magnetického pole).",
+  "materials": [
+    "starý gramofonový talíř",
+    "permanentní magnety (12 ks)",
+    "lakovaný měděný drát na navinutí cívek",
+    "šrouby M10 jako jádra cívek",
+    "dřevěná deska a kostky jako stojan",
+    "usměrňovač",
+    "kondenzátor",
+    "LED dioda",
+    "voltmetr"
+  ],
+  "procedure": "1) Na dřevěnou desku se upevní gramofonový talíř s magnety se střídavě orientovanými póly. 2) Z drátu navinutého na šroubech M10 se vyrobí stejný počet cívek a sériově se zapojí co nejblíže magnetům. 3) Klikou se roztočí talíř a voltmetrem se změří napětí. 4) Zapojí se usměrňovač s kondenzátorem a porovná se svícení LED s kondenzátorem a bez něj. 5) Z vloženého a získaného výkonu žáci spočítají účinnost přeměny energie a diskutují zdroje ztrát.",
+  "source": {
+    "label": "VNUF 2001",
+    "url": "https://vnuf.cz/sbornik/prispevky/06-21-Urbanova.html"
+  }
+}
