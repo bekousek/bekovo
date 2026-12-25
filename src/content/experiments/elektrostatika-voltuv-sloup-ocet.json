@@ -1,0 +1,21 @@
+{
+  "id": "elektrostatika-voltuv-sloup-ocet",
+  "subtopicId": "ionty",
+  "topicId": "elektrostatika",
+  "title": "Voltův sloup z mědi a zinku — napájení žárovky octovou baterií",
+  "type": "qualitative",
+  "description": "Žákovský pokus: mezi měděný a zinkový plíšek se vloží savý papír namočený v octě nebo v roztoku kyseliny citronové — vznikne jednoduchý galvanický článek, protože elektrolyt obsahuje volně pohyblivé ionty, které umožňují tok náboje mezi kovy. Na rozdíl od pouhého měření napětí jednoho článku je cílem reálně napájet spotřebič: žáci skládají více takových článků za sebe do série (Voltův sloup), dokud nerozsvítí malou žárovku nebo nerozpohybují modelářský motorek, a pozorují, že čím víc článků, tím vyšší výsledné napětí.",
+  "materials": [
+    "měděné plíšky",
+    "zinkové plíšky",
+    "savý papír nebo piják",
+    "ocet nebo roztok kyseliny citronové",
+    "malá žárovka (2–3 V) nebo modelářský motorek",
+    "vodiče se svorkami"
+  ],
+  "procedure": "Nastříhejte stejně velké měděné a zinkové plíšky. Mezi dvojici plíšků vložte savý papír navlhčený octem — to je jeden článek. Jeden článek propojte se žárovkou nebo motorkem a pozorujte, zda se rozsvítí/roztočí. Pokud ne, skládejte další články za sebe (plus jednoho ke mínusu dalšího) a po každém přidaném článku zkuste spotřebič znovu zapojit, dokud se nerozsvítí/nerozpohybuje.",
+  "source": {
+    "label": "VNUF 1998",
+    "url": "http://vnuf.cz/sbornik/prispevky/03-12-Rauner.html"
+  }
+}
