@@ -1,0 +1,20 @@
+{
+  "id": "castice-brownuv-pohyb-mikroskop",
+  "subtopicId": "brownuv-pohyb-difuze",
+  "topicId": "castice-latky",
+  "title": "Brownův pohyb pod mikroskopem",
+  "type": "qualitative",
+  "description": "Žákovský pokus (lze provést i demonstračně s kamerou promítající obraz na plátno). Žáci pozorují pod mikroskopem kapku vody s několika kapkami smetany do kávy a sledují neuspořádaný, trhavý pohyb drobných tukových kapének. Jev se vysvětluje neustálými nárazy molekul vody na částice ze všech stran – když v daném okamžiku převáží náraz z jednoho směru, částice se posune. Je potřeba odlišit Brownův pohyb od celkového tečení vzorku a od pohybu živých mikroorganismů.",
+  "materials": [
+    "mikroskop",
+    "smetana do kávy",
+    "podložní a krycí sklíčko",
+    "štěteček",
+    "nádobka s vodou"
+  ],
+  "procedure": "Do cca 20 ml vody přidáme štětečkem několik kapek smetany do kávy a promícháme. Kapku vzorku naneseme na podložní sklíčko, přikryjeme krycím sklíčkem a vložíme pod mikroskop. Obraz doostříme a pozorujeme okulárem, nebo (demonstračně) promítneme kamerou na plátno.",
+  "source": {
+    "label": "Sbírka fyzikálních pokusů KDF MFF UK",
+    "url": "https://fyzikalnipokusy.cz/1876/brownuv-pohyb"
+  }
+}
