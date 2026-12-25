@@ -139,7 +139,13 @@
     "2026-12-15-skupenstvi-latek--zmeny-skupenstvi-latek",
     "2026-12-16-tepelne-motory--spalovaci-motory",
     "2026-12-17-vlastnosti-latek--kapaliny",
-    "2026-12-18-akustika--zdroje-zvuku"
+    "2026-12-18-akustika--zdroje-zvuku",
+    "2026-12-20-castice-latky--brownuv-pohyb-difuze",
+    "2026-12-21-elektricke-obvody--zkrat",
+    "2026-12-22-elektrina--polovodice",
+    "2026-12-23-elektrostatika--ionty",
+    "2026-12-24-energie--ucinnost",
+    "2026-12-25-kapaliny-7--pascaluv-zakon"
   ],
   "history": [
     {
@@ -1450,6 +1456,60 @@
       "prUrl": "https://github.com/bekousek/bekovo/pull/251",
       "merged": true,
       "processedAt": "2026-12-18T13:16:41.390Z",
+      "driveFileId": ""
+    },
+    {
+      "manifestId": "2026-12-20-castice-latky--brownuv-pohyb-difuze",
+      "subtopic": "castice-latky--brownuv-pohyb-difuze",
+      "branch": "routine/nightly-2026-12-20-castice-latky--brownuv-pohyb-difuze",
+      "prUrl": "https://github.com/bekousek/bekovo/pull/253",
+      "merged": true,
+      "processedAt": "2026-12-25T22:54:01.522Z",
+      "driveFileId": ""
+    },
+    {
+      "manifestId": "2026-12-21-elektricke-obvody--zkrat",
+      "subtopic": "elektricke-obvody--zkrat",
+      "branch": "routine/nightly-2026-12-21-elektricke-obvody--zkrat",
+      "prUrl": "https://github.com/bekousek/bekovo/pull/254",
+      "merged": true,
+      "processedAt": "2026-12-25T22:54:26.503Z",
+      "driveFileId": ""
+    },
+    {
+      "manifestId": "2026-12-22-elektrina--polovodice",
+      "subtopic": "elektrina--polovodice",
+      "branch": "routine/nightly-2026-12-22-elektrina--polovodice",
+      "prUrl": "https://github.com/bekousek/bekovo/pull/255",
+      "merged": true,
+      "processedAt": "2026-12-25T22:54:50.587Z",
+      "driveFileId": ""
+    },
+    {
+      "manifestId": "2026-12-23-elektrostatika--ionty",
+      "subtopic": "elektrostatika--ionty",
+      "branch": "routine/nightly-2026-12-23-elektrostatika--ionty",
+      "prUrl": "https://github.com/bekousek/bekovo/pull/256",
+      "merged": true,
+      "processedAt": "2026-12-25T22:55:15.171Z",
+      "driveFileId": ""
+    },
+    {
+      "manifestId": "2026-12-24-energie--ucinnost",
+      "subtopic": "energie--ucinnost",
+      "branch": "routine/nightly-2026-12-24-energie--ucinnost",
+      "prUrl": "https://github.com/bekousek/bekovo/pull/257",
+      "merged": true,
+      "processedAt": "2026-12-25T22:55:39.813Z",
+      "driveFileId": ""
+    },
+    {
+      "manifestId": "2026-12-25-kapaliny-7--pascaluv-zakon",
+      "subtopic": "kapaliny-7--pascaluv-zakon",
+      "branch": "routine/nightly-2026-12-25-kapaliny-7--pascaluv-zakon",
+      "prUrl": "https://github.com/bekousek/bekovo/pull/258",
+      "merged": true,
+      "processedAt": "2026-12-25T22:56:04.176Z",
       "driveFileId": ""
     }
   ]
