@@ -1,0 +1,17 @@
+{
+  "id": "plyny-obraceny-plovak",
+  "subtopicId": "atmosfera",
+  "topicId": "plyny-7",
+  "title": "Obrácený plovák",
+  "type": "qualitative",
+  "description": "Demonstrační pokus (učitel ho může nechat provádět i žáky ve dvojicích): menší zkumavka naplněná vodou se vloží otvorem dolů do větší zkumavky s vodou tak, aby plavala těsně pod hladinou. Po rychlém obrácení obou zkumavek dnem vzhůru se vnitřní zkumavka místo vyplutí sama vtáhne hlouběji do vnější – vzduch vnikající kolem jejího okraje totiž mění tlakové poměry kolem ní a tlačí ji dolů. Ukazuje neintuitivní chování vzduchu a tlaku v kapalině.",
+  "materials": [
+    "dvě skleněné zkumavky různé velikosti (menší se musí vejít do větší)",
+    "voda"
+  ],
+  "procedure": "Do větší zkumavky nalijeme vodu. Menší zkumavku naplníme vodou a vložíme ji otvorem dolů do větší tak, aby plavala těsně pod hladinou. Obě zkumavky společně rychle obrátíme dnem vzhůru a pozorujeme, že vnitřní zkumavka se místo vyplutí vtáhne hlouběji do vnější – vzduch vnikající kolem jejího okraje mění tlak kapaliny kolem ní.",
+  "source": {
+    "label": "VNUF",
+    "url": "http://vnuf.cz/sbornik/prispevky/01-15-Ondrusek.html"
+  }
+}
