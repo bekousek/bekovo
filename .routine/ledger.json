@@ -1,5 +1,5 @@
 {
-  "lastPicked": "2026-12-25",
+  "lastPicked": "2026-12-27",
   "history": [
     {
       "date": "2026-05-08",
@@ -806,6 +806,12 @@
       "subtopic": "kapaliny-7--pascaluv-zakon",
       "result": "pr-pending",
       "items": 3
+    },
+    {
+      "date": "2026-12-27",
+      "subtopic": "mechanika--prace-na-jednoduchych-strojich",
+      "result": "pr-pending",
+      "items": 7
     }
   ],
   "skipUntil": {},

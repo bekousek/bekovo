@@ -1,0 +1,19 @@
+{
+  "id": "mechanika-vazeni-prstynku-papirem",
+  "subtopicId": "prace-na-jednoduchych-strojich",
+  "topicId": "mechanika",
+  "title": "Vážení prstýnku listem papíru",
+  "type": "measurement",
+  "description": "Žákovský pokus, při kterém si žáci sami vyrobí jednoduchou papírovou páku a pomocí principu rovnováhy momentů sil zjistí hmotnost prstenu (nebo jiného malého lehkého předmětu) bez použití váhy — jen s listem kancelářského papíru, špendlíkem a pravítkem.",
+  "materials": [
+    "list kancelářského papíru A4 (80 g/m²)",
+    "špendlík",
+    "prsten nebo jiný malý lehký předmět",
+    "pravítko"
+  ],
+  "procedure": "List papíru se přeloží napůl a poté několikrát podélně do úzkého proužku, na který lze navléknout prsten. Uprostřed proužku (jeho těžišti) se propíchne špendlík — to je osa otáčení. Ve zvolené vzdálenosti a od středu (např. 4 cm) se propíchne druhý otvor, na který se zavěsí prsten; proužek se na špendlíku vyváží posunutím prstenu a změří se vzdálenost b prstenu od osy. Hmotnost prstenu se spočítá ze vztahu m = (a/b)·mP, kde mP je hmotnost proužku papíru (celý list A4 má cca 5 g, poloviční či čtvrtinový proužek úměrně méně).",
+  "source": {
+    "label": "VNUF 2002",
+    "url": "https://vnuf.cz/sbornik/prispevky/07-17-Polak.html"
+  }
+}

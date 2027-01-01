@@ -1,0 +1,20 @@
+{
+  "id": "mechanika-kladky-kladkostroje-demonstrace",
+  "subtopicId": "prace-na-jednoduchych-strojich",
+  "topicId": "mechanika",
+  "title": "Kladky a kladkostroje — demonstrace",
+  "type": "measurement",
+  "description": "Demonstrační pokus, kde učitel postupně sestavuje na stojanu pevnou kladku, dvě pevné kladky, volnou kladku, kladkostroj a dvojitý kladkostroj z provázků a sady stejných závaží. U každého uspořádání žáci porovnávají sílu potřebnou ke zdvihu závaží — nejprve jednoduše pomocí stejných závaží na obou koncích lana, případně přesněji siloměrem — a vidí, kdy kladka sílu nemění (pevná) a kdy ji dělí (volná kladka, kladkostroj).",
+  "materials": [
+    "stojan se třemi háčky",
+    "3 kladky (kovové závěsné nebo bakelitové)",
+    "2 provázky vhodné délky (např. 75 cm a 50 cm) s očky na koncích",
+    "sada stejných závaží, nejlépe 5 kusů (např. 100 g)",
+    "siloměr (volitelně pro přesné měření)"
+  ],
+  "procedure": "Postupně se sestaví a vyzkouší: 1) pevná kladka, 2) dvě pevné kladky, 3) volná kladka (rozložení tíhy na dvě lana), 4) kladkostroj, 5) dvojitý kladkostroj. U jednoduchého provedení se síla porovnává pomocí stejných závaží na obou koncích lana, u přesnějšího měření siloměrem (klidová tíha závaží se nejprve změří a porovná se silou při použití pevné/volné kladky). U volné kladky a kladkostroje je třeba počítat s tím, že se zvedá závaží i samotná kladka.",
+  "source": {
+    "label": "Fyzikální šuplík (Václav Piskač)",
+    "url": "https://fyzikalnisuplik.websnadno.cz/fyzika/kladkostroj.pdf"
+  }
+}
