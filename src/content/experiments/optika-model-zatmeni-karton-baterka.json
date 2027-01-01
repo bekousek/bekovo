@@ -1,0 +1,26 @@
+{
+  "id": "optika-model-zatmeni-karton-baterka",
+  "subtopicId": "faze-mesice-zatmeni",
+  "topicId": "optika",
+  "title": "Model zatmění Slunce a Měsíce z kartonu a baterky",
+  "type": "qualitative",
+  "description": "Žákovský pokus ve skupinách po 3–4: žáci si z kartonových trubic, polystyrenové a pingpongové kuličky, drátu a baterky postaví jednoduchý model soustavy Slunce–Země–Měsíc (sestavení trvá asi 45 minut). Poté baterkou (Sluncem) a pohybem Měsíce na drátu kolem Země demonstrují vznik zatmění Slunce (Měsíc vrhá stín na Zemi) i zatmění Měsíce (Země vrhá stín na Měsíc) a diskutují, proč je sluneční zatmění vzácnější a viditelné jen z malé části Země, zatímco měsíční zatmění vidí celá noční polokoule.",
+  "materials": [
+    "2 kartonové trubice (např. od toaletního papíru)",
+    "lepicí páska",
+    "lepidlo",
+    "nůžky na stříhání kartonu",
+    "hliníková fólie (alobal)",
+    "pevný ohebný drát (35–50 cm)",
+    "polystyrenová kulička velikosti velkého pomeranče (Země)",
+    "pingpongový míček nebo menší polystyrenová kulička (Měsíc)",
+    "baterka (svítilna)",
+    "pruh kartonu (asi 60 cm dlouhý, aspoň 20 cm široký) jako podstava",
+    "stoh knih nebo časopisů pro vyvýšení baterky"
+  ],
+  "procedure": "1) Třída se rozdělí do skupin po 3–4 žácích, každá skupina dostane vlastní sadu pomůcek. 2) Z jedné kartonové trubice se na obou koncích udělají drobné svislé zářezy (asi 2 cm) po celém obvodu a rozevřou se do tvaru 'květu'. 3) Rozevřený konec trubice se přilepí na kartonovou podstavu. 4) Na vrchol rozevřené trubice se přilepí velká polystyrenová kulička — Země. 5) Menší kulička (pingpongový míček) se oblepí alobalem lesklou stranou ven — Měsíc. 6) Do vrcholu Země se zapíchne drát, po kousku se ohne do pravého úhlu a na konec se nasadí Měsíc tak, aby byl ve stejné výšce jako rovník Země. 7) Na druhý konec podstavy se na stoh knih postaví baterka tak, aby paprsek mířil přesně na rovník Země (světlo lze nasměrovat i druhou kartonovou trubicí). 8) Otáčením drátu s Měsícem kolem Země žáci předvedou zatmění Slunce (Měsíc je mezi Zemí a baterkou a vrhá stín na Zemi) i zatmění Měsíce (Měsíc je za Zemí vzhledem k baterce a Země vrhá stín na Měsíc). 9) Na závěr třída diskutuje, proč sluneční zatmění vidí jen malá část Země, zatímco měsíční zatmění vidí celá noční polokoule.",
+  "source": {
+    "label": "CERN — Science in School: Creating eclipses in the classroom",
+    "url": "https://scienceinschool.web.cern.ch/wp-content/uploads/2014/11/issue23_eclipses.pdf"
+  }
+}
