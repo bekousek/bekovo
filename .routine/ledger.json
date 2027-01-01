@@ -1,5 +1,5 @@
 {
-  "lastPicked": "2026-12-29",
+  "lastPicked": "2026-12-30",
   "history": [
     {
       "date": "2026-05-08",
@@ -824,6 +824,12 @@
       "subtopic": "mikrosvet--skaly-v-mikrosvete",
       "result": "pr-pending",
       "items": 6
+    },
+    {
+      "date": "2026-12-30",
+      "subtopic": "optika--faze-mesice-zatmeni",
+      "result": "pr-pending",
+      "items": 2
     }
   ],
   "skipUntil": {},
