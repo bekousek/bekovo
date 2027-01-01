@@ -1,0 +1,21 @@
+{
+  "id": "mechanika-sroub-znasobeni-sily",
+  "subtopicId": "prace-na-jednoduchych-strojich",
+  "topicId": "mechanika",
+  "title": "Šroub jako jednoduchý stroj — znásobení síly",
+  "type": "measurement",
+  "description": "Demonstrační pokus se zapojením žáků do měření: na hlavu velkého šroubu M20 je izolepou připevněna špejle sloužící jako rameno páky, na konec šroubu je zavěšena 2litrová PET lahev s vodou (přibližně 2 kg). Síla potřebná k otáčení špejlí se měří siloměrem kolmo na špejli ve vzdálenosti 100 mm od osy šroubu; z naměřené síly a sklonu závitu se spočítá teoretické zesílení síly a porovná se se skutečnou tíhou závaží — žáci tak zjistí, že účinnost šroubu je kvůli tření v závitu překvapivě nízká.",
+  "materials": [
+    "velký šroub M20 s maticí",
+    "špejle",
+    "izolepa",
+    "drát na zhotovení závěsu",
+    "2litrová PET lahev naplněná vodou (2 kg závaží)",
+    "siloměr"
+  ],
+  "procedure": "Ke hlavě šroubu se izolepou upevní špejle kolmo k ose šroubu, na konec šroubu se připevní drátěný závěs se zavěšenou PET lahví (2 kg). Nejprve lze jen pocitově vyzkoušet, jak malá síla na konci špejle stačí k zvednutí lahve. Pro přesné měření se táhne siloměrem kolmo ke špejli ve vzdálenosti 100 mm od osy, zaznamená se síla (v Piskačově měření cca 0,5 N) a dopočítá se síla na obvodu šroubu a teoretické zesílení pomocí sklonu závitu (u šroubu M20 přibližně 25násobně). Výsledek (teoreticky až 125 N) se porovná se skutečnou tíhou břemene (cca 25 N) — rozdíl ukazuje ztráty třením v závitu.",
+  "source": {
+    "label": "Fyzikální šuplík (Václav Piskač)",
+    "url": "https://fyzikalnisuplik.websnadno.cz/mechanika/__roub.pdf"
+  }
+}
