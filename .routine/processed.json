@@ -145,7 +145,13 @@
     "2026-12-22-elektrina--polovodice",
     "2026-12-23-elektrostatika--ionty",
     "2026-12-24-energie--ucinnost",
-    "2026-12-25-kapaliny-7--pascaluv-zakon"
+    "2026-12-25-kapaliny-7--pascaluv-zakon",
+    "2026-12-27-mechanika--prace-na-jednoduchych-strojich",
+    "2026-12-28-mereni--cas",
+    "2026-12-29-mikrosvet--skaly-v-mikrosvete",
+    "2026-12-30-optika--faze-mesice-zatmeni",
+    "2026-12-31-plyny-7--atmosfera",
+    "2027-01-01-pohyb--rychlost"
   ],
   "history": [
     {
@@ -1510,6 +1516,60 @@
       "prUrl": "https://github.com/bekousek/bekovo/pull/258",
       "merged": true,
       "processedAt": "2026-12-25T22:56:04.176Z",
+      "driveFileId": ""
+    },
+    {
+      "manifestId": "2026-12-27-mechanika--prace-na-jednoduchych-strojich",
+      "subtopic": "mechanika--prace-na-jednoduchych-strojich",
+      "branch": "routine/nightly-2026-12-27-mechanika--prace-na-jednoduchych-strojich",
+      "prUrl": "https://github.com/bekousek/bekovo/pull/260",
+      "merged": true,
+      "processedAt": "2027-01-01T13:15:54.877Z",
+      "driveFileId": ""
+    },
+    {
+      "manifestId": "2026-12-28-mereni--cas",
+      "subtopic": "mereni--cas",
+      "branch": "routine/nightly-2026-12-28-mereni--cas",
+      "prUrl": "https://github.com/bekousek/bekovo/pull/261",
+      "merged": true,
+      "processedAt": "2027-01-01T13:16:19.973Z",
+      "driveFileId": ""
+    },
+    {
+      "manifestId": "2026-12-29-mikrosvet--skaly-v-mikrosvete",
+      "subtopic": "mikrosvet--skaly-v-mikrosvete",
+      "branch": "routine/nightly-2026-12-29-mikrosvet--skaly-v-mikrosvete",
+      "prUrl": "https://github.com/bekousek/bekovo/pull/262",
+      "merged": true,
+      "processedAt": "2027-01-01T13:16:47.268Z",
+      "driveFileId": ""
+    },
+    {
+      "manifestId": "2026-12-30-optika--faze-mesice-zatmeni",
+      "subtopic": "optika--faze-mesice-zatmeni",
+      "branch": "routine/nightly-2026-12-30-optika--faze-mesice-zatmeni",
+      "prUrl": "https://github.com/bekousek/bekovo/pull/263",
+      "merged": true,
+      "processedAt": "2027-01-01T13:17:15.237Z",
+      "driveFileId": ""
+    },
+    {
+      "manifestId": "2026-12-31-plyny-7--atmosfera",
+      "subtopic": "plyny-7--atmosfera",
+      "branch": "routine/nightly-2026-12-31-plyny-7--atmosfera",
+      "prUrl": "https://github.com/bekousek/bekovo/pull/264",
+      "merged": true,
+      "processedAt": "2027-01-01T13:17:39.447Z",
+      "driveFileId": ""
+    },
+    {
+      "manifestId": "2027-01-01-pohyb--rychlost",
+      "subtopic": "pohyb--rychlost",
+      "branch": "routine/nightly-2027-01-01-pohyb--rychlost",
+      "prUrl": "https://github.com/bekousek/bekovo/pull/265",
+      "merged": true,
+      "processedAt": "2027-01-01T13:18:05.302Z",
       "driveFileId": ""
     }
   ]
