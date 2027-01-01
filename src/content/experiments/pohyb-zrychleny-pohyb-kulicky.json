@@ -1,0 +1,19 @@
+{
+  "id": "pohyb-zrychleny-pohyb-kulicky",
+  "subtopicId": "rychlost",
+  "topicId": "pohyb",
+  "title": "Zrychlený pohyb kuličky na nakloněné rovině",
+  "type": "measurement",
+  "description": "Žákovský pokus na rozlišení rovnoměrného a zrychleného pohybu. Kulička (ložisková, skleněná nebo z počítačové myši) se pouští z vrchu mírně nakloněné dráhy (žlab z plastové lišty nebo ohnuté tyče) a žáci stopkami měří časy na předem vyznačených úsecích dráhy. Z tabulky dráhy a času je vidět, že za stejné časové úseky kulička urazí stále delší dráhu – typický znak zrychleného pohybu. Na vodorovném úseku za nakloněnou rovinou se z naměřené dráhy a času vypočítá výsledná rychlost v = s/t.",
+  "materials": [
+    "kulička (ložisková, skleněná nebo z počítačové myši)",
+    "nakloněná dráha (plastová lišta nebo ohnutá tyč)",
+    "pásmo nebo svinovací metr",
+    "stopky"
+  ],
+  "procedure": "Dráhu nakloníme pod malým úhlem. Kuličku pouštíme vždy ze stejného místa a měříme čas na postupně vyznačených vzdálenostech. Výsledky zapisujeme do tabulky a sestrojíme graf dráhy v čase, na kterém je vidět nerovnoměrný přírůstek dráhy. Na vodorovné části dráhy pak z naměřené dráhy a času určíme rychlost. Příliš velký sklon znesnadňuje měření času, příliš malý sklon naopak zvýrazní vliv tření.",
+  "source": {
+    "label": "VNUF",
+    "url": "https://vnuf.cz/sbornik_old/Veletrh_09/09_23_Polak.html"
+  }
+}
