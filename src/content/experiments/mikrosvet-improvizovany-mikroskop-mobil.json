@@ -1,0 +1,24 @@
+{
+  "id": "mikrosvet-improvizovany-mikroskop-mobil",
+  "subtopicId": "skaly-v-mikrosvete",
+  "topicId": "mikrosvet",
+  "title": "Improvizovaný mikroskop z mobilního telefonu",
+  "type": "qualitative",
+  "description": "ŽÁKOVSKÝ pokus: žáci rozeberou staré laserové ukazovátko a vyjmou z něj malou čočku, kterou pomocí kousku plastelíny přilepí na objektiv fotoaparátu chytrého telefonu. Vznikne tak improvizovaná lupa, kterou pozorují vzorek (např. kapku vody z kaluže vloženou mezi dvě průhledné fólie a prosvícenou zespodu). Na rozdíl od pouhého fotografování přes hotový laboratorní mikroskop si zde žáci sami sestrojí jednoduchý zvětšovací přístroj, což otevírá diskusi o tom, čím je dána mez rozlišení běžných optických pomůcek v mikrosvětě.",
+  "materials": [
+    "chytrý telefon",
+    "staré laserové ukazovátko (kvůli malé čočce)",
+    "kleště",
+    "kousek plastelíny nebo modelíny",
+    "kapesní svítilna nebo jiný zdroj světla",
+    "bílý papír cca 5×5 cm",
+    "průhledná fólie 5×5 cm a 1×1 cm",
+    "kelímky jako podstavec",
+    "vzorek k pozorování (např. voda z kaluže)"
+  ],
+  "procedure": "Kleštěmi rozebereme laserové ukazovátko a vyjmeme z něj malou čočku. Z plastelíny vyválíme tenký váleček a obtočíme jím čočku jako podstavec, který pak přilepíme na objektiv fotoaparátu telefonu. Svítilnu otočíme světlem nahoru, položíme na ni bílý papír a fólii. Na fólii kápneme vzorek a přikryjeme druhou fólií. Telefon položíme na podstavec objektivem na vzorek a pozorujeme nebo fotografujeme se zapnutým zoomem.",
+  "source": {
+    "label": "VIDA! — Pokusy do školy",
+    "url": "https://vida.cz/blog/mikroskop-z-mobilu"
+  }
+}
