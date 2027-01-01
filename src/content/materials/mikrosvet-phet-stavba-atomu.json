@@ -1,0 +1,9 @@
+{
+  "id": "mikrosvet-phet-stavba-atomu",
+  "subtopicId": "skaly-v-mikrosvete",
+  "topicId": "mikrosvet",
+  "title": "Stavba atomu — PhET simulace",
+  "type": "applet",
+  "description": "Interaktivní HTML5 applet, ve kterém žák skládá atom z protonů, neutronů a elektronů a sleduje, jak se mění prvek, náboj a hmotnostní číslo. Applet vizuálně ukazuje nepoměr velikosti jádra vůči elektronovému obalu a pomáhá pochopit, z čeho se mikrosvět atomu skládá. Simulace je dostupná v češtině a vhodná i pro samostatnou žákovskou práci.",
+  "url": "https://phet.colorado.edu/cs/simulations/build-an-atom"
+}
